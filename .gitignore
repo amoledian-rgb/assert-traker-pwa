@@ -183,3 +183,8 @@ shots_coins/
 test_v55.py
 shots_v55/
 sites_v55/
+
+# 새로고침 시 잠금 유지 검증 (2026-11-29, v56 · lock-v2)
+test_v56.py
+shots_v56/
+sites_v56/

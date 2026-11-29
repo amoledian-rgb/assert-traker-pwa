@@ -3,14 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-<script>/* lock-boot-v1 (2026-11-29 v55) — 앱 잠금이 켜져 있으면 첫 페인트 전에 잠금 화면만 보이게 한다.
-   잠금 설정은 자산 데이터와 다른 키(asset_tracker_lock_v1)에 있다. 여기서는 읽기만 한다. */
+<script>/* lock-boot-v2 (2026-11-29 v56) — 앱 잠금이 켜져 있으면 첫 페인트 전에 잠금 화면만 보이게 한다.
+   단순 새로고침이면(이 탭의 해제 세션이 아직 살아 있으면) 잠그지 않고 곧바로 본문을 보여 준다. (v56)
+   잠금 설정은 자산 데이터와 다른 키(asset_tracker_lock_v1), 해제 세션은 sessionStorage(asset_tracker_session_v1)에 있다. 여기서는 읽기만 한다. */
 (function(){
+  /* 통과 규칙은 본문 lock-v2 의 keepOpen() 과 같아야 한다 */
+  function keepOpen(mode, s, now){
+    if(!s || !s.unlockedAt) return false;
+    var t = Number(s.lastActiveAt || s.unlockedAt) || 0;
+    if(mode === 'open') return true;                 /* 앱을 열 때만 — 새로고침은 늘 통과 */
+    if(mode === 'instant') return (now - t) < 5000;  /* 5초 안의 새로고침만 통과 */
+    return (now - t) < 60000;                        /* 화면 전환 후 1분 (기본값) */
+  }
   try{
     var raw = window.localStorage.getItem('asset_tracker_lock_v1');
     if(!raw) return;
     var c = JSON.parse(raw);
-    if(c && c.on && c.salt && c.hash) document.documentElement.setAttribute('data-lock', '1');
+    if(!(c && c.on && c.salt && c.hash)) return;
+    var now = Date.now();
+    if(c.coolUntil && now < c.coolUntil){ document.documentElement.setAttribute('data-lock', '1'); return; }
+    var s = null;
+    try{ s = JSON.parse(window.sessionStorage.getItem('asset_tracker_session_v1') || 'null'); }catch(e){ s = null; }
+    if(keepOpen(c.auto, s, now)) return;             /* 새로고침 — 잠금 화면을 띄우지 않는다 */
+    document.documentElement.setAttribute('data-lock', '1');
   }catch(e){}
 })();
 </script>
@@ -775,9 +790,10 @@
   .mkh-tbl tr.today td{background:#f7fafc}
   .mkh-tbl tr.today td:first-child{color:#16233d}
   .mkh-tbl td.na{color:#c0c6d0; font-weight:600}
-  /* ================= 🔒 앱 잠금 (lock-v1 · 2026-11-29 v55) =================
+  /* ================= 🔒 앱 잠금 (lock-v2 · 2026-11-29 v56) =================
      잠금이 켜져 있으면 <head>의 lock-boot 이 html[data-lock="1"] 을 먼저 세운다.
-     → 첫 페인트부터 배경이 어둡고 본문은 보이지 않아 자산 숫자가 한 프레임도 스치지 않는다. */
+     → 첫 페인트부터 배경이 어둡고 본문은 보이지 않아 자산 숫자가 한 프레임도 스치지 않는다.
+     단순 새로고침은 sessionStorage 세션으로 통과해 이 속성을 세우지 않는다. (v56) */
   html[data-lock="1"]{background:#0d1729}
   html[data-lock="1"] body{background:#0d1729; overflow:hidden}
   html[data-lock="1"] body > *:not(#lockscr){visibility:hidden !important}
@@ -853,9 +869,10 @@
 </style>
 </head>
 <body>
-<!-- ================= 🔒 잠금 화면 (lock-v1 · 2026-11-29 v55) =================
+<!-- ================= 🔒 잠금 화면 (lock-v2 · 2026-11-29 v56) =================
      잠금이 켜져 있으면 html[data-lock="1"] 로 이 화면이 첫 페인트부터 전체를 덮는다.
-     지문(WebAuthn)이 등록돼 있으면 자동으로 한 번 확인 창을 띄우고, 동시에 6자리 키패드를 바로 쓸 수 있다. -->
+     지문(WebAuthn)이 등록돼 있으면 자동으로 한 번 확인 창을 띄우고, 동시에 6자리 키패드를 바로 쓸 수 있다.
+     새로고침 시에는 세션이 살아 있으면 이 화면 자체가 뜨지 않는다. -->
 <div id="lockscr" role="dialog" aria-modal="true" aria-label="자산관리 잠금">
   <div class="lk-wrap">
     <div class="lk-badge" aria-hidden="true">🔒</div>
@@ -905,25 +922,32 @@
 
 <script>
 /* ============================================================
-   🔒 앱 잠금 (lock-v1 · 2026-11-29 · v55)
+   🔒 앱 잠금 (lock-v2 · 2026-11-29 · v56)
    · 지문(WebAuthn 플랫폼 인증기) + 6자리 숫자 PIN
    · 잠금 설정은 자산 데이터(KEY)와 다른 localStorage 키(asset_tracker_lock_v1)에만 둔다
      → 백업 내보내기/불러오기·초기화와 섞이지 않는다.
    · PIN 평문 저장 없음: 랜덤 16바이트 솔트 + SHA-256 반복 해시 (crypto.subtle, 없으면 순수 JS)
    · 잠금이 켜져 있으면 <head>의 lock-boot 이 html[data-lock] 을 먼저 세워 첫 페인트부터 가린다.
+   · v56: 한 번 풀면 sessionStorage(asset_tracker_session_v1)에 해제 시각을 남겨,
+     잠금 모드별 조건에 맞으면 새로고침해도 다시 잠그지 않는다 (앱을 완전히 닫으면 sessionStorage가 비어 다시 잠긴다).
    ============================================================ */
 (function(){
   'use strict';
   var LKEY = 'asset_tracker_lock_v1';
+  var SKEY = 'asset_tracker_session_v1';   /* 해제 세션 — 탭을 닫으면 브라우저가 지운다 (v56) */
   var ITER = 4000;                 /* PIN 해시 반복 횟수 — 설정에 함께 저장한다 */
   var MAX_FAIL = 5, COOL_MS = 30000;
+  var RELOAD_MS = 5000;            /* 'instant' — 이 시간 안에 다시 열렸으면 새로고침으로 본다 */
+  var AWAY_MS = 60000;             /* 'onemin' — 화면 전환 후 이만큼 지나면 잠근다 */
+  var HEART_MS = 10000;            /* 화면을 보는 동안 마지막 사용 시각을 이 간격으로 갱신 */
+  var TOUCH_MS = 5000;             /* 손대는 중에는 이 간격보다 자주 쓰지 않는다 */
   var AUTOS = ['open', 'onemin', 'instant'];
   var AUTO_LABEL = { open:'앱을 열 때만', onemin:'화면 전환 후 1분 뒤', instant:'화면 벗어나면 즉시' };
 
   var cfg = null;
   var unlocked = false;
   var entry = '', coolUntil = 0, coolTimer = null, busyPin = false, bioBusy = false, ac = null;
-  var modalMode = '', hiddenAt = 0;
+  var modalMode = '', hiddenAt = 0, lastTouch = 0, heartTimer = null;
 
   function $(id){ return document.getElementById(id); }
   function say(msg){ try{ if(typeof window.toast === 'function') window.toast(msg); }catch(e){} }
@@ -944,6 +968,63 @@
   }
   function lockOn(){ return !!(cfg && cfg.on && cfg.salt && cfg.hash); }
   function autoMode(){ return (cfg && AUTOS.indexOf(cfg.auto) >= 0) ? cfg.auto : 'onemin'; }
+
+  /* ---------- 해제 세션 (v56 · 새로고침해도 다시 잠그지 않기) ----------
+     sessionStorage 는 이 탭에서만 살아 있고, 탭(앱)을 완전히 닫으면 브라우저가 지운다.
+     → 새로고침은 세션이 남아 통과하고, 앱을 껐다 다시 열면 세션이 없어 다시 잠긴다. */
+  function readSession(){
+    try{
+      var raw = window.sessionStorage.getItem(SKEY);
+      if(!raw) return null;
+      var s = JSON.parse(raw);
+      if(!s || typeof s !== 'object') return null;
+      return s;
+    }catch(e){ return null; }
+  }
+  function writeSession(s){
+    try{ window.sessionStorage.setItem(SKEY, JSON.stringify(s)); return true; }
+    catch(e){ return false; }
+  }
+  function clearSession(){
+    try{ window.sessionStorage.removeItem(SKEY); }catch(e){}
+  }
+  /* 마지막으로 화면을 보고 있던 시각 — 새로고침 뒤에도 이 기록으로 판단한다 */
+  function touch(force){
+    if(!lockOn() || !unlocked) return;
+    var now = Date.now();
+    if(!force && now - lastTouch < TOUCH_MS) return;
+    lastTouch = now;
+    var s = readSession() || { unlockedAt: now };
+    s.lastActiveAt = now;
+    writeSession(s);
+  }
+  function startHeart(){
+    if(heartTimer) return;
+    heartTimer = setInterval(function(){
+      if(document.visibilityState !== 'visible') return;   /* 화면을 벗어나 있으면 시간을 멈춘다 */
+      touch(false);
+    }, HEART_MS);
+  }
+  function stopHeart(){ if(heartTimer){ clearInterval(heartTimer); heartTimer = null; } }
+  function markUnlocked(){
+    unlocked = true;
+    lastTouch = Date.now();
+    writeSession({ unlockedAt: lastTouch, lastActiveAt: lastTouch });
+    startHeart();
+  }
+  /* 지금 새로고침해도 잠그지 않을 조건 — <head> lock-boot-v2 와 같은 규칙이어야 한다 */
+  function keepOpen(){
+    if(!lockOn()) return false;
+    if(cfg.coolUntil && Date.now() < cfg.coolUntil) return false;   /* PIN 5회 오입력 대기 중엔 늘 잠근다 */
+    var s = readSession();
+    if(!s || !s.unlockedAt) return false;
+    var now = Date.now();
+    var t = Number(s.lastActiveAt || s.unlockedAt) || 0;
+    var m = autoMode();
+    if(m === 'open') return true;                  /* 앱을 열 때만 — 새로고침은 늘 통과 */
+    if(m === 'instant') return (now - t) < RELOAD_MS;
+    return (now - t) < AWAY_MS;
+  }
 
   /* ---------- 바이트 · Base64 · SHA-256 ---------- */
   function b64(u){ var s = ''; for(var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
@@ -1083,16 +1164,17 @@
     coolTimer = setInterval(tick, 300);
   }
   function unlockNow(){
-    unlocked = true;
     abortBio();
     entry = ''; renderDots(); msg('');
     if(cfg){ cfg.fails = 0; cfg.coolUntil = 0; writeCfg(); }
     document.documentElement.removeAttribute('data-lock');
     var bio = $('lk-bio-btn'); if(bio) bio.hidden = true;
+    markUnlocked();                 /* 해제 시각을 세션에 남긴다 — 새로고침해도 다시 잠그지 않는다 (v56) */
   }
   function showLock(){
     if(!lockOn()) return;
     unlocked = false;                 /* 다시 잠그는 경우에도 화면부터 잠금 상태로 */
+    clearSession(); stopHeart();      /* 잠긴 뒤에는 이 탭의 해제 세션을 지운다 (v56) */
     entry = ''; renderDots();
     document.documentElement.setAttribute('data-lock', '1');
     if(cfg.coolUntil && Date.now() < cfg.coolUntil){ coolUntil = cfg.coolUntil; startCool(); }
@@ -1208,15 +1290,17 @@
 
   /* ---------- 자동 잠금 (화면 벗어난 시각 기준) ---------- */
   document.addEventListener('visibilitychange', function(){
-    if(document.visibilityState === 'hidden'){ hiddenAt = Date.now(); return; }
+    if(document.visibilityState === 'hidden'){ hiddenAt = Date.now(); touch(true); return; }
     if(document.visibilityState !== 'visible') return;
     if(!lockOn() || !unlocked) return;
     var a = autoMode();
-    if(a === 'open') return;
+    if(a === 'open'){ touch(true); return; }
     if(a === 'instant'){ showLock(); return; }
-    if(hiddenAt && (Date.now() - hiddenAt) >= 60000) showLock();
+    if(hiddenAt && (Date.now() - hiddenAt) >= AWAY_MS) showLock();
+    else touch(true);               /* 1분 안에 돌아오면 그대로 — 세션 시각도 방금으로 */
   });
-  window.addEventListener('pagehide', function(){ hiddenAt = Date.now(); });
+  window.addEventListener('pagehide', function(){ hiddenAt = Date.now(); touch(true); });
+  window.addEventListener('beforeunload', function(){ touch(true); });
 
   /* ---------- 백업 탭 설정 카드 ---------- */
   function renderSettings(){
@@ -1251,8 +1335,8 @@
   }
   function autoHint(){
     var a = autoMode();
-    var head = '앱을 새로 열 때는 늘 잠깁니다. ';
-    if(a === 'open') return head + '화면을 잠깐 벗어났다 돌아오면 잠그지 않습니다.';
+    var head = '앱을 완전히 닫았다 다시 열 때는 늘 잠깁니다. 새로고침으로는 다시 잠그지 않습니다. ';
+    if(a === 'open') return head + '화면을 잠깐 벗어났다 돌아와도 잠그지 않습니다.';
     if(a === 'instant') return head + '다른 앱을 보거나 화면을 끄면 돌아오는 즉시 잠깁니다.';
     return head + '다른 앱을 보고 1분 안에 돌아오면 그대로, 1분이 지나면 잠깁니다.';
   }
@@ -1309,7 +1393,7 @@
         cfg.updatedAt = new Date().toISOString();
         if(!cfg.createdAt) cfg.createdAt = cfg.updatedAt;
         if(!writeCfg()) throw new Error('브라우저 저장이 막혀 있어 잠금 설정을 저장하지 못했습니다.');
-        unlocked = true;
+        markUnlocked();               /* 방금 켰으니 이 세션은 풀린 상태로 본다 (v56) */
         document.documentElement.removeAttribute('data-lock');
         closeModal(); renderSettings();
         say(modalMode === 'setup' ? '앱 잠금을 켰습니다' : '6자리 PIN을 바꿨습니다');
@@ -1317,6 +1401,7 @@
         cfg = { v:1, on:false, auto: autoMode(), updatedAt: new Date().toISOString() };
         writeCfg();
         unlocked = true;
+        clearSession(); stopHeart();
         document.documentElement.removeAttribute('data-lock');
         closeModal(); renderSettings();
         say('앱 잠금을 껐습니다');
@@ -1341,6 +1426,12 @@
     if(pc) pc.addEventListener('click', function(){ openModal('change'); });
     var tf = $('lk-turnoff');
     if(tf) tf.addEventListener('click', function(){ openModal('off'); });
+    var nw = $('lk-now');
+    if(nw) nw.addEventListener('click', function(){
+      if(!lockOn()) return;
+      showLock();                 /* 지금 바로 잠그기 — 지문이 있으면 자동 확인 창도 뜼다 */
+      say('앱을 잠갔습니다');
+    });
     var bt = $('lk-bio-toggle');
     if(bt) bt.addEventListener('click', async function(){
       if(cfg && cfg.bio && cfg.bio.id){
@@ -1387,20 +1478,35 @@
   /* ---------- 시작 ---------- */
   cfg = readCfg();
   renderDots(); renderLock();
-  if(lockOn()){ unlocked = false; showLock(); }
-  else { document.documentElement.removeAttribute('data-lock'); }
+  if(lockOn()){
+    if(keepOpen()){                 /* v56: 이 탭에서 방금까지 보던 중이면 새로고침해도 잠그지 않는다 */
+      unlocked = true;
+      document.documentElement.removeAttribute('data-lock');
+      startHeart(); touch(true);
+    }else{
+      unlocked = false; showLock();
+    }
+  }else{
+    clearSession();
+    document.documentElement.removeAttribute('data-lock');
+  }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ bind(); renderSettings(); });
   else { bind(); renderSettings(); }
 
   /* 검증·안내용 (읽기/호출) */
   window.__lock = {
     key: LKEY,
+    sessionKey: SKEY,
     isOn: lockOn,
     get cfg(){ return cfg; },
+    get session(){ return readSession(); },
+    keepOpen: keepOpen,
+    touch: touch,
     state: function(){
       return { on: lockOn(), unlocked: unlocked, bio: !!(cfg && cfg.bio && cfg.bio.id),
                auto: autoMode(), fails: (cfg && Number(cfg.fails)) || 0, cool: cooling(),
-               bioSupported: bioSupported(), len: entry.length };
+               bioSupported: bioSupported(), len: entry.length,
+               session: readSession(), keep: keepOpen() };
     },
     get hiddenAt(){ return hiddenAt; }, autoMode: autoMode,
     show: showLock, unlock: unlockNow, press: press, verify: verifyPin,
@@ -1717,7 +1823,8 @@
             <option value="instant">화면 벗어나면 즉시</option>
           </select>
         </div>
-        <p class="hint" id="lk-auto-hint">앱을 새로 열 때는 늘 잠깁니다. 다른 앱을 보고 1분 안에 돌아오면 그대로, 1분이 지나면 잠깁니다.</p>
+        <p class="hint" id="lk-auto-hint">앱을 완전히 닫았다 다시 열 때는 늘 잠깁니다. 새로고침으로는 다시 잠그지 않습니다. 다른 앱을 보고 1분 안에 돌아오면 그대로, 1분이 지나면 잠깁니다.</p>
+        <button type="button" class="btn" id="lk-now">🔒 지금 잠그기</button>
         <button type="button" class="btn" id="lk-pin-change">🔑 6자리 PIN 바꾸기</button>
         <button type="button" class="btn danger" id="lk-turnoff">🔓 앱 잠금 끄기</button>
       </div>
@@ -1755,7 +1862,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-29 · 🔒 지문·PIN 잠금 (v55)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-29 · 🔒 지문·PIN 잠금 (v56 · 새로고침 유지)</span></div>
     </div>
 
     <div class="sec">초기화</div>
