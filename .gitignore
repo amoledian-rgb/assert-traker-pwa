@@ -188,3 +188,8 @@ sites_v55/
 test_v56.py
 shots_v56/
 sites_v56/
+
+# 코인 시세 총자산 자동 반영 검증 (2026-11-29, v57)
+test_v57.py
+shots_v57/
+sites_v57/
