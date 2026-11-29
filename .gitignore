@@ -193,3 +193,8 @@ sites_v56/
 test_v57.py
 shots_v57/
 sites_v57/
+
+# 코인 실시간가 유지·복귀 갱신 검증 (2026-11-29, v58)
+test_v58.py
+shots_v58/
+sites_v58/

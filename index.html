@@ -1862,7 +1862,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-29 · 🪙 코인 시세 총자산 자동 반영 (v57)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-29 · 🪙 코인 실시간가 유지·복귀 갱신 (v58)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -5768,7 +5768,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-11-29T06:12:57+09:00",
+ "updatedAt": "2026-11-29T20:13:16+09:00",
  "bizdate": "20261127",
  "sections": {
   "index": {
@@ -5824,7 +5824,7 @@ var MARKET_INLINE = {
      "asOf": "2026-11-28T06:08:43.593582+09:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
-     "statusText": "야간장 마감",
+     "statusText": "야간장 지연",
      "dec": 2,
      "src": "앤트위키 (KOSCOM 야간 분봉)",
      "month": "2612"
@@ -6204,71 +6204,71 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-11-29T04:56:32+09:00",
+   "asOf": "2026-11-29T20:10:09+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 59386.45,
-     "change": -571.57,
-     "pct": -0.95,
+     "value": 58852.25,
+     "change": -802.66,
+     "pct": -1.35,
      "unit": "USDT",
-     "asOf": "2026-11-29T04:56:32+09:00"
+     "asOf": "2026-11-29T20:10:09+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1655.51,
-     "change": 0.91,
-     "pct": 0.05,
+     "value": 1624.37,
+     "change": -31.14,
+     "pct": -1.88,
      "unit": "USDT",
-     "asOf": "2026-11-29T00:31:19+09:00"
+     "asOf": "2026-11-29T19:17:20+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 70.06,
-     "change": -2.37,
-     "pct": -3.27,
+     "value": 69.32,
+     "change": -0.74,
+     "pct": -1.06,
      "unit": "USDT",
-     "asOf": "2026-11-29T02:46:25+09:00"
+     "asOf": "2026-11-29T19:05:00+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-11-28T06:58:43+09:00",
+   "asOf": "2026-11-29T12:36:35+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1336.5,
-     "change": -7.5,
-     "pct": -0.56,
-     "asOf": "2026-11-28T06:58:43+09:00",
+     "value": 1338.5,
+     "change": -5.5,
+     "pct": -0.41,
+     "asOf": "2026-11-29T12:36:35+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 837.54,
-     "change": -6.34,
-     "pct": -0.75,
-     "asOf": "2026-11-28T06:58:43+09:00",
+     "value": 838.87,
+     "change": -5.01,
+     "pct": -0.59,
+     "asOf": "2026-11-29T12:36:35+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1461.4,
-     "change": -13.24,
-     "pct": -0.9,
-     "asOf": "2026-11-28T06:58:43+09:00",
+     "value": 1463.65,
+     "change": -10.99,
+     "pct": -0.75,
+     "asOf": "2026-11-29T12:36:35+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -6278,33 +6278,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-11-29T06:12:00+09:00",
+  "asOf": "2026-11-29T20:13:15+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1336.5,
+  "fx": 1338.5,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 80621000.0,
-    "usdt": 59330.38,
-    "pct24": -0.884,
-    "kimp": 1.67
+    "krw": 79795000.0,
+    "usdt": 58683.16,
+    "pct24": -1,
+    "kimp": 1.59
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2238000.0,
-    "usdt": 1646.81,
-    "pct24": -1.246,
-    "kimp": 1.68
+    "krw": 2207000.0,
+    "usdt": 1622.8,
+    "pct24": -1.554,
+    "kimp": 1.61
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 95700.0,
-    "usdt": 70.38,
-    "pct24": -2.223,
-    "kimp": 1.74
+    "krw": 94700.0,
+    "usdt": 69.64,
+    "pct24": -1.597,
+    "kimp": 1.6
    }
   ],
   "ready": true,
@@ -7195,8 +7195,8 @@ function coinEvalOf(c){
 /* 표시 순서 — BTC · ETH · SOL 고정 (v54) */
 function coinSyms(){ return COIN_ORDER.slice(); }
 /* 시세 수치(USDT·24h·김프용)는 저장 파일이 아니라 화면용 — 최근 값을 이 폰에 캐시해 둔다 */
-var coinLive = { at:null, src:'', usdt:{}, pct:{} };
-var coinLiveSince = 0;   /* 이번 화면에서 업비트 실시간 시세를 받은 시각(ms) — 옛 market.json 으로 되돌리지 않는다 (v57) */
+var coinLive = { at:null, fetchedAt:null, src:'', usdt:{}, pct:{} };
+var coinLiveSince = 0;   /* 이번 화면에서 업비트 실시간 시세를 받은 시각(ms) — 옛 market.json 으로 되돌리지 않는다 (v57 · v58) */
 var COIN_CACHE = 'asset.coins.v1', coinBusy = false, coinAt = 0;
 function coinCacheLoad(){
   try{
@@ -7390,7 +7390,12 @@ function coinApplyRows(rows, meta){
   if(meta){
     if(meta.at) coinLive.at = meta.at;
     if(meta.src) coinLive.src = meta.src;
-    if(meta.live) coinLiveSince = Date.now();
+    if(meta.live){
+      coinLiveSince = Date.now();
+      /* v58 — 받은 시각도 남긴다. 업비트 응답의 체결 시각(trade_timestamp)이 비었거나 늦어도
+         "이 화면의 실시간 시세는 이 시각 이후 것" 이라는 기준으로 옛 market.json 을 막는다. */
+      coinLive.fetchedAt = new Date(coinLiveSince).toISOString();
+    }
   }
   coinCacheSave();
   /* 시세 반영은 '저장 안 된 변경'이 아니다 — 저장 버튼을 세 번 누르게 하지 않는다 (prices-v1 과 같은 규칙)
@@ -7403,10 +7408,13 @@ function coinFromMarketData(){
   var d = (marketData && marketData.coins) || (MARKET_INLINE && MARKET_INLINE.coins) || null;
   if(!d) return false;
   /* v57 — 이번 화면에서 업비트에서 직접 받은 시세가 market.json 보다 새로우면
-     늦게 도착한 옛 파일 값으로 되돌리지 않는다 (부팅 시 두 요청이 경합한다) */
-  if(coinLiveSince && coinLive.at && d.asOf){
-    var lt = Date.parse(coinLive.at), mt = Date.parse(d.asOf);
-    if(isFinite(lt) && isFinite(mt) && lt > mt) return false;
+     늦게 도착한 옛 파일 값으로 되돌리지 않는다 (부팅 시 두 요청이 경합한다)
+     v58 — 체결 시각(trade_timestamp)이 없거나 낡아도, 이 화면에서 받은 시각(coinLiveSince)을
+            함께 기준으로 삼아 실시간가를 지킨다. 서버가 그 뒤에 파일을 올렸을 때만 파일 값을 쓴다. */
+  if(coinLiveSince && d.asOf){
+    var lt = Date.parse(coinLive.at || ''), mt = Date.parse(d.asOf);
+    var liveT = Math.max(isFinite(lt) ? lt : 0, coinLiveSince);
+    if(isFinite(mt) && liveT > mt) return false;
   }
   coinApplyRows(d.rows, { at:d.asOf || null, src:d.src || 'market.json' });
   return true;
@@ -7531,6 +7539,23 @@ function coinMaybeLoad(){
   /* 처음 열었거나 저장된 코인 시세가 없으면 market.json 부터 받고 이어서 실시간 시세를 시도 */
   coinLoadFile().then(function(){ refreshCoins(false); });
 }
+/* 앱으로 돌아올 때 — 오래 열어 둔 화면의 총자산이 옛 코인·시장 시세에 머물지 않게 (v58)
+   · 백그라운드에서 앞으로 나오면(visibilitychange) 마지막 코인 시세 시도로부터 3분이 지났을 때만 새로 받는다
+   · 탭을 여러 번 오가도 3분 안에는 요청하지 않는다 — 업비트 호출 제한을 건드리지 않게
+   · 과거 기록을 보는 중에는 그 기록의 값을 덮지 않는다 */
+var COIN_RESUME_MS = 180000;   /* 3분 */
+function coinResumeRefresh(){
+  if(document.visibilityState !== 'visible') return;
+  if(!state || viewingDate) return;
+  if(location.protocol === 'file:') return;
+  if(navigator.onLine === false) return;
+  var last = Math.max(coinAt || 0, coinLiveSince || 0);
+  if(last && (Date.now() - last) < COIN_RESUME_MS) return;
+  if(activeTab === 'market') liveMarket(false);   /* 환율·엔·유로도 함께 새로 */
+  loadMarketFile();      /* market.json 코인 시세까지 — 받으면 coinOnMarket 이 총자산에 반영 */
+  refreshCoins(false);   /* 업비트 KRW·바이낸스 USDT 실시간 */
+}
+document.addEventListener('visibilitychange', coinResumeRefresh);
 document.getElementById('c-refresh').addEventListener('click', function(){ refreshCoins(true); });
 /* 코인 입력 — 수량(소수 8자리)·평균 매입단가(원). 입력하는 즉시 평가액·손익·총자산이 따라온다 */
 document.getElementById('c-cards').addEventListener('input', function(e){
@@ -7621,6 +7646,7 @@ function boot(){
   loadLiveFx();   /* 실시간 원/달러 환율 — 실패하면 종가 파일 환율을 그대로 둔다(안내는 환율 칸 아래 줄에서) */
   loadHistory();  /* 시세 기록으로 빠진 날짜 보충 + 추이 탭 준비 */
   window.addEventListener('online', function(){ loadLiveFx(); if(activeTab === 'market') liveMarket(true); });   /* 끊겼던 연결이 돌아오면 환율도 새로 */
+  window.addEventListener('pageshow', function(e){ if(e && e.persisted) coinResumeRefresh(); });   /* 뒤로 가기로 되살아난 화면(v58) */
 }
 boot();
 </script>
