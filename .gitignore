@@ -178,3 +178,8 @@ test_coins.py
 smoke_coins.py
 probe_crypto_cors.py
 shots_coins/
+
+# 앱 잠금(지문 WebAuthn + 6자리 PIN) 검증 (2026-11-29, v55 · lock-v1)
+test_v55.py
+shots_v55/
+sites_v55/

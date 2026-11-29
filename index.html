@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<script>/* lock-boot-v1 (2026-11-29 v55) — 앱 잠금이 켜져 있으면 첫 페인트 전에 잠금 화면만 보이게 한다.
+   잠금 설정은 자산 데이터와 다른 키(asset_tracker_lock_v1)에 있다. 여기서는 읽기만 한다. */
+(function(){
+  try{
+    var raw = window.localStorage.getItem('asset_tracker_lock_v1');
+    if(!raw) return;
+    var c = JSON.parse(raw);
+    if(c && c.on && c.salt && c.hash) document.documentElement.setAttribute('data-lock', '1');
+  }catch(e){}
+})();
+</script>
 <meta name="theme-color" content="#1B365D">
 <link rel="manifest" href="./manifest.json">
 <link rel="apple-touch-icon" href="./icon-180.png">
@@ -461,7 +472,7 @@
   }
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
   .toast.warn{background:#7a4a11}
-  .toast.long{border-radius:16px; padding:12px 15px; text-align:left; line-height:1.5; max-width:92vw}
+  .toast.long{border-radius:16px; padding:12px 15px; text-align:left; line-height:1.5; max-width:92vw; word-break:keep-all}
   /* ---------- 저장 바 ---------- */
   .savebar{
     position:fixed; left:0; right:0; bottom:0; z-index:29; display:none; gap:9px; align-items:center;
@@ -764,6 +775,70 @@
   .mkh-tbl tr.today td{background:#f7fafc}
   .mkh-tbl tr.today td:first-child{color:#16233d}
   .mkh-tbl td.na{color:#c0c6d0; font-weight:600}
+  /* ================= 🔒 앱 잠금 (lock-v1 · 2026-11-29 v55) =================
+     잠금이 켜져 있으면 <head>의 lock-boot 이 html[data-lock="1"] 을 먼저 세운다.
+     → 첫 페인트부터 배경이 어둡고 본문은 보이지 않아 자산 숫자가 한 프레임도 스치지 않는다. */
+  html[data-lock="1"]{background:#0d1729}
+  html[data-lock="1"] body{background:#0d1729; overflow:hidden}
+  html[data-lock="1"] body > *:not(#lockscr){visibility:hidden !important}
+  #lockscr{display:none}
+  html[data-lock="1"] #lockscr{
+    display:flex; position:fixed; inset:0; z-index:99999; overflow-y:auto;
+    align-items:center; justify-content:center;
+    padding:calc(env(safe-area-inset-top,0px) + 12px) 20px calc(env(safe-area-inset-bottom,0px) + 16px);
+    background:linear-gradient(168deg,#1b2a46 0%,#0d1729 58%,#090f1c 100%); color:#fff;
+  }
+  .lk-wrap{width:100%; max-width:330px; text-align:center; margin:auto}
+  .lk-badge{width:62px; height:62px; border-radius:50%; margin:0 auto 13px; display:flex; align-items:center; justify-content:center;
+    font-size:29px; line-height:1; background:rgba(201,162,39,.15); border:1px solid rgba(232,199,126,.4);
+    box-shadow:0 0 0 7px rgba(232,199,126,.05)}
+  .lk-title{margin:0; font-size:23px; font-weight:800; letter-spacing:-.03em}
+  .lk-sub{margin:7px 0 0; font-size:14.5px; color:#9fb0cd; line-height:1.5; word-break:keep-all}
+  .lk-bio{display:block; width:100%; height:52px; margin-top:15px; border-radius:13px;
+    background:rgba(232,199,126,.13); border:1px solid rgba(232,199,126,.45); color:#E8C77E;
+    font-size:17px; font-weight:800; letter-spacing:-.02em}
+  .lk-bio[hidden]{display:none}
+  .lk-bio:active{background:rgba(232,199,126,.24)}
+  .lk-bio:disabled{opacity:.45}
+  .lk-dots{display:flex; justify-content:center; gap:15px; height:15px; margin:22px 0 2px}
+  .lk-dots i{width:15px; height:15px; border-radius:50%; border:1.5px solid rgba(255,255,255,.42); background:transparent}
+  .lk-dots i.on{background:#E8C77E; border-color:#E8C77E; box-shadow:0 0 9px rgba(232,199,126,.55)}
+  .lk-dots.shake{animation:lkshake .34s ease-in-out}
+  @keyframes lkshake{0%,100%{transform:translateX(0)}18%{transform:translateX(-7px)}38%{transform:translateX(7px)}
+    58%{transform:translateX(-5px)}78%{transform:translateX(4px)}}
+  .lk-msg{min-height:19px; margin:9px 0 11px; font-size:14.5px; font-weight:600; color:#9fb0cd; line-height:1.45; word-break:keep-all}
+  .lk-msg.bad{color:#ffb2b4}
+  .lk-pad{display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+  .lk-pad button{height:63px; border-radius:17px; border:1px solid rgba(255,255,255,.14);
+    background:rgba(255,255,255,.07); color:#fff; font-size:26px; font-weight:700;
+    font-variant-numeric:tabular-nums; line-height:1}
+  .lk-pad button:active{background:rgba(255,255,255,.19)}
+  .lk-pad button:disabled{opacity:.32}
+  .lk-pad button.sp{background:transparent; border-color:transparent; pointer-events:none}
+  .lk-pad button.kdel{font-size:17px; font-weight:800; letter-spacing:-.02em}
+  .lk-foot{margin:17px 0 0; font-size:12.5px; letter-spacing:.01em; color:#6d7d9a}
+  /* ------ 백업 탭 🔒 앱 잠금 보안 카드 ------ */
+  .lk-row{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:9px 0;
+    border-bottom:1px solid var(--line); font-size:16.5px; color:#3a4356}
+  .lk-row:last-of-type{border-bottom:0}
+  .lk-row .lk-k{font-weight:700; white-space:nowrap}
+  .lk-row .lk-v{font-weight:800; color:#8b93a4; font-variant-numeric:tabular-nums}
+  .lk-row .lk-v.on{color:#1a7a52}
+  #lk-auto{flex:0 1 auto; min-width:0; max-width:60%; height:40px; padding:0 30px 0 10px; border:1px solid var(--line);
+    border-radius:10px; background-color:#fbfcfe; color:#16233d; font-family:inherit; font-size:15px; font-weight:700;
+    -webkit-appearance:none; appearance:none;
+    background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235b6577' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 10px center}
+  #lk-auto:focus{outline:2px solid #3b6ef0; outline-offset:-1px}
+  .lk-field{margin:12px 0 0}
+  .lk-field label{display:block; margin:0 2px 6px; font-size:14.5px; font-weight:800; color:#5b6577}
+  .lk-in{display:block; width:100%; height:56px; padding:0 12px; border:1px solid var(--line); border-radius:12px;
+    background:#fbfcfe; color:#16233d; font-family:inherit; font-size:23px; font-weight:800;
+    letter-spacing:.34em; text-align:center; font-variant-numeric:tabular-nums}
+  .lk-in:focus{outline:2px solid #3b6ef0; outline-offset:-1px}
+  .lk-in::placeholder{letter-spacing:.2em; color:#c3c9d4}
+  .lk-err{margin:10px 0 0; font-size:14.5px; font-weight:700; color:#c02b30; line-height:1.45; word-break:keep-all}
+  .lk-err:empty{display:none}
   /* ---------- 첫 실행 안내 배너 ---------- */
   .setup{display:none; margin:2px 12px 6px; padding:12px 13px; border-radius:14px;
     background:linear-gradient(150deg,#22386b 0%,#16233d 100%); color:#fff;
@@ -778,6 +853,564 @@
 </style>
 </head>
 <body>
+<!-- ================= 🔒 잠금 화면 (lock-v1 · 2026-11-29 v55) =================
+     잠금이 켜져 있으면 html[data-lock="1"] 로 이 화면이 첫 페인트부터 전체를 덮는다.
+     지문(WebAuthn)이 등록돼 있으면 자동으로 한 번 확인 창을 띄우고, 동시에 6자리 키패드를 바로 쓸 수 있다. -->
+<div id="lockscr" role="dialog" aria-modal="true" aria-label="자산관리 잠금">
+  <div class="lk-wrap">
+    <div class="lk-badge" aria-hidden="true">🔒</div>
+    <h1 class="lk-title">자산관리 잠금</h1>
+    <p class="lk-sub" id="lk-sub">6자리 숫자를 눌러 주세요</p>
+    <button type="button" class="lk-bio" id="lk-bio-btn" hidden>👆 지문으로 열기</button>
+    <div class="lk-dots" id="lk-dots" aria-label="입력한 숫자"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="lk-msg" id="lk-msg" role="status" aria-live="polite"></p>
+    <div class="lk-pad" id="lk-pad">
+      <button type="button" data-k="1">1</button>
+      <button type="button" data-k="2">2</button>
+      <button type="button" data-k="3">3</button>
+      <button type="button" data-k="4">4</button>
+      <button type="button" data-k="5">5</button>
+      <button type="button" data-k="6">6</button>
+      <button type="button" data-k="7">7</button>
+      <button type="button" data-k="8">8</button>
+      <button type="button" data-k="9">9</button>
+      <button type="button" class="sp" tabindex="-1" aria-hidden="true"></button>
+      <button type="button" data-k="0">0</button>
+      <button type="button" class="kdel" data-k="del" aria-label="지우기">지우기</button>
+    </div>
+    <p class="lk-foot">자산 정보는 이 폰 안에만 저장됩니다</p>
+  </div>
+</div>
+
+<!-- 잠금 시트 (PIN 만들기·바꾸기·끄기) — 앱의 다른 시트(.pk)와 같은 모양 -->
+<div class="pk" id="lk-modal">
+  <div class="pk-bd" id="lk-modal-bd"></div>
+  <div class="pk-panel" role="dialog" aria-modal="true" aria-labelledby="lk-modal-title">
+    <div class="pk-head">
+      <b id="lk-modal-title">6자리 PIN 만들기</b>
+      <button type="button" class="pk-x" id="lk-modal-x" aria-label="닫기">✕</button>
+    </div>
+    <p class="pk-note" id="lk-modal-note">폰을 열 때 입력할 숫자 6자리입니다.</p>
+    <div class="da-body">
+      <div id="lk-form"></div>
+      <p class="lk-err" id="lk-err" role="alert"></p>
+      <p class="hint">123456·000000처럼 쉬운 번호는 피해 주세요. PIN은 이 폰에 숫자 그대로 저장되지 않고, 솔트를 섞은 SHA-256 해시로만 남습니다.</p>
+    </div>
+    <div class="pk-foot">
+      <button type="button" class="btn" id="lk-modal-cancel">취소</button>
+      <button type="button" class="btn primary" id="lk-ok">확인</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   🔒 앱 잠금 (lock-v1 · 2026-11-29 · v55)
+   · 지문(WebAuthn 플랫폼 인증기) + 6자리 숫자 PIN
+   · 잠금 설정은 자산 데이터(KEY)와 다른 localStorage 키(asset_tracker_lock_v1)에만 둔다
+     → 백업 내보내기/불러오기·초기화와 섞이지 않는다.
+   · PIN 평문 저장 없음: 랜덤 16바이트 솔트 + SHA-256 반복 해시 (crypto.subtle, 없으면 순수 JS)
+   · 잠금이 켜져 있으면 <head>의 lock-boot 이 html[data-lock] 을 먼저 세워 첫 페인트부터 가린다.
+   ============================================================ */
+(function(){
+  'use strict';
+  var LKEY = 'asset_tracker_lock_v1';
+  var ITER = 4000;                 /* PIN 해시 반복 횟수 — 설정에 함께 저장한다 */
+  var MAX_FAIL = 5, COOL_MS = 30000;
+  var AUTOS = ['open', 'onemin', 'instant'];
+  var AUTO_LABEL = { open:'앱을 열 때만', onemin:'화면 전환 후 1분 뒤', instant:'화면 벗어나면 즉시' };
+
+  var cfg = null;
+  var unlocked = false;
+  var entry = '', coolUntil = 0, coolTimer = null, busyPin = false, bioBusy = false, ac = null;
+  var modalMode = '', hiddenAt = 0;
+
+  function $(id){ return document.getElementById(id); }
+  function say(msg){ try{ if(typeof window.toast === 'function') window.toast(msg); }catch(e){} }
+
+  /* ---------- 설정 저장 (자산 데이터와 다른 키) ---------- */
+  function readCfg(){
+    try{
+      var raw = window.localStorage.getItem(LKEY);
+      if(!raw) return null;
+      var c = JSON.parse(raw);
+      if(!c || typeof c !== 'object') return null;
+      return c;
+    }catch(e){ return null; }
+  }
+  function writeCfg(){
+    try{ window.localStorage.setItem(LKEY, JSON.stringify(cfg)); return true; }
+    catch(e){ return false; }
+  }
+  function lockOn(){ return !!(cfg && cfg.on && cfg.salt && cfg.hash); }
+  function autoMode(){ return (cfg && AUTOS.indexOf(cfg.auto) >= 0) ? cfg.auto : 'onemin'; }
+
+  /* ---------- 바이트 · Base64 · SHA-256 ---------- */
+  function b64(u){ var s = ''; for(var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function unb64(s){ var t = atob(String(s)), u = new Uint8Array(t.length); for(var i = 0; i < t.length; i++) u[i] = t.charCodeAt(i); return u; }
+  function b64u(u){ return b64(u).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  function unb64u(s){ s = String(s).replace(/-/g, '+').replace(/_/g, '/'); while(s.length % 4) s += '='; return unb64(s); }
+  function token(n){
+    var u = new Uint8Array(n);
+    if(window.crypto && crypto.getRandomValues) crypto.getRandomValues(u);
+    else for(var i = 0; i < n; i++) u[i] = Math.floor(Math.random() * 256);
+    return u;
+  }
+  var K256 = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+              0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+              0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+              0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+              0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+              0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+              0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+              0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  function ror(x, n){ return (x >>> n) | (x << (32 - n)); }
+  function sha256(bytes){
+    var h = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    var len = bytes.length;
+    var total = ((len + 8) >> 6) + 1;          /* 64바이트 블록 수 (패딩 포함) */
+    var buf = new Uint8Array(total * 64);
+    buf.set(bytes);
+    buf[len] = 0x80;
+    var bitsHi = Math.floor(len / 536870912), bitsLo = (len << 3) >>> 0;   /* 길이(비트) 64비트 빅엔디언 */
+    var p = total * 64;
+    buf[p-8] = (bitsHi >>> 24) & 255; buf[p-7] = (bitsHi >>> 16) & 255; buf[p-6] = (bitsHi >>> 8) & 255; buf[p-5] = bitsHi & 255;
+    buf[p-4] = (bitsLo >>> 24) & 255; buf[p-3] = (bitsLo >>> 16) & 255; buf[p-2] = (bitsLo >>> 8) & 255; buf[p-1] = bitsLo & 255;
+    var w = new Array(64), off, i;
+    for(off = 0; off < p; off += 64){
+      for(i = 0; i < 16; i++){
+        w[i] = ((buf[off+i*4] << 24) | (buf[off+i*4+1] << 16) | (buf[off+i*4+2] << 8) | buf[off+i*4+3]) | 0;
+      }
+      for(i = 16; i < 64; i++){
+        var x = w[i-15], y = w[i-2];
+        var s0 = ror(x, 7) ^ ror(x, 18) ^ (x >>> 3);
+        var s1 = ror(y, 17) ^ ror(y, 19) ^ (y >>> 10);
+        w[i] = (w[i-16] + s0 + w[i-7] + s1) | 0;
+      }
+      var a = h[0], b = h[1], c = h[2], d = h[3], e = h[4], f = h[5], g = h[6], hh = h[7];
+      for(i = 0; i < 64; i++){
+        var S1 = ror(e, 6) ^ ror(e, 11) ^ ror(e, 25);
+        var ch = (e & f) ^ (~e & g);
+        var t1 = (hh + S1 + ch + K256[i] + w[i]) | 0;
+        var S0 = ror(a, 2) ^ ror(a, 13) ^ ror(a, 22);
+        var maj = (a & b) ^ (a & c) ^ (b & c);
+        var t2 = (S0 + maj) | 0;
+        hh = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      h[0] = (h[0] + a) | 0; h[1] = (h[1] + b) | 0; h[2] = (h[2] + c) | 0; h[3] = (h[3] + d) | 0;
+      h[4] = (h[4] + e) | 0; h[5] = (h[5] + f) | 0; h[6] = (h[6] + g) | 0; h[7] = (h[7] + hh) | 0;
+    }
+    var out = new Uint8Array(32);
+    for(i = 0; i < 8; i++){
+      out[i*4] = (h[i] >>> 24) & 255; out[i*4+1] = (h[i] >>> 16) & 255;
+      out[i*4+2] = (h[i] >>> 8) & 255; out[i*4+3] = h[i] & 255;
+    }
+    return out;
+  }
+  function digest(bytes){
+    if(window.crypto && crypto.subtle && crypto.subtle.digest){
+      try{
+        return crypto.subtle.digest('SHA-256', bytes).then(
+          function(buf){ return new Uint8Array(buf); },
+          function(){ return sha256(bytes); });
+      }catch(e){}
+    }
+    return Promise.resolve(sha256(bytes));
+  }
+  async function hashPin(pin, salt, iter){
+    var cur = new Uint8Array(salt.length + pin.length);
+    cur.set(salt);
+    for(var i = 0; i < pin.length; i++) cur[salt.length + i] = pin.charCodeAt(i) & 255;
+    var n = iter || ITER;
+    for(var k = 0; k < n; k++) cur = await digest(cur);
+    return b64(cur);
+  }
+  function same(a, b){
+    a = String(a || ''); b = String(b || '');
+    var r = a.length === b.length ? 0 : 1, n = Math.min(a.length, b.length);
+    for(var i = 0; i < n; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
+    return r === 0;
+  }
+  async function verifyPin(pin){
+    if(!lockOn()) return true;
+    if(!/^\d{6}$/.test(String(pin || ''))) return false;
+    var h = await hashPin(String(pin), unb64(cfg.salt), Number(cfg.iter) || ITER);
+    return same(h, cfg.hash);
+  }
+
+  /* ---------- 잠금 화면 ---------- */
+  function dots(){ var b = $('lk-dots'); return b ? Array.prototype.slice.call(b.children) : []; }
+  function renderDots(){
+    dots().forEach(function(d, i){ d.classList.toggle('on', i < entry.length); });
+  }
+  function msg(t, kind){
+    var e = $('lk-msg'); if(!e) return;
+    e.textContent = t || '';
+    e.classList.toggle('bad', kind === 'bad');
+  }
+  function cooling(){ return !!(coolUntil && Date.now() < coolUntil); }
+  function renderLock(){
+    var bio = $('lk-bio-btn');
+    var hasBio = !!(cfg && cfg.bio && cfg.bio.id);
+    if(bio){
+      bio.hidden = !hasBio;
+      bio.disabled = cooling();
+      bio.textContent = bioBusy ? '👆 지문 확인 중…' : '👆 지문으로 열기';
+    }
+    var pad = $('lk-pad');
+    if(pad) Array.prototype.forEach.call(pad.querySelectorAll('button[data-k]'), function(b){ b.disabled = cooling(); });
+    var sub = $('lk-sub');
+    if(sub) sub.textContent = hasBio ? '지문으로 열거나, 6자리 숫자를 눌러 주세요' : '6자리 숫자를 눌러 주세요';
+  }
+  function shake(){
+    var b = $('lk-dots'); if(!b) return;
+    b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake');
+  }
+  function startCool(){
+    clearInterval(coolTimer);
+    var tick = function(){
+      var left = Math.ceil((coolUntil - Date.now()) / 1000);
+      if(left <= 0){
+        clearInterval(coolTimer); coolTimer = null; coolUntil = 0;
+        if(cfg){ cfg.coolUntil = 0; writeCfg(); }
+        msg(''); renderLock();
+        return;
+      }
+      msg('너무 많이 틀렸습니다 · ' + left + '초 뒤에 다시 시도하세요', 'bad');
+      renderLock();
+    };
+    tick();
+    coolTimer = setInterval(tick, 300);
+  }
+  function unlockNow(){
+    unlocked = true;
+    abortBio();
+    entry = ''; renderDots(); msg('');
+    if(cfg){ cfg.fails = 0; cfg.coolUntil = 0; writeCfg(); }
+    document.documentElement.removeAttribute('data-lock');
+    var bio = $('lk-bio-btn'); if(bio) bio.hidden = true;
+  }
+  function showLock(){
+    if(!lockOn()) return;
+    unlocked = false;                 /* 다시 잠그는 경우에도 화면부터 잠금 상태로 */
+    entry = ''; renderDots();
+    document.documentElement.setAttribute('data-lock', '1');
+    if(cfg.coolUntil && Date.now() < cfg.coolUntil){ coolUntil = cfg.coolUntil; startCool(); }
+    else { coolUntil = 0; msg(''); }
+    renderLock();
+    if(cfg.bio && cfg.bio.id && !cooling()){
+      setTimeout(function(){ if(!unlocked && !entry.length && !busyPin && !bioBusy) bioUnlock(false); }, 420);
+    }
+  }
+  function press(k){
+    if(!lockOn() || unlocked) return;
+    if(cooling()) return;
+    if(bioBusy) abortBio();                 /* 지문 창이 떠 있으면 닫고 숫자 입력으로 넘어간다 */
+    if(k === 'del'){ entry = entry.slice(0, -1); renderDots(); return; }
+    if(!/^\d$/.test(String(k))) return;
+    if(entry.length >= 6) return;
+    entry += String(k); renderDots(); msg('');
+    if(entry.length === 6) setTimeout(submitPin, 80);
+  }
+  async function submitPin(){
+    if(!lockOn() || unlocked || busyPin) return;
+    var pin = entry;
+    if(pin.length !== 6) return;
+    busyPin = true;
+    msg('확인 중…');
+    var ok = false;
+    try{ ok = await verifyPin(pin); }catch(e){ ok = false; }
+    busyPin = false;
+    if(unlocked) return;
+    if(ok){ entry = ''; renderDots(); unlockNow(); return; }
+    entry = ''; renderDots(); shake();
+    var f = (Number(cfg.fails) || 0) + 1;
+    cfg.fails = f;
+    if(f >= MAX_FAIL){
+      coolUntil = Date.now() + COOL_MS;
+      cfg.coolUntil = coolUntil;
+      writeCfg();
+      msg('PIN을 ' + MAX_FAIL + '번 틀렸습니다', 'bad');
+      startCool();
+    }else{
+      cfg.coolUntil = 0;
+      writeCfg();
+      msg('PIN이 맞지 않습니다 · ' + (MAX_FAIL - f) + '번 더 틀리면 30초 잠깁니다', 'bad');
+      renderLock();
+    }
+  }
+
+  /* ---------- 지문 (WebAuthn 플랫폼 인증기) ---------- */
+  function bioSupported(){
+    return !!(window.PublicKeyCredential && navigator.credentials &&
+              navigator.credentials.create && navigator.credentials.get && window.isSecureContext);
+  }
+  function bioErrText(e){
+    var n = (e && e.name) || '';
+    if(n === 'NotAllowedError') return '지문 등록이 취소되었거나 기기에서 허용되지 않았습니다 · 6자리 PIN으로 잠급니다';
+    if(n === 'InvalidStateError') return '이미 이 앱의 지문이 등록되어 있습니다 · 지문 인식을 껐다가 다시 켜 주세요';
+    if(n === 'SecurityError') return '이 주소에서는 지문 등록을 허용하지 않습니다 · 6자리 PIN으로 잠급니다';
+    if(n === 'NotSupportedError') return '이 기기에서는 지문(생체) 인식을 쓸 수 없습니다 · 6자리 PIN으로 잠급니다';
+    return (e && e.message) ? e.message : '지문 등록을 마치지 못했습니다 · 6자리 PIN으로 잠급니다';
+  }
+  function abortBio(){
+    if(ac){ try{ ac.abort(); }catch(e){} ac = null; }
+    if(bioBusy){ bioBusy = false; renderLock(); }
+  }
+  async function bioUnlock(fromButton){
+    if(bioBusy || unlocked) return;
+    if(!cfg || !cfg.bio || !cfg.bio.id) return;
+    if(!bioSupported()){
+      if(fromButton) msg('이 브라우저에서는 지문 인식을 쓸 수 없습니다 · 6자리 숫자로 열어 주세요', 'bad');
+      return;
+    }
+    bioBusy = true;
+    try{ ac = new AbortController(); }catch(e){ ac = null; }
+    renderLock();
+    var res = null, err = null;
+    try{
+      var opt = { publicKey: {
+        challenge: token(32),
+        allowCredentials: [{ type: 'public-key', id: unb64u(cfg.bio.id) }],
+        userVerification: 'required',
+        timeout: 60000
+      } };
+      if(ac) opt.signal = ac.signal;
+      res = await navigator.credentials.get(opt);
+    }catch(e){ err = e; }
+    bioBusy = false;
+    if(unlocked) return;
+    if(res && res.id){ unlockNow(); return; }
+    var n = (err && err.name) || '';
+    if(n !== 'AbortError' && fromButton){
+      msg(n === 'NotAllowedError' ? '지문 인식이 취소되었습니다 · 6자리 숫자로 열 수 있습니다'
+                                  : '지문을 확인하지 못했습니다 · 6자리 숫자로 열 수 있습니다', 'bad');
+    }
+    renderLock();
+  }
+  async function bioEnroll(){
+    if(!lockOn()) throw new Error('먼저 6자리 PIN을 만들어 주세요.');
+    if(!bioSupported()) throw new Error('이 기기·브라우저에서는 지문(생체) 인식을 쓸 수 없습니다 · 6자리 PIN 잠금은 그대로 씁니다.');
+    var cred = await navigator.credentials.create({ publicKey: {
+      challenge: token(32),
+      rp: { name: '자산관리' },
+      user: { id: token(16), name: 'asset-lock', displayName: '자산관리 잠금' },
+      pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }],
+      authenticatorSelection: { authenticatorAttachment: 'platform', userVerification: 'required',
+                                residentKey: 'discouraged', requireResidentKey: false },
+      timeout: 60000,
+      attestation: 'none'
+    }});
+    if(!cred || !cred.rawId) throw new Error('지문 등록이 완료되지 않았습니다.');
+    cfg.bio = { id: b64u(new Uint8Array(cred.rawId)), at: new Date().toISOString() };
+    if(!writeCfg()) throw new Error('설정을 저장하지 못했습니다 · 브라우저 저장이 막혀 있는지 확인해 주세요.');
+  }
+
+  /* ---------- 자동 잠금 (화면 벗어난 시각 기준) ---------- */
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'hidden'){ hiddenAt = Date.now(); return; }
+    if(document.visibilityState !== 'visible') return;
+    if(!lockOn() || !unlocked) return;
+    var a = autoMode();
+    if(a === 'open') return;
+    if(a === 'instant'){ showLock(); return; }
+    if(hiddenAt && (Date.now() - hiddenAt) >= 60000) showLock();
+  });
+  window.addEventListener('pagehide', function(){ hiddenAt = Date.now(); });
+
+  /* ---------- 백업 탭 설정 카드 ---------- */
+  function renderSettings(){
+    var on = lockOn();
+    var stat = $('lk-stat');
+    if(stat){ stat.textContent = on ? '켜짐' : '꺼짐'; stat.classList.toggle('on', on); }
+    var offBox = $('lk-off-box'), onBox = $('lk-on-box');
+    if(offBox) offBox.hidden = on;
+    if(onBox) onBox.hidden = !on;
+    if(!on) return;
+    var hasBio = !!(cfg.bio && cfg.bio.id);
+    var sup = bioSupported();
+    var bs = $('lk-bio-stat');
+    if(bs){ bs.textContent = hasBio ? '사용 중' : '꺼짐'; bs.classList.toggle('on', hasBio); }
+    var bb = $('lk-bio-toggle');
+    if(bb){
+      bb.textContent = hasBio ? '👆 지문(생체) 인식 끄기' : '👆 지문(생체) 인식 함께 쓰기';
+      bb.disabled = !sup && !hasBio;
+      bb.classList.toggle('primary', hasBio);
+    }
+    var bh = $('lk-bio-hint');
+    if(bh){
+      bh.innerHTML = !sup
+        ? '이 브라우저에서는 지문(생체) 인식을 쓸 수 없습니다. <b>6자리 PIN</b>으로 잠급니다.'
+        : (hasBio ? '앱을 열면 지문(얼굴) 확인 창이 먼저 뜹니다. 안 되면 6자리 숫자로 바로 열 수 있습니다.'
+                  : '기기의 지문·얼굴 인식으로 먼저 열고, 안 되면 6자리 숫자로 엽니다.');
+    }
+    var sel = $('lk-auto');
+    if(sel) sel.value = autoMode();
+    var ah = $('lk-auto-hint');
+    if(ah) ah.textContent = autoHint();
+  }
+  function autoHint(){
+    var a = autoMode();
+    var head = '앱을 새로 열 때는 늘 잠깁니다. ';
+    if(a === 'open') return head + '화면을 잠깐 벗어났다 돌아오면 잠그지 않습니다.';
+    if(a === 'instant') return head + '다른 앱을 보거나 화면을 끄면 돌아오는 즉시 잠깁니다.';
+    return head + '다른 앱을 보고 1분 안에 돌아오면 그대로, 1분이 지나면 잠깁니다.';
+  }
+  var MODAL = {
+    setup: { title:'🔒 6자리 PIN 만들기', note:'앱을 열 때 입력할 숫자 6자리입니다. 한 번 더 넣어 확인합니다.',
+             fields:[['PIN 6자리', 'a'], ['한 번 더 넣기', 'b']], ok:'잠금 켜기' },
+    change: { title:'🔑 6자리 PIN 바꾸기', note:'지금 쓰는 PIN을 먼저 확인한 뒤 새 PIN으로 바꿉니다.',
+              fields:[['현재 PIN', 'cur'], ['새 PIN 6자리', 'a'], ['새 PIN 한 번 더', 'b']], ok:'바꾸기' },
+    off: { title:'🔓 앱 잠금 끄기', note:'지금 쓰는 PIN을 넣으면 잠금이 꺼집니다. 지문 등록도 함께 지워집니다.',
+           fields:[['현재 PIN', 'cur']], ok:'잠금 끄기' }
+  };
+  function openModal(mode){
+    var m = MODAL[mode]; if(!m) return;
+    modalMode = mode;
+    $('lk-modal-title').textContent = m.title;
+    $('lk-modal-note').textContent = m.note;
+    $('lk-form').innerHTML = m.fields.map(function(f){
+      return '<div class="lk-field"><label for="lk-f-' + f[1] + '">' + f[0] + '</label>' +
+             '<input class="lk-in" id="lk-f-' + f[1] + '" type="password" inputmode="numeric" pattern="[0-9]*" ' +
+             'maxlength="6" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="••••••"></div>';
+    }).join('');
+    $('lk-ok').textContent = m.ok;
+    $('lk-ok').disabled = false;
+    $('lk-err').textContent = '';
+    $('lk-modal').classList.add('on');
+    setTimeout(function(){ var f = $('lk-form').querySelector('input'); if(f) f.focus(); }, 80);
+  }
+  function closeModal(){ $('lk-modal').classList.remove('on'); modalMode = ''; }
+  function fval(id){ var e = $('lk-f-' + id); return e ? String(e.value || '').replace(/\D/g, '') : ''; }
+  async function modalOk(){
+    if(!modalMode) return;
+    var err = $('lk-err'), btn = $('lk-ok');
+    var cur = fval('cur'), a = fval('a'), b = fval('b');
+    function bad(t){ err.textContent = t; btn.disabled = false; }
+    if(modalMode === 'setup' || modalMode === 'change'){
+      if(a.length !== 6) return bad('6자리 숫자를 넣어 주세요.');
+      if(a !== b) return bad('두 번 넣은 숫자가 다릅니다.');
+    }
+    if((modalMode === 'change' || modalMode === 'off') && cur.length !== 6) return bad('현재 PIN 6자리를 넣어 주세요.');
+    btn.disabled = true;
+    err.textContent = '';
+    try{
+      if(modalMode === 'change' || modalMode === 'off'){
+        var ok = await verifyPin(cur);
+        if(!ok) return bad('현재 PIN이 맞지 않습니다.');
+      }
+      if(modalMode === 'setup' || modalMode === 'change'){
+        var salt = token(16);
+        var hash = await hashPin(a, salt, ITER);
+        if(!cfg || !cfg.on) cfg = { v:1, auto: autoMode(), fails:0, coolUntil:0 };
+        cfg.v = 1; cfg.on = true;
+        cfg.salt = b64(salt); cfg.hash = hash; cfg.iter = ITER;
+        cfg.fails = 0; cfg.coolUntil = 0;
+        cfg.updatedAt = new Date().toISOString();
+        if(!cfg.createdAt) cfg.createdAt = cfg.updatedAt;
+        if(!writeCfg()) throw new Error('브라우저 저장이 막혀 있어 잠금 설정을 저장하지 못했습니다.');
+        unlocked = true;
+        document.documentElement.removeAttribute('data-lock');
+        closeModal(); renderSettings();
+        say(modalMode === 'setup' ? '앱 잠금을 켰습니다' : '6자리 PIN을 바꿨습니다');
+      }else{
+        cfg = { v:1, on:false, auto: autoMode(), updatedAt: new Date().toISOString() };
+        writeCfg();
+        unlocked = true;
+        document.documentElement.removeAttribute('data-lock');
+        closeModal(); renderSettings();
+        say('앱 잠금을 껐습니다');
+      }
+    }catch(e){
+      bad((e && e.message) ? e.message : '처리하지 못했습니다 · 다시 시도해 주세요.');
+    }
+  }
+
+  /* ---------- 연결 ---------- */
+  function bind(){
+    var pad = $('lk-pad');
+    if(pad) pad.addEventListener('click', function(e){
+      var t = e.target, b = (t && t.closest) ? t.closest('button[data-k]') : null;
+      if(b && !b.disabled) press(b.getAttribute('data-k'));
+    });
+    var bb = $('lk-bio-btn');
+    if(bb) bb.addEventListener('click', function(){ if(!cooling()) bioUnlock(true); });
+    var en = $('lk-enable');
+    if(en) en.addEventListener('click', function(){ openModal('setup'); });
+    var pc = $('lk-pin-change');
+    if(pc) pc.addEventListener('click', function(){ openModal('change'); });
+    var tf = $('lk-turnoff');
+    if(tf) tf.addEventListener('click', function(){ openModal('off'); });
+    var bt = $('lk-bio-toggle');
+    if(bt) bt.addEventListener('click', async function(){
+      if(cfg && cfg.bio && cfg.bio.id){
+        cfg.bio = null; writeCfg(); renderSettings();
+        say('지문 인식을 껐습니다');
+        return;
+      }
+      if(!confirm('기기의 지문·얼굴 인식을 등록합니다.\n확인 창이 뜨면 기기 잠금을 풀어 주세요.')) return;
+      bt.disabled = true;
+      try{ await bioEnroll(); say('지문(생체) 인식을 켰습니다'); }
+      catch(e){ say(bioErrText(e)); }
+      finally{ renderSettings(); }
+    });
+    var sel = $('lk-auto');
+    if(sel) sel.addEventListener('change', function(){
+      if(!cfg) return;
+      cfg.auto = AUTOS.indexOf(sel.value) >= 0 ? sel.value : 'onemin';
+      writeCfg(); renderSettings();
+    });
+    ['lk-modal-x', 'lk-modal-bd', 'lk-modal-cancel'].forEach(function(id){
+      var e = $(id); if(e) e.addEventListener('click', closeModal);
+    });
+    var ok = $('lk-ok');
+    if(ok) ok.addEventListener('click', function(){ modalOk(); });
+    var form = $('lk-form');
+    if(form){
+      form.addEventListener('input', function(e){
+        var t = e.target;
+        if(t && t.classList && t.classList.contains('lk-in')){
+          var v = String(t.value || '').replace(/\D/g, '').slice(0, 6);
+          if(v !== t.value) t.value = v;
+        }
+      });
+      form.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); modalOk(); } });
+    }
+  }
+  document.addEventListener('keydown', function(e){
+    if(!document.documentElement.hasAttribute('data-lock')) return;
+    var a = document.activeElement;
+    if(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
+    if(/^\d$/.test(e.key)){ press(e.key); e.preventDefault(); }
+    else if(e.key === 'Backspace'){ press('del'); e.preventDefault(); }
+  });
+
+  /* ---------- 시작 ---------- */
+  cfg = readCfg();
+  renderDots(); renderLock();
+  if(lockOn()){ unlocked = false; showLock(); }
+  else { document.documentElement.removeAttribute('data-lock'); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ bind(); renderSettings(); });
+  else { bind(); renderSettings(); }
+
+  /* 검증·안내용 (읽기/호출) */
+  window.__lock = {
+    key: LKEY,
+    isOn: lockOn,
+    get cfg(){ return cfg; },
+    state: function(){
+      return { on: lockOn(), unlocked: unlocked, bio: !!(cfg && cfg.bio && cfg.bio.id),
+               auto: autoMode(), fails: (cfg && Number(cfg.fails)) || 0, cool: cooling(),
+               bioSupported: bioSupported(), len: entry.length };
+    },
+    get hiddenAt(){ return hiddenAt; }, autoMode: autoMode,
+    show: showLock, unlock: unlockNow, press: press, verify: verifyPin,
+    hash: hashPin, bioEnroll: bioEnroll, bioUnlock: bioUnlock,
+    renderSettings: renderSettings, _sha256: sha256, _b64: b64, _unb64: unb64,
+    _keydown: function(k){ press(k); }
+  };
+})();
+</script>
 <header id="hd">
   <div class="h-top">
     <label class="h-field"><span class="h-lbl">평가 기준일<b id="h-upd">—</b></span><input id="h-date" type="date"></label>
@@ -1066,6 +1699,31 @@
 
   <!-- ============ 백업 ============ -->
   <section class="tab" id="tab-backup">
+    <div class="sec">🔒 앱 잠금 보안</div>
+    <div class="card">
+      <div class="lk-row"><span class="lk-k">앱 잠금</span><span class="lk-v" id="lk-stat">꺼짐</span></div>
+      <div id="lk-off-box">
+        <button type="button" class="btn primary" id="lk-enable">🔒 잠금 켜기 <small>6자리 PIN</small></button>
+        <p class="hint">혹시 폰을 잃어버렸을 때 자산 정보를 남이 보지 못하게 잠깁니다. <b>6자리 숫자 PIN</b>으로 열고, 기기에서 되는 <b>지문·얼굴 인식</b>을 함께 쓸 수 있습니다.</p>
+      </div>
+      <div id="lk-on-box" hidden>
+        <div class="lk-row"><span class="lk-k">👆 지문(생체) 인식</span><span class="lk-v" id="lk-bio-stat">꺼짐</span></div>
+        <button type="button" class="btn" id="lk-bio-toggle">👆 지문(생체) 인식 함께 쓰기</button>
+        <p class="hint" id="lk-bio-hint">기기의 지문·얼굴 인식으로 먼저 열고, 안 되면 6자리 숫자로 엽니다.</p>
+        <div class="lk-row" style="margin-top:6px">
+          <span class="lk-k">자동 잠금</span>
+          <select id="lk-auto">
+            <option value="open">앱을 열 때만</option>
+            <option value="onemin">화면 전환 후 1분 뒤</option>
+            <option value="instant">화면 벗어나면 즉시</option>
+          </select>
+        </div>
+        <p class="hint" id="lk-auto-hint">앱을 새로 열 때는 늘 잠깁니다. 다른 앱을 보고 1분 안에 돌아오면 그대로, 1분이 지나면 잠깁니다.</p>
+        <button type="button" class="btn" id="lk-pin-change">🔑 6자리 PIN 바꾸기</button>
+        <button type="button" class="btn danger" id="lk-turnoff">🔓 앱 잠금 끄기</button>
+      </div>
+    </div>
+
     <div class="sec">저장 방식</div>
     <div class="card">
       <div class="stat"><span class="dotlive" id="save-dot"></span><span id="save-stat">확인 중…</span></div>
@@ -1098,7 +1756,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-28 · 🪙 코인 탭 (BTC·ETH·SOL)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-29 · 🔒 지문·PIN 잠금 (v55)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -4997,7 +5655,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-11-28T13:30:41+09:00",
+ "updatedAt": "2026-11-29T06:12:57+09:00",
  "bizdate": "20261127",
  "sections": {
   "index": {
@@ -5179,7 +5837,7 @@ var MARKET_INLINE = {
      "value": 2750.297,
      "change": 46.236,
      "pct": 1.71,
-     "asOf": "2026-11-27T13:20:00-05:00",
+     "asOf": "2026-11-27",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2,
@@ -5368,7 +6026,7 @@ var MARKET_INLINE = {
      "value": 59.7,
      "change": 1.3,
      "pct": 2.23,
-     "asOf": "2026-11-27T15:51:10+09:00",
+     "asOf": "2026-11-27",
      "unit": "pt",
      "dec": 2,
      "src": "CNBC"
@@ -5433,35 +6091,35 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-11-28T13:29:38+09:00",
+   "asOf": "2026-11-29T04:56:32+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 60128.52,
-     "change": 170.5,
-     "pct": 0.28,
+     "value": 59386.45,
+     "change": -571.57,
+     "pct": -0.95,
      "unit": "USDT",
-     "asOf": "2026-11-28T13:29:38+09:00"
+     "asOf": "2026-11-29T04:56:32+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1663.17,
-     "change": 8.57,
-     "pct": 0.52,
+     "value": 1655.51,
+     "change": 0.91,
+     "pct": 0.05,
      "unit": "USDT",
-     "asOf": "2026-11-28T12:08:04+09:00"
+     "asOf": "2026-11-29T00:31:19+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 72.08,
-     "change": -0.35,
-     "pct": -0.48,
+     "value": 70.06,
+     "change": -2.37,
+     "pct": -3.27,
      "unit": "USDT",
-     "asOf": "2026-11-28T09:31:02+09:00"
+     "asOf": "2026-11-29T02:46:25+09:00"
     }
    ],
    "ready": true,
@@ -5507,89 +6165,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-11-28T13:30:42+09:00",
+  "asOf": "2026-11-29T06:12:00+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1336.5,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 81481000.0,
-    "usdt": 60007.44,
-    "pct24": -2.408,
-    "kimp": 1.6
+    "krw": 80621000.0,
+    "usdt": 59330.38,
+    "pct24": -0.884,
+    "kimp": 1.67
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2260000.0,
-    "usdt": 1664.32,
-    "pct24": -3.899,
-    "kimp": 1.6
+    "krw": 2238000.0,
+    "usdt": 1646.81,
+    "pct24": -1.246,
+    "kimp": 1.68
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 97200.0,
-    "usdt": 71.61,
-    "pct24": -1.702,
-    "kimp": 1.56
-   },
-   {
-    "sym": "XRP",
-    "name": "리플",
-    "krw": 1290.0,
-    "usdt": 0.9498,
-    "pct24": -1.073,
-    "kimp": 1.62
-   },
-   {
-    "sym": "DOGE",
-    "name": "도지코인",
-    "krw": 78.2,
-    "usdt": 0.05765,
-    "pct24": -0.139,
-    "kimp": 1.49
-   },
-   {
-    "sym": "ADA",
-    "name": "에이다",
-    "krw": 200.0,
-    "usdt": 0.148,
-    "pct24": -2.375,
-    "kimp": 1.11
-   },
-   {
-    "sym": "AVAX",
-    "name": "아발란체",
-    "krw": 8985.0,
-    "usdt": 6.611,
-    "pct24": -1.972,
-    "kimp": 1.69
-   },
-   {
-    "sym": "SUI",
-    "name": "수이",
-    "krw": 912.0,
-    "usdt": 0.6714,
-    "pct24": -1.612,
-    "kimp": 1.64
-   },
-   {
-    "sym": "LINK",
-    "name": "체인링크",
-    "krw": 12540.0,
-    "usdt": 9.227,
-    "pct24": -3.453,
-    "kimp": 1.69
-   },
-   {
-    "sym": "TRX",
-    "name": "트론",
-    "krw": 408.0,
-    "usdt": 0.3008,
-    "pct24": -1.442,
-    "kimp": 1.49
+    "krw": 95700.0,
+    "usdt": 70.38,
+    "pct24": -2.223,
+    "kimp": 1.74
    }
   ],
   "ready": true,
@@ -6864,6 +7466,8 @@ if('serviceWorker' in navigator && (location.protocol === 'https:' || location.h
       hadController = false;
       /* 저장하지 않은 입력이 있으면 새로고침하지 않는다 — 저장 후 다음에 열 때 새 화면을 받는다 */
       if(window.__asset && window.__asset.dirty) return;
+      /* 잠금 화면에서 PIN을 넣는 중이면 건드리지 않는다 (lock-v1) */
+      if(document.documentElement.hasAttribute('data-lock')) return;
       location.reload();
     });
     navigator.serviceWorker.register('./sw.js', {updateViaCache:'none'}).catch(function(){});
