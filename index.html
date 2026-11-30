@@ -114,6 +114,26 @@
   .curhd.usd .bd{background:#fbf3dc; color:#8a6c12}
   .curhd .n{margin-left:auto; font-size:15.75px; font-weight:600; color:#98a1b3; text-align:right}
   .cursep{height:2px; margin:22px 12px -4px; background:#1e293b; border-radius:2px}
+  /* ---------- 입력 탭: 전체 보기에서 계좌별 종목 묶음 머리글 (acctgroup-v1 · 2026-12-01) ----------
+     메리츠증권·나무증권처럼 계좌가 여럿일 때 어디서 계좌가 바뀌는지 한눈에 보이게 한다. */
+  .agrp{margin:18px 12px 8px; padding:8px 11px 9px 12px; border-radius:12px; background:#eef2f8;
+    border:1px solid #dbe3ee; border-left:4px solid var(--navy); scroll-margin-top:130px;
+    transition:background .35s ease, border-color .35s ease}
+  .agrp.flash{background:#fff6dd; border-color:#efd79a; border-left-color:#c8931f}
+  .agrp .agrp-top{display:flex; align-items:center; gap:7px}
+  .agrp .agrp-nm{font-size:17.25px; font-weight:800; color:#16233d; letter-spacing:-.01em;
+    min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .agrp .tag{flex:0 0 auto; font-size:13.5px; font-weight:800; padding:2px 7px; border-radius:6px;
+    background:#e8f0ff; color:#2f56c8}
+  .agrp .tag.pen{background:#fdf0e3; color:#a35a0d}
+  .agrp-add{flex:0 0 auto; margin-left:auto; height:30px; padding:0 11px; border-radius:999px;
+    border:1px solid #c3cbd9; background:#fff; color:#3b4a66; font-size:14.5px; font-weight:800; white-space:nowrap}
+  .agrp-add:active{background:#e8eef8}
+  .agrp .agrp-sub{display:flex; align-items:baseline; gap:8px; margin-top:3px;
+    font-size:14.5px; font-weight:700; color:#5b6577; font-variant-numeric:tabular-nums}
+  .agrp .agrp-sub .sum{margin-left:auto; text-align:right; word-break:keep-all}
+  .agrp .agrp-sub b{color:#16233d; font-size:15.75px; margin-left:2px}
+  .agrp .agrp-sub .won{color:#8b93a4; font-weight:600}
   /* 입력·예수금 탭의 합계 줄 — 원화·달러를 한 카드 안에서 같이 본다 */
   .kv .cur-tag{display:inline-block; font-size:13.5px; font-weight:800; letter-spacing:.02em;
     padding:1px 5px; border-radius:5px; background:#eef1f6; color:#5b6577; margin-right:6px; vertical-align:1px}
@@ -210,7 +230,8 @@
     border:1px solid #d5dff5; color:#2f4a7a; font-size:14.5px; font-weight:700; line-height:1.45; word-break:keep-all}
   input.t.txt{text-align:left; font-weight:600; font-size:18.75px}
   input.t::placeholder{color:#c3c9d6; font-weight:600}
-  .chips{display:flex; gap:7px; overflow-x:auto; padding:2px 12px 10px; margin:0 -12px; scrollbar-width:none}
+  /* 계좌가 늘어도 오른쪽 끝 칩이 잘려 숨지 않게 여러 줄로 접는다 (acctgroup-v1 · 2026-12-01) */
+  .chips{display:flex; flex-wrap:wrap; gap:7px; padding:2px 0 4px; margin:0; scrollbar-width:none}
   .chips::-webkit-scrollbar{display:none}
   .chip{
     flex:0 0 auto; height:38px; padding:0 14px; border-radius:999px; border:1px solid var(--line);
@@ -1862,7 +1883,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-11-29 · 🪙 코인 실시간가 유지·복귀 갱신 (v58)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-01 · 📂 입력 탭 계좌별 종목 묶음 표시 (v59)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -3599,7 +3620,7 @@ function renderChips(cur){
 }
 function shortName(n){
   return String(n).replace('미래에셋증권','미래에셋').replace('신한투자증권','신한투자').replace('신한증권','신한').replace('키움증권','키움').replace('메리츠증권','메리츠')
-                  .replace(/\s*\(/g,' (').trim();
+                  .replace(/\s*\(/g,' (').replace(/증권/g,'').trim();   /* 나무증권 → 나무 처럼 남은 증권 꼬리도 떼어 칩이 짧게 (v59) */
 }
 function holdCard(h, r){
   var usdCur = (h.cur === 'USD'), im = usdCur ? 'decimal' : 'numeric', stp = usdCur ? ' step="0.0001"' : '';
@@ -3658,7 +3679,80 @@ function renderHolds(cur){
       (cur === 'USD' ? '달러' : '원화') + ' 종목이 없습니다.<br>위 <b>전체</b> 를 눌러 모두 보거나 아래에서 추가할 수 있습니다.</div>';
     return;
   }
-  box.innerHTML = list.map(function(h){ return holdCard(h, map[h.id] || {vn:0, vk:0, price:0, qty:0}); }).join('');
+  /* 계좌 칩을 고른 때는 그 계좌 종목만 (기존 동작) */
+  if(f !== 'all'){
+    box.innerHTML = list.map(function(h){ return holdCard(h, map[h.id] || {vn:0, vk:0, price:0, qty:0}); }).join('');
+    return;
+  }
+  /* 전체 보기 — 계좌별로 종목을 묶어 계좌 머리글과 소계를 넣는다 (acctgroup-v1 · 2026-12-01)
+     · state.accounts 순서대로, 목록에 없는 계좌명(지워진 계좌 등)은 뒤에 붙인다 */
+  var order = [];
+  state.accounts.forEach(function(a){ if(order.indexOf(a.name) < 0) order.push(a.name); });
+  list.forEach(function(h){ if(order.indexOf(h.account) < 0) order.push(h.account); });
+  var byAcc = {};
+  list.forEach(function(h){ (byAcc[h.account] = byAcc[h.account] || []).push(h); });
+  var html = '';
+  order.forEach(function(acc){
+    var grp = byAcc[acc];
+    if(!grp || !grp.length) return;
+    html += acctGroupHead(acc, grp, map, cur);
+    html += grp.map(function(h){ return holdCard(h, map[h.id] || {vn:0, vk:0, price:0, qty:0}); }).join('');
+  });
+  box.innerHTML = html;
+}
+/* 계좌 묶음 머리글 — 계좌명 · 구분(주식/연금) · 건수 · 평가 소계 · 그 계좌로 바로 추가 (v59) */
+function groupSumHtml(cur, s){
+  return (cur === 'USD')
+    ? ' <b>' + usd(s.vn) + '</b> <span class="won">(' + won(s.vk) + ')</span>'
+    : ' <b>' + won(s.vk) + '</b>';
+}
+function acctGroupHead(acc, grp, map, cur){
+  var info = null;
+  state.accounts.forEach(function(a){ if(a.name === acc) info = a; });
+  var type = info ? (info.type === '연금' ? '연금' : '주식') : '';
+  var s = { n: grp.length, vn: 0, vk: 0 };
+  grp.forEach(function(h){ var r = map[h.id]; if(r){ s.vn += r.vn; s.vk += r.vk; } });
+  return '<div class="agrp" data-gacc="' + esc(acc) + '">' +
+    '<div class="agrp-top"><span class="agrp-nm">' + esc(acc) + '</span>' +
+      (type ? '<span class="tag' + (type === '연금' ? ' pen' : '') + '">' + type + '</span>' : '') +
+      '<button type="button" class="agrp-add" data-gadd="' + cur + '" data-gacct="' + esc(acc) + '">＋ 추가</button>' +
+    '</div>' +
+    '<div class="agrp-sub"><span class="n">' + s.n + '건</span><span class="sum">평가' + groupSumHtml(cur, s) + '</span></div>' +
+  '</div>';
+}
+/* 계좌를 옮기거나 수량·현재가를 고칠 때 계좌 묶음 머리글의 건수·소계도 바로 맞춘다 (v59) */
+function refreshGroupSums(cur, m){
+  var box = document.getElementById(cur === 'USD' ? 'holds-usd' : 'holds-krw');
+  if(!box) return;
+  var heads = box.querySelectorAll('.agrp');
+  if(!heads.length) return;
+  var sums = {};
+  m.rows.forEach(function(r){
+    if(curOf(r.h) !== cur) return;
+    var s = sums[r.h.account] || (sums[r.h.account] = { n:0, vn:0, vk:0 });
+    s.n++; s.vn += r.vn; s.vk += r.vk;
+  });
+  Array.prototype.forEach.call(heads, function(head){
+    var s = sums[head.getAttribute('data-gacc')];
+    if(!s) return;
+    var sum = head.querySelector('.agrp-sub .sum');
+    if(sum) sum.innerHTML = '평가' + groupSumHtml(cur, s);
+    var n = head.querySelector('.agrp-sub .n');
+    if(n) n.textContent = s.n + '건';
+  });
+}
+/* 전체 보기에서 종목의 계좌를 바꾸면 그 계좌 묶음으로 화면을 옮기고 잠깐 강조한다 (v59) */
+function focusAcctGroup(cur, acc){
+  var box = document.getElementById(cur === 'USD' ? 'holds-usd' : 'holds-krw');
+  if(!box) return;
+  var head = null;
+  Array.prototype.forEach.call(box.querySelectorAll('.agrp'), function(el){
+    if(el.getAttribute('data-gacc') === acc) head = el;
+  });
+  if(!head) return;
+  try{ head.scrollIntoView({block:'start'}); }catch(err){}
+  head.classList.add('flash');
+  setTimeout(function(){ head.classList.remove('flash'); }, 1500);
 }
 function evalText(r, h){
   if(h.cur === 'USD') return usd(r.vn) + ' <span style="color:#8b93a4;font-weight:600">(' + won(r.vk) + ')</span>';
@@ -3687,6 +3781,8 @@ function updateInputCalcs(m){
   });
   renderAccTotals(m);
   renderFxGain(m);
+  refreshGroupSums('KRW', m);
+  refreshGroupSums('USD', m);
   renderCurSummary('KRW', m);
   renderCurSummary('USD', m);
 }
@@ -4898,11 +4994,19 @@ function bindHolds(cur){
       var h = holdById(id);
       if(h) h.account = e.target.value;
       var fc = curOf(h);
+      var stayAll = (filters[fc] === 'all');
       if(filters[fc] !== 'all') filters[fc] = e.target.value;   /* 계좌를 옮기면 보던 목록도 그 계좌로 */
       afterChange({rebuild:true});
+      if(stayAll) focusAcctGroup(fc, e.target.value);   /* 전체 보기 — 옮긴 계좌 묶음으로 바로 이동 (v59) */
     }
   });
   box.addEventListener('click', function(e){
+    /* 계좌 묶음 머리글의 ＋ 추가 — 그 계좌·통화로 새 종목 (v59) */
+    var gadd = e.target.closest('[data-gadd]');
+    if(gadd){
+      addHold(gadd.getAttribute('data-gadd'), gadd.getAttribute('data-gacct') || '');
+      return;
+    }
     var card = e.target.closest('.card[data-id]');
     if(!card) return;
     var id = card.getAttribute('data-id');
@@ -4934,18 +5038,19 @@ function bindHolds(cur){
 }
 bindHolds('KRW'); bindHolds('USD');
 
-function addHold(cur){
+function addHold(cur, acc){
   var f = filters[cur];
-  var acc = (f !== 'all') ? f : (state.accounts[0] ? state.accounts[0].name : '');
+  acc = acc || ((f !== 'all') ? f : (state.accounts[0] ? state.accounts[0].name : ''));
   var h = { id:'h' + Date.now().toString(36) + Math.random().toString(36).slice(2,5), account:acc, name:'', code:'',
             cur:cur, price:null, qty:null, avg:null };
   state.holdings.push(h);
-  filters[cur] = acc;
+  /* 그 계좌 칩이 있는 계좌일 때만 그 계좌로 보여 준다 — 없는 계좌명이면 전체로 둔다 */
+  var known = state.accounts.some(function(a){ return a.name === acc; });
+  filters[cur] = known ? acc : 'all';
   afterChange({rebuild:true});
   var box = document.getElementById(cur === 'USD' ? 'holds-usd' : 'holds-krw');
-  var cards = box.querySelectorAll('.card[data-id]');
-  var last = cards[cards.length-1];
-  if(last){ try{ last.scrollIntoView({block:'center'}); }catch(err){} var nm = last.querySelector('.a-name'); if(nm) nm.focus(); }
+  var card = box ? box.querySelector('.card[data-id="' + h.id + '"]') : null;
+  if(card){ try{ card.scrollIntoView({block:'center'}); }catch(err){} var nm = card.querySelector('.a-name'); if(nm) nm.focus(); }
   toast(viewingDate
     ? ('새 ' + (cur === 'USD' ? '달러' : '원화') + ' 종목을 ' + viewingDate + ' 기록에 추가했습니다 — 그날 시세 기록이 있으면 종가를 채우고, 없으면 현재가를 직접 넣어 주세요')
     : ('새 ' + (cur === 'USD' ? '달러' : '원화') + ' 종목을 추가했습니다 — 종목명이나 티커·수량을 적으면 현재가를 채웁니다'), 3000);
@@ -5768,21 +5873,21 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-11-29T20:13:16+09:00",
- "bizdate": "20261127",
+ "updatedAt": "2026-12-01T03:03:42+09:00",
+ "bizdate": "20261130",
  "sections": {
   "index": {
-   "asOf": "2026-11-27T20:15:00+09:00",
+   "asOf": "2026-11-30T20:15:00+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "value": 4915.68,
-     "change": 204.47,
-     "pct": 4.34,
-     "tradingValue": 13511015000000,
-     "asOf": "2026-11-27T20:15:00+09:00",
+     "value": 5221.17,
+     "change": 305.49,
+     "pct": 6.21,
+     "tradingValue": 25800460000000,
+     "asOf": "2026-11-30T20:15:00+09:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
      "statusText": "장마감",
@@ -5791,11 +5896,11 @@ var MARKET_INLINE = {
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "value": 708.99,
-     "change": 53.28,
-     "pct": 8.13,
-     "tradingValue": 6794677000000,
-     "asOf": "2026-11-27T20:15:00+09:00",
+     "value": 736.55,
+     "change": 27.56,
+     "pct": 3.89,
+     "tradingValue": 7349902000000,
+     "asOf": "2026-11-30T20:15:00+09:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
      "statusText": "장마감",
@@ -5804,11 +5909,11 @@ var MARKET_INLINE = {
     {
      "key": "KPI200",
      "name": "코스피 200",
-     "value": 758.51,
-     "change": 31.43,
-     "pct": 4.32,
-     "tradingValue": 11936270000000,
-     "asOf": "2026-11-27T20:15:00+09:00",
+     "value": 810.01,
+     "change": 51.5,
+     "pct": 6.79,
+     "tradingValue": 23656094000000,
+     "asOf": "2026-11-30T20:15:00+09:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
      "statusText": "장마감",
@@ -5817,14 +5922,14 @@ var MARKET_INLINE = {
     {
      "key": "NIGHT",
      "name": "야간선물",
-     "value": 760.05,
-     "change": 2.9,
-     "pct": 0.38,
+     "value": 817.85,
+     "change": 9.65,
+     "pct": 1.19,
      "tradingValue": null,
-     "asOf": "2026-11-28T06:08:43.593582+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "야간장 지연",
+     "asOf": "2026-12-01T03:03:19.029221+09:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "야간장",
      "dec": 2,
      "src": "앤트위키 (KOSCOM 야간 분봉)",
      "month": "2612"
@@ -5832,14 +5937,14 @@ var MARKET_INLINE = {
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 26765,
-     "change": 664.75,
-     "pct": 2.55,
+     "value": 27152.5,
+     "change": 387.5,
+     "pct": 1.45,
      "tradingValue": null,
-     "asOf": "2026-11-27T16:00:00-06:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "asOf": "2026-11-30T11:53:35-06:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2,
      "delay": "10분 지연",
      "month": "26.12."
@@ -5847,11 +5952,11 @@ var MARKET_INLINE = {
     {
      "key": "FUT",
      "name": "코스피 200 선물",
-     "value": 757.15,
-     "change": 30.4,
-     "pct": 4.18,
-     "tradingValue": 20443340000000,
-     "asOf": "2026-11-27T15:34:59+09:00",
+     "value": 808.2,
+     "change": 51.05,
+     "pct": 6.74,
+     "tradingValue": 24684334000000,
+     "asOf": "2026-11-30T15:34:59+09:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
      "statusText": "장마감",
@@ -5865,19 +5970,19 @@ var MARKET_INLINE = {
      {
       "key": "KOSPI",
       "name": "코스피",
-      "rising": 783,
-      "upper": 0,
-      "unchanged": 16,
-      "falling": 109,
+      "rising": 675,
+      "upper": 4,
+      "unchanged": 28,
+      "falling": 206,
       "lower": 0
      },
      {
       "key": "KOSDAQ",
       "name": "코스닥",
-      "rising": 1559,
-      "upper": 12,
-      "unchanged": 47,
-      "falling": 142,
+      "rising": 1417,
+      "upper": 18,
+      "unchanged": 52,
+      "falling": 280,
       "lower": 0
      }
     ],
@@ -5886,73 +5991,73 @@ var MARKET_INLINE = {
    }
   },
   "us": {
-   "asOf": "2026-11-27T13:38:45-05:00",
+   "asOf": "2026-11-30T13:03:35-05:00",
    "src": "네이버 증권 해외지수 · 야후 파이낸스(러셀 2000)",
    "rows": [
     {
      "key": "DJI",
      "name": "다우존스",
-     "value": 50774.94,
-     "change": 591.99,
-     "pct": 1.18,
-     "asOf": "2026-11-27T13:38:45-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 50954.69,
+     "change": 179.75,
+     "pct": 0.35,
+     "asOf": "2026-11-30T13:03:35-05:00",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "INX",
      "name": "S&P 500",
-     "value": 7297.49,
-     "change": 114.71,
-     "pct": 1.6,
-     "asOf": "2026-11-27T13:38:39-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 7358.69,
+     "change": 61.2,
+     "pct": 0.84,
+     "asOf": "2026-11-30T13:03:36-05:00",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "IXIC",
      "name": "나스닥 종합",
-     "value": 24129.5,
-     "change": 543.7,
-     "pct": 2.31,
-     "asOf": "2026-11-27T14:15:59-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 24486.9,
+     "change": 357.4,
+     "pct": 1.48,
+     "asOf": "2026-11-30T13:03:36-05:00",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "NDX",
      "name": "나스닥 100",
-     "value": 26726.39,
-     "change": 679.49,
-     "pct": 2.61,
-     "asOf": "2026-11-27T14:15:59-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 27139.75,
+     "change": 413.37,
+     "pct": 1.55,
+     "asOf": "2026-11-30T13:03:37-05:00",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "SOX",
      "name": "필라델피아 반도체 지수",
-     "value": 9186.71,
-     "change": 411.84,
-     "pct": 4.69,
-     "asOf": "2026-11-27T14:15:59-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 9549.12,
+     "change": 362.42,
+     "pct": 3.95,
+     "asOf": "2026-11-30T13:03:37-05:00",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "RUT",
      "name": "러셀 2000",
-     "value": 2750.297,
-     "change": 46.236,
-     "pct": 1.71,
-     "asOf": "2026-11-27",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 2751.14,
+     "change": 0.842,
+     "pct": 0.031,
+     "asOf": "2026-11-30T12:48:00-05:00",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2,
      "src": "CNBC"
     }
@@ -5961,51 +6066,51 @@ var MARKET_INLINE = {
    "note": "미국 정규장 마지막 체결 기준입니다(장 상태는 네이버 증권 표기). 러셀 2000은 야후 파이낸스·CNBC(^RUT / .RUT) 시세입니다."
   },
   "funds": {
-   "asOf": "2026-11-25",
+   "asOf": "2026-11-26",
    "src": "네이버 증권 증시자금동향",
    "unit": "억원",
    "rows": [
     {
      "key": "deposit",
      "name": "고객예탁금",
-     "value": 835107,
-     "change": 14610
+     "value": 851021,
+     "change": 15914
     },
     {
      "key": "credit",
      "name": "신용잔고",
-     "value": 249995,
-     "change": -4596
+     "value": 246530,
+     "change": -3465
     }
    ],
    "ready": true,
    "note": null
   },
   "program": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-30",
    "src": "네이버 증권",
    "unit": "백만원",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "arb": -66494.9,
-     "nonArb": 1112793.0,
-     "total": 1046298.1
+     "arb": -183260.7,
+     "nonArb": 2401179.7,
+     "total": 2217919.0
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "arb": 7257.6,
-     "nonArb": 438074.8,
-     "total": 445332.5
+     "arb": 1362.0,
+     "nonArb": -68640.9,
+     "total": -67278.9
     }
    ],
    "ready": true,
    "note": null
   },
   "investors": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-30",
    "src": "네이버 증권 투자자별 매매동향",
    "cols": [
     {
@@ -6034,30 +6139,30 @@ var MARKET_INLINE = {
      "key": "individual",
      "name": "개인",
      "values": [
-      -17916,
-      -8828,
-      -614,
-      -26744
+      -27870,
+      -1921,
+      -1010,
+      -29791
      ]
     },
     {
      "key": "foreign",
      "name": "외인",
      "values": [
-      11675,
-      3017,
-      -5802,
-      14692
+      29714,
+      -857,
+      -6671,
+      28856
      ]
     },
     {
      "key": "inst",
      "name": "기관",
      "values": [
-      2190,
-      5879,
-      6369,
-      8069
+      -10237,
+      2881,
+      7705,
+      -7355
      ]
     }
    ],
@@ -6066,7 +6171,7 @@ var MARKET_INLINE = {
    "warn": null
   },
   "bonds": {
-   "asOf": "2026-11-27T16:15:56+09:00",
+   "asOf": "2026-11-30T16:19:35+09:00",
    "src": "네이버 증권",
    "cols": [
     "30년",
@@ -6077,69 +6182,69 @@ var MARKET_INLINE = {
     {
      "key": "KR",
      "name": "한국",
-     "y10": 3.798,
-     "c10": 0.022,
-     "y2": 3.72,
-     "c2": 0.053,
-     "y30": 3.903,
-     "c30": -0.024,
-     "asOf": "2026-11-27T16:15:56+09:00"
+     "y10": 3.84,
+     "c10": 0.042,
+     "y2": 3.708,
+     "c2": -0.012,
+     "y30": 3.887,
+     "c30": -0.016,
+     "asOf": "2026-11-30T16:19:35+09:00"
     },
     {
      "key": "JP",
      "name": "일본",
-     "y10": 2.641,
-     "c10": -0.002,
-     "y2": 1.759,
-     "c2": -0.002,
-     "y30": 3.866,
-     "c30": -0.014,
-     "asOf": "2026-11-28T03:25:58+09:00"
+     "y10": 2.655,
+     "c10": 0.006,
+     "y2": 1.805,
+     "c2": 0.016,
+     "y30": 3.896,
+     "c30": 0.008,
+     "asOf": "2026-12-01T00:59:44+09:00"
     },
     {
      "key": "US",
      "name": "미국",
-     "y10": 4.936,
-     "c10": 0.0875,
-     "y2": 4.71,
-     "c2": 0.0749,
-     "y30": 5.325,
-     "c30": 0.0905,
-     "asOf": "2026-11-27T14:30:00-05:00"
+     "y10": 4.952,
+     "c10": 0.0175,
+     "y2": 4.753,
+     "c2": 0.0495,
+     "y30": 5.329,
+     "c30": 0.0056,
+     "asOf": "2026-11-30T12:59:48-05:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "market": {
-   "asOf": "2026-11-27T18:10:00-05:00",
+   "asOf": "2026-11-30T12:53:28-05:00",
    "src": "네이버 증권 · CNBC",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 104.01,
-     "change": 0.35,
-     "pct": 0.34,
-     "asOf": "2026-11-27T18:10:00-05:00",
+     "value": 104.53,
+     "change": 0.52,
+     "pct": 0.5,
+     "asOf": "2026-11-30T12:53:28-05:00",
      "unit": "pt"
     },
     {
      "key": "VIX",
      "name": "VIX",
-     "value": 23.81,
-     "change": -2.99,
-     "pct": -11.16,
-     "asOf": "2026-11-27T16:15:00-05:00",
+     "value": 22.32,
+     "change": -1.49,
+     "pct": -6.26,
+     "asOf": "2026-11-30T12:48:34-05:00",
      "unit": "pt"
     },
     {
      "key": "VKOSPI",
      "name": "VKOSPI",
-     "value": 59.7,
-     "change": 1.3,
-     "pct": 2.23,
-     "asOf": "2026-11-27",
+     "value": 53.06,
+     "change": -6.64,
+     "pct": -11.12,
+     "asOf": "2026-11-30T15:51:20+09:00",
      "unit": "pt",
      "dec": 2,
      "src": "CNBC"
@@ -6147,19 +6252,19 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3639.6,
-     "change": 103.8,
-     "pct": 2.94,
-     "asOf": "2026-11-27T16:00:00-06:00",
+     "value": 3634.7,
+     "change": -4.9,
+     "pct": -0.13,
+     "asOf": "2026-11-30T11:53:34-06:00",
      "unit": "USD/t.oz"
     },
     {
      "key": "COPPER",
      "name": "구리",
-     "value": 5.517,
-     "change": 0.1805,
-     "pct": 3.38,
-     "asOf": "2026-11-27T16:00:00-06:00",
+     "value": 5.4415,
+     "change": -0.0755,
+     "pct": -1.37,
+     "asOf": "2026-11-30T11:53:34-06:00",
      "unit": "USD/lb",
      "dec": 4
     }
@@ -6168,34 +6273,34 @@ var MARKET_INLINE = {
    "note": null
   },
   "energy": {
-   "asOf": "2026-11-27T16:00:00-06:00",
+   "asOf": "2026-11-30T11:53:34-06:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "WTI",
      "name": "WTI",
-     "value": 83.08,
-     "change": -0.6,
-     "pct": -0.72,
-     "asOf": "2026-11-27T16:00:00-06:00",
+     "value": 83.52,
+     "change": 0.44,
+     "pct": 0.53,
+     "asOf": "2026-11-30T11:53:34-06:00",
      "unit": "USD/Bbl"
     },
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 95.44,
-     "change": -1.13,
-     "pct": -1.17,
-     "asOf": "2026-11-27T23:00:00Z",
+     "value": 95.93,
+     "change": 0.49,
+     "pct": 0.51,
+     "asOf": "2026-11-30T17:53:34Z",
      "unit": "USD/Bbl"
     },
     {
      "key": "HO",
      "name": "난방유",
-     "value": 3.7145,
-     "change": 0.012,
-     "pct": 0.32,
-     "asOf": "2026-11-27T16:00:00-06:00",
+     "value": 3.6682,
+     "change": -0.007,
+     "pct": -0.19,
+     "asOf": "2026-11-30T11:53:34-06:00",
      "unit": "USD/gal",
      "dec": 4
     }
@@ -6204,71 +6309,71 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-11-29T20:10:09+09:00",
+   "asOf": "2026-12-01T03:03:37+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 58852.25,
-     "change": -802.66,
-     "pct": -1.35,
+     "value": 59195.11,
+     "change": -786.07,
+     "pct": -1.31,
      "unit": "USDT",
-     "asOf": "2026-11-29T20:10:09+09:00"
+     "asOf": "2026-12-01T03:03:37+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1624.37,
-     "change": -31.14,
-     "pct": -1.88,
+     "value": 1652.61,
+     "change": 28.24,
+     "pct": 1.74,
      "unit": "USDT",
-     "asOf": "2026-11-29T19:17:20+09:00"
+     "asOf": "2026-12-01T02:29:21+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 69.32,
-     "change": -0.74,
-     "pct": -1.06,
+     "value": 70.64,
+     "change": -1.62,
+     "pct": -2.24,
      "unit": "USDT",
-     "asOf": "2026-11-29T19:05:00+09:00"
+     "asOf": "2026-12-01T00:07:05+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-11-29T12:36:35+09:00",
+   "asOf": "2026-12-01T02:59:56+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1338.5,
-     "change": -5.5,
-     "pct": -0.41,
-     "asOf": "2026-11-29T12:36:35+09:00",
+     "value": 1327.6,
+     "change": -9.9,
+     "pct": -0.74,
+     "asOf": "2026-12-01T02:59:56+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 838.87,
-     "change": -5.01,
-     "pct": -0.59,
-     "asOf": "2026-11-29T12:36:35+09:00",
+     "value": 831.46,
+     "change": -7.07,
+     "pct": -0.84,
+     "asOf": "2026-12-01T02:59:56+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1463.65,
-     "change": -10.99,
-     "pct": -0.75,
-     "asOf": "2026-11-29T12:36:35+09:00",
+     "value": 1443.9,
+     "change": -19.39,
+     "pct": -1.33,
+     "asOf": "2026-12-01T02:59:56+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -6278,33 +6383,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-11-29T20:13:15+09:00",
+  "asOf": "2026-12-01T03:03:37+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1338.5,
+  "fx": 1327.6,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 79795000.0,
-    "usdt": 58683.16,
-    "pct24": -1,
-    "kimp": 1.59
+    "krw": 79585000.0,
+    "usdt": 58760.01,
+    "pct24": -2.084,
+    "kimp": 2.02
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2207000.0,
-    "usdt": 1622.8,
-    "pct24": -1.554,
-    "kimp": 1.61
+    "krw": 2220000.0,
+    "usdt": 1640.59,
+    "pct24": -0.931,
+    "kimp": 1.93
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 94700.0,
-    "usdt": 69.64,
-    "pct24": -1.597,
-    "kimp": 1.6
+    "krw": 95750.0,
+    "usdt": 70.8,
+    "pct24": -1.53,
+    "kimp": 1.87
    }
   ],
   "ready": true,
