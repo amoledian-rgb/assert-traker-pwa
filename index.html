@@ -105,15 +105,25 @@
     content:""; position:absolute; left:0; right:0; top:-15px; height:2px;
     background:#1e293b; border-radius:2px;
   }
-  /* ---------- 입력 탭: 원화·달러 구역 머리글 (curset-v1 · 2026-11-25) ----------
-     한 탭 안에서 통화가 헷갈리지 않게 통화 뱃지 + 구역 이름을 진하게 두고, 두 구역 사이에 진한 선을 긋는다. */
-  .curhd{display:flex; align-items:center; gap:7px; margin:20px 16px 8px;
-    font-size:17.25px; font-weight:800; color:#16233d; letter-spacing:-.01em}
-  .curhd .bd{flex:0 0 auto; font-size:14.5px; font-weight:800; letter-spacing:.02em;
-    padding:2px 8px; border-radius:7px; background:#e8f0ff; color:#2f56c8}
-  .curhd.usd .bd{background:#fbf3dc; color:#8a6c12}
-  .curhd .n{margin-left:auto; font-size:15.75px; font-weight:600; color:#98a1b3; text-align:right}
-  .cursep{height:2px; margin:22px 12px -4px; background:#1e293b; border-radius:2px}
+  /* ---------- 입력 탭: 원화·달러 종목 전환 탭 (curtab-v1 · 2026-12-01 v60) ----------
+     원화 구역과 달러 구역을 한 화면에 위아래로 늘어놓지 않고, 예전처럼 통화 탭으로 나눠 본다.
+     고른 탭의 구역만 보이고 다른 통화 구역은 hidden 으로 감춘다(칩·묶음·소계는 각 구역 안에서 그대로). */
+  .ictabs{display:flex; gap:8px; margin:6px 12px 12px}
+  .ictab{flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:stretch; gap:3px;
+    padding:9px 12px 10px; border-radius:14px; border:1px solid #dbe3ee; background:#fff; color:#454f63;
+    text-align:left; box-shadow:0 1px 2px rgba(20,27,43,.05)}
+  .ictab .t{display:flex; align-items:center; gap:6px; font-size:16.5px; font-weight:800;
+    letter-spacing:-.01em; white-space:nowrap}
+  .ictab .t .bd{flex:0 0 auto; font-size:13.5px; font-weight:800; padding:2px 7px; border-radius:6px;
+    background:#e8f0ff; color:#2f56c8}
+  .ictab.usd .t .bd{background:#fbf3dc; color:#8a6c12}
+  .ictab .n{font-size:14px; font-weight:700; color:#8b93a4; font-variant-numeric:tabular-nums;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .ictab.on{background:var(--navy2); border-color:var(--navy2); color:#fff;
+    box-shadow:0 6px 14px -10px rgba(13,23,41,.9)}
+  .ictab.on .t .bd{background:rgba(255,255,255,.18); color:#fff}
+  .ictab.on .n{color:#a9b8d6}
+  .ictab:active{filter:brightness(.97)}
   /* ---------- 입력 탭: 전체 보기에서 계좌별 종목 묶음 머리글 (acctgroup-v1 · 2026-12-01) ----------
      메리츠증권·나무증권처럼 계좌가 여럿일 때 어디서 계좌가 바뀌는지 한눈에 보이게 한다. */
   .agrp{margin:18px 12px 8px; padding:8px 11px 9px 12px; border-radius:12px; background:#eef2f8;
@@ -1662,24 +1672,36 @@
         <div><span><i class="cur-tag" style="background:#fbf3dc;color:#8a6c12">USD</i>달러 주식</span><b id="u-stock">$0.00</b><em id="u-stockkrw">0원</em></div>
         <div class="full"><span>주식 합계 (원화 환산)</span><b id="i-stockall">0원</b></div>
       </div>
-      <p class="hint" id="in-hint">종목명이나 <b>티커(예: 005930)</b>를 넣고 <b>💾 저장하기</b>를 누르면 종목마다 <b>최신 현재가</b>로 맞춰 저장합니다. 원화는 아래 <b>원화 종목</b>, 달러는 <b>달러 종목</b> 구역에 넣고, 예수금은 <b>💵 예수금 탭</b>에서 넣습니다.</p>
+      <p class="hint" id="in-hint">종목명이나 <b>티커(예: 005930)</b>를 넣고 <b>💾 저장하기</b>를 누르면 종목마다 <b>최신 현재가</b>로 맞춰 저장합니다. 아래 <b>원화 종목 / 달러 종목</b> 탭을 골라 그 통화 종목을 넣고, 예수금은 <b>💵 예수금 탭</b>에서 넣습니다.</p>
     </div>
 
-    <div class="curhd krw"><span class="bd">KRW</span>원화 종목<span class="n" id="k-holdn">0건</span></div>
-    <div class="card" id="chips-wrap-krw" style="padding:12px 12px 4px">
-      <div class="chips" id="chips-krw"></div>
+    <!-- 원화·달러 종목 전환 탭 (curtab-v1 · v60) — 고른 통화의 구역만 보인다 -->
+    <div class="ictabs" id="input-curtabs" role="tablist" aria-label="입력 통화">
+      <button type="button" class="ictab on" data-ictab="KRW" role="tab" aria-selected="true">
+        <span class="t"><i class="bd">KRW</i>원화 종목</span>
+        <span class="n" id="k-holdn">0건</span>
+      </button>
+      <button type="button" class="ictab usd" data-ictab="USD" role="tab" aria-selected="false">
+        <span class="t"><i class="bd">USD</i>달러 종목</span>
+        <span class="n" id="u-holdn">0건</span>
+      </button>
     </div>
-    <div id="holds-krw"></div>
-    <button class="addbtn" id="addh-krw" type="button">＋ 원화 종목 추가</button>
 
-    <div class="cursep"></div>
-
-    <div class="curhd usd"><span class="bd">USD</span>달러 종목<span class="n" id="u-holdn">0건</span></div>
-    <div class="card" id="chips-wrap-usd" style="padding:12px 12px 4px">
-      <div class="chips" id="chips-usd"></div>
+    <div class="insec" id="insec-krw">
+      <div class="card" id="chips-wrap-krw" style="padding:12px 12px 4px">
+        <div class="chips" id="chips-krw"></div>
+      </div>
+      <div id="holds-krw"></div>
+      <button class="addbtn" id="addh-krw" type="button">＋ 원화 종목 추가</button>
     </div>
-    <div id="holds-usd"></div>
-    <button class="addbtn" id="addh-usd" type="button">＋ 달러 종목 추가</button>
+
+    <div class="insec" id="insec-usd" hidden>
+      <div class="card" id="chips-wrap-usd" style="padding:12px 12px 4px">
+        <div class="chips" id="chips-usd"></div>
+      </div>
+      <div id="holds-usd"></div>
+      <button class="addbtn" id="addh-usd" type="button">＋ 달러 종목 추가</button>
+    </div>
     <div style="height:6px"></div>
   </section>
 
@@ -1883,7 +1905,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-01 · 📂 입력 탭 계좌별 종목 묶음 표시 (v59)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-01 · 🇰🇷🇺🇸 입력 탭 원화·달러 탭 구분 · 새로고침해도 보던 탭 유지 (v60)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -3845,9 +3867,41 @@ function renderAccs(m){
     return '<div class="card" data-acc="' + esc(a.name) + '">' + head + money + '</div>';
   }).join('');
 }
+/* 입력 탭: 원화·달러 종목 전환 탭 (curtab-v1 · 2026-12-01 v60)
+   · 한 화면에 두 통화를 위아래로 늘어놓지 않고, 예전처럼 통화 탭으로 나눠 본다.
+   · 고른 탭의 구역(insec-*)만 보이고 다른 쪽은 hidden 으로 감춘다.
+   · 고른 탭은 이 화면에서만 기억한다(자산 데이터·localStorage 에는 저장하지 않음). */
+var inputCurTab = 'KRW';
+function setInputCurTab(cur, opts){
+  inputCurTab = (cur === 'USD') ? 'USD' : 'KRW';
+  var bar = document.getElementById('input-curtabs');
+  if(bar){
+    Array.prototype.forEach.call(bar.querySelectorAll('.ictab'), function(b){
+      var on = b.getAttribute('data-ictab') === inputCurTab;
+      if(b.classList.contains('on') !== on) b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+  var k = document.getElementById('insec-krw'), u = document.getElementById('insec-usd');
+  if(k) k.hidden = (inputCurTab !== 'KRW');
+  if(u) u.hidden = (inputCurTab !== 'USD');
+  saveTabSession();   /* 원화/달러 선택도 새로고침 뒤에 그대로 (v60) */
+  if(!(opts && opts.silent)){ renderChips(inputCurTab); renderHolds(inputCurTab); updateInputCalcs(); }
+}
+/* 통화 탭을 바꿀 때 그 구역 처음이 화면에 오게 — 이미 위에 있으면 스크롤하지 않는다 */
+function showInputCurTop(){
+  var bar = document.getElementById('input-curtabs');
+  if(!bar) return;
+  var r = bar.getBoundingClientRect();
+  if(r.top >= 0) return;
+  var hd = document.getElementById('hd');
+  var y = r.top + window.pageYOffset - ((hd ? hd.offsetHeight : 0) + 8);
+  try{ window.scrollTo({top: y, behavior:'smooth'}); }catch(e){ window.scrollTo(0, y); }
+}
 /* 입력 탭 전체를 다시 그린다 — 원화·달러 두 구역을 함께 */
 function renderInputTab(m){
   m = m || compute();
+  setInputCurTab(inputCurTab, {silent:true});   /* 고른 통화 탭의 구역만 보이게 (v60) */
   renderChips('KRW'); renderHolds('KRW');
   renderChips('USD'); renderHolds('USD');
   renderCurSummary('KRW', m);
@@ -4052,10 +4106,38 @@ function afterChange(opts){
     updateCoinRows(m); updateCoinCalcs(m);
   }
 }
-function switchTab(t){
-  activeTab = t;
+/* ---------- 보던 탭 기억 (tabresume-v1 · 2026-12-01 v60) ----------
+   새로고침해도 첫 화면인 🌐 시장 탭으로 되돌아가지 않고 보던 탭(과 원화·달러 선택)에 머문다.
+   · sessionStorage 에만 남긴다 — 앱을 완전히 닫으면 사라져 다시 열 때는 시장 탭부터(기존과 같다).
+   · 자산 데이터와 무관한 화면 상태라 localStorage·백업에는 넣지 않는다. */
+var TAB_KEY = 'asset_tracker_tab_v1';
+var tabSessAt = null;
+function readTabSession(){
+  try{
+    var raw = sessionStorage.getItem(TAB_KEY);
+    if(!raw) return null;
+    var o = JSON.parse(raw);
+    return (o && typeof o === 'object') ? o : null;
+  }catch(e){ return null; }
+}
+function saveTabSession(){
+  try{
+    var o = { tab: activeTab, cur: (inputCurTab === 'USD' ? 'USD' : 'KRW') };
+    var s = JSON.stringify(o);
+    if(s === tabSessAt) return;
+    tabSessAt = s;
+    sessionStorage.setItem(TAB_KEY, s);
+  }catch(e){}
+}
+/* 탭 버튼·본문 표시만 바꿈 (그리기는 부르는 쪽이 한다) */
+function paintTabChrome(t){
   Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(e){ e.classList.toggle('active', e.id === 'tab-' + t); });
   Array.prototype.forEach.call(document.querySelectorAll('nav button'), function(b){ b.classList.toggle('on', b.getAttribute('data-tab') === t); });
+}
+function switchTab(t){
+  activeTab = t;
+  paintTabChrome(t);
+  saveTabSession();   /* 새로고침해도 이 탭에 머물게 (v60) */
   syncBar();          /* 입력·예수금 탭이거나 저장 안 된 변경이 있으면 저장 바를 보인다 */
   renderSavebar();
   fitFrame();
@@ -4943,6 +5025,19 @@ function bindChips(cur){
 }
 bindChips('KRW'); bindChips('USD');
 
+/* 입력 탭: 원화·달러 종목 전환 탭 (v60) */
+(function(){
+  var bar = document.getElementById('input-curtabs');
+  if(!bar) return;
+  bar.addEventListener('click', function(e){
+    var b = e.target.closest('.ictab');
+    if(!b) return;
+    var cur = b.getAttribute('data-ictab');
+    if(cur !== inputCurTab) setInputCurTab(cur);
+    showInputCurTop();
+  });
+})();
+
 /* 종목 카드 이벤트 (두 목록 공통) */
 /* 입력칸마다 소수점 허용 범위 (usd4-v1): USD 현재가·매입단가·달러예수금은 4자리(최소 2자리 표시), USD 수량은 4자리, KRW 는 정수 */
 function fieldDec(e, holding){
@@ -5014,11 +5109,15 @@ function bindHolds(cur){
       var cur = e.target.closest('.a-cur').getAttribute('data-cur');
       var h = holdById(id);
       if(h && h.cur !== cur){
-        /* 통화를 바꾸면 반대쪽 탭으로 옮겨진다 — 목록도 그 탭 기준으로 다시 그린다 */
+        /* 통화를 바꾸면 그 통화 탭으로 함께 옮겨 가 바뀐 종목을 바로 보게 한다 (v60) */
         h.cur = cur;
         if(filters[cur] !== 'all' && filters[cur] !== h.account) filters[cur] = 'all';
+        setInputCurTab(cur, {silent:true});
         afterChange({rebuild:true});
-        toast(cur === 'USD' ? '달러 종목으로 옮겼습니다 — 아래 달러 종목 구역에서 확인하세요' : '원화 종목으로 옮겼습니다 — 위 원화 종목 구역에서 확인하세요', 2800);
+        var moved = document.querySelector('#' + (cur === 'USD' ? 'holds-usd' : 'holds-krw') +
+                                           ' .card[data-id="' + id + '"]');
+        if(moved){ try{ moved.scrollIntoView({block:'center'}); }catch(err){} }
+        toast(cur === 'USD' ? '달러 종목으로 옮겼습니다 — 달러 종목 탭에서 확인하세요' : '원화 종목으로 옮겼습니다 — 원화 종목 탭에서 확인하세요', 2800);
       }
       return;
     }
@@ -5047,6 +5146,7 @@ function addHold(cur, acc){
   /* 그 계좌 칩이 있는 계좌일 때만 그 계좌로 보여 준다 — 없는 계좌명이면 전체로 둔다 */
   var known = state.accounts.some(function(a){ return a.name === acc; });
   filters[cur] = known ? acc : 'all';
+  setInputCurTab(cur, {silent:true});   /* 그 통화 탭으로 바꿔 새 카드를 바로 보게 (v60) */
   afterChange({rebuild:true});
   var box = document.getElementById(cur === 'USD' ? 'holds-usd' : 'holds-krw');
   var card = box ? box.querySelector('.card[data-id="' + h.id + '"]') : null;
@@ -5873,7 +5973,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-12-01T03:03:42+09:00",
+ "updatedAt": "2026-12-01T04:03:55+09:00",
  "bizdate": "20261130",
  "sections": {
   "index": {
@@ -5922,11 +6022,11 @@ var MARKET_INLINE = {
     {
      "key": "NIGHT",
      "name": "야간선물",
-     "value": 817.85,
-     "change": 9.65,
-     "pct": 1.19,
+     "value": 813.65,
+     "change": 5.45,
+     "pct": 0.67,
      "tradingValue": null,
-     "asOf": "2026-12-01T03:03:19.029221+09:00",
+     "asOf": "2026-12-01T04:02:49.460945+09:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "야간장",
@@ -5937,11 +6037,11 @@ var MARKET_INLINE = {
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 27152.5,
-     "change": 387.5,
-     "pct": 1.45,
+     "value": 27146.75,
+     "change": 381.75,
+     "pct": 1.43,
      "tradingValue": null,
-     "asOf": "2026-11-30T11:53:35-06:00",
+     "asOf": "2026-11-30T12:53:48-06:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "장중",
@@ -5991,16 +6091,16 @@ var MARKET_INLINE = {
    }
   },
   "us": {
-   "asOf": "2026-11-30T13:03:35-05:00",
+   "asOf": "2026-11-30T14:03:49-05:00",
    "src": "네이버 증권 해외지수 · 야후 파이낸스(러셀 2000)",
    "rows": [
     {
      "key": "DJI",
      "name": "다우존스",
-     "value": 50954.69,
-     "change": 179.75,
-     "pct": 0.35,
-     "asOf": "2026-11-30T13:03:35-05:00",
+     "value": 50910.39,
+     "change": 135.45,
+     "pct": 0.27,
+     "asOf": "2026-11-30T14:03:49-05:00",
      "status": "OPEN",
      "statusText": "장중",
      "dec": 2
@@ -6008,10 +6108,10 @@ var MARKET_INLINE = {
     {
      "key": "INX",
      "name": "S&P 500",
-     "value": 7358.69,
-     "change": 61.2,
-     "pct": 0.84,
-     "asOf": "2026-11-30T13:03:36-05:00",
+     "value": 7349.56,
+     "change": 52.07,
+     "pct": 0.71,
+     "asOf": "2026-11-30T14:03:49-05:00",
      "status": "OPEN",
      "statusText": "장중",
      "dec": 2
@@ -6019,10 +6119,10 @@ var MARKET_INLINE = {
     {
      "key": "IXIC",
      "name": "나스닥 종합",
-     "value": 24486.9,
-     "change": 357.4,
-     "pct": 1.48,
-     "asOf": "2026-11-30T13:03:36-05:00",
+     "value": 24444.19,
+     "change": 314.69,
+     "pct": 1.3,
+     "asOf": "2026-11-30T14:03:49-05:00",
      "status": "OPEN",
      "statusText": "장중",
      "dec": 2
@@ -6030,10 +6130,10 @@ var MARKET_INLINE = {
     {
      "key": "NDX",
      "name": "나스닥 100",
-     "value": 27139.75,
-     "change": 413.37,
-     "pct": 1.55,
-     "asOf": "2026-11-30T13:03:37-05:00",
+     "value": 27090.24,
+     "change": 363.85,
+     "pct": 1.36,
+     "asOf": "2026-11-30T14:03:50-05:00",
      "status": "OPEN",
      "statusText": "장중",
      "dec": 2
@@ -6041,10 +6141,10 @@ var MARKET_INLINE = {
     {
      "key": "SOX",
      "name": "필라델피아 반도체 지수",
-     "value": 9549.12,
-     "change": 362.42,
-     "pct": 3.95,
-     "asOf": "2026-11-30T13:03:37-05:00",
+     "value": 9496.2,
+     "change": 309.5,
+     "pct": 3.37,
+     "asOf": "2026-11-30T14:03:50-05:00",
      "status": "OPEN",
      "statusText": "장중",
      "dec": 2
@@ -6052,10 +6152,10 @@ var MARKET_INLINE = {
     {
      "key": "RUT",
      "name": "러셀 2000",
-     "value": 2751.14,
-     "change": 0.842,
-     "pct": 0.031,
-     "asOf": "2026-11-30T12:48:00-05:00",
+     "value": 2752.323,
+     "change": 2.025,
+     "pct": 0.074,
+     "asOf": "2026-11-30T13:48:00-05:00",
      "status": "OPEN",
      "statusText": "장중",
      "dec": 2,
@@ -6193,49 +6293,49 @@ var MARKET_INLINE = {
     {
      "key": "JP",
      "name": "일본",
-     "y10": 2.655,
-     "c10": 0.006,
-     "y2": 1.805,
-     "c2": 0.016,
-     "y30": 3.896,
-     "c30": 0.008,
-     "asOf": "2026-12-01T00:59:44+09:00"
+     "y10": 2.65,
+     "c10": 0.001,
+     "y2": 1.804,
+     "c2": 0.015,
+     "y30": 3.891,
+     "c30": 0.003,
+     "asOf": "2026-12-01T01:59:48+09:00"
     },
     {
      "key": "US",
      "name": "미국",
-     "y10": 4.952,
-     "c10": 0.0175,
-     "y2": 4.753,
-     "c2": 0.0495,
-     "y30": 5.329,
-     "c30": 0.0056,
-     "asOf": "2026-11-30T12:59:48-05:00"
+     "y10": 4.931,
+     "c10": -0.0025,
+     "y2": 4.737,
+     "c2": 0.0328,
+     "y30": 5.31,
+     "c30": -0.0131,
+     "asOf": "2026-11-30T13:59:22-05:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "market": {
-   "asOf": "2026-11-30T12:53:28-05:00",
+   "asOf": "2026-11-30T13:53:39-05:00",
    "src": "네이버 증권 · CNBC",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 104.53,
-     "change": 0.52,
-     "pct": 0.5,
-     "asOf": "2026-11-30T12:53:28-05:00",
+     "value": 104.43,
+     "change": 0.41,
+     "pct": 0.4,
+     "asOf": "2026-11-30T13:53:39-05:00",
      "unit": "pt"
     },
     {
      "key": "VIX",
      "name": "VIX",
-     "value": 22.32,
-     "change": -1.49,
-     "pct": -6.26,
-     "asOf": "2026-11-30T12:48:34-05:00",
+     "value": 22.16,
+     "change": -1.65,
+     "pct": -6.93,
+     "asOf": "2026-11-30T13:48:47-05:00",
      "unit": "pt"
     },
     {
@@ -6252,19 +6352,19 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3634.7,
-     "change": -4.9,
-     "pct": -0.13,
-     "asOf": "2026-11-30T11:53:34-06:00",
+     "value": 3639.5,
+     "change": -0.1,
+     "pct": 0,
+     "asOf": "2026-11-30T12:53:47-06:00",
      "unit": "USD/t.oz"
     },
     {
      "key": "COPPER",
      "name": "구리",
-     "value": 5.4415,
-     "change": -0.0755,
-     "pct": -1.37,
-     "asOf": "2026-11-30T11:53:34-06:00",
+     "value": 5.459,
+     "change": -0.058,
+     "pct": -1.05,
+     "asOf": "2026-11-30T12:53:47-06:00",
      "unit": "USD/lb",
      "dec": 4
     }
@@ -6273,34 +6373,34 @@ var MARKET_INLINE = {
    "note": null
   },
   "energy": {
-   "asOf": "2026-11-30T11:53:34-06:00",
+   "asOf": "2026-11-30T12:53:47-06:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "WTI",
      "name": "WTI",
-     "value": 83.52,
-     "change": 0.44,
-     "pct": 0.53,
-     "asOf": "2026-11-30T11:53:34-06:00",
+     "value": 82.8,
+     "change": -0.28,
+     "pct": -0.34,
+     "asOf": "2026-11-30T12:53:47-06:00",
      "unit": "USD/Bbl"
     },
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 95.93,
-     "change": 0.49,
-     "pct": 0.51,
-     "asOf": "2026-11-30T17:53:34Z",
+     "value": 95.75,
+     "change": 0.31,
+     "pct": 0.32,
+     "asOf": "2026-11-30T18:53:47Z",
      "unit": "USD/Bbl"
     },
     {
      "key": "HO",
      "name": "난방유",
-     "value": 3.6682,
-     "change": -0.007,
-     "pct": -0.19,
-     "asOf": "2026-11-30T11:53:34-06:00",
+     "value": 3.634,
+     "change": -0.0412,
+     "pct": -1.12,
+     "asOf": "2026-11-30T12:53:47-06:00",
      "unit": "USD/gal",
      "dec": 4
     }
@@ -6309,26 +6409,26 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-12-01T03:03:37+09:00",
+   "asOf": "2026-12-01T04:02:46+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 59195.11,
-     "change": -786.07,
-     "pct": -1.31,
+     "value": 58600,
+     "change": -1381.18,
+     "pct": -2.3,
      "unit": "USDT",
-     "asOf": "2026-12-01T03:03:37+09:00"
+     "asOf": "2026-12-01T04:02:46+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1652.61,
-     "change": 28.24,
-     "pct": 1.74,
+     "value": 1646.96,
+     "change": 22.59,
+     "pct": 1.39,
      "unit": "USDT",
-     "asOf": "2026-12-01T02:29:21+09:00"
+     "asOf": "2026-12-01T03:31:12+09:00"
     },
     {
      "key": "SOL",
@@ -6337,43 +6437,43 @@ var MARKET_INLINE = {
      "change": -1.62,
      "pct": -2.24,
      "unit": "USDT",
-     "asOf": "2026-12-01T00:07:05+09:00"
+     "asOf": "2026-12-01T03:05:15+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-12-01T02:59:56+09:00",
+   "asOf": "2026-12-01T04:01:51+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1327.6,
-     "change": -9.9,
-     "pct": -0.74,
-     "asOf": "2026-12-01T02:59:56+09:00",
+     "value": 1326.7,
+     "change": -10.8,
+     "pct": -0.81,
+     "asOf": "2026-12-01T04:01:51+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 831.46,
-     "change": -7.07,
-     "pct": -0.84,
-     "asOf": "2026-12-01T02:59:56+09:00",
+     "value": 831.21,
+     "change": -7.32,
+     "pct": -0.87,
+     "asOf": "2026-12-01T04:01:51+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1443.9,
-     "change": -19.39,
-     "pct": -1.33,
-     "asOf": "2026-12-01T02:59:56+09:00",
+     "value": 1444.58,
+     "change": -18.71,
+     "pct": -1.28,
+     "asOf": "2026-12-01T04:01:51+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -6383,33 +6483,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-12-01T03:03:37+09:00",
+  "asOf": "2026-12-01T04:03:51+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1327.6,
+  "fx": 1326.7,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 79585000.0,
-    "usdt": 58760.01,
-    "pct24": -2.084,
-    "kimp": 2.02
+    "krw": 79022000.0,
+    "usdt": 58313.08,
+    "pct24": -3.926,
+    "kimp": 2.14
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2220000.0,
-    "usdt": 1640.59,
-    "pct24": -0.931,
-    "kimp": 1.93
+    "krw": 2205000.0,
+    "usdt": 1627.82,
+    "pct24": -2.726,
+    "kimp": 2.1
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 95750.0,
-    "usdt": 70.8,
-    "pct24": -1.53,
-    "kimp": 1.87
+    "krw": 95350.0,
+    "usdt": 70.42,
+    "pct24": -3.029,
+    "kimp": 2.06
    }
   ],
   "ready": true,
@@ -7717,6 +7817,15 @@ function boot(){
   window.addEventListener('orientationchange', function(){ setTimeout(fitFrame, 120); });
   baselineText = JSON.stringify(state);   /* 열었을 때 화면 = 마지막 저장 상태 → dirty 아님 */
   dirty = false;
+  /* 보던 탭 복원 (tabresume-v1 · v60) — 새로고침해도 🌐 시장 탭으로 되돌아가지 않는다.
+     sessionStorage 가 비어 있으면(앱을 완전히 새로 열었으면) 기존처럼 시장 탭부터. */
+  var rt = readTabSession();
+  if(rt && TAB_ORDER.indexOf(rt.tab) >= 0 && rt.tab !== 'market'){
+    activeTab = rt.tab;
+    if(rt.cur === 'USD' || rt.cur === 'KRW') inputCurTab = rt.cur;
+    paintTabChrome(activeTab);
+    syncBar();          /* 입력·예수금 탭이었으면 저장 바도 그대로 */
+  }
   renderAll();
   renderSavebar();
   Array.prototype.forEach.call(document.querySelectorAll('.px-btn'), function(b){

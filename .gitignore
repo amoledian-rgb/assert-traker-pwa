@@ -198,3 +198,13 @@ sites_v57/
 test_v58.py
 shots_v58/
 sites_v58/
+
+# 입력 탭 계좌별 종목 묶음 검증 (2026-12-01, v59 · acctgroup-v1)
+test_v59.py
+shots_v59/
+sites_v59/
+
+# 입력 탭 원화·달러 탭 구분 · 보던 탭 기억 검증 (2026-12-01, v60 · curtab-v1 · tabresume-v1)
+test_v60.py
+shots_v60/
+sites_v60/
