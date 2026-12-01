@@ -7,8 +7,8 @@
     android:orientation="vertical"
     android:paddingStart="14dp"
     android:paddingEnd="10dp"
-    android:paddingTop="8dp"
-    android:paddingBottom="8dp">
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
 
     <!-- 헤더: 제목 · 갱신 시각 · 새로고침 -->
     <LinearLayout
@@ -27,7 +27,7 @@
             android:singleLine="true"
             android:text="@string/widget_title"
             android:textColor="@color/muted"
-            android:textSize="10sp" />
+            android:textSize="13sp" />
 
         <TextView
             android:id="@+id/updated"
@@ -36,18 +36,18 @@
             android:singleLine="true"
             android:text="@string/status_loading"
             android:textColor="@color/muted"
-            android:textSize="9sp" />
+            android:textSize="12sp" />
 
         <!-- 일부 런처에서 vector drawable 이 inflate 되지 않는 문제를 피하려고 글자로 그린다 -->
         <TextView
             android:id="@+id/refresh"
-            android:layout_width="28dp"
-            android:layout_height="28dp"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
             android:contentDescription="@string/refresh"
             android:gravity="center"
             android:text="↻"
             android:textColor="@color/name"
-            android:textSize="15sp" />
+            android:textSize="18sp" />
     </LinearLayout>
 
     <!-- 지수 3종 -->
@@ -73,7 +73,7 @@
                 android:singleLine="true"
                 android:text="코스피"
                 android:textColor="@color/name"
-                android:textSize="10sp" />
+                android:textSize="13sp" />
 
             <TextView
                 android:id="@+id/value1"
@@ -81,10 +81,13 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
+                android:letterSpacing="-0.02"
+                android:paddingStart="10dp"
+                android:paddingEnd="8dp"
                 android:singleLine="true"
                 android:text="—"
                 android:textColor="@color/value"
-                android:textSize="16sp" />
+                android:textSize="20sp" />
 
             <TextView
                 android:id="@+id/pct1"
@@ -95,14 +98,14 @@
                 android:singleLine="true"
                 android:text=""
                 android:textColor="@color/flat"
-                android:textSize="10sp" />
+                android:textSize="13sp" />
         </LinearLayout>
 
         <ImageView
             android:layout_width="1dp"
-            android:layout_height="26dp"
-            android:layout_marginStart="4dp"
-            android:layout_marginEnd="4dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
             android:contentDescription="@null"
             android:src="@drawable/divider_v" />
 
@@ -120,7 +123,7 @@
                 android:singleLine="true"
                 android:text="코스닥"
                 android:textColor="@color/name"
-                android:textSize="10sp" />
+                android:textSize="13sp" />
 
             <TextView
                 android:id="@+id/value2"
@@ -128,10 +131,13 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
+                android:letterSpacing="-0.02"
+                android:paddingStart="10dp"
+                android:paddingEnd="8dp"
                 android:singleLine="true"
                 android:text="—"
                 android:textColor="@color/value"
-                android:textSize="16sp" />
+                android:textSize="20sp" />
 
             <TextView
                 android:id="@+id/pct2"
@@ -142,14 +148,14 @@
                 android:singleLine="true"
                 android:text=""
                 android:textColor="@color/flat"
-                android:textSize="10sp" />
+                android:textSize="13sp" />
         </LinearLayout>
 
         <ImageView
             android:layout_width="1dp"
-            android:layout_height="26dp"
-            android:layout_marginStart="4dp"
-            android:layout_marginEnd="4dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
             android:contentDescription="@null"
             android:src="@drawable/divider_v" />
 
@@ -167,7 +173,7 @@
                 android:singleLine="true"
                 android:text="미니나스닥"
                 android:textColor="@color/name"
-                android:textSize="10sp" />
+                android:textSize="13sp" />
 
             <TextView
                 android:id="@+id/value3"
@@ -175,10 +181,13 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
+                android:letterSpacing="-0.02"
+                android:paddingStart="10dp"
+                android:paddingEnd="8dp"
                 android:singleLine="true"
                 android:text="—"
                 android:textColor="@color/value"
-                android:textSize="16sp" />
+                android:textSize="20sp" />
 
             <TextView
                 android:id="@+id/pct3"
@@ -189,7 +198,7 @@
                 android:singleLine="true"
                 android:text=""
                 android:textColor="@color/flat"
-                android:textSize="10sp" />
+                android:textSize="13sp" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>
