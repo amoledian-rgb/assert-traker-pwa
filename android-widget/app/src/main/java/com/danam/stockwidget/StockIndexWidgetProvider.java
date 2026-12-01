@@ -43,7 +43,15 @@ public class StockIndexWidgetProvider extends AppWidgetProvider {
         MarketData.Snapshot cached = MarketData.load(context);
         render(context, appWidgetManager, appWidgetIds, cached,
                 cached == null ? MODE_LOADING : MODE_CACHE);
-        refreshAsync(context, null, appWidgetIds);
+        // 네트워크 요청이 끝날 때까지 이 broadcast 를 살려 둔다.
+        // (goAsync() 없이 넘기면 OS 가 프로세스를 먼저 정리해 갱신이 끊길 수 있다.)
+        BroadcastReceiver.PendingResult pending;
+        try {
+            pending = goAsync();
+        } catch (Exception e) {
+            pending = null;
+        }
+        refreshAsync(context, pending, appWidgetIds);
     }
 
     @Override
