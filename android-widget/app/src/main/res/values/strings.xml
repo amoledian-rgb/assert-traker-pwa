@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">주식 지수 위젯</string>
+    <string name="widget_label">주식 지수 위젯</string>
+    <string name="widget_title">주요 지수</string>
+    <string name="widget_description">코스피·코스닥·미니나스닥 지수와 등락률을 홈 화면에서 봅니다.</string>
+
+    <string name="status_loading">갱신 중…</string>
+    <string name="status_error">연결 실패</string>
+    <string name="status_ready">갱신됨</string>
+    <string name="status_time">기준 %1$s</string>
+    <string name="refresh">새로고침</string>
+
+    <string name="main_title">주식 지수 위젯</string>
+    <string name="main_body">1. 홈 화면을 길게 누릅니다.\n2. 위젯 목록에서 ‘주식 지수 위젯’을 골라 원하는 위치에 놓습니다.\n3. 위젯의 ↻ 를 누르면 바로 새로고침되고, 위젯 본문을 누르면 자산관리 앱이 열립니다.\n\n30분마다 자동으로 갱신됩니다.</string>
+    <string name="main_status_empty">아직 받아온 시세가 없습니다. 위젯을 추가하면 바로 받아옵니다.</string>
+    <string name="main_status_saved">마지막으로 받아온 시세를 저장해 두었습니다.</string>
+    <string name="main_status_time">마지막 갱신 기준 %1$s</string>
+</resources>
