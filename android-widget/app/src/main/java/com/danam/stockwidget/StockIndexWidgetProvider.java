@@ -11,13 +11,12 @@ import android.net.Uri;
 import android.util.Log;
 import android.widget.RemoteViews;
 
-import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
- * 홈 화면 위젯: 코스피 / 코스닥 / 미니나스닥 지수와 등락률.
+ * 홈 화면 위젯: 코스피 / 코스닥 / 미니나스닥 / 반도체(SOX) / 비트코인 5줄과 등락률.
  *
  * - 30분마다(updatePeriodMillis) 자동 갱신 + 위젯의 ↻ 버튼으로 즉시 새로고침
  * - 마지막 성공 값을 캐시해 두었다가 네트워크가 없으면 그 값을 그대로 보여준다.
@@ -149,27 +148,27 @@ public class StockIndexWidgetProvider extends AppWidgetProvider {
         }
         RemoteViews rv = new RemoteViews(context.getPackageName(), R.layout.widget_stock_index);
 
-        int[] nameIds = {R.id.name1, R.id.name2, R.id.name3};
-        int[] valueIds = {R.id.value1, R.id.value2, R.id.value3};
-        int[] pctIds = {R.id.pct1, R.id.pct2, R.id.pct3};
+        int[] nameIds = {R.id.name1, R.id.name2, R.id.name3, R.id.name4, R.id.name5};
+        int[] valueIds = {R.id.value1, R.id.value2, R.id.value3, R.id.value4, R.id.value5};
+        int[] pctIds = {R.id.pct1, R.id.pct2, R.id.pct3, R.id.pct4, R.id.pct5};
 
-        List<MarketData.Row> rows = snap == null ? null : snap.rows;
         int up = context.getColor(R.color.up);
         int down = context.getColor(R.color.down);
         int flat = context.getColor(R.color.flat);
 
-        for (int i = 0; i < 3; i++) {
+        // 키로 찾아 그린다 — SOX·BTC 가 아직 없는 캐시(또는 응답)여도 순서가 어긋나지 않는다.
+        for (int i = 0; i < nameIds.length; i++) {
             String name = MarketData.FALLBACK_NAMES[i];
             String value = "—";
             String pct = "";
             int color = flat;
 
-            if (rows != null && i < rows.size()) {
-                MarketData.Row row = rows.get(i);
+            MarketData.Row row = snap == null ? null : snap.find(MarketData.KEYS[i]);
+            if (row != null) {
                 if (row.name != null && !row.name.isEmpty()) {
                     name = row.name;
                 }
-                value = MarketData.fmtValue(row.value, row.dec);
+                value = MarketData.fmtRowValue(row);
                 pct = MarketData.fmtPct(row.pct);
                 color = row.pct > 0.0001 ? up : (row.pct < -0.0001 ? down : flat);
             }

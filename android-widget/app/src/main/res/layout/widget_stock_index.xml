@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  v1.3: 세로 1열 5줄(코스피 / 코스닥 / 미니나스닥 / 반도체(SOX) / 비트코인) + 글자 크기 50% 확대.
+  RemoteViews 가 허용하는 클래스(LinearLayout, TextView, ImageView)만 사용한다.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/widget_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_bg"
     android:orientation="vertical"
-    android:paddingStart="14dp"
+    android:paddingStart="10dp"
     android:paddingEnd="10dp"
-    android:paddingTop="6dp"
-    android:paddingBottom="6dp">
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
 
     <!-- 헤더: 제목 · 갱신 시각 · 새로고침 -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="34dp"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
@@ -27,30 +31,31 @@
             android:singleLine="true"
             android:text="@string/widget_title"
             android:textColor="@color/muted"
-            android:textSize="13sp" />
+            android:textSize="16sp" />
 
         <TextView
             android:id="@+id/updated"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
             android:singleLine="true"
             android:text="@string/status_loading"
             android:textColor="@color/muted"
-            android:textSize="12sp" />
+            android:textSize="15sp" />
 
         <!-- 일부 런처에서 vector drawable 이 inflate 되지 않는 문제를 피하려고 글자로 그린다 -->
         <TextView
             android:id="@+id/refresh"
-            android:layout_width="30dp"
-            android:layout_height="30dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
             android:contentDescription="@string/refresh"
             android:gravity="center"
             android:text="↻"
             android:textColor="@color/name"
-            android:textSize="18sp" />
+            android:textSize="22sp" />
     </LinearLayout>
 
-    <!-- 지수 3종 -->
+    <!-- 1줄: 코스피 -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -59,146 +64,263 @@
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/name1"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center_horizontal"
-            android:orientation="vertical">
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:text="코스피"
+            android:textColor="@color/name"
+            android:textSize="19sp" />
 
-            <TextView
-                android:id="@+id/name1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:singleLine="true"
-                android:text="코스피"
-                android:textColor="@color/name"
-                android:textSize="13sp" />
+        <TextView
+            android:id="@+id/value1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text="—"
+            android:textColor="@color/value"
+            android:textSize="30sp" />
 
-            <TextView
-                android:id="@+id/value1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:includeFontPadding="false"
-                android:letterSpacing="-0.02"
-                android:paddingStart="10dp"
-                android:paddingEnd="8dp"
-                android:singleLine="true"
-                android:text="—"
-                android:textColor="@color/value"
-                android:textSize="20sp" />
+        <TextView
+            android:id="@+id/pct1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="end"
+            android:includeFontPadding="false"
+            android:minWidth="62dp"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/flat"
+            android:textSize="18sp" />
+    </LinearLayout>
 
-            <TextView
-                android:id="@+id/pct1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:includeFontPadding="false"
-                android:singleLine="true"
-                android:text=""
-                android:textColor="@color/flat"
-                android:textSize="13sp" />
-        </LinearLayout>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:contentDescription="@null"
+        android:src="@drawable/divider_v" />
 
-        <ImageView
-            android:layout_width="1dp"
-            android:layout_height="34dp"
-            android:layout_marginStart="2dp"
-            android:layout_marginEnd="2dp"
-            android:contentDescription="@null"
-            android:src="@drawable/divider_v" />
+    <!-- 2줄: 코스닥 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/name2"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center_horizontal"
-            android:orientation="vertical">
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:text="코스닥"
+            android:textColor="@color/name"
+            android:textSize="19sp" />
 
-            <TextView
-                android:id="@+id/name2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:singleLine="true"
-                android:text="코스닥"
-                android:textColor="@color/name"
-                android:textSize="13sp" />
+        <TextView
+            android:id="@+id/value2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text="—"
+            android:textColor="@color/value"
+            android:textSize="30sp" />
 
-            <TextView
-                android:id="@+id/value2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:includeFontPadding="false"
-                android:letterSpacing="-0.02"
-                android:paddingStart="10dp"
-                android:paddingEnd="8dp"
-                android:singleLine="true"
-                android:text="—"
-                android:textColor="@color/value"
-                android:textSize="20sp" />
+        <TextView
+            android:id="@+id/pct2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="end"
+            android:includeFontPadding="false"
+            android:minWidth="62dp"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/flat"
+            android:textSize="18sp" />
+    </LinearLayout>
 
-            <TextView
-                android:id="@+id/pct2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:includeFontPadding="false"
-                android:singleLine="true"
-                android:text=""
-                android:textColor="@color/flat"
-                android:textSize="13sp" />
-        </LinearLayout>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:contentDescription="@null"
+        android:src="@drawable/divider_v" />
 
-        <ImageView
-            android:layout_width="1dp"
-            android:layout_height="34dp"
-            android:layout_marginStart="2dp"
-            android:layout_marginEnd="2dp"
-            android:contentDescription="@null"
-            android:src="@drawable/divider_v" />
+    <!-- 3줄: 미니나스닥 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/name3"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center_horizontal"
-            android:orientation="vertical">
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:text="미니나스닥"
+            android:textColor="@color/name"
+            android:textSize="19sp" />
 
-            <TextView
-                android:id="@+id/name3"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:singleLine="true"
-                android:text="미니나스닥"
-                android:textColor="@color/name"
-                android:textSize="13sp" />
+        <TextView
+            android:id="@+id/value3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text="—"
+            android:textColor="@color/value"
+            android:textSize="30sp" />
 
-            <TextView
-                android:id="@+id/value3"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:includeFontPadding="false"
-                android:letterSpacing="-0.02"
-                android:paddingStart="10dp"
-                android:paddingEnd="8dp"
-                android:singleLine="true"
-                android:text="—"
-                android:textColor="@color/value"
-                android:textSize="20sp" />
+        <TextView
+            android:id="@+id/pct3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="end"
+            android:includeFontPadding="false"
+            android:minWidth="62dp"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/flat"
+            android:textSize="18sp" />
+    </LinearLayout>
 
-            <TextView
-                android:id="@+id/pct3"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:includeFontPadding="false"
-                android:singleLine="true"
-                android:text=""
-                android:textColor="@color/flat"
-                android:textSize="13sp" />
-        </LinearLayout>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:contentDescription="@null"
+        android:src="@drawable/divider_v" />
+
+    <!-- 4줄: 반도체(SOX) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/name4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:text="반도체(SOX)"
+            android:textColor="@color/name"
+            android:textSize="19sp" />
+
+        <TextView
+            android:id="@+id/value4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text="—"
+            android:textColor="@color/value"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/pct4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="end"
+            android:includeFontPadding="false"
+            android:minWidth="62dp"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/flat"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:contentDescription="@null"
+        android:src="@drawable/divider_v" />
+
+    <!-- 5줄: 비트코인 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/name5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:text="비트코인"
+            android:textColor="@color/name"
+            android:textSize="19sp" />
+
+        <TextView
+            android:id="@+id/value5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text="—"
+            android:textColor="@color/value"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/pct5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="end"
+            android:includeFontPadding="false"
+            android:minWidth="62dp"
+            android:paddingStart="6dp"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/flat"
+            android:textSize="18sp" />
     </LinearLayout>
 </LinearLayout>

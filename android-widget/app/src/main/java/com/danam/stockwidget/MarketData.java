@@ -24,7 +24,8 @@ import java.util.Map;
 
 /**
  * market.json (자산관리 PWA 가 30분/1시간마다 갱신하는 공개 JSON) 에서
- * 코스피 / 코스닥 / 미니나스닥 지수를 읽고, 마지막 성공 값을 SharedPreferences 에 캐시한다.
+ * 코스피 / 코스닥 / 미니나스닥 / 반도체(SOX) / 비트코인 5가지를 읽고,
+ * 마지막 성공 값을 SharedPreferences 에 캐시한다.
  * 외부 라이브러리 없이 HttpURLConnection + org.json 만 사용한다.
  */
 final class MarketData {
@@ -35,9 +36,17 @@ final class MarketData {
     private static final String PREF_NAME = "stock_widget_cache";
     private static final String KEY_SNAPSHOT = "snapshot";
 
-    /** 위젯에 표시할 순서와 JSON key */
-    static final String[] KEYS = {"KOSPI", "KOSDAQ", "NQ"};
-    static final String[] FALLBACK_NAMES = {"코스피", "코스닥", "미니나스닥"};
+    /** 위젯에 표시할 순서와 식별자 (앞 3개는 지수, 4번째는 미국 반도체, 5번째는 코인) */
+    static final String[] KEYS = {"KOSPI", "KOSDAQ", "NQ", "SOX", "BTC"};
+    static final String[] FALLBACK_NAMES = {"코스피", "코스닥", "미니나스닥", "반도체(SOX)", "비트코인"};
+
+    /** 화면 표시가 반드시 필요한 핵심 행 (이 3개가 없으면 캐시를 쓰지 않는다) */
+    private static final String[] CORE_KEYS = {"KOSPI", "KOSDAQ", "NQ"};
+
+    private static final String KEY_SOX = "SOX";
+    private static final String KEY_BTC = "BTC";
+    private static final String NAME_SOX = "반도체(SOX)";
+    private static final String NAME_BTC = "비트코인";
 
     private static final int CONNECT_TIMEOUT_MS = 8000;
     private static final int READ_TIMEOUT_MS = 8000;
@@ -55,6 +64,8 @@ final class MarketData {
         double change = 0d;
         double pct = 0d;
         int dec = 2;
+        /** true 면 값을 만원 단위(1만 원 = 1)로 표시한다 (비트코인) */
+        boolean manUnit = false;
     }
 
     static final class Snapshot {
@@ -62,8 +73,23 @@ final class MarketData {
         long fetchedAt = 0L;
         final List<Row> rows = new ArrayList<>();
 
+        /** 코스피·코스닥·미니나스닥이 모두 있으면 위젯으로 쓸 수 있다 (SOX·BTC 는 있으면 함께 표시) */
         boolean valid() {
-            return rows.size() >= KEYS.length;
+            for (String key : CORE_KEYS) {
+                if (find(key) == null) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        Row find(String key) {
+            for (Row r : rows) {
+                if (key.equals(r.key)) {
+                    return r;
+                }
+            }
+            return null;
         }
     }
 
@@ -87,7 +113,7 @@ final class MarketData {
                 throw new IOException("HTTP " + code);
             }
 
-            StringBuilder sb = new StringBuilder(16 * 1024);
+            StringBuilder sb = new StringBuilder(32 * 1024);
             try (BufferedReader br = new BufferedReader(
                     new InputStreamReader(conn.getInputStream(), "UTF-8"))) {
                 char[] buf = new char[8192];
@@ -121,43 +147,93 @@ final class MarketData {
         snap.updatedAt = root.optString("updatedAt", "");
 
         JSONObject sections = root.optJSONObject("sections");
-        if (sections == null) {
-            return;
-        }
-        JSONObject index = sections.optJSONObject("index");
-        if (index == null) {
-            return;
-        }
-        JSONArray rows = index.optJSONArray("rows");
-        if (rows == null) {
-            return;
-        }
-
         Map<String, Row> byKey = new HashMap<>();
-        for (int i = 0; i < rows.length(); i++) {
-            JSONObject o = rows.optJSONObject(i);
-            if (o == null) {
-                continue;
-            }
-            Row r = new Row();
-            r.key = o.optString("key", "");
-            r.name = o.optString("name", r.key);
-            r.value = o.optDouble("value", Double.NaN);
-            r.change = o.optDouble("change", 0d);
-            r.pct = o.optDouble("pct", 0d);
-            r.dec = o.optInt("dec", 2);
-            r.statusText = o.optString("statusText", "");
-            if (!r.key.isEmpty()) {
-                byKey.put(r.key, r);
+
+        // 1~3) 국내·야간 지수: sections.index.rows
+        JSONObject index = sections == null ? null : sections.optJSONObject("index");
+        JSONArray indexRows = index == null ? null : index.optJSONArray("rows");
+        if (indexRows != null) {
+            collect(indexRows, byKey, null);
+        }
+
+        // 4) 필라델피아 반도체: sections.us.rows → key == "SOX"
+        JSONObject us = sections == null ? null : sections.optJSONObject("us");
+        JSONArray usRows = us == null ? null : us.optJSONArray("rows");
+        if (usRows != null) {
+            collect(usRows, byKey, null);
+            Row sox = byKey.get(KEY_SOX);
+            if (sox != null) {
+                sox.name = NAME_SOX;   // 원본 이름은 "필라델피아 반도체 지수" → 위젯에서는 짧게
             }
         }
 
+        // 5) 비트코인: coins.rows → sym == "BTC" (원화 가격을 만원 단위로)
+        JSONObject coins = root.optJSONObject("coins");
+        JSONArray coinRows = coins == null ? null : coins.optJSONArray("rows");
+        if (coinRows != null) {
+            Row btc = parseBitcoin(coinRows);
+            if (btc != null) {
+                byKey.put(KEY_BTC, btc);
+            }
+        }
+
+        // 표시 순서대로 담는다 (없는 항목은 건너뛰고, 위젯이 이름/값을 찾아 그린다)
         for (String key : KEYS) {
             Row r = byKey.get(key);
             if (r != null && !Double.isNaN(r.value)) {
                 snap.rows.add(r);
             }
         }
+    }
+
+    /** 지수 행 배열에서 key 가 있는 행만 Row 로 만들어 담는다 */
+    private static void collect(JSONArray rows, Map<String, Row> byKey, String nameOverride) {
+        for (int i = 0; i < rows.length(); i++) {
+            JSONObject o = rows.optJSONObject(i);
+            if (o == null) {
+                continue;
+            }
+            String key = o.optString("key", "");
+            if (key.isEmpty()) {
+                continue;
+            }
+            Row r = new Row();
+            r.key = key;
+            r.name = nameOverride != null ? nameOverride : o.optString("name", key);
+            r.value = o.optDouble("value", Double.NaN);
+            r.change = o.optDouble("change", 0d);
+            r.pct = o.optDouble("pct", 0d);
+            r.dec = o.optInt("dec", 2);
+            r.statusText = o.optString("statusText", "");
+            byKey.put(key, r);
+        }
+    }
+
+    /** coins.rows 에서 BTC 를 찾아 원화 가격(만원 단위)·24시간 등락률로 만든다 */
+    private static Row parseBitcoin(JSONArray coinRows) {
+        for (int i = 0; i < coinRows.length(); i++) {
+            JSONObject o = coinRows.optJSONObject(i);
+            if (o == null) {
+                continue;
+            }
+            if (!KEY_BTC.equalsIgnoreCase(o.optString("sym", ""))) {
+                continue;
+            }
+            double krw = o.optDouble("krw", Double.NaN);
+            if (Double.isNaN(krw) || krw <= 0d) {
+                return null;
+            }
+            Row r = new Row();
+            r.key = KEY_BTC;
+            r.name = NAME_BTC;
+            r.value = krw;
+            r.pct = o.optDouble("pct24", 0d);
+            r.change = 0d;
+            r.dec = 0;
+            r.manUnit = true;   // 81,260,000원 → "8,126만"
+            return r;
+        }
+        return null;
     }
 
     // ---------------------------------------------------------------- cache
@@ -185,6 +261,7 @@ final class MarketData {
                 o.put("change", r.change);
                 o.put("pct", r.pct);
                 o.put("dec", r.dec);
+                o.put("manUnit", r.manUnit);
                 arr.put(o);
             }
             root.put("rows", arr);
@@ -221,8 +298,11 @@ final class MarketData {
                 r.change = o.optDouble("change", 0d);
                 r.pct = o.optDouble("pct", 0d);
                 r.dec = o.optInt("dec", 2);
+                r.manUnit = o.optBoolean("manUnit", false);
                 snap.rows.add(r);
             }
+            // 예전 캐시(v1.2)는 지수 3개만 들어 있다 — 그대로 쓰면 SOX·BTC 줄이 비므로,
+            // 캐시에 없는 항목은 표시 단계에서 "—" 로 채운다.
             return snap.valid() ? snap : null;
         } catch (Exception e) {
             return null;
@@ -230,6 +310,17 @@ final class MarketData {
     }
 
     // ---------------------------------------------------------------- format
+
+    /** Row 하나를 위젯 표시 문자열로 (비트코인은 만원 단위) */
+    static String fmtRowValue(Row row) {
+        if (row == null) {
+            return "—";
+        }
+        if (row.manUnit) {
+            return fmtValue(Math.round(row.value / 10000.0), 0) + "만";
+        }
+        return fmtValue(row.value, row.dec);
+    }
 
     /** 천 단위 콤마 + 소수점 dec 자리 (예: 5,284.58 / 27,105.25) */
     static String fmtValue(double value, int dec) {
