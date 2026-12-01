@@ -58,7 +58,7 @@ public class StockIndexWidgetProvider extends AppWidgetProvider {
             }
             // 누르자마자 "갱신 중" 을 보여주고, 백그라운드에서 받아온다.
             render(context, mgr, ids, MarketData.load(context), MODE_LOADING);
-            PendingResult pending;
+            BroadcastReceiver.PendingResult pending;
             try {
                 pending = goAsync();
             } catch (Exception e) {

@@ -104,7 +104,7 @@ final class MarketData {
         }
     }
 
-    static Snapshot parse(String json) throws Exception {
+    static Snapshot parse(String json) {
         Snapshot snap = new Snapshot();
         JSONObject root = new JSONObject(json);
         snap.updatedAt = root.optString("updatedAt", "");
