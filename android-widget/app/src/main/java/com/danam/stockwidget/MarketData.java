@@ -106,21 +106,31 @@ final class MarketData {
 
     static Snapshot parse(String json) {
         Snapshot snap = new Snapshot();
+        snap.fetchedAt = System.currentTimeMillis();
+        try {
+            fill(snap, json);
+        } catch (Exception e) {
+            // 형식이 바뀌었거나 깨진 응답이면 지수 없이 돌려준다 (호출부가 캐시를 유지한다)
+            android.util.Log.w("StockWidget", "market.json 파싱 실패: " + e);
+        }
+        return snap;
+    }
+
+    private static void fill(Snapshot snap, String json) throws Exception {
         JSONObject root = new JSONObject(json);
         snap.updatedAt = root.optString("updatedAt", "");
-        snap.fetchedAt = System.currentTimeMillis();
 
         JSONObject sections = root.optJSONObject("sections");
         if (sections == null) {
-            return snap;
+            return;
         }
         JSONObject index = sections.optJSONObject("index");
         if (index == null) {
-            return snap;
+            return;
         }
         JSONArray rows = index.optJSONArray("rows");
         if (rows == null) {
-            return snap;
+            return;
         }
 
         Map<String, Row> byKey = new HashMap<>();
@@ -148,7 +158,6 @@ final class MarketData {
                 snap.rows.add(r);
             }
         }
-        return snap;
     }
 
     // ---------------------------------------------------------------- cache
