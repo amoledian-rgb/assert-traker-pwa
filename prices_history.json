@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T12:43:38+09:00",
+ "updatedAt": "2026-12-02T13:13:52+09:00",
  "count": 102,
  "dates": {
   "2026-07-14": {
@@ -40874,72 +40874,72 @@
    }
   },
   "2026-12-02": {
-   "fx": 1327.6,
+   "fx": 1327,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 194400
+     "price": 195900
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 159500
+     "price": 160600
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 36960
+     "price": 37500
     },
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1292500
+     "price": 1306000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 17245
+     "price": 17525
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 21315
+     "price": 21385
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
      "cur": "KRW",
-     "price": 8370
+     "price": 8355
     },
     "TIGER 기술이전바이오": {
      "code": "0168K0",
      "cur": "KRW",
-     "price": 5595
+     "price": 5580
     },
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 6490
+     "price": 6510
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 28070
+     "price": 28210
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 13275
+     "price": 13380
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 6015
+     "price": 6050
     },
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 999000
+     "price": 1005500
     },
     "NVDA": {
      "code": "NVDA.O",
