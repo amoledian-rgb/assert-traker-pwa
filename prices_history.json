@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T11:41:24+09:00",
+ "updatedAt": "2026-12-08T12:11:43+09:00",
  "count": 106,
  "dates": {
   "2026-07-14": {
@@ -41254,12 +41254,12 @@
    }
   },
   "2026-12-08": {
-   "fx": 1315.6,
+   "fx": 1318,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 185600
+     "price": 185500
     },
     "삼성전자우": {
      "code": "005935",
@@ -41269,52 +41269,52 @@
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 32500
+     "price": 32330
     },
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1248000
+     "price": 1240000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 15360
+     "price": 15235
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 22390
+     "price": 22400
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
      "cur": "KRW",
-     "price": 8390
+     "price": 8400
     },
     "TIGER 기술이전바이오": {
      "code": "0168K0",
      "cur": "KRW",
-     "price": 5325
+     "price": 5350
     },
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 7070
+     "price": 7050
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 27400
+     "price": 27445
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 12635
+     "price": 12580
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 5895
+     "price": 5880
     },
     "삼성전기": {
      "code": "009150",
@@ -41324,27 +41324,27 @@
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 133.32
+     "price": 133.54
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 348.5
+     "price": 348.23
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 35.29
+     "price": 35.02
     },
     "SGOV": {
      "code": "SGOV.K",
      "cur": "USD",
-     "price": 100.48
+     "price": 100.5
     },
     "BOXX": {
      "code": "BOXX.K",
      "cur": "USD",
-     "price": 119.34
+     "price": 119.39
     }
    }
   }
