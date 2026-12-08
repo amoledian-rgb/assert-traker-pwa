@@ -1,48 +1,48 @@
 {
- "updatedAt": "2026-12-09T07:44:48+09:00",
- "bizdate": "20261208",
+ "updatedAt": "2026-12-09T08:14:56+09:00",
+ "bizdate": "20261209",
  "sections": {
   "index": {
-   "asOf": "2026-12-08T20:15:00+09:00",
+   "asOf": "2026-12-09T08:14:49+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
      "value": 5328.41,
-     "change": 104.47,
-     "pct": 2,
-     "tradingValue": 15013235000000,
-     "asOf": "2026-12-08T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "tradingValue": null,
+     "asOf": "2026-12-09T08:14:49+09:00",
+     "marketStatus": "PREOPEN",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
      "value": 729.53,
-     "change": 22.26,
-     "pct": 3.15,
-     "tradingValue": 6741702000000,
-     "asOf": "2026-12-08T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "tradingValue": null,
+     "asOf": "2026-12-09T08:14:49+09:00",
+     "marketStatus": "PREOPEN",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "KPI200",
      "name": "코스피 200",
      "value": 822.32,
-     "change": 15.08,
-     "pct": 1.87,
-     "tradingValue": 13451866000000,
-     "asOf": "2026-12-08T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "tradingValue": null,
+     "asOf": "2026-12-09T08:14:49+09:00",
+     "marketStatus": "PREOPEN",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
@@ -63,14 +63,14 @@
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 26713,
-     "change": 222.25,
-     "pct": 0.84,
+     "value": 26665.5,
+     "change": -47.5,
+     "pct": -0.18,
      "tradingValue": null,
-     "asOf": "2026-12-08T16:00:00-06:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "asOf": "2026-12-08T17:04:49-06:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2,
      "delay": "10분 지연",
      "month": "26.12."
@@ -79,8 +79,8 @@
      "key": "FUT",
      "name": "코스피 200 선물",
      "value": 820.75,
-     "change": 13.95,
-     "pct": 1.73,
+     "change": 0,
+     "pct": 0,
      "tradingValue": 20375032000000,
      "asOf": "2026-12-08T15:34:59+09:00",
      "marketStatus": "CLOSE",
@@ -96,20 +96,20 @@
      {
       "key": "KOSPI",
       "name": "코스피",
-      "rising": 724,
+      "rising": 179,
       "upper": 1,
-      "unchanged": 28,
-      "falling": 158,
+      "unchanged": 41,
+      "falling": 114,
       "lower": 0
      },
      {
       "key": "KOSDAQ",
       "name": "코스닥",
-      "rising": 1336,
-      "upper": 8,
-      "unchanged": 60,
-      "falling": 354,
-      "lower": 1
+      "rising": 101,
+      "upper": 0,
+      "unchanged": 25,
+      "falling": 141,
+      "lower": 0
      }
     ],
     "ready": true,
@@ -213,23 +213,23 @@
    "note": null
   },
   "program": {
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "src": "네이버 증권",
    "unit": "백만원",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "arb": -52209.7,
-     "nonArb": -162975.2,
-     "total": -215184.9
+     "arb": 0.0,
+     "nonArb": 0.0,
+     "total": 0.0
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "arb": 433.7,
-     "nonArb": -77216.3,
-     "total": -76782.6
+     "arb": 0.0,
+     "nonArb": 0.0,
+     "total": 0.0
     }
    ],
    "ready": true,
@@ -343,16 +343,16 @@
    "note": null
   },
   "market": {
-   "asOf": "2026-12-08T17:34:38-05:00",
+   "asOf": "2026-12-08T18:04:42-05:00",
    "src": "네이버 증권 · CNBC",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 104.73,
-     "change": 0.09,
-     "pct": 0.08,
-     "asOf": "2026-12-08T17:34:38-05:00",
+     "value": 104.75,
+     "change": 0.11,
+     "pct": 0.1,
+     "asOf": "2026-12-08T18:04:42-05:00",
      "unit": "pt"
     },
     {
@@ -378,19 +378,19 @@
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3797.1,
-     "change": 12.3,
-     "pct": 0.33,
-     "asOf": "2026-12-08T16:00:00-06:00",
+     "value": 3780.8,
+     "change": -16.3,
+     "pct": -0.43,
+     "asOf": "2026-12-08T17:04:49-06:00",
      "unit": "USD/t.oz"
     },
     {
      "key": "COPPER",
      "name": "구리",
      "value": 5.5025,
-     "change": 0.0335,
-     "pct": 0.61,
-     "asOf": "2026-12-08T16:00:00-06:00",
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-08T17:04:49-06:00",
      "unit": "USD/lb",
      "dec": 4
     }
@@ -399,34 +399,34 @@
    "note": null
   },
   "energy": {
-   "asOf": "2026-12-08T16:00:00-06:00",
+   "asOf": "2026-12-08T17:04:49-06:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "WTI",
      "name": "WTI",
-     "value": 82.29,
-     "change": 0.7,
-     "pct": 0.86,
-     "asOf": "2026-12-08T16:00:00-06:00",
+     "value": 82.14,
+     "change": -0.15,
+     "pct": -0.18,
+     "asOf": "2026-12-08T17:04:49-06:00",
      "unit": "USD/Bbl"
     },
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 90.9,
-     "change": 1.01,
-     "pct": 1.12,
-     "asOf": "2026-12-08T22:34:41Z",
+     "value": 90.75,
+     "change": 0.86,
+     "pct": 0.96,
+     "asOf": "2026-12-08T23:00:00Z",
      "unit": "USD/Bbl"
     },
     {
      "key": "HO",
      "name": "난방유",
-     "value": 3.4046,
-     "change": 0.0387,
-     "pct": 1.15,
-     "asOf": "2026-12-08T16:00:00-06:00",
+     "value": 3.3931,
+     "change": -0.0115,
+     "pct": -0.34,
+     "asOf": "2026-12-08T17:04:49-06:00",
      "unit": "USD/gal",
      "dec": 4
     }
@@ -435,17 +435,17 @@
    "note": null
   },
   "crypto": {
-   "asOf": "2026-12-09T07:27:43+09:00",
+   "asOf": "2026-12-09T08:12:07+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 47585.3,
-     "change": -45.23,
-     "pct": -0.09,
+     "value": 47462.71,
+     "change": -167.82,
+     "pct": -0.35,
      "unit": "USDT",
-     "asOf": "2026-12-09T07:27:43+09:00"
+     "asOf": "2026-12-09T08:12:07+09:00"
     },
     {
      "key": "ETH",
@@ -459,47 +459,47 @@
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 60.21,
-     "change": 1.11,
-     "pct": 1.88,
+     "value": 60,
+     "change": 0.9,
+     "pct": 1.52,
      "unit": "USDT",
-     "asOf": "2026-12-09T06:55:11+09:00"
+     "asOf": "2026-12-09T08:06:30+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-12-09T07:30:56+09:00",
+   "asOf": "2026-12-09T07:53:09+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1319,
-     "change": 6,
-     "pct": 0.46,
-     "asOf": "2026-12-09T07:30:56+09:00",
+     "value": 1319.5,
+     "change": 6.5,
+     "pct": 0.5,
+     "asOf": "2026-12-09T07:53:09+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 820.78,
-     "change": 2.15,
-     "pct": 0.26,
-     "asOf": "2026-12-09T07:30:56+09:00",
+     "value": 820.89,
+     "change": 2.26,
+     "pct": 0.28,
+     "asOf": "2026-12-09T07:53:09+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1433.09,
-     "change": 5.92,
-     "pct": 0.41,
-     "asOf": "2026-12-09T07:30:56+09:00",
+     "value": 1433.44,
+     "change": 6.27,
+     "pct": 0.44,
+     "asOf": "2026-12-09T07:53:09+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -509,33 +509,33 @@
   }
  },
  "coins": {
-  "asOf": "2026-12-09T07:44:47+09:00",
+  "asOf": "2026-12-09T08:14:54+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1319,
+  "fx": 1319.5,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 64230000.0,
-    "usdt": 47571.24,
-    "pct24": -0.744,
-    "kimp": 2.36
+    "krw": 64091000.0,
+    "usdt": 47534.21,
+    "pct24": -0.605,
+    "kimp": 2.18
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 1938000.0,
-    "usdt": 1436.01,
-    "pct24": -1.512,
-    "kimp": 2.32
+    "krw": 1935000.0,
+    "usdt": 1434.51,
+    "pct24": -1.497,
+    "kimp": 2.23
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 81000.0,
-    "usdt": 60.02,
-    "pct24": 0.908,
-    "kimp": 2.32
+    "krw": 80900.0,
+    "usdt": 60.03,
+    "pct24": 1.044,
+    "kimp": 2.13
    }
   ],
   "ready": true,
