@@ -5299,11 +5299,16 @@ function acRowPrep(r){
   if(r.disp && pnorm(r.disp) !== pnorm(r.d1)) sub.push(r.disp);
   if(en && pnorm(en) !== pnorm(r.d1) && pnorm(en) !== pnorm(r.disp)){
     sub.push(en.length > 34 ? en.slice(0, 33) + '…' : en);
+  }else if(!en && r.naverName && pnorm(r.naverName) !== pnorm(r.d1)){
+    /* 영문명이 없는 미국 종목은 네이버 이름(ETF 설명)을 보조 줄로 (예: SGOV → iShares 0-3 Month …) */
+    var nn2 = String(r.naverName).replace(/\s+/g, ' ').trim();
+    sub.push(nn2.length > 34 ? nn2.slice(0, 33) + '…' : nn2);
   }
   r.d2 = sub.join(' · ');
   r.nn = pnorm(r.name);
   r.nk = kr ? pnorm(kr) : '';
-  r.ne = pnorm(en);
+  /* 영문 검색 — 영문명이 없으면 네이버 영문 이름(예: SGOV → iShares 0-3 Month …) */
+  r.ne = pnorm(en || (!/[가-힣]/.test(String(r.naverName || '')) ? r.naverName : ''));
   var al = r.aliases || [], i, a;
   r.al = [];
   for(i = 0; i < al.length; i++){ a = pnorm(al[i]); if(a) r.al.push(a); }
