@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T01:44:32+09:00",
+ "updatedAt": "2026-12-10T02:15:15+09:00",
  "count": 107,
  "dates": {
   "2026-07-14": {
@@ -41419,17 +41419,17 @@
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 132.96
+     "price": 132.64
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 352.07
+     "price": 351.3
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 34.88
+     "price": 34.38
     },
     "SGOV": {
      "code": "SGOV.K",
