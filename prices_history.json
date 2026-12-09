@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:44:15+09:00",
+ "updatedAt": "2026-12-09T20:14:56+09:00",
  "count": 107,
  "dates": {
   "2026-07-14": {
@@ -41349,17 +41349,17 @@
    }
   },
   "2026-12-09": {
-   "fx": 1321.4,
+   "fx": 1321.2,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 181800
+     "price": 182400
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 151300
+     "price": 151000
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
@@ -41369,7 +41369,7 @@
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1227000
+     "price": 1232000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
@@ -41414,27 +41414,27 @@
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 941000
+     "price": 945000
     },
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 127.96
+     "price": 128.98
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 352.54
+     "price": 352.5
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 30.61
+     "price": 31
     },
     "SGOV": {
      "code": "SGOV.K",
      "cur": "USD",
-     "price": 100.5
+     "price": 100.49
     },
     "BOXX": {
      "code": "BOXX.K",
