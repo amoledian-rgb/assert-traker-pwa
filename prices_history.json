@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T07:45:36+09:00",
- "count": 107,
+ "updatedAt": "2026-12-10T08:12:57+09:00",
+ "count": 108,
  "dates": {
   "2026-07-14": {
    "fx": 1495.49,
@@ -41430,6 +41430,101 @@
      "code": "SOXL.K",
      "cur": "USD",
      "price": 37.99
+    },
+    "SGOV": {
+     "code": "SGOV.K",
+     "cur": "USD",
+     "price": 100.5
+    },
+    "BOXX": {
+     "code": "BOXX.K",
+     "cur": "USD",
+     "price": 119.34
+    }
+   }
+  },
+  "2026-12-10": {
+   "fx": 1319.5,
+   "prices": {
+    "삼성전자": {
+     "code": "005930",
+     "cur": "KRW",
+     "price": 182400
+    },
+    "삼성전자우": {
+     "code": "005935",
+     "cur": "KRW",
+     "price": 151600
+    },
+    "KODEX 반도체레버리지": {
+     "code": "494310",
+     "cur": "KRW",
+     "price": 31760
+    },
+    "SK하이닉스": {
+     "code": "000660",
+     "cur": "KRW",
+     "price": 1229000
+    },
+    "TIGER 반도체TOP10레버리지": {
+     "code": "488080",
+     "cur": "KRW",
+     "price": 14700
+    },
+    "ACE KRX금현물": {
+     "code": "411060",
+     "cur": "KRW",
+     "price": 22280
+    },
+    "ACE 미국30년국채액티브": {
+     "code": "476760",
+     "cur": "KRW",
+     "price": 8395
+    },
+    "TIGER 기술이전바이오": {
+     "code": "0168K0",
+     "cur": "KRW",
+     "price": 5600
+    },
+    "TIGER 200건설": {
+     "code": "139220",
+     "cur": "KRW",
+     "price": 6985
+    },
+    "KODEX 로봇액티브": {
+     "code": "445290",
+     "cur": "KRW",
+     "price": 28300
+    },
+    "SOL AI반도체TOP2플러스": {
+     "code": "0167A0",
+     "cur": "KRW",
+     "price": 12410
+    },
+    "KODEX 200커버드콜액티브": {
+     "code": "0219E0",
+     "cur": "KRW",
+     "price": 5850
+    },
+    "삼성전기": {
+     "code": "009150",
+     "cur": "KRW",
+     "price": 947000
+    },
+    "NVDA": {
+     "code": "NVDA.O",
+     "cur": "USD",
+     "price": 135.65
+    },
+    "AAPL": {
+     "code": "AAPL.O",
+     "cur": "USD",
+     "price": 350.22
+    },
+    "SOXL": {
+     "code": "SOXL.K",
+     "cur": "USD",
+     "price": 37.35
     },
     "SGOV": {
      "code": "SGOV.K",
