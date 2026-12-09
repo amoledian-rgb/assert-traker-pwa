@@ -208,3 +208,8 @@ sites_v59/
 test_v60.py
 shots_v60/
 sites_v60/
+
+# 입력 탭 종목명·티커 자동완성 검증 (2026-12-09, v61 · autocomplete-v1)
+test_v61.py
+shots_v61/
+sites_v61/
