@@ -213,3 +213,8 @@ sites_v60/
 test_v61.py
 shots_v61/
 sites_v61/
+
+# 추이 그래프 요소 선택(총자산·원금총액·코스피·나스닥100) 검증 (2026-12-10, v62 · trend-toggle-v1)
+test_v62.py
+shots_v62/
+sites_v62/
