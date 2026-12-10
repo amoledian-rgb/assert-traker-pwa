@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T12:42:16+09:00",
+ "updatedAt": "2026-12-10T13:12:46+09:00",
  "count": 108,
  "dates": {
   "2026-07-14": {
@@ -41444,37 +41444,37 @@
    }
   },
   "2026-12-10": {
-   "fx": 1319.2,
+   "fx": 1318.9,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 188700
+     "price": 187500
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 157700
+     "price": 157200
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 33155
+     "price": 32910
     },
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1284000
+     "price": 1276000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 15505
+     "price": 15355
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 22460
+     "price": 22465
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
@@ -41484,47 +41484,47 @@
     "TIGER 기술이전바이오": {
      "code": "0168K0",
      "cur": "KRW",
-     "price": 5690
+     "price": 5715
     },
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 7020
+     "price": 7005
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 29185
+     "price": 29460
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 12835
+     "price": 12755
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 6005
+     "price": 5990
     },
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 982000
+     "price": 968000
     },
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 132.92
+     "price": 132.74
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 348.78
+     "price": 348.6
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 34.73
+     "price": 34.6
     },
     "SGOV": {
      "code": "SGOV.K",
