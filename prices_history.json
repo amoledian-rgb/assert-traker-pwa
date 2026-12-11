@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:15:09+09:00",
+ "updatedAt": "2026-12-11T14:42:12+09:00",
  "count": 109,
  "dates": {
   "2026-07-14": {
@@ -41539,37 +41539,37 @@
    }
   },
   "2026-12-11": {
-   "fx": 1330.5,
+   "fx": 1330.9,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 177000
+     "price": 176900
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 148700
+     "price": 148800
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 28775
+     "price": 28815
     },
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1172000
+     "price": 1171000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 13200
+     "price": 13165
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 21870
+     "price": 21850
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
@@ -41584,27 +41584,27 @@
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 6800
+     "price": 6780
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 28830
+     "price": 28800
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 11890
+     "price": 11885
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 5655
+     "price": 5645
     },
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 896000
+     "price": 897000
     },
     "NVDA": {
      "code": "NVDA.O",
@@ -41614,22 +41614,22 @@
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 341.29
+     "price": 341.59
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 29.35
+     "price": 29.28
     },
     "SGOV": {
      "code": "SGOV.K",
      "cur": "USD",
-     "price": 100.54
+     "price": 100.53
     },
     "BOXX": {
      "code": "BOXX.K",
      "cur": "USD",
-     "price": 119.41
+     "price": 119.47
     }
    }
   }
