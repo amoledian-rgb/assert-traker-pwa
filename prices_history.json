@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:16:51+09:00",
+ "updatedAt": "2026-12-12T07:44:01+09:00",
  "count": 109,
  "dates": {
   "2026-07-14": {
@@ -41614,12 +41614,12 @@
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 339.23
+     "price": 339.09
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 34.07
+     "price": 33.99
     },
     "SGOV": {
      "code": "SGOV.K",
