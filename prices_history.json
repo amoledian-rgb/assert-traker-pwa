@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:43:09+09:00",
+ "updatedAt": "2026-12-14T12:13:48+09:00",
  "count": 110,
  "dates": {
   "2026-07-14": {
@@ -41639,17 +41639,17 @@
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 177200
+     "price": 177300
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 150100
+     "price": 150500
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 29940
+     "price": 29885
     },
     "SK하이닉스": {
      "code": "000660",
@@ -41659,17 +41659,17 @@
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 13715
+     "price": 13720
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 22085
+     "price": 22040
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
      "cur": "KRW",
-     "price": 8510
+     "price": 8515
     },
     "TIGER 기술이전바이오": {
      "code": "0168K0",
@@ -41679,47 +41679,47 @@
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 6840
+     "price": 6845
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 28975
+     "price": 28900
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 12075
+     "price": 12055
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 5730
+     "price": 5735
     },
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 914000
+     "price": 913000
     },
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 128.02
+     "price": 127.69
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 339.91
+     "price": 339.74
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 34.48
+     "price": 34.03
     },
     "SGOV": {
      "code": "SGOV.K",
      "cur": "USD",
-     "price": 100.53
+     "price": 100.56
     },
     "BOXX": {
      "code": "BOXX.K",
