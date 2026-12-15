@@ -1947,7 +1947,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-10 · 📉 추이 그래프 요소 선택 — 총자산·원금총액·코스피·나스닥100을 눌러서 켜고 끄기 (v62)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-15 · 💱 환율이 5일 전 값으로 덮이던 문제 수정 — 시세 파일(네이버 증권) 환율이 더 최신이면 그대로 쓰기 (v63)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -4570,8 +4570,12 @@ function applyPrices(data, force){
     res.matched++;
     if(res.names.indexOf(h.name) < 0) res.names.push(h.name);
   });
-  /* 환율: 방금 받은 실시간 환율이 이 파일보다 최신이면 건드리지 않는다 (fxlive-v1) */
-  if(data.fx != null && num(data.fx) > 0 && !liveFxNewerThan(stamp)){ state.fx = num(data.fx); res.fx = true; }
+  /* 환율: 방금 받은 실시간 환율이 이 파일보다 최신이면 건드리지 않는다 (fxlive-v1).
+     반대로 파일이 더 최신이면 파일 환율을 쓰고, 남아 있던 낡은 '실시간' 표시는 지운다 (fxstale-v1) */
+  if(data.fx != null && num(data.fx) > 0 && !liveFxNewerThan(stamp)){
+    state.fx = num(data.fx); res.fx = true;
+    if(state.fxLive && !liveFxNewerThan(stamp)) state.fxLive = null;
+  }
   /* 평가 기준일(state.asOf)은 시세 파일의 거래일(data.date)로 되돌리지 않는다 (datekst-v1).
      장 개장 전에는 data.date 가 어제 거래일이라, 그대로 덮어쓰면 앱을 열어도 상단 날짜가
      어제에 머문다. 기준일은 부팅 시 오늘(KST)로 맞추고, 사용자가 #h-date 에서 고른 값은 그대로 둔다.
@@ -4629,6 +4633,7 @@ function loadPrices(opts){
        }
        pricesInfo = data;
        indexPrices(data);
+       fxHealFromFile(!!opts.manual);    /* 낡은 외부 API '실시간' 환율이 남아 있으면 파일 환율로 되돌린다 (fxstale-v1) */
        var res = applyPrices(data, !!opts.manual);
        if(!res.matched && !res.fx){
          var why = res.mismatch && res.mismatch.length
@@ -4658,19 +4663,19 @@ function loadPrices(opts){
      });
   });
 }
-/* ---------- 실시간 원/달러 환율 (fxlive-v1) ----------
+/* ---------- 실시간 원/달러 환율 (fxlive-v1 · fxstale-v1) ----------
    배포 오리진(github.io)에서 CORS 로 읽히는 공개 환율 API 만 쓴다 — 개인 데이터는 보내지 않는 GET 한 번뿐이다.
-     1순위 국내 시세(마나나, 당일 장중 시세)  →  2순위 exchangerate-api(open.er-api)  →  3순위 currency-api(jsDelivr)
-   모두 실패하면 prices.json 의 환율을 그대로 둔다(이것도 없으면 저장된 환율).
+     1순위 exchangerate-api(open.er-api)  →  2순위 currency-api(jsDelivr)
+     (예전 1순위였던 마나나 api.manana.kr 은 제거 — 2026-12-10 06:00 값에 멈춰 있어
+      12-15 에 5일 전 환율 1318.41 을 '방금 받은 최신 값'처럼 돌려주며 화면을 덮었다)
+   모두 실패하거나, 받은 값의 기준 시각(at)이 prices.json·market.json(네이버 증권)의 환율 시각보다
+   오래됐으면 파일 환율을 그대로 쓴다(파일도 없으면 저장된 환율).
    · 앱을 열 때, 🔄 종가 새로고침 때 한 번씩 받는다
    · 과거 기록 조회 중(viewingDate)에는 건드리지 않는다 — 그날의 환율이 남아야 한다
    · 저장 안 된 입력(dirty)이 있는 자동 실행은 덮어쓰지 않는다 (수동 새로고침은 확인을 받고 함께 저장) */
 var FX_MIN = 800, FX_MAX = 2500, FX_TIMEOUT = 5000;
-var fxBusy = false;
+var fxBusy = false, fxLastSkip = '';
 var FX_SOURCES = [
-  { id:'manana', label:'국내 시세',
-    url:'https://api.manana.kr/exchange/rate/KRW/USD.json',
-    pick:function(d){ var r = d && d[0]; return (r && fxOk(r.rate)) ? { rate:r.rate, at:r.date } : null; } },
   { id:'er-api', label:'exchangerate-api',
     url:'https://open.er-api.com/v6/latest/USD',
     pick:function(d){ var v = d && d.rates && d.rates.KRW; return fxOk(v) ? { rate:v, at:d.time_last_update_utc } : null; } },
@@ -4680,13 +4685,51 @@ var FX_SOURCES = [
 ];
 function fxOk(v){ v = num(v); return isFinite(v) && v >= FX_MIN && v <= FX_MAX; }
 function fxRound(v){ return Math.round(num(v) * 100) / 100; }
-/* 실시간 환율을 받은 시각이 prices.json 의 updatedAt 보다 나중인가 */
+function fxAtMs(v){ var t = Date.parse(String(v == null ? '' : v)); return isNaN(t) ? NaN : t; }
+/* 지금 파일이 들고 있는 기준 환율 — prices.json 의 fx(네이버 증권)와 market.json sections.fx 의 USDKRW 중 더 최신 (fxstale-v1) */
+function fxFileInfo(){
+  var out = { rate:null, stamp:'', at:'', src:'', label:'' };
+  var px = (typeof pricesInfo !== 'undefined' && pricesInfo) ? pricesInfo : null;
+  if(px && fxOk(px.fx)){
+    out.rate = fxRound(px.fx); out.stamp = String(px.updatedAt || '');
+    out.at = out.stamp; out.src = 'prices.json'; out.label = '네이버 증권';
+  }
+  var fsx = (typeof marketData !== 'undefined' && marketData) ? marketData.sections : null;
+  fsx = fsx ? fsx.fx : null;
+  if(fsx && fsx.rows){
+    for(var i = 0; i < fsx.rows.length; i++){
+      var r = fsx.rows[i];
+      if(!r || r.key !== 'USDKRW' || !fxOk(r.value)) continue;
+      var t = fxAtMs(fsx.asOf), p = fxAtMs(out.stamp);
+      if(out.rate == null || (!isNaN(t) && (isNaN(p) || t >= p))){
+        out.rate = fxRound(r.value);
+        out.at = String(fsx.asOf || out.at); out.stamp = String(fsx.asOf || out.stamp);
+        out.src = 'market.json'; out.label = String(fsx.src || '시장종합');
+      }
+      break;
+    }
+  }
+  return out;
+}
+function fxFileRate(){ return fxFileInfo().rate; }
+/* 외부 API 값이 파일 환율보다 확실히 새 것인가 — 기준 시각(at)이 없거나 못 읽으면 새 것으로 보지 않는다 */
+function fxNewerThanFile(got){
+  var info = fxFileInfo();
+  var g = fxAtMs(got && got.at);
+  if(isNaN(g)) return false;              /* 기준 시각을 모르는 값은 파일 환율을 이기지 못한다 */
+  if(info.rate == null) return true;      /* 지킬 파일 환율이 없으면 그대로 쓴다 */
+  var f = fxAtMs(info.stamp);
+  if(isNaN(f)) return true;
+  return g > f;
+}
+/* 저장된 실시간 환율이 파일 시각(fileStamp)보다 실제로 나중 값인가 —
+   조회 시각(fetchedAt)이 아니라 데이터 기준 시각(at)으로 따진다 (fxstale-v1) */
 function liveFxNewerThan(fileStamp){
   var L = state && state.fxLive;
   if(!L || !fxOk(L.rate)) return false;
-  var t = Date.parse(L.fetchedAt || L.at || '');
-  if(isNaN(t)) return true;
-  var f = Date.parse(fileStamp || '');
+  var t = fxAtMs(L.at);
+  if(isNaN(t)) return false;              /* 기준 시각이 없는 값은 '최신'으로 보지 않는다 */
+  var f = fxAtMs(fileStamp);
   if(isNaN(f)) return true;
   return t > f;
 }
@@ -4722,6 +4765,10 @@ function fetchFxSource(src){
           got.rate = fxRound(got.rate);
           got.src = src.id;
           got.label = src.label;
+          /* API 가 알려 준 기준 시각(at)이 읽히는 형식일 때만 인정한다 — 못 읽으면 null 로 두어
+             '방금 받은 최신 값'으로 오해되지 않게 한다 (fxstale-v1) */
+          var atS = (got.at == null) ? '' : String(got.at);
+          got.at = (atS && !isNaN(fxAtMs(atS))) ? atS : null;
           got.fetchedAt = new Date().toISOString();
           resolve(got);
         })
@@ -4738,9 +4785,22 @@ function fetchLiveFx(i){
 /* 반영 — opts.force: 수동 새로고침(확인 후) · opts.save: 함께 저장 · opts.announce: 토스트 */
 function applyLiveFx(got, opts){
   opts = opts || {};
+  fxLastSkip = '';
   if(!state || !got || !fxOk(got.rate)) return false;
   if(viewingDate) return false;                        /* 과거 기록은 덮어쓰지 않는다 */
-  if(dirty && !opts.force) return false;               /* 저장 안 된 입력이 있으면 자동 반영은 건너뜀 */
+  if(dirty && !opts.force){ fxLastSkip = 'dirty'; return false; }   /* 저장 안 된 입력이 있으면 자동 반영은 건너뜀 */
+  /* fxstale-v1 — 파일(네이버 증권) 환율이 더 최신이면 외부 API 값으로 절대 덮지 않는다.
+     그동안 남아 있던 낡은 '실시간' 표시(state.fxLive)도 지우고 파일 환율로 되돌린다. */
+  if(!fxNewerThanFile(got)){
+    fxLastSkip = 'stale';
+    var info = fxFileInfo();
+    if(info.rate != null && state.fxLive && !liveFxNewerThan(info.stamp)){
+      state.fxLive = null;
+      if(fxRound(state.fx) !== info.rate) state.fx = info.rate;
+      saveState(true); renderAll(); renderSavebar(); syncBar();
+    }
+    return false;
+  }
   state.fx = fxRound(got.rate);
   state.fxLive = { rate: state.fx, src: got.src || '', label: got.label || '',
                    at: got.at ? String(got.at) : null,
@@ -4765,8 +4825,32 @@ function updateFxNote(){
     el.innerHTML = '<i></i>실시간 환율 반영 <b>' + fmtFx(L.rate) + '원</b> · ' + esc(L.label || '공개 API') + (when ? ' ' + when : '');
     return;
   }
+  /* 외부 API 값이 더 오래돼 파일 환율을 쓰는 경우 — 어느 자료의 몇 시점 값인지 밝힌다 (fxstale-v1) */
+  var info = fxFileInfo();
+  if(info.rate != null){
+    el.className = 'fxsrc';
+    var fw = fxWhenText(info.at || info.stamp || '', '');
+    el.innerHTML = '<i></i>' + esc(info.label || '시세 파일') + ' 환율 <b>' + fmtFx(state.fx) + '원</b>'
+      + (fw ? ' ' + fw : '') + ' · 🔄 종가 새로고침을 누르면 실시간 환율을 다시 받습니다';
+    return;
+  }
   el.className = 'fxsrc';
   el.innerHTML = '<i></i>저장된 환율입니다 · 🔄 종가 새로고침을 누르면 실시간 환율을 다시 받습니다';
+}
+/* 낡은 외부 API 값이 '실시간'으로 남아 있으면 파일 환율로 되돌린다 (fxstale-v1) — 앱을 열 때·종가를 받을 때
+   opts.force = 사용자가 🔄 로 저장까지 확인한 경우 */
+function fxHealFromFile(force){
+  if(!state || viewingDate) return false;
+  if(dirty && !force) return false;             /* 저장 안 된 입력이 있으면 건드리지 않는다 */
+  var L = state.fxLive;
+  if(!L || !fxOk(L.rate)) return false;
+  var info = fxFileInfo();
+  var stamp = info.stamp || String((pricesInfo && pricesInfo.updatedAt) || state.pricesAppliedAt || '');
+  if(liveFxNewerThan(stamp)) return false;      /* 진짜 최신 실시간 값은 그대로 둔다 */
+  state.fxLive = null;
+  if(info.rate != null) state.fx = info.rate;
+  saveState(true); renderAll(); renderSavebar(); syncBar(); updateFxNote();
+  return true;
 }
 function loadLiveFx(opts){
   opts = opts || {};
@@ -4784,6 +4868,8 @@ function loadLiveFx(opts){
     if((opts.manual || opts.announce) && !opts.quiet){
       if(applied){
         toast('실시간 환율 반영 (' + fmtFx(state.fx) + '원)', 2800);
+      }else if(fxLastSkip === 'stale'){
+        toast('공개 API 환율이 더 오래된 값이라 그대로 뒀습니다 — 시세 파일(네이버 증권) 환율 ' + fmtFx(state.fx) + '원을 씁니다', 3800, 'warn');
       }else if(dirty && !opts.force){
         toast('저장 안 된 변경이 있어 실시간 환율은 저장한 뒤에 반영됩니다', 3200, 'warn');
       }
@@ -6458,63 +6544,63 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-12-10T21:12:59+09:00",
- "bizdate": "20261210",
+ "updatedAt": "2026-12-15T10:42:44+09:00",
+ "bizdate": "20261215",
  "sections": {
   "index": {
-   "asOf": "2026-12-10T20:15:00+09:00",
+   "asOf": "2026-12-15T10:42:00+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "value": 5351.09,
-     "change": 90.21,
-     "pct": 1.71,
-     "tradingValue": 20652144000000,
-     "asOf": "2026-12-10T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 4973.25,
+     "change": -157.99,
+     "pct": -3.08,
+     "tradingValue": 5271172000000,
+     "asOf": "2026-12-15T10:42:00+09:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "value": 733.78,
-     "change": 9.15,
-     "pct": 1.26,
-     "tradingValue": 10160873000000,
-     "asOf": "2026-12-10T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 723.62,
+     "change": -10.55,
+     "pct": -1.44,
+     "tradingValue": 3255955000000,
+     "asOf": "2026-12-15T10:42:00+09:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "KPI200",
      "name": "코스피 200",
-     "value": 823.9,
-     "change": 15.17,
-     "pct": 1.88,
-     "tradingValue": 18601129000000,
-     "asOf": "2026-12-10T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 760.77,
+     "change": -24.65,
+     "pct": -3.14,
+     "tradingValue": 4875091000000,
+     "asOf": "2026-12-15T10:42:00+09:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     },
     {
      "key": "NIGHT",
      "name": "야간선물",
-     "value": 817.3,
-     "change": -1.75,
-     "pct": -0.21,
+     "value": 771.8,
+     "change": -7.35,
+     "pct": -0.94,
      "tradingValue": null,
-     "asOf": "2026-12-10T21:12:30.164811+09:00",
-     "marketStatus": "OPEN",
-     "status": "OPEN",
-     "statusText": "야간장",
+     "asOf": "2026-12-15T06:08:12.258265+09:00",
+     "marketStatus": "CLOSE",
+     "status": "CLOSE",
+     "statusText": "야간장 마감",
      "dec": 2,
      "src": "앤트위키 (KOSCOM 야간 분봉)",
      "month": "2703"
@@ -6522,11 +6608,11 @@ var MARKET_INLINE = {
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 26639.5,
-     "change": -244.75,
-     "pct": -0.91,
+     "value": 26014,
+     "change": 26.75,
+     "pct": 0.1,
      "tradingValue": null,
-     "asOf": "2026-12-10T06:02:53-06:00",
+     "asOf": "2026-12-14T19:32:38-06:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "장중",
@@ -6537,14 +6623,14 @@ var MARKET_INLINE = {
     {
      "key": "FUT",
      "name": "코스피 200 선물",
-     "value": 827.25,
-     "change": 17.15,
-     "pct": 2.12,
-     "tradingValue": 17518755000000,
-     "asOf": "2026-12-10T15:19:59+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "value": 755.15,
+     "change": -24,
+     "pct": -3.08,
+     "tradingValue": 6723016000000,
+     "asOf": "2026-12-15T10:22:59+09:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2
     }
    ],
@@ -6555,19 +6641,19 @@ var MARKET_INLINE = {
      {
       "key": "KOSPI",
       "name": "코스피",
-      "rising": 431,
-      "upper": 1,
-      "unchanged": 53,
-      "falling": 426,
+      "rising": 113,
+      "upper": 3,
+      "unchanged": 31,
+      "falling": 757,
       "lower": 0
      },
      {
       "key": "KOSDAQ",
       "name": "코스닥",
-      "rising": 963,
-      "upper": 5,
-      "unchanged": 116,
-      "falling": 667,
+      "rising": 412,
+      "upper": 3,
+      "unchanged": 64,
+      "falling": 1271,
       "lower": 0
      }
     ],
@@ -6576,16 +6662,16 @@ var MARKET_INLINE = {
    }
   },
   "us": {
-   "asOf": "2026-12-09T16:52:59-05:00",
+   "asOf": "2026-12-14T16:53:36-05:00",
    "src": "네이버 증권 해외지수 · 야후 파이낸스(러셀 2000)",
    "rows": [
     {
      "key": "DJI",
      "name": "다우존스",
-     "value": 50735.17,
-     "change": -3.63,
-     "pct": -0.01,
-     "asOf": "2026-12-09T16:52:59-05:00",
+     "value": 48499.55,
+     "change": -494.33,
+     "pct": -1.01,
+     "asOf": "2026-12-14T16:53:36-05:00",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2
@@ -6593,10 +6679,10 @@ var MARKET_INLINE = {
     {
      "key": "INX",
      "name": "S&P 500",
-     "value": 7258.07,
-     "change": 0.99,
-     "pct": 0.01,
-     "asOf": "2026-12-09T16:52:42-05:00",
+     "value": 6984.58,
+     "change": -81.59,
+     "pct": -1.15,
+     "asOf": "2026-12-14T16:53:31-05:00",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2
@@ -6604,10 +6690,10 @@ var MARKET_INLINE = {
     {
      "key": "IXIC",
      "name": "나스닥 종합",
-     "value": 24063.38,
-     "change": 37.28,
-     "pct": 0.16,
-     "asOf": "2026-12-09T17:15:59-05:00",
+     "value": 23308.75,
+     "change": -279.21,
+     "pct": -1.18,
+     "asOf": "2026-12-14T17:15:59-05:00",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2
@@ -6615,10 +6701,10 @@ var MARKET_INLINE = {
     {
      "key": "NDX",
      "name": "나스닥 100",
-     "value": 26852.44,
-     "change": 161.06,
-     "pct": 0.6,
-     "asOf": "2026-12-09T17:15:59-05:00",
+     "value": 25951.63,
+     "change": -361.22,
+     "pct": -1.37,
+     "asOf": "2026-12-14T17:15:59-05:00",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2
@@ -6626,10 +6712,10 @@ var MARKET_INLINE = {
     {
      "key": "SOX",
      "name": "필라델피아 반도체 지수",
-     "value": 9228.14,
-     "change": 294.32,
-     "pct": 3.29,
-     "asOf": "2026-12-09T17:15:59-05:00",
+     "value": 8886.08,
+     "change": -281.76,
+     "pct": -3.07,
+     "asOf": "2026-12-14T17:15:59-05:00",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2
@@ -6637,10 +6723,10 @@ var MARKET_INLINE = {
     {
      "key": "RUT",
      "name": "러셀 2000",
-     "value": 2734.855,
-     "change": 18.36,
-     "pct": 0.676,
-     "asOf": "2026-12-09",
+     "value": 2620.578,
+     "change": -25.581,
+     "pct": -0.967,
+     "asOf": "2026-12-14T16:32:00-05:00",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2,
@@ -6651,51 +6737,51 @@ var MARKET_INLINE = {
    "note": "미국 정규장 마지막 체결 기준입니다(장 상태는 네이버 증권 표기). 러셀 2000은 야후 파이낸스·CNBC(^RUT / .RUT) 시세입니다."
   },
   "funds": {
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-11",
    "src": "네이버 증권 증시자금동향",
    "unit": "억원",
    "rows": [
     {
      "key": "deposit",
      "name": "고객예탁금",
-     "value": 913259,
-     "change": -10982
+     "value": 911510,
+     "change": -11647
     },
     {
      "key": "credit",
      "name": "신용잔고",
-     "value": 243928,
-     "change": 2465
+     "value": 247207,
+     "change": 1875
     }
    ],
    "ready": true,
    "note": null
   },
   "program": {
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-15",
    "src": "네이버 증권",
    "unit": "백만원",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "arb": 960645.7,
-     "nonArb": 883310.5,
-     "total": 1843956.2
+     "arb": 20181.5,
+     "nonArb": -970664.2,
+     "total": -950482.6
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "arb": 72722.2,
-     "nonArb": 160008.9,
-     "total": 232731.1
+     "arb": -3893.7,
+     "nonArb": -121777.5,
+     "total": -125671.2
     }
    ],
    "ready": true,
    "note": null
   },
   "investors": {
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-15",
    "src": "네이버 증권 투자자별 매매동향",
    "cols": [
     {
@@ -6724,30 +6810,30 @@ var MARKET_INLINE = {
      "key": "individual",
      "name": "개인",
      "values": [
-      -5682,
-      -687,
-      -5,
-      -6369
+      7245,
+      1269,
+      227,
+      8514
      ]
     },
     {
      "key": "foreign",
      "name": "외인",
      "values": [
-      -5374,
-      422,
-      -1672,
-      -4952
+      -11619,
+      -1155,
+      -769,
+      -12773
      ]
     },
     {
      "key": "inst",
      "name": "기관",
      "values": [
-      1575,
-      441,
-      1621,
-      2016
+      2306,
+      -60,
+      632,
+      2246
      ]
     }
    ],
@@ -6756,7 +6842,7 @@ var MARKET_INLINE = {
    "warn": null
   },
   "bonds": {
-   "asOf": "2026-12-10T16:13:24+09:00",
+   "asOf": "2026-12-15T10:41:26+09:00",
    "src": "네이버 증권",
    "cols": [
     "30년",
@@ -6767,69 +6853,69 @@ var MARKET_INLINE = {
     {
      "key": "KR",
      "name": "한국",
-     "y10": 3.72,
-     "c10": -0.031,
-     "y2": 3.716,
+     "y10": 3.593,
+     "c10": -0.061,
+     "y2": 3.674,
      "c2": 0.012,
-     "y30": 3.897,
-     "c30": 0.007,
-     "asOf": "2026-12-10T16:13:24+09:00"
+     "y30": 3.757,
+     "c30": -0.038,
+     "asOf": "2026-12-15T10:41:26+09:00"
     },
     {
      "key": "JP",
      "name": "일본",
-     "y10": 2.643,
-     "c10": 0.005,
-     "y2": 1.83,
-     "c2": 0.003,
-     "y30": 3.901,
-     "c30": 0.006,
-     "asOf": "2026-12-10T19:00:00+09:00"
+     "y10": 2.55,
+     "c10": 0.012,
+     "y2": 1.797,
+     "c2": 0.005,
+     "y30": 3.832,
+     "c30": 0.015,
+     "asOf": "2026-12-15T03:25:58+09:00"
     },
     {
      "key": "US",
      "name": "미국",
-     "y10": 4.943,
-     "c10": 0.0062,
-     "y2": 4.792,
-     "c2": 0.0123,
-     "y30": 5.312,
-     "c30": -0.0002,
-     "asOf": "2026-12-10T07:09:57-05:00"
+     "y10": 4.847,
+     "c10": -0.0118,
+     "y2": 4.713,
+     "c2": -0.0234,
+     "y30": 5.234,
+     "c30": -0.0076,
+     "asOf": "2026-12-14T20:39:55-05:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "market": {
-   "asOf": "2026-12-10T07:02:48-05:00",
+   "asOf": "2026-12-14T20:32:33-05:00",
    "src": "네이버 증권 · CNBC",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 104.86,
-     "change": 0.2,
-     "pct": 0.19,
-     "asOf": "2026-12-10T07:02:48-05:00",
+     "value": 105.92,
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-14T20:32:33-05:00",
      "unit": "pt"
     },
     {
      "key": "VIX",
      "name": "VIX",
-     "value": 21.31,
-     "change": 0.58,
-     "pct": 2.8,
-     "asOf": "2026-12-10T06:57:52-05:00",
+     "value": 24.61,
+     "change": 1.36,
+     "pct": 5.85,
+     "asOf": "2026-12-14T16:15:01-05:00",
      "unit": "pt"
     },
     {
      "key": "VKOSPI",
      "name": "VKOSPI",
-     "value": 47.09,
-     "change": -2.67,
-     "pct": -5.37,
-     "asOf": "2026-12-10T15:51:10+09:00",
+     "value": 47.49,
+     "change": -0.89,
+     "pct": -1.84,
+     "asOf": "2026-12-15T10:22:30+09:00",
      "unit": "pt",
      "dec": 2,
      "src": "CNBC"
@@ -6837,19 +6923,19 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3804,
-     "change": 2.2,
-     "pct": 0.06,
-     "asOf": "2026-12-10T06:02:52-06:00",
+     "value": 3695.5,
+     "change": 5.9,
+     "pct": 0.16,
+     "asOf": "2026-12-14T19:32:37-06:00",
      "unit": "USD/t.oz"
     },
     {
      "key": "COPPER",
      "name": "구리",
-     "value": 5.5785,
-     "change": 0,
-     "pct": 0,
-     "asOf": "2026-12-10T06:02:52-06:00",
+     "value": 5.297,
+     "change": -0.0115,
+     "pct": -0.22,
+     "asOf": "2026-12-14T19:32:37-06:00",
      "unit": "USD/lb",
      "dec": 4
     }
@@ -6858,34 +6944,34 @@ var MARKET_INLINE = {
    "note": null
   },
   "energy": {
-   "asOf": "2026-12-10T06:02:52-06:00",
+   "asOf": "2026-12-14T19:32:37-06:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "WTI",
      "name": "WTI",
-     "value": 82.39,
-     "change": 0.38,
-     "pct": 0.46,
-     "asOf": "2026-12-10T06:02:52-06:00",
+     "value": 77.55,
+     "change": 0.03,
+     "pct": 0.04,
+     "asOf": "2026-12-14T19:32:37-06:00",
      "unit": "USD/Bbl"
     },
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 90.16,
-     "change": 0.46,
-     "pct": 0.51,
-     "asOf": "2026-12-10T12:02:52Z",
+     "value": 84.73,
+     "change": -0.05,
+     "pct": -0.06,
+     "asOf": "2026-12-15T01:32:37Z",
      "unit": "USD/Bbl"
     },
     {
      "key": "HO",
      "name": "난방유",
-     "value": 3.3512,
-     "change": -0.0175,
-     "pct": -0.52,
-     "asOf": "2026-12-10T06:02:52-06:00",
+     "value": 3.1606,
+     "change": 0.0025,
+     "pct": 0.08,
+     "asOf": "2026-12-14T19:32:37-06:00",
      "unit": "USD/gal",
      "dec": 4
     }
@@ -6894,71 +6980,71 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-12-10T21:09:48+09:00",
+   "asOf": "2026-12-15T10:39:12+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 48223.54,
-     "change": -2043.76,
-     "pct": -4.07,
+     "value": 45654.29,
+     "change": -112.07,
+     "pct": -0.24,
      "unit": "USDT",
-     "asOf": "2026-12-10T21:09:48+09:00"
+     "asOf": "2026-12-15T10:39:12+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1464.14,
-     "change": -49.28,
-     "pct": -3.26,
+     "value": 1397.1,
+     "change": 19.77,
+     "pct": 1.44,
      "unit": "USDT",
-     "asOf": "2026-12-10T20:32:12+09:00"
+     "asOf": "2026-12-15T10:27:03+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 66.38,
-     "change": 2.45,
-     "pct": 3.83,
+     "value": 54.74,
+     "change": -3.94,
+     "pct": -6.71,
      "unit": "USDT",
-     "asOf": "2026-12-10T17:10:52+09:00"
+     "asOf": "2026-12-15T07:49:00+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-12-10T21:09:03+09:00",
+   "asOf": "2026-12-15T10:41:53+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1321.8,
-     "change": 2.3,
-     "pct": 0.17,
-     "asOf": "2026-12-10T21:09:03+09:00",
+     "value": 1331.6,
+     "change": 6.1,
+     "pct": 0.46,
+     "asOf": "2026-12-15T10:41:53+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 820.18,
-     "change": 0.67,
-     "pct": 0.08,
-     "asOf": "2026-12-10T21:09:03+09:00",
+     "value": 822.74,
+     "change": 3.37,
+     "pct": 0.41,
+     "asOf": "2026-12-15T10:41:53+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1436.2,
-     "change": -1.07,
-     "pct": -0.07,
-     "asOf": "2026-12-10T21:09:03+09:00",
+     "value": 1430.54,
+     "change": 6.56,
+     "pct": 0.46,
+     "asOf": "2026-12-15T10:41:53+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -6968,33 +7054,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-12-10T21:12:59+09:00",
+  "asOf": "2026-12-15T10:42:44+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1321.8,
+  "fx": 1331.6,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 65141000.0,
-    "usdt": 48209.92,
-    "pct24": -0.842,
-    "kimp": 2.22
+    "krw": 61620000.0,
+    "usdt": 45631.96,
+    "pct24": -4.038,
+    "kimp": 1.41
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 1988000.0,
-    "usdt": 1472.03,
-    "pct24": 2.012,
-    "kimp": 2.17
+    "krw": 1880000.0,
+    "usdt": 1391.53,
+    "pct24": -5.383,
+    "kimp": 1.46
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 80900.0,
-    "usdt": 59.83,
-    "pct24": -1.531,
-    "kimp": 2.3
+    "krw": 74950.0,
+    "usdt": 55.52,
+    "pct24": -3.477,
+    "kimp": 1.38
    }
   ],
   "ready": true,
@@ -7612,9 +7698,22 @@ function renderMarket(){
   /* 8 · 환율 (USDKRW · JPYKRW(100엔당 원화) · EURKRW — 실시간 값이 있으면 그것을 쓴다) */
   var fx = S.fx || {};
   var xEl = document.getElementById('mk-fx-when');
+  /* 파일(시세 파일·시장종합) 환율보다 오래된 실시간 값은 그리지 않는다 (fxstale-v1)
+     — 앱을 열 때 파일을 받기 전에 외부 API 값이 먼저 도착하는 경우까지 막는다 */
+  var finfo = fxFileInfo();
+  function fxFreshVal(l){
+    if(!l || !l.rate || !fxOk(l.rate)) return null;
+    var t = fxAtMs(l.at), f = fxAtMs(finfo.stamp);
+    if(isNaN(t)) return null;
+    if(finfo.rate == null || isNaN(f)) return l;
+    return t > f ? l : null;
+  }
+  if(mkLive.fx && !fxFreshVal(mkLive.fx)) mkLive.fx = null;
+  if(mkLive.jpy && !fxFreshVal(mkLive.jpy)) mkLive.jpy = null;
+  if(mkLive.eur && !fxFreshVal(mkLive.eur)) mkLive.eur = null;
   var LIVE_FX = { USDKRW: mkLive.fx, JPYKRW: mkLive.jpy, EURKRW: mkLive.eur };
   var anyFx = null;
-  (fx.rows || []).forEach(function(r){ var l = LIVE_FX[r.key]; if(l && !anyFx) anyFx = l; });
+  (fx.rows || []).forEach(function(r){ var l = LIVE_FX[r.key]; if(l && !anyFx && l.base !== 'file') anyFx = l; });
   if(xEl) xEl.textContent = anyFx ? ('실시간 ' + mkWhen(anyFx.fetchedAt || anyFx.at)) : mkWhen(fx.asOf);
   var xh = '';
   (fx.rows || []).forEach(function(r){
@@ -7640,6 +7739,7 @@ function renderMarket(){
   if(lv){
     var bits = [];
     if(mkLive.fx && mkLive.fx.rate) bits.push('환율 ' + mkFixed(mkLive.fx.rate, 2) + '원');
+    else { var fbr = fxFileRate(); if(fbr) bits.push('환율 ' + mkFixed(fbr, 2) + '원 (시장종합)'); }
     if(mkLive.eur && mkLive.eur.rate) bits.push('유로 ' + mkFixed(mkLive.eur.rate, 2) + '원');
     if(mkLive.jpy && mkLive.jpy.rate) bits.push('엔(100) ' + mkFixed(mkLive.jpy.rate, 2) + '원');
     if(mkLive.coins && mkLive.coins.BTC) bits.push('BTC ' + mkFixed(mkLive.coins.BTC.price, 0));
@@ -7704,8 +7804,8 @@ function loadMarketFile(){
     return {ok:false, error:marketErr};
   });
 }
-/* 브라우저에서 직접 받는 실시간 값 — USDKRW(마나나→er-api→currency-api),
-   JPYKRW(100엔당 원화 = USDKRW × 100 ÷ USDJPY)·EURKRW(er-api 교차환율), BTC·ETH·SOL(코인게코→업비트) */
+/* 브라우저에서 직접 받는 실시간 값 — USDKRW(er-api→currency-api),
+   JPYKRW(100엔당 원화 = USDKRW × 100 ÷ USDJPY)·EURKRW(USDKRW ÷ EUR/USD), BTC·ETH·SOL(코인게코→업비트) */
 function fetchLiveJpy(){
   return mkFetchJson('https://open.er-api.com/v6/latest/USD', 6000).then(function(d){
     var r = (d && d.rates) || {};
@@ -7720,7 +7820,7 @@ function fetchLiveJpy(){
     }
     if(k && e && isFinite(k) && isFinite(e)){
       out.eur = { rate: Math.round(k/e*100)/100, at: at, label: '교차환율', fetchedAt: fetchedAt,
-                  derived: 'USDKRW ÷ EUR/USD' };
+                  eurusd: Math.round(e*10000)/10000, derived: 'USDKRW ÷ EUR/USD' };
     }
     if(!out.jpy && !out.eur) throw new Error('값 없음');
     return out;
@@ -7769,7 +7869,14 @@ function liveMarket(force){
   var noCoin = !(marketData && marketData.sections && marketData.sections.crypto
               && marketData.sections.crypto.ready);
   var jobs = [
-    fetchLiveFx().then(function(g){ mkLive.fx = g; }).catch(function(){ mkLive.fx = null; }),
+    fetchLiveFx().then(function(g){
+      /* 파일(prices.json·market.json) 환율을 본 뒤에 결정한다 — 아직이면 받을 때까지 기다린다.
+         fxstale-v1 — 시장종합(네이버 증권) 환율보다 오래된 값이면 mkLive.fx 로 쓰지 않는다 */
+      var wait = (!pricesInfo && !marketData && marketLoadP) ? marketLoadP : Promise.resolve();
+      return Promise.resolve(wait).catch(function(){}).then(function(){
+        mkLive.fx = (g && fxOk(g.rate) && fxNewerThanFile(g)) ? g : null;
+      });
+    }).catch(function(){ mkLive.fx = null; }),
     fetchLiveJpy().then(function(g){ mkLive.jpy = g.jpy || null; mkLive.eur = g.eur || null; })
       .catch(function(){ mkLive.jpy = null; mkLive.eur = null; })
   ];
@@ -7781,10 +7888,32 @@ function liveMarket(force){
     }).catch(function(){ if(!mkLive.coins) mkLive.coins = {}; }));
   }
   return Promise.all(jobs).then(function(){
-    /* 엔(100엔당 원화)은 '실시간 USDKRW × 100 ÷ USDJPY' 로 다시 맞춘다 — 기준 통화를 하나로 */
-    if(mkLive.jpy && mkLive.jpy.usdjpy && mkLive.fx && mkLive.fx.rate){
-      mkLive.jpy.rate = Math.round(mkLive.fx.rate * 100 / mkLive.jpy.usdjpy * 100) / 100;
-      mkLive.jpy.derived = '실시간 USDKRW × 100 ÷ USDJPY';
+    /* 기준 시각이 시장종합(파일)보다 오래된 엔·유로 값도 '실시간'으로 쓰지 않는다 (fxstale-v1) */
+    var info = fxFileInfo();
+    function fxFresh(l){
+      if(!l || !l.rate) return false;
+      var t = fxAtMs(l.at), f = fxAtMs(info.stamp);
+      if(isNaN(t)) return false;
+      if(isNaN(f)) return true;
+      return t > f;
+    }
+    if(!fxFresh(mkLive.jpy)) mkLive.jpy = null;
+    if(!fxFresh(mkLive.eur)) mkLive.eur = null;
+    /* 엔(100엔당 원화)·유로는 'USDKRW × 100 ÷ USDJPY' 로 다시 맞춘다 — 기준 통화를 하나로.
+       기준 USDKRW 는 실시간 값이 최신일 때만 그것을, 아니면 시장종합(네이버 증권) 값을 쓴다 */
+    var baseRate = (mkLive.fx && mkLive.fx.rate) ? mkLive.fx.rate : info.rate;
+    var baseLive = !!(mkLive.fx && mkLive.fx.rate);
+    if(baseRate){
+      if(mkLive.jpy && mkLive.jpy.usdjpy){
+        mkLive.jpy.rate = Math.round(baseRate * 100 / mkLive.jpy.usdjpy * 100) / 100;
+        mkLive.jpy.derived = (baseLive ? '실시간 USDKRW' : '시장종합 USDKRW') + ' × 100 ÷ USDJPY';
+        mkLive.jpy.base = baseLive ? 'live' : 'file';
+      }
+      if(mkLive.eur && mkLive.eur.eurusd){
+        mkLive.eur.rate = Math.round(baseRate / mkLive.eur.eurusd * 100) / 100;
+        mkLive.eur.derived = (baseLive ? '실시간 USDKRW' : '시장종합 USDKRW') + ' ÷ EUR/USD';
+        mkLive.eur.base = baseLive ? 'live' : 'file';
+      }
     }
     renderMarket(); return mkLive;
   });

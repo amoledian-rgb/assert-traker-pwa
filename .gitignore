@@ -218,3 +218,8 @@ sites_v61/
 test_v62.py
 shots_v62/
 sites_v62/
+
+# 환율이 5일 전 값으로 덮이던 문제 수정 검증 (2026-12-15, v63 · fxstale-v1)
+test_fx_stale.py
+test_fx_stale_live.py
+shots_fx_stale/
