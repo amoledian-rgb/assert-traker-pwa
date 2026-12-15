@@ -223,3 +223,8 @@ sites_v62/
 test_fx_stale.py
 test_fx_stale_live.py
 shots_fx_stale/
+
+# 요약 탭 계좌별 전날 비교 검증 (2026-12-15, v64 · cmp-v1)
+test_v64.py
+shots_v64/
+sites_v64/

@@ -190,6 +190,63 @@
   .tag{display:inline-block; font-size:14.5px; font-weight:700; padding:2px 7px; border-radius:6px; margin-left:5px; vertical-align:1px; background:#eef1f6; color:#5b6577}
   .tag.pen{background:#fbf3dc; color:#8a6c12}
   .tag.usd{background:#e8f0ff; color:#2f56c8}
+  .tag.new{background:#e8f5ee; color:#2f6b4f}
+  .tag.only{background:#fdeeee; color:#a12a2e}
+  /* ---------- 요약 탭: 계좌별 전날(직전 기록) 비교 (cmp-v1 · 2026-12-15 v64) ----------
+     오류 점검이 목적이라 숫자는 원 단위로 정확히 쓰고, 좁은 화면에서 넘칠 때는 줄바꿈으로 흘려보낸다. */
+  .cmphd{display:flex; align-items:flex-start; gap:8px}
+  .cmpday{flex:1 1 auto; min-width:0; display:block}
+  .cmpday>span{display:block; font-size:14.5px; font-weight:700; color:#8b93a4; margin-bottom:3px}
+  .cmpday select{width:100%; height:38px; border:1px solid #dbe3ee; border-radius:10px; background:#fbfcfe;
+    color:#16233d; font-size:15.5px; font-weight:700; padding:0 8px; font-variant-numeric:tabular-nums}
+  .cmpall{flex:0 0 auto; height:32px; margin-top:21px; padding:0 11px; border-radius:999px;
+    border:1px solid #c3cbd9; background:#fff; color:#3b4a66; font-size:14.5px; font-weight:800; white-space:nowrap}
+  .cmpall:active{background:#e8eef8}
+  .cmpfx{margin-top:9px; font-size:14.5px; font-weight:600; color:#8b93a4; line-height:1.45;
+    font-variant-numeric:tabular-nums; word-break:keep-all}
+  .cmp-empty{margin:14px 2px 6px; font-size:16.5px; font-weight:600; color:#5b6577; line-height:1.55;
+    word-break:keep-all; text-align:center}
+  .cmp-row{padding:11px 0 10px; border-bottom:1px solid var(--line); cursor:pointer}
+  .cmp-row:last-child{border-bottom:0; padding-bottom:2px}
+  .cmp-row .ct{display:flex; align-items:flex-start; gap:8px}
+  .cmp-row .cn{flex:1 1 auto; min-width:0}
+  .cmp-row .cn b{font-size:17.25px; font-weight:700; line-height:1.35; word-break:keep-all}
+  .cmp-row .cd{flex:0 0 auto; text-align:right; font-variant-numeric:tabular-nums}
+  .cmp-row .cd b{display:block; font-size:17.25px; font-weight:800; letter-spacing:-.02em; white-space:nowrap}
+  .cmp-row .cd span{display:block; font-size:14.5px; font-weight:700; margin-top:1px; white-space:nowrap}
+  .cmp-row .cv{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 12px; margin-top:4px;
+    font-size:15px; color:#8b93a4; font-variant-numeric:tabular-nums; word-break:keep-all}
+  .cmp-row .cv b{color:#8b93a4; font-weight:700}
+  .cmp-row .cv .now b{color:#16233d}
+  .cmp-row .cn .cmpchev{display:inline-block; margin-left:4px; font-style:normal; font-size:13.5px;
+    font-weight:800; color:#b4bbc9; vertical-align:1px}
+  .cmp-det{margin-top:9px; padding:9px 11px 10px; border-radius:12px; background:#f7f9fd; border:1px solid #e6ecf6}
+  .cmpd+.cmpd{margin-top:8px; padding-top:8px; border-top:1px dashed #dfe6f2}
+  .cmpd .dt2{display:flex; align-items:baseline; gap:8px}
+  .cmpd .dt2>span{flex:1 1 auto; min-width:0; font-size:15px; font-weight:700; color:#5b6577; word-break:keep-all}
+  .cmpd .dt2>i{flex:0 0 auto; font-style:normal; font-size:14.5px; font-weight:800;
+    font-variant-numeric:tabular-nums; white-space:nowrap}
+  .cmpd .dv{display:flex; flex-wrap:wrap; gap:2px 12px; margin-top:2px; font-size:14.5px;
+    color:#8b93a4; font-variant-numeric:tabular-nums; word-break:keep-all}
+  .cmpd .dv b{color:#141b2b; font-weight:700}
+  .cmpd .dv em{font-style:normal; font-size:13.5px; font-weight:600; color:#9aa2b1}
+  .cmp-more{margin-top:10px; font-size:14.5px; font-weight:700; color:#9aa2b1; text-align:center}
+  .cmp-note{margin-top:8px; font-size:13.5px; font-weight:700; color:#a15c0d; line-height:1.45; word-break:keep-all}
+  .cmp-foot{margin-top:12px; padding-top:10px; border-top:2px solid #e8edf6}
+  .cmpf{padding:7px 0 6px; border-bottom:1px solid var(--line)}
+  .cmpf:last-of-type{border-bottom:0}
+  .cmpf .ft{display:flex; align-items:baseline; gap:8px}
+  .cmpf .ft>span{flex:1 1 auto; min-width:0; font-size:16.5px; font-weight:800; color:#16233d; word-break:keep-all}
+  .cmpf .ft>i{flex:0 0 auto; font-style:normal; font-size:16.5px; font-weight:800;
+    font-variant-numeric:tabular-nums; white-space:nowrap}
+  .cmpf .fv{display:flex; flex-wrap:wrap; gap:2px 12px; margin-top:2px; font-size:14.5px;
+    color:#8b93a4; font-variant-numeric:tabular-nums; word-break:keep-all}
+  .cmpf .fv b{color:#141b2b; font-weight:700}
+  .cmpf.tot .ft>span{font-size:17.25px}
+  .cmp-chk{margin-top:10px; padding:8px 10px; border-radius:10px; background:#f4f7ff; color:#3b4a66;
+    font-size:14.5px; font-weight:700; line-height:1.5; word-break:keep-all; font-variant-numeric:tabular-nums}
+  .cmp-chk.warn{background:#fff5e8; color:#8a5a12}
+  .cmp-chk .ok{color:#2f6b4f}
   .cur2{display:grid; grid-template-columns:1fr 1fr; gap:8px}
   .cur2>div{background:#fbfcfe; border:1px solid var(--line); border-radius:12px; padding:10px 10px; min-width:0}
   .cur2 span{display:block; font-size:15.75px; color:#8b93a4; margin-bottom:3px; word-break:keep-all}
@@ -1689,6 +1746,20 @@
     <div class="sec">계좌별 요약 <span id="sum-acctn">6개</span></div>
     <div class="card" id="s-accs"></div>
 
+    <!-- 계좌별 전날 비교 (cmp-v1 · 2026-12-15 v64) — 저장된 직전 기록과 계좌·세부 항목을 나란히 대조 -->
+    <div class="sec">계좌별 전날 비교 <span id="sum-cmp-when">—</span></div>
+    <div class="card" id="s-cmp">
+      <div class="cmphd">
+        <label class="cmpday"><span>비교 기준일</span>
+          <select id="s-cmp-sel" aria-label="비교 기준일"></select></label>
+        <button type="button" class="cmpall" id="s-cmp-all">세부 펼치기</button>
+      </div>
+      <div class="cmpfx" id="s-cmp-fx"></div>
+      <div id="s-cmp-rows"></div>
+      <div id="s-cmp-foot"></div>
+    </div>
+    <p class="hint" style="margin:0 16px 18px">각 계좌의 <b>현재</b>(지금 화면의 값)와 <b>전날</b>(그 날짜에 저장된 기록)을 나란히 둡니다. 계좌를 누르면 <b>주식 평가액·예수금·투자원금</b>까지 하나씩 대조합니다. 달러는 각 날짜의 환율로 환산하므로 달러자산 차이에는 환율 변동도 섞입니다.</p>
+
     <div class="sec">통화별 자산</div>
     <div class="card">
       <div class="cur2">
@@ -1947,7 +2018,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-15 · 💱 환율이 5일 전 값으로 덮이던 문제 수정 — 시세 파일(네이버 증권) 환율이 더 최신이면 그대로 쓰기 (v63)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-15 · 📊 요약 탭에 계좌별 전날 기록 비교 추가 — 주식·예수금·투자원금까지 대조해 오류 확인 (v64)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -3695,6 +3766,231 @@ function fmtFx(v){
   return parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '.' + parts[1];
 }
 
+/* ---------- 요약: 계좌별 전날(직전 기록) 비교 (cmp-v1 · 2026-12-15 v64) ----------
+   "오류를 확인하고 싶어서" — 지금 화면의 계좌별 수치와 저장된 직전 기록을 나란히 두고
+   주식 평가액·예수금·투자원금까지 각각 대조한다.
+   · 비교 기준일 기본값 = 지금 기준일보다 앞선 기록 중 가장 가까운 날, 드롭다운으로 바꿀 수 있다
+   · 계좌는 지금 계좌 + 그 기록에만 있던 계좌를 모두 보여 있다 (이름 변경·누락 확인)
+   · 달러는 각 날짜의 환율로 환산한다 — 달러자산 차이에는 환율 변동이 섞인다
+   · 지금 화면의 수치를 바꾸지 않는다(읽기만 한다) — 계산도 compute() 와 스냅샷만 읽는다 */
+var cmpPickDate = null;     /* 사용자가 고른 비교 기준일 — 없거나 사라지면 직전 기록 */
+var cmpOpen = {};           /* 계좌명 → 세부 펼침 (사용자가 누른 계좌만 담긴다) */
+
+function cmpNowDate(){ return viewingDate || (state && state.asOf) || todayKST(); }
+function cmpDayGap(from, to){
+  var a = Date.parse(String(from) + 'T00:00:00Z'), b = Date.parse(String(to) + 'T00:00:00Z');
+  if(!isFinite(a) || !isFinite(b)) return 0;
+  return Math.round((b - a) / 86400000);
+}
+function cmpDateLabel(d, cur, short){
+  var n = cmpDayGap(d, cur || cmpNowDate());
+  if(n <= 1) return (n === 1 ? '전날' : '기록') + ' (' + d + ')';
+  return '직전 기록 (' + d + (short ? '' : ' · ' + n + '일 전') + ')';
+}
+/* 지금 기준일보다 앞선 저장 기록일 — 가까운 날부터 */
+function cmpPastDates(){
+  var cur = cmpNowDate(), out = [];
+  Object.keys((state && state.snapshots) || {}).forEach(function(k){
+    if(/^\d{4}-\d{2}-\d{2}$/.test(k) && k < cur) out.push(k);
+  });
+  out.sort(); out.reverse();
+  return out;
+}
+/* 한 기록의 계좌별 수치 — 종목 평가액과 달러 예수금을 그 기록의 환율로 계산한다.
+   계좌·보유가 비어 있거나 옛 포맷이어도 터지지 않게 숫자로만 더한다 (없는 계좌는 그 계좌 행이 없다) */
+function cmpSnapAccounts(snap){
+  var fx = num(snap && snap.fx); if(!(fx > 0)) fx = num(state.fx);
+  var map = {}, order = [];
+  function put(name, type){
+    name = String(name == null ? '' : name) || '(계좌명 없음)';
+    if(!map[name]){
+      map[name] = { name:name, type:(type || '주식'), principal:0,
+                    cashKrw:0, cashUsd:0, cashUsdKrw:0, stock:0, total:0, holds:0, miss:0,
+                    hasAcc:false };
+      order.push(name);
+    }
+    return map[name];
+  }
+  (Array.isArray(snap && snap.accounts) ? snap.accounts : []).forEach(function(a){
+    if(!a || typeof a !== 'object') return;
+    var r = put(a.name, a.type === '연금' ? '연금' : '주식');
+    /* 그 기록에 계좌 항목이 있었는지 — 없으면(종목에만 있던 계좌) 예수금·원금은 '모른다'(—)로 보여 준다 */
+    r.hasAcc = true;
+    r.principal += num(a.principal); r.cashKrw += num(a.cashKrw); r.cashUsd += num(a.cashUsd);
+  });
+  (Array.isArray(snap && snap.holdings) ? snap.holdings : []).forEach(function(h){
+    if(!h || typeof h !== 'object') return;
+    var r = put(h.account, ''), price = num(h.price), qty = num(h.qty);
+    r.holds++;
+    /* 수량은 있는데 현재가가 비어 있던 종목 — 0원으로 더하되 '값이 비었다'고 알려 준다 */
+    if(qty > 0 && !(price > 0)) r.miss++;
+    r.stock += (h.cur === 'USD') ? price * qty * fx : price * qty;
+  });
+  var accAssets = 0;
+  order.forEach(function(k){
+    var a = map[k];
+    a.cashUsdKrw = a.cashUsd * fx;
+    a.total = a.stock + a.cashKrw + a.cashUsdKrw;
+    accAssets += a.total;
+  });
+  return { fx:fx, map:map, order:order, accAssets:accAssets, coin:coinEvalOf(snap && snap.coins) };
+}
+/* 증감률 — 전날이 0이면 오늘 금액이 있을 때만 '신규', 둘 다 0이면 '—' */
+function cmpRate(curV, prevV){
+  if(!(prevV > 0)) return (curV > 0) ? '신규' : '—';
+  return pctS((curV - prevV) / prevV);
+}
+/* 증감액 하나만 (합계 줄) */
+function cmpDeltaI(curV, prevV){
+  var d = curV - prevV;
+  return '<i class="' + cls(d) + '">' + signed(d) + '</i>';
+}
+/* 세부 한 줄 — 항목명 + 증감액, 그리고 현재/전날 값 (옛 기록에 없는 값은 null) */
+function cmpDetRow(label, curV, prevV, curUsd, prevUsd){
+  var d = (curV == null || prevV == null) ? null : curV - prevV;
+  function val(v, u){
+    if(v == null) return '—';
+    return '<b>' + won(v) + '</b>' + (u ? ' <em>' + esc(u) + '</em>' : '');
+  }
+  return '<div class="cmpd"><div class="dt2"><span>' + esc(label) + '</span>' +
+    (d == null ? '<i class="flat">—</i>' : '<i class="' + cls(d) + '">' + signed(d) + '</i>') + '</div>' +
+    '<div class="dv"><span>현재 ' + val(curV, curUsd) + '</span>' +
+    '<span>전날 ' + val(prevV, prevUsd) + '</span></div></div>';
+}
+function renderSummaryCmp(m){
+  var rowsEl = document.getElementById('s-cmp-rows');
+  if(!rowsEl) return;
+  m = m || compute();
+  var curD = cmpNowDate(), list = cmpPastDates();
+  var pick = (cmpPickDate && list.indexOf(cmpPickDate) >= 0) ? cmpPickDate : (list.length ? list[0] : null);
+  var whenEl = document.getElementById('sum-cmp-when'), selEl = document.getElementById('s-cmp-sel'),
+      fxEl = document.getElementById('s-cmp-fx'), footEl = document.getElementById('s-cmp-foot'),
+      allEl = document.getElementById('s-cmp-all');
+  if(selEl){
+    if(!list.length){ selEl.innerHTML = '<option>기록 없음</option>'; selEl.disabled = true; }
+    else{
+      selEl.disabled = false;
+      selEl.innerHTML = list.map(function(d){
+        return '<option value="' + d + '"' + (d === pick ? ' selected' : '') + '>' +
+               esc(cmpDateLabel(d, curD, true)) + '</option>';
+      }).join('');
+    }
+  }
+  if(allEl) allEl.style.display = pick ? '' : 'none';
+  if(fxEl) fxEl.innerHTML = '';
+  if(footEl) footEl.innerHTML = '';
+  if(!pick){
+    if(whenEl) whenEl.textContent = '기록 없음';
+    rowsEl.innerHTML = '<div class="cmp-empty">비교할 이전 날짜 기록이 없습니다.<br>' +
+      '추이 탭에서 날짜를 저장하면 그 기록과 비교할 수 있습니다.</div>';
+    return;
+  }
+  if(whenEl) whenEl.textContent = cmpDateLabel(pick, curD);
+  var snap = (state.snapshots || {})[pick], prev = cmpSnapAccounts(snap);
+  var fxNow = num(state.fx), fxPrev = prev.fx;
+  /* 환율 줄 — 달러자산 차이에 환율 변동이 섞이는 것을 알 수 있게 (환율이 같으면 그렇다고 적어 준다) */
+  if(fxEl){
+    fxEl.innerHTML = (Math.abs(fxNow - fxPrev) < 0.005)
+      ? '환율 ' + fmtFx(fxPrev) + '원 · 그 기록과 같은 환율'
+      : '환율 ' + fmtFx(fxPrev) + '원 → ' + fmtFx(fxNow) + '원 (' + won2s(fxNow - fxPrev) + ') · 달러자산 차이에는 환율 변동이 섞입니다';
+  }
+  var curMap = {};
+  m.accounts.forEach(function(a){ curMap[a.name] = a; });
+  var order = m.accounts.map(function(a){ return a.name; });
+  prev.order.forEach(function(n){ if(order.indexOf(n) < 0) order.push(n); });
+  /* 지금 화면의 계좌별 보유 건수·현재가 없음 건수 — 0원 계좌를 숨길지, 값이 비었다고 알릴지 정한다 */
+  var curHolds = {}, curMiss = {};
+  (state.holdings || []).forEach(function(h){
+    var n = String(h.account || '');
+    curHolds[n] = (curHolds[n] || 0) + 1;
+    if(num(h.qty) > 0 && !(num(h.price) > 0)) curMiss[n] = (curMiss[n] || 0) + 1;
+  });
+  var html = '', shown = 0, hidden = 0, allOpen = true;
+  order.forEach(function(name){
+    var c = curMap[name] || null, p = prev.map[name] || null;
+    var cT = c ? c.total : 0, pT = p ? p.total : 0;
+    var cP = c ? num(c.principal) : 0, pP = p ? num(p.principal) : 0;
+    /* 양쪽 다 0원이고 보유도 없는 계좌만 숨긴다 (기록에 있었는데 값이 비였던 계좌는 보여 준다) */
+    if(!cT && !pT && !cP && !pP && !curHolds[name] && !(p && p.holds)){ hidden++; return; }
+    var open = !!cmpOpen[name];
+    if(!open) allOpen = false;
+    shown++;
+    var d = cT - pT;
+    var type = (c ? c.type : p.type) || '주식';
+    var tags = '';
+    if(c && !p) tags = '<span class="tag new">새 계좌</span>';
+    else if(!c && p) tags = '<span class="tag only">오늘 없음</span>';
+    else if(c && p && ((c.type === '연금') !== (p.type === '연금'))) tags = '<span class="tag only">구분 변경</span>';
+    if(p && !p.hasAcc) tags += '<span class="tag">계좌 정보 없음</span>';   /* 종목에만 있던 계좌 — 예수금·원금은 모름 */
+    html += '<div class="cmp-row' + (open ? ' open' : '') + '" data-cmp-acc="' + esc(name) + '"' +
+      ' role="button" tabindex="0" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+      '<div class="ct"><div class="cn"><b>' + esc(name) + '</b>' +
+        '<span class="tag' + (type === '연금' ? ' pen' : '') + '">' + esc(type) + '</span>' + tags +
+        '<i class="cmpchev">' + (open ? '▴' : '▾') + '</i></div>' +
+      '<div class="cd"><b class="' + cls(d) + '">' + signed(d) + '</b>' +
+        '<span class="' + cls(d) + '">' + cmpRate(cT, pT) + '</span></div></div>' +
+      '<div class="cv">' +
+        '<span class="now">현재 <b>' + (c ? won(cT) : '없음') + '</b></span>' +
+        '<span>전날 <b>' + (p ? won(pT) : '없음') + '</b></span>' +
+      '</div>' +
+      /* 값이 비어 있던 종목 안내는 접었을 때도 보이게 세부 밖에 둔다 */
+      (curMiss[name] ? '<div class="cmp-note">현재 화면의 현재가가 비어 있는 종목 ' + curMiss[name] + '건은 0원으로 계산했습니다</div>' : '') +
+      ((p && p.miss) ? '<div class="cmp-note">' + esc(pick) + ' 기록에서 현재가가 비어 있던 종목 ' + p.miss + '건은 0원으로 계산했습니다</div>' : '');
+    if(open){
+      html += '<div class="cmp-det">' +
+        cmpDetRow('주식 평가액', c ? c.stock : null, p ? p.stock : null) +
+        cmpDetRow('원화 예수금', c ? c.cashKrw : null, (p && p.hasAcc) ? p.cashKrw : null) +
+        cmpDetRow('달러 예수금 (원화 환산)', c ? c.cashUsd * fxNow : null,
+                  (p && p.hasAcc) ? p.cashUsd * fxPrev : null,
+                  c ? usd(c.cashUsd) : null, (p && p.hasAcc) ? usd(p.cashUsd) : null) +
+        cmpDetRow('투자원금', c ? num(c.principal) : null, (p && p.hasAcc) ? num(p.principal) : null) +
+        '</div>';
+    }
+    html += '</div>';
+  });
+  if(!shown){
+    html = '<div class="cmp-empty">이 기록과 비교할 계좌 금액이 없습니다.</div>';
+  }
+  rowsEl.innerHTML = html + ((shown && hidden) ? '<div class="cmp-more">0원 계좌 ' + hidden + '개는 표시하지 않습니다</div>' : '');
+  if(allEl && shown) allEl.textContent = allOpen ? '세부 접기' : '세부 펼치기';
+
+  /* 합계 점검 — 계좌 합계 + 코인이 요약 총자산과 맞는지, 전날 기록의 저장 총자산이 다시 계산한 값과 맞는지 */
+  var curAcc = m.accAssets, prevAcc = prev.accAssets;
+  var curCoin = m.coinAll, prevCoin = prev.coin.eval + prev.coin.cash;
+  /* 옛 기록은 코인 기록 자체가 없다 — 0원과 구분해 '—'로 보여 준다 */
+  var prevCoinKnown = !!(snap && snap.coins);
+  var curTot = m.totalAssets, prevTot = prevAcc + prevCoin;
+  var stored = num(snap && snap.total);
+  var f = '<div class="cmpf"><div class="ft"><span>계좌 합계</span>' + cmpDeltaI(curAcc, prevAcc) + '</div>' +
+    '<div class="fv"><span>현재 <b>' + won(curAcc) + '</b></span><span>전날 <b>' + won(prevAcc) + '</b></span></div></div>';
+  if(curCoin || prevCoin || !prevCoinKnown){
+    f += '<div class="cmpf"><div class="ft"><span>코인 (평가액 + 예수금)</span>' +
+      (prevCoinKnown ? cmpDeltaI(curCoin, prevCoin) : '<i class="flat">—</i>') + '</div>' +
+      '<div class="fv"><span>현재 <b>' + won(curCoin) + '</b></span>' +
+      '<span>전날 <b>' + (prevCoinKnown ? won(prevCoin) : '—') + '</b></span></div></div>';
+  }
+  f += '<div class="cmpf tot"><div class="ft"><span>총자산</span>' + cmpDeltaI(curTot, prevTot) + '</div>' +
+    '<div class="fv"><span>현재 <b>' + won(curTot) + '</b></span><span>전날 <b>' + won(prevTot) + '</b></span></div></div>';
+  var chk = '', warn = false, sumNow = curAcc + curCoin;
+  if(Math.round(sumNow) !== Math.round(curTot)){
+    warn = true;
+    chk = '계좌 합계 + 코인 ' + won(sumNow) + ' ≠ 요약 총자산 ' + won(curTot) +
+          ' (차 ' + signed(sumNow - curTot) + ')';
+  }else{
+    chk = '<span class="ok">✓ 계좌 합계 + 코인 = 요약 총자산 ' + won(curTot) + '</span>';
+  }
+  if(stored && Math.round(stored) !== Math.round(prevTot)){
+    warn = true;
+    chk += '<br>' + esc(pick) + ' 기록의 저장 총자산 ' + won(stored) +
+           ' · 계좌로 다시 계산하면 ' + won(prevTot) + ' (차 ' + signed(prevTot - stored) + ')';
+  }
+  if(!prevCoinKnown && curCoin){
+    chk += '<br>' + esc(pick) + ' 기록에는 코인 기록이 없어 코인 0원으로 계산했습니다';
+  }
+  f += '<div class="cmp-chk' + (warn ? ' warn' : '') + '">' + chk + '</div>';
+  if(footEl) footEl.innerHTML = f;
+}
+
 /* ---------- 요약 ---------- */
 function renderSummary(m){
   document.getElementById('s-total').innerHTML = fmtInt(m.totalAssets) + '<em>원</em>';
@@ -3742,6 +4038,7 @@ function renderSummary(m){
   document.getElementById('s-usd2').textContent = usd(m.usdTotal);
   document.getElementById('s-usdkrw').textContent = won(m.usdKrw) + ' · ' + pct(m.totalAssets ? m.usdKrw/m.totalAssets : 0);
   renderFxGain(m);
+  renderSummaryCmp(m);   /* 계좌별 전날 비교 (cmp-v1 · v64) */
 }
 
 /* ---------- 입력·예수금: 상단 합계 ---------- */
@@ -5284,6 +5581,44 @@ function bindChips(cur){
 }
 bindChips('KRW'); bindChips('USD');
 
+/* 요약 탭: 계좌별 전날 비교 — 비교 기준일 고르기 · 세부 펼치기 (cmp-v1 · 2026-12-15 v64)
+   카드 한 곳에만 이벤트를 걸어 두고 내용(innerHTML)만 다시 그린다. */
+(function(){
+  var card = document.getElementById('s-cmp');
+  if(!card) return;
+  var sel = document.getElementById('s-cmp-sel');
+  if(sel) sel.addEventListener('change', function(){
+    cmpPickDate = sel.value;
+    renderSummaryCmp(compute());
+  });
+  var all = document.getElementById('s-cmp-all');
+  if(all) all.addEventListener('click', function(){
+    var names = Array.prototype.map.call(card.querySelectorAll('.cmp-row'), function(r){
+      return r.getAttribute('data-cmp-acc');
+    });
+    var every = !!names.length && names.every(function(n){ return !!cmpOpen[n]; });
+    names.forEach(function(n){ cmpOpen[n] = !every; });
+    renderSummaryCmp(compute());
+  });
+  card.addEventListener('click', function(e){
+    var row = (e.target && e.target.closest) ? e.target.closest('.cmp-row') : null;
+    if(!row) return;
+    var n = row.getAttribute('data-cmp-acc');
+    /* 세부 안의 숫자를 눌렀을 때는 읽으려는 것이니 접지 않는다 */
+    cmpOpen[n] = (e.target.closest('.cmp-det') ? true : !row.classList.contains('open'));
+    renderSummaryCmp(compute());
+  });
+  card.addEventListener('keydown', function(e){
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    var row = (e.target && e.target.closest) ? e.target.closest('.cmp-row') : null;
+    if(!row) return;
+    e.preventDefault();
+    var n = row.getAttribute('data-cmp-acc');
+    cmpOpen[n] = !row.classList.contains('open');
+    renderSummaryCmp(compute());
+  });
+})();
+
 /* 입력 탭: 원화·달러 종목 전환 탭 (v60) */
 (function(){
   var bar = document.getElementById('input-curtabs');
@@ -6544,50 +6879,50 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-12-15T10:42:44+09:00",
+ "updatedAt": "2026-12-15T16:42:41+09:00",
  "bizdate": "20261215",
  "sections": {
   "index": {
-   "asOf": "2026-12-15T10:42:00+09:00",
+   "asOf": "2026-12-15T16:15:00+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "value": 4973.25,
-     "change": -157.99,
-     "pct": -3.08,
-     "tradingValue": 5271172000000,
-     "asOf": "2026-12-15T10:42:00+09:00",
-     "marketStatus": "OPEN",
-     "status": "OPEN",
-     "statusText": "장중",
+     "value": 5010.04,
+     "change": -121.2,
+     "pct": -2.36,
+     "tradingValue": 16317760000000,
+     "asOf": "2026-12-15T16:15:00+09:00",
+     "marketStatus": "CLOSE",
+     "status": "CLOSE",
+     "statusText": "장마감",
      "dec": 2
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "value": 723.62,
-     "change": -10.55,
-     "pct": -1.44,
-     "tradingValue": 3255955000000,
-     "asOf": "2026-12-15T10:42:00+09:00",
-     "marketStatus": "OPEN",
-     "status": "OPEN",
-     "statusText": "장중",
+     "value": 740.52,
+     "change": 6.35,
+     "pct": 0.86,
+     "tradingValue": 6745361000000,
+     "asOf": "2026-12-15T16:15:00+09:00",
+     "marketStatus": "CLOSE",
+     "status": "CLOSE",
+     "statusText": "장마감",
      "dec": 2
     },
     {
      "key": "KPI200",
      "name": "코스피 200",
-     "value": 760.77,
-     "change": -24.65,
-     "pct": -3.14,
-     "tradingValue": 4875091000000,
-     "asOf": "2026-12-15T10:42:00+09:00",
-     "marketStatus": "OPEN",
-     "status": "OPEN",
-     "statusText": "장중",
+     "value": 765.87,
+     "change": -19.55,
+     "pct": -2.49,
+     "tradingValue": 15124287000000,
+     "asOf": "2026-12-15T16:15:00+09:00",
+     "marketStatus": "CLOSE",
+     "status": "CLOSE",
+     "statusText": "장마감",
      "dec": 2
     },
     {
@@ -6608,11 +6943,11 @@ var MARKET_INLINE = {
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 26014,
-     "change": 26.75,
-     "pct": 0.1,
+     "value": 26241.25,
+     "change": 254,
+     "pct": 0.98,
      "tradingValue": null,
-     "asOf": "2026-12-14T19:32:38-06:00",
+     "asOf": "2026-12-15T01:32:35-06:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "장중",
@@ -6623,14 +6958,14 @@ var MARKET_INLINE = {
     {
      "key": "FUT",
      "name": "코스피 200 선물",
-     "value": 755.15,
-     "change": -24,
-     "pct": -3.08,
-     "tradingValue": 6723016000000,
-     "asOf": "2026-12-15T10:22:59+09:00",
-     "marketStatus": "OPEN",
-     "status": "OPEN",
-     "statusText": "장중",
+     "value": 760.2,
+     "change": -18.95,
+     "pct": -2.43,
+     "tradingValue": 21161011000000,
+     "asOf": "2026-12-15T15:34:59+09:00",
+     "marketStatus": "CLOSE",
+     "status": "CLOSE",
+     "statusText": "장마감",
      "dec": 2
     }
    ],
@@ -6641,19 +6976,19 @@ var MARKET_INLINE = {
      {
       "key": "KOSPI",
       "name": "코스피",
-      "rising": 113,
-      "upper": 3,
-      "unchanged": 31,
-      "falling": 757,
+      "rising": 224,
+      "upper": 4,
+      "unchanged": 33,
+      "falling": 651,
       "lower": 0
      },
      {
       "key": "KOSDAQ",
       "name": "코스닥",
-      "rising": 412,
-      "upper": 3,
-      "unchanged": 64,
-      "falling": 1271,
+      "rising": 759,
+      "upper": 5,
+      "unchanged": 84,
+      "falling": 904,
       "lower": 0
      }
     ],
@@ -6726,7 +7061,7 @@ var MARKET_INLINE = {
      "value": 2620.578,
      "change": -25.581,
      "pct": -0.967,
-     "asOf": "2026-12-14T16:32:00-05:00",
+     "asOf": "2026-12-14",
      "status": "CLOSE",
      "statusText": "장마감",
      "dec": 2,
@@ -6765,16 +7100,16 @@ var MARKET_INLINE = {
     {
      "key": "KOSPI",
      "name": "코스피",
-     "arb": 20181.5,
-     "nonArb": -970664.2,
-     "total": -950482.6
+     "arb": 233394.2,
+     "nonArb": -2481878.6,
+     "total": -2248484.4
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "arb": -3893.7,
-     "nonArb": -121777.5,
-     "total": -125671.2
+     "arb": 7355.6,
+     "nonArb": -150583.8,
+     "total": -143228.2
     }
    ],
    "ready": true,
@@ -6810,30 +7145,30 @@ var MARKET_INLINE = {
      "key": "individual",
      "name": "개인",
      "values": [
-      7245,
-      1269,
-      227,
-      8514
+      16945,
+      392,
+      778,
+      17336
      ]
     },
     {
      "key": "foreign",
      "name": "외인",
      "values": [
-      -11619,
-      -1155,
-      -769,
-      -12773
+      -28248,
+      -1457,
+      -211,
+      -29705
      ]
     },
     {
      "key": "inst",
      "name": "기관",
      "values": [
-      2306,
-      -60,
-      632,
-      2246
+      2986,
+      1117,
+      -517,
+      4103
      ]
     }
    ],
@@ -6842,7 +7177,7 @@ var MARKET_INLINE = {
    "warn": null
   },
   "bonds": {
-   "asOf": "2026-12-15T10:41:26+09:00",
+   "asOf": "2026-12-15T15:56:02+09:00",
    "src": "네이버 증권",
    "cols": [
     "30년",
@@ -6853,51 +7188,51 @@ var MARKET_INLINE = {
     {
      "key": "KR",
      "name": "한국",
-     "y10": 3.593,
-     "c10": -0.061,
-     "y2": 3.674,
-     "c2": 0.012,
-     "y30": 3.757,
-     "c30": -0.038,
-     "asOf": "2026-12-15T10:41:26+09:00"
+     "y10": 3.588,
+     "c10": -0.066,
+     "y2": 3.656,
+     "c2": -0.006,
+     "y30": 3.785,
+     "c30": -0.01,
+     "asOf": "2026-12-15T15:56:02+09:00"
     },
     {
      "key": "JP",
      "name": "일본",
-     "y10": 2.55,
-     "c10": 0.012,
-     "y2": 1.797,
-     "c2": 0.005,
-     "y30": 3.832,
-     "c30": 0.015,
-     "asOf": "2026-12-15T03:25:58+09:00"
+     "y10": 2.56,
+     "c10": 0.022,
+     "y2": 1.814,
+     "c2": 0.022,
+     "y30": 3.792,
+     "c30": -0.025,
+     "asOf": "2026-12-15T14:28:45+09:00"
     },
     {
      "key": "US",
      "name": "미국",
-     "y10": 4.847,
-     "c10": -0.0118,
-     "y2": 4.713,
-     "c2": -0.0234,
-     "y30": 5.234,
-     "c30": -0.0076,
-     "asOf": "2026-12-14T20:39:55-05:00"
+     "y10": 4.867,
+     "c10": 0.0081,
+     "y2": 4.725,
+     "c2": -0.0107,
+     "y30": 5.252,
+     "c30": 0.0098,
+     "asOf": "2026-12-15T02:39:56-05:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "market": {
-   "asOf": "2026-12-14T20:32:33-05:00",
+   "asOf": "2026-12-15T02:32:30-05:00",
    "src": "네이버 증권 · CNBC",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 105.92,
-     "change": 0,
-     "pct": 0,
-     "asOf": "2026-12-14T20:32:33-05:00",
+     "value": 106,
+     "change": 0.08,
+     "pct": 0.07,
+     "asOf": "2026-12-15T02:32:30-05:00",
      "unit": "pt"
     },
     {
@@ -6912,10 +7247,10 @@ var MARKET_INLINE = {
     {
      "key": "VKOSPI",
      "name": "VKOSPI",
-     "value": 47.49,
-     "change": -0.89,
-     "pct": -1.84,
-     "asOf": "2026-12-15T10:22:30+09:00",
+     "value": 47.39,
+     "change": -0.99,
+     "pct": -2.05,
+     "asOf": "2026-12-15T15:51:10+09:00",
      "unit": "pt",
      "dec": 2,
      "src": "CNBC"
@@ -6923,19 +7258,19 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3695.5,
-     "change": 5.9,
-     "pct": 0.16,
-     "asOf": "2026-12-14T19:32:37-06:00",
+     "value": 3726.8,
+     "change": 37.2,
+     "pct": 1.01,
+     "asOf": "2026-12-15T01:32:34-06:00",
      "unit": "USD/t.oz"
     },
     {
      "key": "COPPER",
      "name": "구리",
-     "value": 5.297,
-     "change": -0.0115,
-     "pct": -0.22,
-     "asOf": "2026-12-14T19:32:37-06:00",
+     "value": 5.3265,
+     "change": 0.018,
+     "pct": 0.34,
+     "asOf": "2026-12-15T01:32:34-06:00",
      "unit": "USD/lb",
      "dec": 4
     }
@@ -6944,34 +7279,34 @@ var MARKET_INLINE = {
    "note": null
   },
   "energy": {
-   "asOf": "2026-12-14T19:32:37-06:00",
+   "asOf": "2026-12-15T01:32:34-06:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "WTI",
      "name": "WTI",
-     "value": 77.55,
-     "change": 0.03,
-     "pct": 0.04,
-     "asOf": "2026-12-14T19:32:37-06:00",
+     "value": 77.81,
+     "change": 0.29,
+     "pct": 0.37,
+     "asOf": "2026-12-15T01:32:34-06:00",
      "unit": "USD/Bbl"
     },
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 84.73,
-     "change": -0.05,
-     "pct": -0.06,
-     "asOf": "2026-12-15T01:32:37Z",
+     "value": 84.93,
+     "change": 0.15,
+     "pct": 0.18,
+     "asOf": "2026-12-15T07:32:34Z",
      "unit": "USD/Bbl"
     },
     {
      "key": "HO",
      "name": "난방유",
-     "value": 3.1606,
-     "change": 0.0025,
-     "pct": 0.08,
-     "asOf": "2026-12-14T19:32:37-06:00",
+     "value": 3.176,
+     "change": 0.0179,
+     "pct": 0.57,
+     "asOf": "2026-12-15T01:32:34-06:00",
      "unit": "USD/gal",
      "dec": 4
     }
@@ -6980,71 +7315,71 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-12-15T10:39:12+09:00",
+   "asOf": "2026-12-15T16:42:25+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 45654.29,
-     "change": -112.07,
-     "pct": -0.24,
+     "value": 44283.03,
+     "change": -1483.33,
+     "pct": -3.24,
      "unit": "USDT",
-     "asOf": "2026-12-15T10:39:12+09:00"
+     "asOf": "2026-12-15T16:42:25+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1397.1,
-     "change": 19.77,
-     "pct": 1.44,
+     "value": 1369.73,
+     "change": -7.6,
+     "pct": -0.55,
      "unit": "USDT",
-     "asOf": "2026-12-15T10:27:03+09:00"
+     "asOf": "2026-12-15T16:27:57+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 54.74,
-     "change": -3.94,
-     "pct": -6.71,
+     "value": 55.07,
+     "change": 0.33,
+     "pct": 0.6,
      "unit": "USDT",
-     "asOf": "2026-12-15T07:49:00+09:00"
+     "asOf": "2026-12-15T15:58:12+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-12-15T10:41:53+09:00",
+   "asOf": "2026-12-15T16:39:13+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1331.6,
-     "change": 6.1,
-     "pct": 0.46,
-     "asOf": "2026-12-15T10:41:53+09:00",
+     "value": 1339.7,
+     "change": 14.2,
+     "pct": 1.07,
+     "asOf": "2026-12-15T16:39:13+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 822.74,
-     "change": 3.37,
-     "pct": 0.41,
-     "asOf": "2026-12-15T10:41:53+09:00",
+     "value": 827.69,
+     "change": 8.32,
+     "pct": 1.02,
+     "asOf": "2026-12-15T16:39:13+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1430.54,
-     "change": 6.56,
-     "pct": 0.46,
-     "asOf": "2026-12-15T10:41:53+09:00",
+     "value": 1438.23,
+     "change": 14.25,
+     "pct": 1,
+     "asOf": "2026-12-15T16:39:13+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -7054,33 +7389,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-12-15T10:42:44+09:00",
+  "asOf": "2026-12-15T16:42:40+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1331.6,
+  "fx": 1339.7,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 61620000.0,
-    "usdt": 45631.96,
-    "pct24": -4.038,
-    "kimp": 1.41
+    "krw": 60319000.0,
+    "usdt": 44404.82,
+    "pct24": -6.284,
+    "kimp": 1.39
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 1880000.0,
-    "usdt": 1391.53,
-    "pct24": -5.383,
-    "kimp": 1.46
+    "krw": 1863000.0,
+    "usdt": 1371.11,
+    "pct24": -7.559,
+    "kimp": 1.42
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 74950.0,
-    "usdt": 55.52,
-    "pct24": -3.477,
-    "kimp": 1.38
+    "krw": 75100.0,
+    "usdt": 55.25,
+    "pct24": -4.379,
+    "kimp": 1.46
    }
   ],
   "ready": true,
