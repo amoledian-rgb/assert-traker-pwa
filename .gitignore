@@ -228,3 +228,8 @@ shots_fx_stale/
 test_v64.py
 shots_v64/
 sites_v64/
+
+# 종목 탭 코인 종목별 보유비중 검증 (2026-12-17, v65 · coin-row-v1)
+test_v65.py
+shots_v65/
+sites_v65/
