@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:43:11+09:00",
+ "updatedAt": "2026-12-18T12:13:50+09:00",
  "count": 114,
  "dates": {
   "2026-07-14": {
@@ -42014,42 +42014,42 @@
    }
   },
   "2026-12-18": {
-   "fx": 1341.9,
+   "fx": 1343,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 178500
+     "price": 178700
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 151000
+     "price": 151700
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 33330
+     "price": 33415
     },
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1221000
+     "price": 1225000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 14315
+     "price": 14365
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 22220
+     "price": 22235
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
      "cur": "KRW",
-     "price": 8550
+     "price": 8555
     },
     "TIGER 기술이전바이오": {
      "code": "0168K0",
@@ -42059,7 +42059,7 @@
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 7040
+     "price": 7065
     },
     "KODEX 로봇액티브": {
      "code": "445290",
@@ -42069,7 +42069,7 @@
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 12470
+     "price": 12485
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
@@ -42079,27 +42079,27 @@
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 976000
+     "price": 981000
     },
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 133.49
+     "price": 133.8
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 329.81
+     "price": 330.32
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 40.93
+     "price": 41.22
     },
     "SGOV": {
      "code": "SGOV.K",
      "cur": "USD",
-     "price": 100.34
+     "price": 100.27
     },
     "BOXX": {
      "code": "BOXX.K",
