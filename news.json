@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T15:10:37+09:00",
+ "updatedAt": "2026-12-19T15:20:10+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "트럼프 무역적자 압박에 꺼낸 韓대응카드…삼성 1330억弗·SK 440억弗",
+     "office": "서울경제",
+     "publishedAt": "2026-12-19T15:13:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/011/0004694582",
+     "lang": "ko"
+    },
+    {
      "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF...",
      "office": "한국경제",
      "publishedAt": "2026-12-19T15:01:00+09:00",
@@ -204,13 +211,6 @@
      "publishedAt": "2026-12-19T14:34:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNKdVJHTEdmUEQ4Q2M1dE52NnNVdnBJTEhHenY5WWtxMVFjRUctcjZUU182OHp0ZGhRbHZabGdKcFhjdGhIaF9xRmhuMjNlcHo1dDdsMHkyVnpnai1pc3JYUWVvUmhGNldNQ3M2WE0tVlZYYmhfZFFiUHAzdGNDWmhyNHc4dFBrX0xoZTJfc3BtOG9q?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전자, 갤럭시 워치 수면 무호흡 감지, 병원 검사와 94% 일치",
-     "office": "국제뉴스",
-     "publishedAt": "2026-12-19T12:44:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04eWp2b1N1TVlOMW13bk9yX3RhakZxYzQ3bXZRaFVnTmR6S1R2UmpXNk9JVjNCNHR6Nmw3VDF5Y0IzSl9KMEZoSXRQVHREQVNiSEpwbVBtaEEtT0psT2VkNmtBaWtpSlZEVm04ZnhB?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -219,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "경기도, 용인 반도체 방류수 55개 기준 강화…SK하이닉스 고삼저수지 우회",
+     "office": "유스연합",
+     "publishedAt": "2026-12-19T15:04:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90VzE5SHRNbFk5S1VxTG90Si1mdVo1eW1YTkxlMUVLejVLcGZDa2k5N2tsWnpWaUFKYlZuZWJBdXMxNlFlUlFmRG1HZS1VdzdMVjdZ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF...",
      "office": "한국경제",
@@ -245,13 +252,6 @@
      "office": "파이낸셜뉴스",
      "publishedAt": "2026-12-19T13:57:54+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5aGVQSnhkd2ZrQjZYWEZ2NThLRWdXaXR1NHVZSlRDenpMRFE2TjJ2VXN6RU9pOEdZQlhfdkd5ZXI1S2Q3dXF6aURzTmtTZU5mTnhpOGdXSEVSdw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "하이닉스 15년 묵힌 전원주, 단타로 벌었다는 이창섭…정반대 투자법...",
-     "office": "스포츠서울",
-     "publishedAt": "2026-12-19T13:28:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/468/0001288787",
      "lang": "ko"
     }
    ]
