@@ -31,12 +31,15 @@
 </script>
 <meta name="theme-color" content="#1B365D">
 <link rel="manifest" href="./manifest.json">
-<link rel="apple-touch-icon" href="./icon-180.png">
-<meta name="description" content="내 자산관리 — 이 폰에만 저장되는 개인 자산 기록">
+<meta name="description" content="가뛰삶 — 가슴 뛰는 삶을 살자. 이 폰에만 저장되는 개인 자산 기록">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>자산관리</title>
+<meta name="application-name" content="가뛰삶">
+<meta name="apple-mobile-web-app-title" content="가뛰삶">
+<link rel="icon" type="image/png" sizes="64x64" href="./favicon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<title>가뛰삶</title>
 <style>
   :root{
     --navy:#0d1729; --navy2:#16233d; --ink:#141b2b; --sub:#6b7488; --line:#e7eaf0;
@@ -1023,7 +1026,7 @@
      단순 새로고침은 sessionStorage 세션으로 통과해 이 속성을 세우지 않는다. (v56) */
   html[data-lock="1"]{background:#0d1729}
   html[data-lock="1"] body{background:#0d1729; overflow:hidden}
-  html[data-lock="1"] body > *:not(#lockscr){visibility:hidden !important}
+  html[data-lock="1"] body > *:not(#lockscr):not(#splash-intro){visibility:hidden !important}
   #lockscr{display:none}
   html[data-lock="1"] #lockscr{
     display:flex; position:fixed; inset:0; z-index:99999; overflow-y:auto;
@@ -1082,6 +1085,53 @@
   .lk-in::placeholder{letter-spacing:.2em; color:#c3c9d4}
   .lk-err{margin:10px 0 0; font-size:14.5px; font-weight:700; color:#c02b30; line-height:1.45; word-break:keep-all}
   .lk-err:empty{display:none}
+  /* ================= 💓 첫 로딩 스플래시 (splash-v1 · 2026-12-19 v70) =================
+     앱을 열 때마다(새로 열기·새로고침) 잠금 화면(#lockscr, z 99999)보다 위에 잠깐 내려앉는다.
+     약 1.6초 뒤 스스로 페이드아웃(약 0.4초), 화면을 한 번 탭하면 기다리지 않고 바로 건너뛴다.
+     잠금 상태(data-lock)와 해제 규칙은 그대로 두고 잠금 화면 위를 잠깐 덮기만 한다. */
+  #splash-intro{
+    position:fixed; inset:0; z-index:100000; display:flex; align-items:center; justify-content:center;
+    padding:calc(env(safe-area-inset-top,0px) + 16px) 20px calc(env(safe-area-inset-bottom,0px) + 16px);
+    background:radial-gradient(115% 85% at 50% 36%, #1c2d4d 0%, #0e1a30 52%, #070c17 100%);
+    color:#fff; cursor:pointer; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
+    touch-action:manipulation; overflow:hidden; opacity:1; transition:opacity .42s ease;
+  }
+  #splash-intro.out{opacity:0}
+  #splash-intro.gone{display:none}
+  .sp-in{position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; width:100%; max-width:340px}
+  .sp-halo{position:absolute; top:-31px; left:50%; width:190px; height:190px; margin-left:-95px; border-radius:50%;
+    background:radial-gradient(circle, rgba(240,72,100,.42) 0%, rgba(240,72,100,.12) 45%, rgba(240,72,100,0) 72%);
+    pointer-events:none; animation:splashHalo 1.25s ease-out .05s both}
+  .sp-heart{position:relative; width:128px; height:128px;
+    filter:drop-shadow(0 0 22px rgba(244,84,110,.5)) drop-shadow(0 10px 20px rgba(0,0,0,.55));
+    animation:splashBeat 1.25s ease-in-out .05s both}
+  .sp-heart svg{display:block; width:100%; height:100%}
+  @keyframes splashBeat{
+    0%{transform:scale(.88); opacity:0}
+    16%{opacity:1; transform:scale(1)}
+    30%{transform:scale(1.09)}
+    46%{transform:scale(.985)}
+    60%{transform:scale(1.05)}
+    76%{transform:scale(1)}
+    100%{transform:scale(1); opacity:1}
+  }
+  @keyframes splashHalo{
+    0%{opacity:0; transform:scale(.7)}
+    30%{opacity:1; transform:scale(1.06)}
+    55%{opacity:.62; transform:scale(.95)}
+    74%{opacity:.95; transform:scale(1.03)}
+    100%{opacity:.7; transform:scale(1)}
+  }
+  .sp-msg{margin:24px 0 0; font-size:clamp(25px, 6.8vw, 31px); font-weight:800; letter-spacing:-.02em; line-height:1.3;
+    color:#fff; text-shadow:0 0 20px rgba(255,120,142,.32); word-break:keep-all; animation:splashText .55s ease .18s both}
+  .sp-name{margin:13px 0 0; font-size:15.5px; font-weight:800; letter-spacing:.32em; text-indent:.32em; color:#E8C77E;
+    animation:splashText .55s ease .3s both}
+  .sp-skip{margin:36px 0 0; font-size:13.5px; font-weight:600; letter-spacing:.01em; color:#7c8dac;
+    animation:splashText .55s ease .45s both}
+  @keyframes splashText{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+  @media (prefers-reduced-motion: reduce){
+    .sp-heart, .sp-halo, .sp-msg, .sp-name, .sp-skip{animation:none}
+  }
   /* ---------- 첫 실행 안내 배너 ---------- */
   .setup{display:none; margin:2px 12px 6px; padding:12px 13px; border-radius:14px;
     background:linear-gradient(150deg,#22386b 0%,#16233d 100%); color:#fff;
@@ -1096,14 +1146,82 @@
 </style>
 </head>
 <body>
+<!-- ================= 💓 첫 로딩 스플래시 (splash-v1 · 2026-12-19 v70) =================
+     앱을 열 때마다(새로 열기·새로고침) 잠금 화면보다 위에 잠깐 떴다가 사라진다.
+     약 1.6초 뒤 스스로 페이드아웃, 화면을 한 번 탭하면 바로 건너뛴다.
+     잠금(data-lock)은 그대로 둔다 — 잠금 화면은 이 뒤에서 잠긴 채 기다린다. -->
+<div id="splash-intro" role="status" aria-label="가뛰삶 — 가슴 뛰는 삶을 살자" tabindex="-1">
+  <div class="sp-in">
+    <span class="sp-halo" aria-hidden="true"></span>
+    <div class="sp-heart" aria-hidden="true">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <defs>
+          <linearGradient id="spHeartFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ff6a80"/>
+            <stop offset=".5" stop-color="#e22643"/>
+            <stop offset="1" stop-color="#9c0e28"/>
+          </linearGradient>
+          <linearGradient id="spHeartRim" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe7bd"/>
+            <stop offset=".5" stop-color="#dfa45c"/>
+            <stop offset="1" stop-color="#f9dba2"/>
+          </linearGradient>
+        </defs>
+        <path d="M50 87 C 23 65, 8 47, 8 30.5 C 8 17, 18.5 8, 30.5 8 C 39.5 8, 46 13, 50 21 C 54 13, 60.5 8, 69.5 8 C 81.5 8, 92 17, 92 30.5 C 92 47, 77 65, 50 87 Z"
+              fill="url(#spHeartFill)" stroke="url(#spHeartRim)" stroke-width="3.2" stroke-linejoin="round"/>
+        <ellipse cx="33" cy="27" rx="11" ry="5.4" fill="#fff" opacity=".38" transform="rotate(-32 33 27)"/>
+      </svg>
+    </div>
+    <p class="sp-msg" id="sp-msg">가슴 뛰는 삶을 살자</p>
+    <p class="sp-name" id="sp-name">가뛰삶</p>
+    <p class="sp-skip">화면을 탭하면 바로 열려요</p>
+  </div>
+</div>
+<script>
+/* splash-v1 (2026-12-19 v70) — 첫 로딩 스플래시. 잠금(data-lock)·해제 규칙은 건드리지 않는다. */
+(function(){
+  var el = document.getElementById('splash-intro');
+  if(!el) return;
+  var HOLD = 1600, FADE = 420, done = false, t1 = 0, t2 = 0;
+  function finish(){
+    clearTimeout(t2);
+    el.classList.add('out'); el.classList.add('gone');
+    el.setAttribute('aria-hidden', 'true');
+    try{ window.dispatchEvent(new CustomEvent('splashdone')); }catch(e){}
+  }
+  function beginFade(){
+    if(done) return; done = true;
+    el.classList.add('out');
+    t2 = setTimeout(finish, FADE);
+  }
+  function skip(){
+    if(el.classList.contains('gone')) return;
+    clearTimeout(t1); clearTimeout(t2);
+    done = true; finish();             /* 한 번 탭 — 기다리지 않고 바로 닫는다 */
+  }
+  /* 탭 건너뛰기는 click단계에서 닫는다 — pointerdown에서 바로 닫으면 같은 터치의 click이
+     스플래시 뒤로 비켜난 잠금 키패드에 떨어져 숫자가 하나 찍힌다. */
+  el.addEventListener('click', function(e){ if(e) e.preventDefault(); skip(); });
+  el.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' ') skip(); });
+  t1 = setTimeout(beginFade, HOLD);
+  window.__splash = {
+    hold: HOLD, fade: FADE,
+    get visible(){ return !el.classList.contains('gone') && !el.classList.contains('out'); },
+    get done(){ return done; },
+    skip: skip,
+    el: el
+  };
+})();
+</script>
+
 <!-- ================= 🔒 잠금 화면 (lock-v2 · 2026-11-29 v56) =================
      잠금이 켜져 있으면 html[data-lock="1"] 로 이 화면이 첫 페인트부터 전체를 덮는다.
      지문(WebAuthn)이 등록돼 있으면 자동으로 한 번 확인 창을 띄우고, 동시에 6자리 키패드를 바로 쓸 수 있다.
      새로고침 시에는 세션이 살아 있으면 이 화면 자체가 뜨지 않는다. -->
-<div id="lockscr" role="dialog" aria-modal="true" aria-label="자산관리 잠금">
+<div id="lockscr" role="dialog" aria-modal="true" aria-label="가뛰삶 잠금">
   <div class="lk-wrap">
     <div class="lk-badge" aria-hidden="true">🔒</div>
-    <h1 class="lk-title">자산관리 잠금</h1>
+    <h1 class="lk-title">가뛰삶 잠금</h1>
     <p class="lk-sub" id="lk-sub">6자리 숫자를 눌러 주세요</p>
     <button type="button" class="lk-bio" id="lk-bio-btn" hidden>👆 지문으로 열기</button>
     <div class="lk-dots" id="lk-dots" aria-label="입력한 숫자"><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -2157,7 +2275,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · ⭐ 관심종목 탭 — 10종목 · 뉴스 · 60일 일봉 차트(5·20일선) (v69)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · 가뛰삶 — 첫 로딩 스플래시 · 하트 아이콘 (v70)</span></div>
     </div>
 
     <div class="sec">초기화</div>

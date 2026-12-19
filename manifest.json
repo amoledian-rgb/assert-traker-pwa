@@ -1,14 +1,14 @@
 {
-  "name": "내 자산관리",
-  "short_name": "자산관리",
-  "description": "이 폰에만 저장되는 개인 자산 기록 앱",
+  "name": "가뛰삶",
+  "short_name": "가뛰삶",
+  "description": "가슴 뛰는 삶을 살자",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F5F7FA",
+  "background_color": "#0d1729",
   "theme_color": "#1B365D",
   "icons": [
     {
@@ -24,7 +24,7 @@
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "./icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

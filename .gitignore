@@ -248,3 +248,9 @@ test_v69.py
 shots_v69/
 shots_v69_live/
 sites_v69/
+
+# 가뛰삶 이름 · 하트 아이콘 · 첫 로딩 스플래시 검증 (2026-12-19, v70 · splash-v1)
+test_v70.py
+shots_v70/
+shots_v70_live/
+sites_v70/
