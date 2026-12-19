@@ -254,3 +254,9 @@ test_v70.py
 shots_v70/
 shots_v70_live/
 sites_v70/
+
+# 🎀 귀여운 하트 아이콘 · 0.5초 스플래시 검증 (2026-12-19, v71 · splash-v2)
+test_v71.py
+shots_v71/
+shots_v71_live/
+sites_v71/

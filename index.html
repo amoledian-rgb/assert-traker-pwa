@@ -29,7 +29,7 @@
   }catch(e){}
 })();
 </script>
-<meta name="theme-color" content="#1B365D">
+<meta name="theme-color" content="#F2708C">
 <link rel="manifest" href="./manifest.json">
 <meta name="description" content="가뛰삶 — 가슴 뛰는 삶을 살자. 이 폰에만 저장되는 개인 자산 기록">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1085,50 +1085,65 @@
   .lk-in::placeholder{letter-spacing:.2em; color:#c3c9d4}
   .lk-err{margin:10px 0 0; font-size:14.5px; font-weight:700; color:#c02b30; line-height:1.45; word-break:keep-all}
   .lk-err:empty{display:none}
-  /* ================= 💓 첫 로딩 스플래시 (splash-v1 · 2026-12-19 v70) =================
+  /* ================= 💓 첫 로딩 스플래시 (splash-v2 · 2026-12-19 v71) =================
      앱을 열 때마다(새로 열기·새로고침) 잠금 화면(#lockscr, z 99999)보다 위에 잠깐 내려앉는다.
-     약 1.6초 뒤 스스로 페이드아웃(약 0.4초), 화면을 한 번 탭하면 기다리지 않고 바로 건너뛴다.
-     잠금 상태(data-lock)와 해제 규칙은 그대로 두고 잠금 화면 위를 잠깐 덮기만 한다. */
+     약 0.5초 유지 뒤 스스로 페이드아웃(약 0.25초) → 바로 지문/PIN 잠금 화면(또는 메인).
+     화면을 한 번 탭하면 기다리지 않고 바로 건너뛴다.
+     잠금 상태(data-lock)와 해제 규칙은 그대로 두고 잠금 화면 위를 잠깐 덮기만 한다.
+     v71: 파스텔 핑크·크림 바탕 + 귀여운 하트(새 앱 아이콘과 같은 분위기) + 더 크고 예쁜 두 줄 문구. */
   #splash-intro{
     position:fixed; inset:0; z-index:100000; display:flex; align-items:center; justify-content:center;
     padding:calc(env(safe-area-inset-top,0px) + 16px) 20px calc(env(safe-area-inset-bottom,0px) + 16px);
-    background:radial-gradient(115% 85% at 50% 36%, #1c2d4d 0%, #0e1a30 52%, #070c17 100%);
-    color:#fff; cursor:pointer; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
-    touch-action:manipulation; overflow:hidden; opacity:1; transition:opacity .42s ease;
+    background:
+      radial-gradient(80% 44% at 50% 26%, rgba(255,255,255,.94) 0%, rgba(255,255,255,0) 72%),
+      radial-gradient(125% 92% at 50% 46%, #ffe9ec 0%, #ffd7de 48%, #ffc3d0 100%);
+    color:#e2335f; cursor:pointer; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
+    touch-action:manipulation; overflow:hidden; opacity:1; transition:opacity .25s ease;
   }
+  /* 가장자리 은은한 반짝이 — 가운데 하트를 방해하지 않는 곳에만 */
+  #splash-intro::before, #splash-intro::after{
+    content:""; position:absolute; border-radius:50%; pointer-events:none;
+  }
+  #splash-intro::before{width:220px; height:220px; left:-72px; top:7%;
+    background:radial-gradient(circle, rgba(255,255,255,.8) 0%, rgba(255,255,255,0) 70%)}
+  #splash-intro::after{width:280px; height:280px; right:-96px; bottom:3%;
+    background:radial-gradient(circle, rgba(255,150,175,.34) 0%, rgba(255,150,175,0) 70%)}
   #splash-intro.out{opacity:0}
   #splash-intro.gone{display:none}
-  .sp-in{position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; width:100%; max-width:340px}
-  .sp-halo{position:absolute; top:-31px; left:50%; width:190px; height:190px; margin-left:-95px; border-radius:50%;
-    background:radial-gradient(circle, rgba(240,72,100,.42) 0%, rgba(240,72,100,.12) 45%, rgba(240,72,100,0) 72%);
-    pointer-events:none; animation:splashHalo 1.25s ease-out .05s both}
-  .sp-heart{position:relative; width:128px; height:128px;
-    filter:drop-shadow(0 0 22px rgba(244,84,110,.5)) drop-shadow(0 10px 20px rgba(0,0,0,.55));
-    animation:splashBeat 1.25s ease-in-out .05s both}
+  .sp-in{position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; width:100%; max-width:360px}
+  .sp-halo{position:absolute; top:-20px; left:50%; width:190px; height:190px; margin-left:-95px; border-radius:50%;
+    background:radial-gradient(circle, rgba(255,255,255,.96) 0%, rgba(255,214,224,.55) 46%, rgba(255,205,218,0) 72%);
+    pointer-events:none; animation:splashHalo .7s ease-out both}
+  .sp-heart{position:relative; width:136px; height:136px;
+    filter:drop-shadow(0 12px 18px rgba(214,64,100,.26));
+    animation:splashBeat .62s cubic-bezier(.22,.9,.3,1.25) both}
   .sp-heart svg{display:block; width:100%; height:100%}
   @keyframes splashBeat{
-    0%{transform:scale(.88); opacity:0}
-    16%{opacity:1; transform:scale(1)}
-    30%{transform:scale(1.09)}
-    46%{transform:scale(.985)}
-    60%{transform:scale(1.05)}
-    76%{transform:scale(1)}
+    0%{transform:scale(.74); opacity:0}
+    45%{opacity:1; transform:scale(1.1)}
+    72%{transform:scale(.97)}
     100%{transform:scale(1); opacity:1}
   }
   @keyframes splashHalo{
-    0%{opacity:0; transform:scale(.7)}
-    30%{opacity:1; transform:scale(1.06)}
-    55%{opacity:.62; transform:scale(.95)}
-    74%{opacity:.95; transform:scale(1.03)}
-    100%{opacity:.7; transform:scale(1)}
+    0%{opacity:0; transform:scale(.72)}
+    55%{opacity:1; transform:scale(1.06)}
+    100%{opacity:.85; transform:scale(1)}
   }
-  .sp-msg{margin:24px 0 0; font-size:clamp(25px, 6.8vw, 31px); font-weight:800; letter-spacing:-.02em; line-height:1.3;
-    color:#fff; text-shadow:0 0 20px rgba(255,120,142,.32); word-break:keep-all; animation:splashText .55s ease .18s both}
-  .sp-name{margin:13px 0 0; font-size:15.5px; font-weight:800; letter-spacing:.32em; text-indent:.32em; color:#E8C77E;
-    animation:splashText .55s ease .3s both}
-  .sp-skip{margin:36px 0 0; font-size:13.5px; font-weight:600; letter-spacing:.01em; color:#7c8dac;
-    animation:splashText .55s ease .45s both}
-  @keyframes splashText{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+  .sp-msg{margin:20px 0 0; font-size:clamp(31px, 9.4vw, 40px); font-weight:900; letter-spacing:-.035em; line-height:1.2;
+    background:linear-gradient(180deg,#ff7d9f 0%, #ef3d6b 46%, #c21e55 100%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:#e2335f;
+    filter:drop-shadow(0 1px 0 rgba(255,255,255,.95)) drop-shadow(0 9px 18px rgba(226,60,100,.28));
+    word-break:keep-all; animation:splashText .4s ease .04s both}
+  .sp-msg span{display:block}
+  .sp-name{margin:16px 0 0; display:inline-flex; align-items:center; gap:6px; padding:6px 15px 6px 13px; border-radius:999px;
+    background:rgba(255,255,255,.8); border:1.5px solid rgba(240,90,130,.45);
+    box-shadow:0 7px 16px -9px rgba(226,60,100,.55), inset 0 1px 0 rgba(255,255,255,.95);
+    font-size:16.5px; font-weight:900; letter-spacing:.24em; color:#d93a63;
+    animation:splashText .4s ease .1s both}
+  .sp-name::before{content:"♥"; font-size:15px; line-height:1; letter-spacing:0; color:#ff6e93}
+  .sp-skip{margin:26px 0 0; font-size:13.5px; font-weight:700; letter-spacing:.01em; color:#b2576f;
+    animation:splashText .4s ease .16s both}
+  @keyframes splashText{from{opacity:0; transform:translateY(7px)} to{opacity:1; transform:none}}
   @media (prefers-reduced-motion: reduce){
     .sp-heart, .sp-halo, .sp-msg, .sp-name, .sp-skip{animation:none}
   }
@@ -1146,43 +1161,48 @@
 </style>
 </head>
 <body>
-<!-- ================= 💓 첫 로딩 스플래시 (splash-v1 · 2026-12-19 v70) =================
+<!-- ================= 💓 첫 로딩 스플래시 (splash-v2 · 2026-12-19 v71) =================
      앱을 열 때마다(새로 열기·새로고침) 잠금 화면보다 위에 잠깐 떴다가 사라진다.
-     약 1.6초 뒤 스스로 페이드아웃, 화면을 한 번 탭하면 바로 건너뛴다.
+     약 0.5초 유지 뒤 스스로 페이드아웃(약 0.25초), 화면을 한 번 탭하면 바로 건너뛴다.
      잠금(data-lock)은 그대로 둔다 — 잠금 화면은 이 뒤에서 잠긴 채 기다린다. -->
 <div id="splash-intro" role="status" aria-label="가뛰삶 — 가슴 뛰는 삶을 살자" tabindex="-1">
   <div class="sp-in">
     <span class="sp-halo" aria-hidden="true"></span>
     <div class="sp-heart" aria-hidden="true">
-      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" focusable="false">
+      <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" focusable="false">
         <defs>
-          <linearGradient id="spHeartFill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#ff6a80"/>
-            <stop offset=".5" stop-color="#e22643"/>
-            <stop offset="1" stop-color="#9c0e28"/>
-          </linearGradient>
-          <linearGradient id="spHeartRim" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#ffe7bd"/>
-            <stop offset=".5" stop-color="#dfa45c"/>
-            <stop offset="1" stop-color="#f9dba2"/>
-          </linearGradient>
+          <radialGradient id="spHeartFill" cx="36%" cy="28%" r="82%">
+            <stop offset="0" stop-color="#ffc2cd"/>
+            <stop offset=".5" stop-color="#ff8a9f"/>
+            <stop offset="1" stop-color="#ef5a78"/>
+          </radialGradient>
         </defs>
-        <path d="M50 87 C 23 65, 8 47, 8 30.5 C 8 17, 18.5 8, 30.5 8 C 39.5 8, 46 13, 50 21 C 54 13, 60.5 8, 69.5 8 C 81.5 8, 92 17, 92 30.5 C 92 47, 77 65, 50 87 Z"
-              fill="url(#spHeartFill)" stroke="url(#spHeartRim)" stroke-width="3.2" stroke-linejoin="round"/>
-        <ellipse cx="33" cy="27" rx="11" ry="5.4" fill="#fff" opacity=".38" transform="rotate(-32 33 27)"/>
+        <path d="M60 103 C 36 83, 12 63, 12 42 C 12 26, 24 15, 38 15 C 47 15, 55 20, 60 29 C 65 20, 73 15, 82 15 C 96 15, 108 26, 108 42 C 108 63, 84 83, 60 103 Z"
+              fill="url(#spHeartFill)"/>
+        <ellipse cx="37" cy="32" rx="13" ry="6.5" fill="#fff" opacity=".5" transform="rotate(-30 37 32)"/>
+        <ellipse cx="89" cy="60" rx="7" ry="4" fill="#ff5f86" opacity=".32"/>
+        <ellipse cx="31" cy="60" rx="7" ry="4" fill="#ff5f86" opacity=".32"/>
+        <circle cx="45" cy="53" r="4.8" fill="#5a2a33"/>
+        <circle cx="75" cy="53" r="4.8" fill="#5a2a33"/>
+        <circle cx="43.4" cy="51.4" r="1.5" fill="#fff"/>
+        <circle cx="73.4" cy="51.4" r="1.5" fill="#fff"/>
+        <path d="M51.5 63 Q60 71.5 68.5 63" fill="none" stroke="#5a2a33" stroke-width="3.1" stroke-linecap="round"/>
+        <path d="M96 14 l2.4 5.6 5.6 2.4 -5.6 2.4 -2.4 5.6 -2.4 -5.6 -5.6 -2.4 5.6 -2.4 z" fill="#fff" opacity=".95"/>
+        <path d="M109 33 l1.4 3.3 3.3 1.4 -3.3 1.4 -1.4 3.3 -1.4 -3.3 -3.3 -1.4 3.3 -1.4 z" fill="#fff" opacity=".85"/>
       </svg>
     </div>
-    <p class="sp-msg" id="sp-msg">가슴 뛰는 삶을 살자</p>
+    <p class="sp-msg" id="sp-msg" aria-label="가슴 뛰는 삶을 살자"><span>가슴 뛰는</span> <span>삶을 살자</span></p>
     <p class="sp-name" id="sp-name">가뛰삶</p>
     <p class="sp-skip">화면을 탭하면 바로 열려요</p>
   </div>
 </div>
 <script>
-/* splash-v1 (2026-12-19 v70) — 첫 로딩 스플래시. 잠금(data-lock)·해제 규칙은 건드리지 않는다. */
+/* splash-v2 (2026-12-19 v71) — 첫 로딩 스플래시. 잠금(data-lock)·해제 규칙은 건드리지 않는다.
+   약 0.5초 유지(HOLD) → 약 0.25초 페이드아웃(FADE) → 바로 잠금 화면/메인. */
 (function(){
   var el = document.getElementById('splash-intro');
   if(!el) return;
-  var HOLD = 1600, FADE = 420, done = false, t1 = 0, t2 = 0;
+  var HOLD = 500, FADE = 250, done = false, t1 = 0, t2 = 0;
   function finish(){
     clearTimeout(t2);
     el.classList.add('out'); el.classList.add('gone');
@@ -2275,7 +2295,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · 가뛰삶 — 첫 로딩 스플래시 · 하트 아이콘 (v70)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · 가뛰삶 — 귀여운 하트 아이콘 · 0.5초 스플래시 (v71)</span></div>
     </div>
 
     <div class="sec">초기화</div>
