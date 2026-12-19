@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T15:20:10+09:00",
+ "updatedAt": "2026-12-19T16:06:26+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
+     "office": "국제뉴스",
+     "publishedAt": "2026-12-19T15:42:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZnFBTjE2dFpnb3ozM05ZaHdPSFp6V1hpblRCOEhEVFNBRGdzYkhvMWdVYjl0NXUxNlkxMUxDT1hrbnJlcmtWbTRMM3JRRzRmbk1ZTF9PWmR3MGQ0dWRzOFBId1k2V185NmZsR01R?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[서학개미 레이더] 앤트로픽 21일 편입…23일 PCE·GDP가 분수령",
      "office": "코인리더스",
      "publishedAt": "2026-12-19T14:49:55+09:00",
@@ -77,13 +84,6 @@
      "office": "게임톡",
      "publishedAt": "2026-12-19T11:53:01+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGU3hRWVVjWnh2QlZMVjhxZXYxclBuZzlhUXFzbjBzenQzWHB3VzVjSG16SjdnVmEtd0d5RkQ3M0pyNEszZHZGRzhqREhhZlpqM214SGZQTTVMMnkzMjR3SXM3VWlEQU1ZdFJjNQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 클로드의 안전 장치 강화… 사전 훈련 연구 차단 예정",
-     "office": "로이터",
-     "publishedAt": "2026-12-19T11:26:53+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2855999",
      "lang": "ko"
     }
    ]
@@ -122,10 +122,10 @@
      "lang": "ko"
     },
     {
-     "title": "＂엔비디아 추락할 때 매일 샀다＂…돈 좀 벌었다는 아이돌",
-     "office": "한국경제TV",
-     "publishedAt": "2026-12-19T13:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BZC1ON3BSekw0a2duaTlfVzl6Qk91cTFMRHFvV0xBWUVXX01rVTFxTlhhcVZqWWF2LWZZR2d3Q2I3bi03U1dZX1BLZ0cwMlBYR0M3Z3VIeFRIUjZtWUVzUmFNdVZraE5xZzFIdXhmRlE2bmhqVnZF?oc=5",
+     "title": "DeepSeek은 엔비디아와 화웨이 칩을 결합하면서도 가격은 그대로 유지합니다.",
+     "office": "Vietnam.vn",
+     "publishedAt": "2026-12-19T14:03:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWVFLNHBJLTFMd0lKZ0pUekNLeWlDaFJhcExOUzJxTmdaWVVNeXVtZ2tzTW9vajJsRzhmcnBnRDUzbmVsOUVZdGtRVUZ5V1ZyRXM1THhHRnFIV093aTh4a09HNTBJSm9IODlGR3Z0R2hYSmhOaEhVTnZrUzlNdDlWMmM3VVZudlVOTkhZ?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,10 +220,17 @@
    "market": "KR",
    "articles": [
     {
+     "title": "SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화",
+     "office": "웹이코노미",
+     "publishedAt": "2026-12-19T15:55:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uckNmTUVBOEQ5M1FZbXcxVlFXcVhZZ0swVjl0cDgydDZSZHZhYl9GU1J4aVg4X0YwYWU3QlBwMks0WG03UnFYeFNCa3E3Z05lT0s4NmpoMlBnTTNTUktJcGVWWjFINzFWVkpTU0J4TnUyZw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "경기도, 용인 반도체 방류수 55개 기준 강화…SK하이닉스 고삼저수지 우회",
-     "office": "유스연합",
-     "publishedAt": "2026-12-19T15:04:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90VzE5SHRNbFk5S1VxTG90Si1mdVo1eW1YTkxlMUVLejVLcGZDa2k5N2tsWnpWaUFKYlZuZWJBdXMxNlFlUlFmRG1HZS1VdzdMVjdZ?oc=5",
+     "office": "한국공공정책신문",
+     "publishedAt": "2026-12-19T15:05:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsNzlGWlp1U3lqX3hRck1GODEwWkVLOVAwc0xpUGpYcDBvMUg3a2FTdEJtWlVCUkF4cExPRXlWU3hTMHc?oc=5",
      "lang": "ko"
     },
     {
@@ -245,13 +252,6 @@
      "office": "미디어원",
      "publishedAt": "2026-12-19T14:34:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNKdVJHTEdmUEQ4Q2M1dE52NnNVdnBJTEhHenY5WWtxMVFjRUctcjZUU182OHp0ZGhRbHZabGdKcFhjdGhIaF9xRmhuMjNlcHo1dDdsMHkyVnpnai1pc3JYUWVvUmhGNldNQ3M2WE0tVlZYYmhfZFFiUHAzdGNDWmhyNHc4dFBrX0xoZTJfc3BtOG9q?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"SK하이닉스 단타로 좀 벌어, 오늘도 샀다\"…이창섭 '손해 안본다'는 투자원칙",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-19T13:57:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5aGVQSnhkd2ZrQjZYWEZ2NThLRWdXaXR1NHVZSlRDenpMRFE2TjJ2VXN6RU9pOEdZQlhfdkd5ZXI1S2Q3dXF6aURzTmtTZU5mTnhpOGdXSEVSdw?oc=5",
      "lang": "ko"
     }
    ]
@@ -332,10 +332,10 @@
      "lang": "ko"
     },
     {
-     "title": "엔키화이트햇, 해외 보안업체와 19억 규모 취약점 발굴 보안연구 계약",
-     "office": "FA저널",
-     "publishedAt": "2026-12-18T08:57:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OLXJCQy1uRmNpcEw0QzBfaHNaXzNDTHJlNVhoV1FGa3BISTNHMVZGNERVQlFCQW40bF95Qi1MS2dYMV9FdFA1bUhrcmxhOWUtelI2bUxjemNLeWUtNnhvV25JSGlhMm1lS0hz?oc=5",
+     "title": "특징주, 엔키화이트햇-정보보안 테마 상승세에 7.77% ↑",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-18T09:13:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HcW1Ubms5Q0pSNWdZeGQ5VXpLWmdrVnZ6Mzk4SWI5d05lZEc0N0FxSm9qcjVEeS10R2kwVzhDendGR1VmQWpOQy05Wm0wcWxpTmc?oc=5",
      "lang": "ko"
     }
    ]
