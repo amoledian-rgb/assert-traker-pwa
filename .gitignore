@@ -260,3 +260,8 @@ test_v71.py
 shots_v71/
 shots_v71_live/
 sites_v71/
+
+# 💗 평가기준일 위 상시 문구 · 스플래시 1초 검증 (2026-12-19, v72 · motto-v1 · splash-v3)
+test_v72.py
+shots_v72/
+shots_v72_live/
