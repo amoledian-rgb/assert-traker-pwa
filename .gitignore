@@ -233,3 +233,10 @@ sites_v64/
 test_v65.py
 shots_v65/
 sites_v65/
+
+# 관심종목 탭 · 뉴스 수집 검증 (2026-12-19, v68 · watch-v1 · news-v1)
+fetch_news.py
+news_watchlist.json
+test_v68.py
+shots_v68/
+sites_v68/
