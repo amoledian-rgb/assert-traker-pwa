@@ -265,3 +265,8 @@ sites_v71/
 test_v72.py
 shots_v72/
 shots_v72_live/
+
+# 💗 상단 문구 2배 확대 검증 (2026-12-19, v73 · motto-v2)
+test_v73.py
+shots_v73/
+shots_v73_live/

@@ -64,18 +64,20 @@
     color:#fff; padding:calc(env(safe-area-inset-top,0px) + 9px) 14px 11px;
     box-shadow:0 3px 14px rgba(13,23,41,.22);
   }
-  /* ---------- 상단 헤더 최상단 상시 문구 (motto-v1 · 2026-12-19 v72) ----------
-     '평가 기준일' 바로 위에 늘 보이는 한 줄 — 잠금 화면을 뺀 9탭 어디서나 같은 머리글에 있다. */
+  /* ---------- 상단 헤더 최상단 상시 문구 (motto-v1 · 2026-12-19 v72 → 2배 확대 v73) ----------
+     '평가 기준일' 바로 위에 늘 보이는 한 줄 — 잠금 화면을 뺀 9탭 어디서나 같은 머리글에 있다.
+     v73: 13.5px → clamp(26px, 7.6vw, 33px) (360≈27.4 · 390≈29.6 · 412≈31.3px, 약 2~2.3배) · 굵기 900.
+     실측(360/390/412)에서 한 줄·넘침 0을 확인하고 좌우 여백을 남긴 가장 큰 값으로 잡았다. */
   .h-motto{
-    display:flex; align-items:center; justify-content:center; gap:5px;
-    width:fit-content; max-width:100%; margin:0 auto 7px; padding:2px 11px 2px 9px;
-    border-radius:999px; background:rgba(255,110,147,.14); border:1px solid rgba(255,146,172,.36);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
-    color:#ffc6d3; font-size:13.5px; font-weight:800; letter-spacing:.02em; line-height:1.35;
+    display:flex; align-items:center; justify-content:center; gap:7px;
+    width:fit-content; max-width:100%; margin:0 auto 8px; padding:4px 16px 4px 13px;
+    border-radius:999px; background:rgba(255,110,147,.15); border:1px solid rgba(255,146,172,.4);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 2px 10px -6px rgba(255,110,147,.55);
+    color:#ffc6d3; font-size:clamp(26px, 7.6vw, 33px); font-weight:900; letter-spacing:.01em; line-height:1.22;
     white-space:nowrap; word-break:keep-all;
   }
-  .h-motto .hm-heart{font-size:11.5px; line-height:1; color:#ff7d9f; letter-spacing:0;
-    filter:drop-shadow(0 0 5px rgba(255,110,147,.55))}
+  .h-motto .hm-heart{font-size:.88em; line-height:1; color:#ff7d9f; letter-spacing:0;
+    filter:drop-shadow(0 0 7px rgba(255,110,147,.6))}
   .h-top{display:flex; gap:8px; align-items:flex-end}
   .h-field{flex:1; min-width:0; display:block}
   .h-field.sm{flex:0 0 112px}
@@ -2309,7 +2311,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · 가뛰삶 — 평가기준일 위 문구 상시 표시 · 스플래시 1초 (v72)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · 가뛰삶 — 상단 문구 2배 확대 (v73)</span></div>
     </div>
 
     <div class="sec">초기화</div>
