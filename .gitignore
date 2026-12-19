@@ -270,3 +270,8 @@ shots_v72_live/
 test_v73.py
 shots_v73/
 shots_v73_live/
+
+# 💗 상단 문구 중간 크기·볼드 해제 검증 (2026-12-19, v74 · motto-v3)
+test_v74.py
+shots_v74/
+shots_v74_live/
