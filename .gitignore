@@ -240,3 +240,11 @@ news_watchlist.json
 test_v68.py
 shots_v68/
 sites_v68/
+
+# 관심종목 60일 일봉 차트 · 수집 검증 (2026-12-19, v69 · candles-v1)
+#  — candles.json 은 앱이 읽는 공개 시세 데이터라 저장소에 올린다.
+fetch_candles.py
+test_v69.py
+shots_v69/
+shots_v69_live/
+sites_v69/
