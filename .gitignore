@@ -275,3 +275,9 @@ shots_v73_live/
 test_v74.py
 shots_v74/
 shots_v74_live/
+
+# 📊 요약 탭 계좌별 비교 — 주식 전거래일 · 코인 전일 (2026-12-20, v75 · cmp-v2)
+test_v75.py
+shots_v75/
+shots_v75_live/
+sites_v75/

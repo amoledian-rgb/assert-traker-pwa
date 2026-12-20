@@ -213,13 +213,16 @@
   .tag.coin{background:#fdf1e0; color:#b45309}   /* 코인 종목 태그 — 주식 KRW/USD 와 구분되는 앰버 계열 (v65) */
   /* 계좌별 요약의 업비트 코인 태그 — .acc-row .nm span 의 회색 글자가 이기지 않게 앰버를 지킨다 (v66) */
   .acc-row .nm b .tag.coin{background:#fdf1e0; color:#b45309}
-  /* ---------- 요약 탭: 계좌별 전날(직전 기록) 비교 (cmp-v1 · 2026-12-15 v64) ----------
+  /* ---------- 요약 탭: 계좌별 비교 — 주식 전거래일 · 코인 전일 (cmp-v1 · 2026-12-15 v64 → v75) ----------
      오류 점검이 목적이라 숫자는 원 단위로 정확히 쓰고, 좁은 화면에서 넘칠 때는 줄바꿈으로 흘려보낸다. */
+  .sec .cmpnw{white-space:nowrap}
+  .cmpmix{margin:0 0 2px; font-size:14.5px; font-weight:700; color:#8b93a4; line-height:1.45; word-break:keep-all}
+  .cmpf .ft small{font-size:14.5px; font-weight:700; color:#8b93a4}
   .cmphd{display:flex; align-items:flex-start; gap:8px}
   .cmpday{flex:1 1 auto; min-width:0; display:block}
   .cmpday>span{display:block; font-size:14.5px; font-weight:700; color:#8b93a4; margin-bottom:3px}
   .cmpday select{width:100%; height:38px; border:1px solid #dbe3ee; border-radius:10px; background:#fbfcfe;
-    color:#16233d; font-size:15.5px; font-weight:700; padding:0 8px; font-variant-numeric:tabular-nums}
+    color:#16233d; font-size:13.75px; font-weight:700; padding:0 4px; font-variant-numeric:tabular-nums}
   .cmpall{flex:0 0 auto; height:32px; margin-top:21px; padding:0 11px; border-radius:999px;
     border:1px solid #c3cbd9; background:#fff; color:#3b4a66; font-size:14.5px; font-weight:800; white-space:nowrap}
   .cmpall:active{background:#e8eef8}
@@ -2003,8 +2006,8 @@
     <div class="sec">계좌별 요약 <span id="sum-acctn">6개</span></div>
     <div class="card" id="s-accs"></div>
 
-    <!-- 계좌별 전날 비교 (cmp-v1 · 2026-12-15 v64) — 저장된 직전 기록과 계좌·세부 항목을 나란히 대조 -->
-    <div class="sec">계좌별 전날 비교 <span id="sum-cmp-when">—</span></div>
+    <!-- 계좌별 비교 (cmp-v2 · 2026-12-20 v75) — 주식은 전거래일, 코인(업비트)은 전일 기록과 대조 -->
+    <div class="sec">계좌별 비교 (전거래일 기준) <span id="sum-cmp-when">—</span></div>
     <div class="card" id="s-cmp">
       <div class="cmphd">
         <label class="cmpday"><span>비교 기준일</span>
@@ -2015,7 +2018,7 @@
       <div id="s-cmp-rows"></div>
       <div id="s-cmp-foot"></div>
     </div>
-    <p class="hint" style="margin:0 16px 18px">각 계좌의 <b>현재</b>(지금 화면의 값)와 <b>전날</b>(그 날짜에 저장된 기록)을 나란히 둡니다. 계좌를 누르면 <b>주식 평가액·예수금·투자원금</b>까지 하나씩 대조합니다. <b>업비트</b>는 코인 평가액·코인 예수금·투자원금(매입단가 입력분)을 같은 방식으로 비교합니다. 달러는 각 날짜의 환율로 환산하므로 달러자산 차이에는 환율 변동도 섞입니다.</p>
+    <p class="hint" style="margin:0 16px 18px">각 계좌의 <b>현재</b>(지금 화면의 값)와 <b>전거래일·전일</b> 기록을 나란히 둡니다. <b>주식</b>은 주말·휴장일을 건너뛴 <b>전거래일</b>(주말에는 마지막 거래일 종가를 그 앞 거래일과 비교), <b>업비트</b> 코인은 매일 거래하므로 <b>전일</b>(가장 가까운 이전 기록)과 비교합니다. 계좌를 누르면 <b>주식 평가액·예수금·투자원금</b>까지 대조하고, 위 <b>비교 기준일</b>에서 날짜를 고르면 주식·코인 모두 그 날짜와 비교합니다. 달러는 각 날짜의 환율로 환산하므로 달러자산 차이에는 환율 변동도 섞입니다.</p>
 
     <div class="sec">통화별 자산</div>
     <div class="card">
@@ -2312,7 +2315,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-19 · 가뛰삶 — 상단 문구 중간 크기·일반 굵기 (v74)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 계좌별 비교 주식 전거래일·코인 전일 기준 (v75)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -2743,6 +2746,8 @@ function loadHistory(){
     try{ window.localStorage.setItem(HIST_CACHE, JSON.stringify(pricesHistory)); }catch(e){}
     var made = autoBackfill(pricesHistory);
     if(made) persistSnapshots();
+    /* 거래일 달력이 준비됐으니 보고 있는 요약 탭의 전거래일 비교를 다시 그린다 (cmp-v2 · v75) */
+    if(typeof renderSummaryCmp === 'function' && activeTab === 'summary') renderSummaryCmp(compute());
     return made;
   }
   if(location.protocol === 'file:'){ histBusy = false; pricesHistory = cachedHistory(); autoBackfill(pricesHistory); persistSnapshots(); return; }
@@ -4062,14 +4067,20 @@ function fmtFx(v){
   return parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '.' + parts[1];
 }
 
-/* ---------- 요약: 계좌별 전날(직전 기록) 비교 (cmp-v1 · 2026-12-15 v64) ----------
-   "오류를 확인하고 싶어서" — 지금 화면의 계좌별 수치와 저장된 직전 기록을 나란히 두고
-   주식 평가액·예수금·투자원금까지 각각 대조한다.
-   · 비교 기준일 기본값 = 지금 기준일보다 앞선 기록 중 가장 가까운 날, 드롭다운으로 바꿀 수 있다
-   · 계좌는 지금 계좌 + 그 기록에만 있던 계좌를 모두 보여 있다 (이름 변경·누락 확인)
+/* ---------- 요약: 계좌별 비교 — 주식 전거래일 · 코인 전일 (cmp-v2 · 2026-12-20 v75) ----------
+   "앱에서 전일 비교 부분에 코인은 매일 거래하지만 주식은 주말에 쉬자나, 그러니 전거래일을 기준으로 하자"
+   · 주식 계좌: 전거래일에 해당하는 저장 기록과 비교한다.
+     - 지금 화면 주식값이 어느 거래일 것인지(anchor) 먼저 잡는다: 최신 화면이면 prices.json 의 날짜,
+       거래가 없던 토·일·휴장일에는 그 직전 마지막 거래일(예: 일요일이면 금요일 종가).
+       과거 기록을 보는 중이면 그 날짜 이하 마지막 거래일.
+     - 비교일 = anchor 바로 앞 거래일. 거래일 달력은 prices_history.json ∪ market_history.json 의 날짜를 쓰고,
+       달력이 없으면 토·일요일을 건너뛴 평일로 폴백한다.
+     - 예: 일 12-20(금 12-18 종가가 현재값) → 목 12-17 기록과 비교. 월 12-21 개장 뒤 → 금 12-18 기록과 비교.
+   · 업비트(코인) 계좌: 코인은 매일 거래 — 지금 기준일보다 앞선 가장 가까운 저장 기록(전일).
+   · 수동 선택: 드롭다운에서 날짜를 고르면 주식·코인 모두 그 날짜와 비교한다.
    · 달러는 각 날짜의 환율로 환산한다 — 달러자산 차이에는 환율 변동이 섞인다
    · 지금 화면의 수치를 바꾸지 않는다(읽기만 한다) — 계산도 compute() 와 스냅샷만 읽는다 */
-var cmpPickDate = null;     /* 사용자가 고른 비교 기준일 — 없거나 사라지면 직전 기록 */
+var cmpPickDate = null;     /* 사용자가 고른 비교 기준일 — 없거나 사라지면 자동(주식 전거래일 · 코인 전일) */
 var cmpOpen = {};           /* 계좌명 → 세부 펼침 (사용자가 누른 계좌만 담긴다) */
 
 function cmpNowDate(){ return viewingDate || (state && state.asOf) || todayKST(); }
@@ -4078,10 +4089,64 @@ function cmpDayGap(from, to){
   if(!isFinite(a) || !isFinite(b)) return 0;
   return Math.round((b - a) / 86400000);
 }
-function cmpDateLabel(d, cur, short){
-  var n = cmpDayGap(d, cur || cmpNowDate());
-  if(n <= 1) return (n === 1 ? '전날' : '기록') + ' (' + d + ')';
-  return '직전 기록 (' + d + (short ? '' : ' · ' + n + '일 전') + ')';
+function cmpShiftDay(d, n){
+  var t = Date.parse(String(d) + 'T00:00:00Z');
+  if(!isFinite(t)) return String(d);
+  return new Date(t + n * 86400000).toISOString().slice(0, 10);
+}
+function cmpWeekday(d){                                   /* 0=일 … 6=토 */
+  var t = Date.parse(String(d) + 'T00:00:00Z');
+  return isFinite(t) ? new Date(t).getUTCDay() : -1;
+}
+function cmpIsWeekend(d){ var w = cmpWeekday(d); return w === 0 || w === 6; }
+function cmpPrevWeekday(d){                               /* d 바로 앞 평일 (주말이면 금요일까지) */
+  var x = String(d), i = 0;
+  do { x = cmpShiftDay(x, -1); i++; } while(cmpIsWeekend(x) && i < 14);
+  return x;
+}
+function cmpShort(d){ return String(d || '').slice(5); }  /* YYYY-MM-DD → MM-DD */
+/* 주식 거래일 달력 — 실제 거래 기록이 있는 날짜(prices_history ∪ market_history) */
+function cmpTradeDays(){
+  var set = {};
+  try{
+    if(typeof pricesHistory !== 'undefined' && pricesHistory && pricesHistory.dates){
+      Object.keys(pricesHistory.dates).forEach(function(d){
+        if(/^\d{4}-\d{2}-\d{2}$/.test(d)) set[d] = 1;
+      });
+    }
+    if(typeof marketHist !== 'undefined' && marketHist && marketHist.dates){
+      Object.keys(marketHist.dates).forEach(function(d){
+        if(/^\d{4}-\d{2}-\d{2}$/.test(d)) set[d] = 1;
+      });
+    }
+  }catch(e){}
+  return set;
+}
+/* 지금 화면 주식 현재가의 거래일 — prices.json 의 date (없으면 null) */
+function cmpPriceDate(){
+  try{
+    var d = (typeof pricesInfo !== 'undefined' && pricesInfo && pricesInfo.date) ? String(pricesInfo.date) : '';
+    return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+  }catch(e){ return null; }
+}
+/* 주식 현재값의 기준 거래일(anchor) — 이 날의 가격으로 화면이 그려져 있다
+   · 과거 기록을 보는 중: 그 날짜 이하 마지막 거래일
+   · 최신 화면: prices.json 의 날짜(오늘이하일 때). 주말·휴장일이면 그 값이 마지막 거래일 그대로.
+   · 장중처럼 아직 달력에 없는 오늘이 prices.json 날짜면 오늘을 거래일로 본다. */
+function cmpStockAnchor(curD){
+  var keys = Object.keys(cmpTradeDays());
+  var pd = cmpPriceDate();
+  if(viewingDate){
+    var le = keys.filter(function(d){ return d <= curD; });
+    if(le.length){ le.sort(); return le[le.length - 1]; }
+    return cmpIsWeekend(curD) ? cmpPrevWeekday(cmpShiftDay(curD, 1)) : curD;
+  }
+  var ref = (pd && pd <= curD) ? pd : curD;
+  var cand = keys.filter(function(d){ return d <= ref; });
+  if(pd && pd <= curD && !cmpIsWeekend(pd)) cand.push(pd);
+  if(cand.length){ cand.sort(); return cand[cand.length - 1]; }
+  /* 거래일 달력이 없으면(오프라인에 캐시도 없음) — 주말은 직전 금요일, 평일은 그날 */
+  return cmpIsWeekend(ref) ? cmpPrevWeekday(cmpShiftDay(ref, 1)) : ref;
 }
 /* 지금 기준일보다 앞선 저장 기록일 — 가까운 날부터 */
 function cmpPastDates(){
@@ -4091,6 +4156,29 @@ function cmpPastDates(){
   });
   out.sort(); out.reverse();
   return out;
+}
+/* 주식 자동 비교일 — anchor 바로 앞 거래일 중 저장 기록이 있는 가장 가까운 날 */
+function cmpStockPick(curD, list){
+  var anchor = cmpStockAnchor(curD);
+  var T = cmpTradeDays(), hasCal = Object.keys(T).length > 0;
+  var before = list.filter(function(d){ return d < anchor; });
+  if(!before.length) return null;
+  var trade = before.filter(function(d){ return hasCal ? !!T[d] : !cmpIsWeekend(d); });
+  if(trade.length) return trade[0];
+  /* 달력이 없거나 달력 날짜와 기록이 안 맞으면 — 토·일요일만 빼고 평일로 폴백 */
+  var wd = before.filter(function(d){ return !cmpIsWeekend(d); });
+  if(wd.length) return wd[0];
+  return before[0];       /* 평일 기록이 아예 없을 때만 가장 가까운 이전 기록 */
+}
+function cmpDateLabel(d, cur, short){
+  var n = cmpDayGap(d, cur || cmpNowDate());
+  if(n <= 1) return (n === 1 ? '전날' : '기록') + ' (' + d + ')';
+  return '직전 기록 (' + d + (short ? '' : ' · ' + n + '일 전') + ')';
+}
+function cmpOptLabel(d, cur){                             /* 드롭다운 선택지 — 요일을 함께 */
+  var wd = '일월화수목금토'.charAt(cmpWeekday(d));
+  var n = cmpDayGap(d, cur);
+  return d + (wd ? ' (' + wd + ')' : '') + (n === 1 ? ' · 전날' : (n > 1 ? ' · ' + n + '일 전' : ''));
 }
 /* 한 기록의 계좌별 수치 — 종목 평가액과 달러 예수금을 그 기록의 환율로 계산한다.
    계좌·보유가 비어 있거나 옛 포맷이어도 터지지 않게 숫자로만 더한다 (없는 계좌는 그 계좌 행이 없다) */
@@ -4131,7 +4219,7 @@ function cmpSnapAccounts(snap){
   });
   return { fx:fx, map:map, order:order, accAssets:accAssets, coin:coinEvalOf(snap && snap.coins) };
 }
-/* 증감률 — 전날이 0이면 오늘 금액이 있을 때만 '신규', 둘 다 0이면 '—' */
+/* 증감률 — 비교일이 0이면 오늘 금액이 있을 때만 '신규', 둘 다 0이면 '—' */
 function cmpRate(curV, prevV){
   if(!(prevV > 0)) return (curV > 0) ? '신규' : '—';
   return pctS((curV - prevV) / prevV);
@@ -4141,8 +4229,8 @@ function cmpDeltaI(curV, prevV){
   var d = curV - prevV;
   return '<i class="' + cls(d) + '">' + signed(d) + '</i>';
 }
-/* 세부 한 줄 — 항목명 + 증감액, 그리고 현재/전날 값 (옛 기록에 없는 값은 null) */
-function cmpDetRow(label, curV, prevV, curUsd, prevUsd){
+/* 세부 한 줄 — 항목명 + 증감액, 그리고 현재/비교일 값 (옛 기록에 없는 값은 null) */
+function cmpDetRow(label, curV, prevV, curUsd, prevUsd, prevLabel){
   var d = (curV == null || prevV == null) ? null : curV - prevV;
   function val(v, u){
     if(v == null) return '—';
@@ -4151,14 +4239,18 @@ function cmpDetRow(label, curV, prevV, curUsd, prevUsd){
   return '<div class="cmpd"><div class="dt2"><span>' + esc(label) + '</span>' +
     (d == null ? '<i class="flat">—</i>' : '<i class="' + cls(d) + '">' + signed(d) + '</i>') + '</div>' +
     '<div class="dv"><span>현재 ' + val(curV, curUsd) + '</span>' +
-    '<span>전날 ' + val(prevV, prevUsd) + '</span></div></div>';
+    '<span>' + esc(prevLabel || '전날') + ' ' + val(prevV, prevUsd) + '</span></div></div>';
 }
 function renderSummaryCmp(m){
   var rowsEl = document.getElementById('s-cmp-rows');
   if(!rowsEl) return;
   m = m || compute();
   var curD = cmpNowDate(), list = cmpPastDates();
-  var pick = (cmpPickDate && list.indexOf(cmpPickDate) >= 0) ? cmpPickDate : (list.length ? list[0] : null);
+  var manual = !!(cmpPickDate && list.indexOf(cmpPickDate) >= 0);
+  var stockPick = manual ? cmpPickDate : cmpStockPick(curD, list);
+  var coinPick  = manual ? cmpPickDate : (list.length ? list[0] : null);
+  if(!stockPick) stockPick = coinPick;      /* 주식 후보가 없으면 코인 기록으로라도 보여 준다 */
+  if(!coinPick) coinPick = stockPick;
   var whenEl = document.getElementById('sum-cmp-when'), selEl = document.getElementById('s-cmp-sel'),
       fxEl = document.getElementById('s-cmp-fx'), footEl = document.getElementById('s-cmp-foot'),
       allEl = document.getElementById('s-cmp-all');
@@ -4166,12 +4258,15 @@ function renderSummaryCmp(m){
     if(!list.length){ selEl.innerHTML = '<option>기록 없음</option>'; selEl.disabled = true; }
     else{
       selEl.disabled = false;
-      selEl.innerHTML = list.map(function(d){
-        return '<option value="' + d + '"' + (d === pick ? ' selected' : '') + '>' +
-               esc(cmpDateLabel(d, curD, true)) + '</option>';
-      }).join('');
+      selEl.innerHTML = '<option value="auto"' + (!manual ? ' selected' : '') +
+        '>자동 · 주식 전거래일/코인 전일</option>' +
+        list.map(function(d){
+          return '<option value="' + d + '"' + (manual && d === cmpPickDate ? ' selected' : '') + '>' +
+                 esc(cmpOptLabel(d, curD)) + '</option>';
+        }).join('');
     }
   }
+  var pick = stockPick || coinPick;
   if(allEl) allEl.style.display = pick ? '' : 'none';
   if(fxEl) fxEl.innerHTML = '';
   if(footEl) footEl.innerHTML = '';
@@ -4181,14 +4276,32 @@ function renderSummaryCmp(m){
       '추이 탭에서 날짜를 저장하면 그 기록과 비교할 수 있습니다.</div>';
     return;
   }
-  if(whenEl) whenEl.textContent = cmpDateLabel(pick, curD);
-  var snap = (state.snapshots || {})[pick], prev = cmpSnapAccounts(snap);
+  var samePick = stockPick === coinPick;
+  var stockTag = manual ? '비교일' : '전거래일', coinTag = manual ? '비교일' : '전일';
+  /* 헤더 부제 — 주식 전거래일과 코인 전일 날짜를 한눈에 (같으면 한 날짜만) */
+  if(whenEl){
+    /* 날짜의 하이픈에서 줄이 끊기지 않게 날짜만 nowrap 스팬으로 감싼다 */
+    var dsp = function(v){ return '<span class="cmpnw">' + esc(v) + '</span>'; };
+    if(manual) whenEl.innerHTML = '직접 선택 (' + dsp(stockPick) + ')';
+    else if(samePick) whenEl.innerHTML = '주식 전거래일 · 코인 전일 (' + dsp(stockPick) + ')';
+    else whenEl.innerHTML = '주식 전거래일 (' + dsp(stockPick) + ') · 코인 전일 (' + dsp(coinPick) + ')';
+  }
+  var snap = (state.snapshots || {})[stockPick], prev = cmpSnapAccounts(snap);
+  var cSnap = (state.snapshots || {})[coinPick], cPrev = cmpSnapAccounts(cSnap);
   var fxNow = num(state.fx), fxPrev = prev.fx;
-  /* 환율 줄 — 달러자산 차이에 환율 변동이 섞이는 것을 알 수 있게 (환율이 같으면 그렇다고 적어 준다) */
+  /* 환율 줄 — 달러자산(주식 계좌) 차이에는 환율 변동이 섞인다. 환율은 주식 기록의 것을 쓴다. */
   if(fxEl){
-    fxEl.innerHTML = (Math.abs(fxNow - fxPrev) < 0.005)
-      ? '환율 ' + fmtFx(fxPrev) + '원 · 그 기록과 같은 환율'
-      : '환율 ' + fmtFx(fxPrev) + '원 → ' + fmtFx(fxNow) + '원 (' + won2s(fxNow - fxPrev) + ') · 달러자산 차이에는 환율 변동이 섞입니다';
+    var fxTxt;
+    if(samePick){
+      fxTxt = (Math.abs(fxNow - fxPrev) < 0.005)
+        ? '환율 ' + fmtFx(fxPrev) + '원 · 그 기록과 같은 환율'
+        : '환율 ' + fmtFx(fxPrev) + '원 → ' + fmtFx(fxNow) + '원 (' + won2s(fxNow - fxPrev) + ') · 달러자산 차이에는 환율 변동이 섞입니다';
+    }else if(Math.abs(fxNow - fxPrev) < 0.005){
+      fxTxt = '환율 ' + fmtFx(fxNow) + '원 · 주식 기록(' + stockPick + ')도 같은 환율';
+    }else{
+      fxTxt = '환율 ' + fmtFx(fxPrev) + '원 (' + stockPick + ') → ' + fmtFx(fxNow) + '원 (' + won2s(fxNow - fxPrev) + ') · 달러자산 차이에는 환율 변동이 섞입니다';
+    }
+    fxEl.innerHTML = fxTxt;
   }
   var curMap = {};
   m.accounts.forEach(function(a){ curMap[a.name] = a; });
@@ -4204,10 +4317,10 @@ function renderSummaryCmp(m){
   var html = '', shown = 0, hidden = 0, allOpen = true;
   /* 업비트(코인)도 한 계좌로 — 목록·합계·점검 줄을 같은 기준으로 맞춘다 (upbit-acct-v1 · v66) */
   /* 옛 기록은 코인 기록 자체가 없다 — 0원과 구분해 '—'로 보여 준다 */
-  var prevCoinKnown = !!(snap && snap.coins);
-  var curCoin = m.coinAll, prevCoin = prevCoinKnown ? (prev.coin.eval + prev.coin.cash) : 0;
+  var prevCoinKnown = !!(cSnap && cSnap.coins);
+  var curCoin = m.coinAll, prevCoin = prevCoinKnown ? (cPrev.coin.eval + cPrev.coin.cash) : 0;
   var curCoinCost = m.coin.hasCost ? m.coin.cost : 0;
-  var prevCoinCost = (prevCoinKnown && prev.coin.hasCost) ? prev.coin.cost : 0;
+  var prevCoinCost = (prevCoinKnown && cPrev.coin.hasCost) ? cPrev.coin.cost : 0;
   var COIN_ACC = '업비트';
   order.forEach(function(name){
     var c = curMap[name] || null, p = prev.map[name] || null;
@@ -4234,19 +4347,19 @@ function renderSummaryCmp(m){
         '<span class="' + cls(d) + '">' + cmpRate(cT, pT) + '</span></div></div>' +
       '<div class="cv">' +
         '<span class="now">현재 <b>' + (c ? won(cT) : '없음') + '</b></span>' +
-        '<span>전날 <b>' + (p ? won(pT) : '없음') + '</b></span>' +
+        '<span>' + esc(stockTag) + ' <b>' + (p ? won(pT) : '없음') + '</b></span>' +
       '</div>' +
       /* 값이 비어 있던 종목 안내는 접었을 때도 보이게 세부 밖에 둔다 */
       (curMiss[name] ? '<div class="cmp-note">현재 화면의 현재가가 비어 있는 종목 ' + curMiss[name] + '건은 0원으로 계산했습니다</div>' : '') +
-      ((p && p.miss) ? '<div class="cmp-note">' + esc(pick) + ' 기록에서 현재가가 비어 있던 종목 ' + p.miss + '건은 0원으로 계산했습니다</div>' : '');
+      ((p && p.miss) ? '<div class="cmp-note">' + esc(stockPick) + ' 기록에서 현재가가 비어 있던 종목 ' + p.miss + '건은 0원으로 계산했습니다</div>' : '');
     if(open){
       html += '<div class="cmp-det">' +
-        cmpDetRow('주식 평가액', c ? c.stock : null, p ? p.stock : null) +
-        cmpDetRow('원화 예수금', c ? c.cashKrw : null, (p && p.hasAcc) ? p.cashKrw : null) +
+        cmpDetRow('주식 평가액', c ? c.stock : null, p ? p.stock : null, null, null, stockTag) +
+        cmpDetRow('원화 예수금', c ? c.cashKrw : null, (p && p.hasAcc) ? p.cashKrw : null, null, null, stockTag) +
         cmpDetRow('달러 예수금 (원화 환산)', c ? c.cashUsd * fxNow : null,
                   (p && p.hasAcc) ? p.cashUsd * fxPrev : null,
-                  c ? usd(c.cashUsd) : null, (p && p.hasAcc) ? usd(p.cashUsd) : null) +
-        cmpDetRow('투자원금', c ? num(c.principal) : null, (p && p.hasAcc) ? num(p.principal) : null) +
+                  c ? usd(c.cashUsd) : null, (p && p.hasAcc) ? usd(p.cashUsd) : null, stockTag) +
+        cmpDetRow('투자원금', c ? num(c.principal) : null, (p && p.hasAcc) ? num(p.principal) : null, null, null, stockTag) +
         '</div>';
     }
     html += '</div>';
@@ -4265,19 +4378,19 @@ function renderSummaryCmp(m){
     html += '<div class="cmp-row' + (copen ? ' open' : '') + '" data-cmp-acc="' + COIN_ACC + '"' +
       ' role="button" tabindex="0" aria-expanded="' + (copen ? 'true' : 'false') + '">' +
       '<div class="ct"><div class="cn"><b>업비트</b><span class="tag coin">코인</span>' +
-        (prevCoinKnown ? '' : '<span class="tag">전날 코인 기록 없음</span>') +
+        (prevCoinKnown ? '' : '<span class="tag">' + esc(coinTag) + ' 코인 기록 없음</span>') +
         '<i class="cmpchev">' + (copen ? '▴' : '▾') + '</i></div>' +
       '<div class="cd">' + cDlt + '</div></div>' +
       '<div class="cv">' +
         '<span class="now">현재 <b>' + won(curCoin) + '</b></span>' +
-        '<span>전날 <b>' + (prevCoinKnown ? won(prevCoin) : '—') + '</b></span>' +
+        '<span>' + esc(coinTag) + ' <b>' + (prevCoinKnown ? won(prevCoin) : '—') + '</b></span>' +
       '</div>';
     if(copen){
       html += '<div class="cmp-det">' +
-        cmpDetRow('코인 평가액', m.coinEval, prevCoinKnown ? prev.coin.eval : null) +
-        cmpDetRow('코인 예수금', m.coinCash, prevCoinKnown ? prev.coin.cash : null) +
+        cmpDetRow('코인 평가액', m.coinEval, prevCoinKnown ? cPrev.coin.eval : null, null, null, coinTag) +
+        cmpDetRow('코인 예수금', m.coinCash, prevCoinKnown ? cPrev.coin.cash : null, null, null, coinTag) +
         cmpDetRow('투자원금 (매입단가 입력분)', m.coin.hasCost ? m.coin.cost : null,
-                  (prevCoinKnown && prev.coin.hasCost) ? prev.coin.cost : null) +
+                  (prevCoinKnown && cPrev.coin.hasCost) ? cPrev.coin.cost : null, null, null, coinTag) +
         '</div>';
     }
     html += '</div>';
@@ -4288,20 +4401,25 @@ function renderSummaryCmp(m){
   rowsEl.innerHTML = html + ((shown && hidden) ? '<div class="cmp-more">0원 계좌 ' + hidden + '개는 표시하지 않습니다</div>' : '');
   if(allEl && shown) allEl.textContent = allOpen ? '세부 접기' : '세부 펼치기';
 
-  /* 합계 점검 — 주식 계좌 합계 + 업비트가 요약 총자산과 맞는지, 전날 기록의 저장 총자산이 다시 계산한 값과 맞는지 */
+  /* 합계 점검 — 주식 계좌 합계 + 업비트가 요약 총자산과 맞는지, 기록의 저장 총자산이 다시 계산한 값과 맞는지.
+     주식 기록일과 코인 기록일이 다를 수 있어 각각의 기준일을 함께 적는다. */
   var curAcc = m.accAssets, prevAcc = prev.accAssets;
-  var curTot = m.totalAssets, prevTot = prevAcc + prev.coin.eval + prev.coin.cash;
-  var stored = num(snap && snap.total);
-  var f = '<div class="cmpf"><div class="ft"><span>주식 계좌 합계</span>' + cmpDeltaI(curAcc, prevAcc) + '</div>' +
-    '<div class="fv"><span>현재 <b>' + won(curAcc) + '</b></span><span>전날 <b>' + won(prevAcc) + '</b></span></div></div>';
+  var curTot = m.totalAssets, prevTot = prevAcc + prevCoin;
+  var f = '<div class="cmpmix">합계 비교 (' +
+    (samePick ? esc(stockPick) + ' 기록 기준'
+              : '주식 ' + esc(stockPick) + ' · 코인 ' + esc(coinPick) + ' 기준') + ')</div>';
+  f += '<div class="cmpf"><div class="ft"><span>주식 계좌 합계</span>' + cmpDeltaI(curAcc, prevAcc) + '</div>' +
+    '<div class="fv"><span>현재 <b>' + won(curAcc) + '</b></span><span>' + esc(stockTag) + ' <b>' + won(prevAcc) + '</b></span></div></div>';
   if(curCoin || prevCoin || !prevCoinKnown){
     f += '<div class="cmpf"><div class="ft"><span>업비트 (코인)</span>' +
       (prevCoinKnown ? cmpDeltaI(curCoin, prevCoin) : '<i class="flat">—</i>') + '</div>' +
       '<div class="fv"><span>현재 <b>' + won(curCoin) + '</b></span>' +
-      '<span>전날 <b>' + (prevCoinKnown ? won(prevCoin) : '—') + '</b></span></div></div>';
+      '<span>' + (prevCoinKnown ? esc(coinTag) + ' <b>' + won(prevCoin) + '</b>' : '—') + '</span></div></div>';
   }
-  f += '<div class="cmpf tot"><div class="ft"><span>총자산</span>' + cmpDeltaI(curTot, prevTot) + '</div>' +
-    '<div class="fv"><span>현재 <b>' + won(curTot) + '</b></span><span>전날 <b>' + won(prevTot) + '</b></span></div></div>';
+  f += '<div class="cmpf tot"><div class="ft"><span>총자산' +
+    (samePick ? '' : ' <small>(' + esc(cmpShort(stockPick)) + ' + ' + esc(cmpShort(coinPick)) + ' 합산)</small>') +
+    '</span>' + cmpDeltaI(curTot, prevTot) + '</div>' +
+    '<div class="fv"><span>현재 <b>' + won(curTot) + '</b></span><span>' + (samePick ? esc(stockTag) : '기준 합산') + ' <b>' + won(prevTot) + '</b></span></div></div>';
   var chk = '', warn = false, sumNow = curAcc + curCoin;
   if(Math.round(sumNow) !== Math.round(curTot)){
     warn = true;
@@ -4310,13 +4428,24 @@ function renderSummaryCmp(m){
   }else{
     chk = '<span class="ok">✓ 주식 계좌 합계 + 업비트 = 요약 총자산 ' + won(curTot) + '</span>';
   }
-  if(stored && Math.round(stored) !== Math.round(prevTot)){
-    warn = true;
-    chk += '<br>' + esc(pick) + ' 기록의 저장 총자산 ' + won(stored) +
-           ' · 계좌로 다시 계산하면 ' + won(prevTot) + ' (차 ' + signed(prevTot - stored) + ')';
+  /* 기록의 저장 총자산과 다시 계산한 값이 다르면 경고 — 기록일이 다르면 기록마다 따로 확인한다 */
+  function cmpStoredChk(label, sSnap, sPrev){
+    var stored = num(sSnap && sSnap.total);
+    if(!stored) return;
+    var calc = sPrev.accAssets + (sSnap.coins ? sPrev.coin.eval + sPrev.coin.cash : 0);
+    if(Math.round(stored) !== Math.round(calc)){
+      warn = true;
+      chk += '<br>' + esc(label) + ' 기록의 저장 총자산 ' + won(stored) +
+             ' · 계좌로 다시 계산하면 ' + won(calc) + ' (차 ' + signed(calc - stored) + ')';
+    }
+  }
+  if(samePick) cmpStoredChk(stockPick, snap, prev);
+  else{
+    cmpStoredChk(stockPick, snap, prev);
+    if(coinPick !== stockPick) cmpStoredChk(coinPick, cSnap, cPrev);
   }
   if(!prevCoinKnown && curCoin){
-    chk += '<br>' + esc(pick) + ' 기록에는 코인 기록이 없어 업비트를 0원으로 계산했습니다';
+    chk += '<br>' + esc(coinPick) + ' 기록에는 코인 기록이 없어 업비트를 0원으로 계산했습니다';
   }
   f += '<div class="cmp-chk' + (warn ? ' warn' : '') + '">' + chk + '</div>';
   if(footEl) footEl.innerHTML = f;
@@ -6665,7 +6794,8 @@ bindChips('KRW'); bindChips('USD');
   if(!card) return;
   var sel = document.getElementById('s-cmp-sel');
   if(sel) sel.addEventListener('change', function(){
-    cmpPickDate = sel.value;
+    /* 'auto' = 주식 전거래일 · 코인 전일 자동 / 날짜 = 주식·코인 모두 그 날짜와 비교 (v75) */
+    cmpPickDate = (sel.value && sel.value !== 'auto') ? sel.value : null;
     renderSummaryCmp(compute());
   });
   var all = document.getElementById('s-cmp-all');
@@ -7958,7 +8088,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-12-19T16:06:25+09:00",
+ "updatedAt": "2026-12-20T06:16:44+09:00",
  "bizdate": "20261218",
  "sections": {
   "index": {
@@ -8022,11 +8152,11 @@ var MARKET_INLINE = {
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 27345,
+     "value": 27370.68,
      "change": null,
      "pct": null,
      "tradingValue": null,
-     "asOf": "2026-12-18T09:05:00-06:00",
+     "asOf": "2026-12-18T16:00:00-06:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
      "statusText": "장마감",
@@ -8394,35 +8524,35 @@ var MARKET_INLINE = {
    "note": "난방유는 네이버 증권 원자재 시세에서 받지 못했습니다"
   },
   "crypto": {
-   "asOf": "2026-12-19T15:32:06+09:00",
+   "asOf": "2026-12-20T06:08:54+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 47000.01,
-     "change": 1192.93,
-     "pct": 2.6,
+     "value": 47073.31,
+     "change": 1266.23,
+     "pct": 2.76,
      "unit": "USDT",
-     "asOf": "2026-12-19T15:32:06+09:00"
+     "asOf": "2026-12-20T06:08:54+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1570,
-     "change": 49.88,
-     "pct": 3.28,
+     "value": 1532.19,
+     "change": 12.07,
+     "pct": 0.79,
      "unit": "USDT",
-     "asOf": "2026-12-19T14:46:19+09:00"
+     "asOf": "2026-12-20T03:08:37+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 59.43,
-     "change": 2.59,
-     "pct": 4.56,
+     "value": 60.42,
+     "change": 3.58,
+     "pct": 6.3,
      "unit": "USDT",
-     "asOf": "2026-12-19T13:48:23+09:00"
+     "asOf": "2026-12-19T20:34:47+09:00"
     }
    ],
    "ready": true,
@@ -8468,33 +8598,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-12-19T16:06:24+09:00",
+  "asOf": "2026-12-20T06:16:41+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1345,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 63789000.0,
-    "usdt": 47071.38,
-    "pct24": 4.931,
-    "kimp": 0.75
+    "krw": 64133000.0,
+    "usdt": 47252.16,
+    "pct24": 3.763,
+    "kimp": 0.91
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2121000.0,
-    "usdt": 1565.46,
-    "pct24": 9.354,
-    "kimp": 0.73
+    "krw": 2116000.0,
+    "usdt": 1559.11,
+    "pct24": 4.353,
+    "kimp": 0.91
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 81450.0,
-    "usdt": 60.11,
-    "pct24": 7.84,
-    "kimp": 0.74
+    "krw": 81750.0,
+    "usdt": 60.24,
+    "pct24": 5.425,
+    "kimp": 0.9
    }
   ],
   "ready": true,
@@ -8504,7 +8634,7 @@ var MARKET_INLINE = {
 /* 빌드할 때 news.json 내용을 그대로 넣어 둔다 — 파일 하나로 열거나 오프라인일 때 마지막 관심종목 뉴스 (v68) */
 var NEWS_INLINE = {
  "version": 1,
- "updatedAt": "2026-12-19T16:06:26+09:00",
+ "updatedAt": "2026-12-20T06:16:45+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -8556,38 +8686,38 @@ var NEWS_INLINE = {
    "market": "US",
    "articles": [
     {
-     "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
-     "office": "국제뉴스",
-     "publishedAt": "2026-12-19T15:42:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZnFBTjE2dFpnb3ozM05ZaHdPSFp6V1hpblRCOEhEVFNBRGdzYkhvMWdVYjl0NXUxNlkxMUxDT1hrbnJlcmtWbTRMM3JRRzRmbk1ZTF9PWmR3MGQ0dWRzOFBId1k2V185NmZsR01R?oc=5",
+     "title": "오픈AI·앤트로픽·구글, AI 안전 인력 최소 24명 이탈",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-20T06:03:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGYkxaaUFsRmdFek4tUGZWUlpMb0VmSFZUVWJ0SVFWazJDSWQ1cmVjQWNTM3J5YThtVjdzSkFBRE1uV0gxMjhidjY3T2pPdHd30gFWQVVfeXFMTnNLeGw1aW5hVXV1WlZfVkRhVl9hMlNHT0gwc0N2MG9JNzlzd1ozMmlIc1N3cnRNZENJX3BSd3hZMm1PVDJhbU9BQ2xDNGl2TlJpQllDeHc?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[서학개미 레이더] 앤트로픽 21일 편입…23일 PCE·GDP가 분수령",
-     "office": "코인리더스",
-     "publishedAt": "2026-12-19T14:49:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zSXJiX1d4MVBPTlI4Y2NTX1FUSTlRcExKcS04aWpTUmRIbXdLLW10VkZFUm1tYUV0ZHZQMEdmYW9rMWw1bnN6WHN3?oc=5",
+     "title": "中 AI 베끼기에 칼빼든 앤트로픽…\"기술격차 불과 6∼12개월\"",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-20T05:42:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBORnZkOEhDam1GYnVCeHZMZDRKc1RHdndabWREMy1EaHBtRXgwRXlrdVlxejBxcDdHV0p0WjI2eEtIR0UyWjVHOWJIUDBwMkJ0RUE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "앤트로픽, 클로드 '빠른 쓰기' 베타 공개…거의 모든 앱에서 말로 입력",
-     "office": "머니앤로",
-     "publishedAt": "2026-12-19T13:20:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QdzB3QVZCSmp1UGluelcwTklFMC1rR2N4eGc5VEdLWEQtSHFraWpmemlTY2NKbktfS1NYOXFVMjEtNEFyaEtfZzNjZFh4TlJITEtmT2lJSWxFOWUtb3VCbVZaTDhmdzMxaENPZg?oc=5",
+     "title": "오픈AI·앤트로픽·구글서 AI 안전 인력 최소 24명 떠나",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-20T05:19:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44QjZjTkpNWG9fMS1mQ2xSVTlsSFlRWnFVdWg5d0tJZUtHSE9wZWROTEdScDdaeVU2MFRybXhFWC1xVXY0MWhlNl9mZXdKNmlEWHFIREtoWGs?oc=5",
      "lang": "ko"
     },
     {
-     "title": "서학개미, 이달 美증시 3조 순매수…엔비디아·앤트로픽 순",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-19T13:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GWU84WVRoc1ZOVVlraVJmM0lrR0xERGFhNDU0WVJlakkzd3BCU0FYOTBaZmdZWGZ3Q09qbUduNUstWGRKNXB5TzBUWDZwN3lCLTE40gFYQVVfeXFMTzRXY1FWRmdCSnQ2STB2NDJucmo0UDh0eWJmRzhzVURVRHVjNTBwT29keTNuaUhzS3BtUUR1OEtMQjlyQV9oS2hidTFiQ3JSX2RudXE0M0w4Xw?oc=5",
+     "title": "CNBC: 앤트로픽 주가가 12.8% 상승하며 시가총액이 나스닥 100 지수 편입 전 2조 700억 달러를 돌파했습니다.",
+     "office": "Vietnam.vn",
+     "publishedAt": "2026-12-20T00:49:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkhHNUpoVGhyZVZGd2d0aVZrc19lMlFuRzNMbzNrQ0s0UWNLRWNud053YW5IcnZYZnExUTRPUmJNcHVRdlVuN29kWmRENU1SaE1QeU9XT2lXTVJzLWtwbTR5dGdzQkFQY3Zsd0ZMTzk4dTh2cE51bGdhODRVYlB5VDlCRUMwTzBiRlQ3Vl9YZzR5enRzb1Y5TUc1OHJrYnI0bGFHRWpMWE5qRHpDbGtJ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "앤트로픽, 나스닥100지수 편입 호재 첫 시가총액 2조달러",
-     "office": "게임톡",
-     "publishedAt": "2026-12-19T11:53:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGU3hRWVVjWnh2QlZMVjhxZXYxclBuZzlhUXFzbjBzenQzWHB3VzVjSG16SjdnVmEtd0d5RkQ3M0pyNEszZHZGRzhqREhhZlpqM214SGZQTTVMMnkzMjR3SXM3VWlEQU1ZdFJjNQ?oc=5",
+     "title": "앤트로픽, AI ‘클로드’ 급여·전용 계좌 방안 거론…‘모델 복지’ 논의 확산",
+     "office": "위런치",
+     "publishedAt": "2026-12-19T23:05:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00dVo0VGdmT0FhQ1M0YnZiX2U5dHpZbkIyWnNMcFN0dXRrbEhNZ1ZENF80Xy1wakVMeXdvWXQ2TTh5d1pRTWJwRm5PT3RjOWs1WURpc0tHYklXeUY3NXNFUHhDUWs?oc=5",
      "lang": "ko"
     }
    ]
@@ -8598,38 +8728,38 @@ var NEWS_INLINE = {
    "market": "US",
    "articles": [
     {
-     "title": "삼성전기, 엔비디아 초청해 루빈 GPU용 FC-BGA 샘플 투입식 개최",
-     "office": "디일렉",
-     "publishedAt": "2026-12-19T14:52:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QY1VmeVVTUTY0SVJKeTBuekVPV29FbFZWMldHbFNNN2IzWE0tVkd5LWpiRzdrbFJqa0xnWlRPV1A0bFp0MEEyTkctRkFZaFpXbmM1N0Y1czRsOXJQbmp1SlkwYnIyQQ?oc=5",
+     "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-20T05:34:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5",
      "lang": "ko"
     },
     {
-     "title": "\"젠슨황 불륜 사임 후 엔비디아 매일 샀다\"…투자 비결 공개한 아이돌",
-     "office": "한국경제",
-     "publishedAt": "2026-12-19T14:45:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tT0VLdW5ucmV2SE5KT2g2aGtxcFp6cF9zUDk2RlNDdEJMT3ZwZklRbmJ2N09kcVFYMzVtVkxyRG8yRWlzMnN1UVlHQkFKRVEzTC0tWjNmc3JIZw?oc=5",
+     "title": "엔비디아 이사회 “젠슨 황 복귀 어쩔 수 없었어”…美 행정부와 접촉 첫 인정",
+     "office": "KBS 뉴스",
+     "publishedAt": "2026-12-20T04:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmclFVQ0IwZkd1YXVmdldBT2VhYWFCeDNYUTVTV2tHS1ZjNDlMc2dKdFZFbVU2YXBkVVdTOFdXWl9CWGJacnNBY2F6M2FOaEZESzBYbk1HeUt4V28?oc=5",
      "lang": "ko"
     },
     {
-     "title": "美, 엔비디아 AI 반도체 중국 우회 유출 차단…해외 기업·기관 47곳 블랙리스트에 추가",
-     "office": "프리진경제",
-     "publishedAt": "2026-12-19T14:42:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBickpQX1FtQk00RjlMLWJURFNUYkJRbTUtcmoyRFllZ3M1cUJnczVqblNOS3dvWXZrZURFN1cwUlc5WkZLbmJzSEhNOF9IUmZVUFFVOGZWZ2RGVmk1VWxjSVdpTTdUamhVNUUzVw?oc=5",
+     "title": "엔비디아 이사회 \"젠슨 황 복귀, 현실적 결정…대안 없었다\" 의회 서한",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-20T04:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ET2JJVzUxS2xJOTJmalFCN2xMT2R1S05sSDY2dHZYTDJEbDRrNmJnQm1xRFd1b3Y5cm5jSnJ1YUVxLU5uR2Frc0tyZDVLX19TcGxibHZIcUlhYVkxa1gtV9IBeEFVX3lxTE91NVpGTTlsN1R5SXBBamF5X0Z3LWdrV0FPWnJxSTZCYWRDQ0xRWUJVX0k3T2d6UFlUb0diOEhwcW9EZDJ5STlQVmV1R3c2V3FWNkJXbXpuemRkcHpjNlFTallDMEtmZHR4blJ3dEtCdGFYYWN5MW9UTg?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[단독] 엔비디아, '말 알아듣고 스스로 계획해 행동하는 로봇' 특허 출원",
-     "office": "비즈월드",
-     "publishedAt": "2026-12-19T14:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdUVkTkV6Z25nbEI0Z2NfUkJvaGpiMUd5QzlndmZyaUhQc2Exek5xQWd2c1lYazhLTm5VbmxOUElRdGJ6ZkZkV1J6bDhDTkpfVlNTaGJOb0xYTkRrVWhleHkzS0xNU3VWa3c?oc=5",
+     "title": "美 행정부 ‘엔비디아 스캔들’ 내홍 격화…러트닉 책임 전가에 베선트 격분·마러라고 급행",
+     "office": "https://www.sisaworld.kr/",
+     "publishedAt": "2026-12-20T04:38:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iMi04b0ZWdV9QNThSOXhxSjktZ3UxNVZsbXBUOEkwT3FuSVNQcmtacl9BT0ZxVkJ6NmxHdHBsQmFiSENrV0N5T3RjNmlQNkdBVWtFd21GcmdXVDFnbmVrRUhaOF9mQWRvRlE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "DeepSeek은 엔비디아와 화웨이 칩을 결합하면서도 가격은 그대로 유지합니다.",
-     "office": "Vietnam.vn",
-     "publishedAt": "2026-12-19T14:03:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWVFLNHBJLTFMd0lKZ0pUekNLeWlDaFJhcExOUzJxTmdaWVVNeXVtZ2tzTW9vajJsRzhmcnBnRDUzbmVsOUVZdGtRVUZ5V1ZyRXM1THhHRnFIV093aTh4a09HNTBJSm9IODlGR3Z0R2hYSmhOaEhVTnZrUzlNdDlWMmM3VVZudlVOTkhZ?oc=5",
+     "title": "엔비디아 이사회 “젠슨 황 복직, 후임 없는 불가피한 선택”…트럼프 행정부 접촉 인정에 파장",
+     "office": "www.sisaworld.kr",
+     "publishedAt": "2026-12-20T04:33:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Nk5JaU1iQ291b0M5QnY1bk1rVkhMd09kYkMtYmpMQldHandkcXNrRllXZWxad2g5ZXBxN3ZIUFJud1pJUVpYcUpUWmhjMnhFS3FUdWhEMkVMRWtRNWVIQTRfMWRScGNTSXc?oc=5",
      "lang": "ko"
     }
    ]
@@ -8639,6 +8769,20 @@ var NEWS_INLINE = {
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "머크·모더나 mRNA 암 백신, 방광암 임상 성공…한국 바이오 R&D에 던지는 과제",
+     "office": "얼리어답터뉴스",
+     "publishedAt": "2026-12-20T04:34:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfTmllaDdlREJBRk5tN050TXdNLWo1bURYRXVFWkVvbE4wN1R3NTg3V3RxODktU1duUFJCam01blJaM2xUQnJOQnhB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "방광암 2상 중간분석 기준 충족…모더나 주가 다시 급등",
+     "office": "한국공공정책신문",
+     "publishedAt": "2026-12-19T19:12:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94QUtIVEk5Q1pyZmE2VnV6dEJrNHQyeW9zRDczYWpwbDBzOWhEbjgzVm1Zb1phakREckxhRE1WdmRySFU?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "모더나(MRNA)는 급등세 이후 이미 완벽한 주가를 반영하고 있는 것일까?",
      "office": "Simply Wall St",
@@ -8654,24 +8798,10 @@ var NEWS_INLINE = {
      "lang": "ko"
     },
     {
-     "title": "모더나 52주 신고가 ① 맞춤형 암백신, 흑색종 넘어 방광암서도 '청신호'",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-19T00:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yUEZaY0Z3NnhLWXRyOXJqYW9pM2piRy1Ma296VFlJTzVKQVY5WkRMZGN0dmx0RnpjOTA0Y2FNVkF4VURsNzlEbWJodm02UGcyTlNrZHE2Q1ZSdkY2TlljUm56TEpBR00wbzctVzJsamoyQWV6eFZYZXVJMA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "노보 노디스크 차세대 비만약 FDA 승인과 모더나 암 백신 소식, 1,326억 원 유럽 기술수출 터진 바이오주",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-18T17:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGgxV2pYeTNKVm9yUlBfRWJlemxBMk0xOWpodkttV3BSMTJ4OW91bnhWblRUV3JlVllhWlhNX0xGUnA4MDE2MVhwN0N5YnZ0VEFyVzBOT0ZRRlBaV0pldWRHNXpDYlJtNGlkYTkzbHMwcDNZcUxZd3ZKb0pBOEFNb0k5V3FQNWl1Q0E?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "흑색종 이어 방광암도 긍정 결과...모더나·머크 mRNA 암 백신 임상 확대",
-     "office": "YTN 사이언스",
-     "publishedAt": "2026-12-18T16:47:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN2Qxd2g0ckdhOVhFbzExY0k0Vk0yM0syZDlQRC1NbGdvSVRfSUpZVXh2S004bGFJb1J2clNRMThmOHJJRFYyUm5ua0JhcjhZZjJ0ai1vUWp5X0lJd1ptUzFRTmdkMzFueTc0aWRUQVJPZ3laU2hPckVWYmVCRDBNeUZTNDJoNEs3Rjg5dQ?oc=5",
+     "title": "[GAM] 모더나 52주 신고가 ② 월가 '환호 반, 경계 반'...진짜 시험대는 신장암",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-19T02:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdVo2UWRxSThHMTRVWUVKS0FiNzVScWhMMGdTeUFBcS1nU1JIek03bUxDcDdGZlhybi1zM3VGS0xDQ2F4bk1zaHRrSXBDUy1TcEZ5WXJUdV96UnVy?oc=5",
      "lang": "ko"
     }
    ]
@@ -8682,38 +8812,38 @@ var NEWS_INLINE = {
    "market": "KR",
    "articles": [
     {
-     "title": "트럼프 무역적자 압박에 꺼낸 韓대응카드…삼성 1330억弗·SK 440억弗",
-     "office": "서울경제",
-     "publishedAt": "2026-12-19T15:13:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004694582",
+     "title": "기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-20T06:05:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZFRzLUZHcEcwWENMWjlVajN6VnN4TktsSk1fam82V0xzSlJjbmsxNTNJV1MyV3AzMG1JQml3cnk5dXRZMzBOdk42QjA3c3ZqOUZDREpiVnF1S3PSAWBBVV95cUxQUjVreVROSWtrRzJXRGNOUUtNdHJVSjZ5ajJBT0kzdk4tV2pneXhULWJOREpZOG9udmwxQXhyaE9XUFRiQ1ZlU0pCLW9SY05HdUVjNVBjOFJVRWRBMGp4aVE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF...",
-     "office": "한국경제",
-     "publishedAt": "2026-12-19T15:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005367619",
+     "title": "동탄 월 200만원 이상 계약 3배로… 경기 아파트 월세 역대 최대폭 상...",
+     "office": "조선비즈",
+     "publishedAt": "2026-12-20T06:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/366/0001212754",
      "lang": "ko"
     },
     {
-     "title": "삼성중공업, 美 전투함 정비 자격 땄다…MRO 수주전 합류",
-     "office": "비즈워치",
-     "publishedAt": "2026-12-19T15:00:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZdHljMXBJTFd4djFUdWxtZnhpNmFBZ3l2STBFLVE1R18wWTlKVFY1bDhHTnN0UzR1MnliS2sybHFBSTZFVVYxb0xfY194YTlfVUc4LTJkSjFFREI1RWp3aUxCZ0J2Z0JFQ2pYUA?oc=5",
+     "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나",
+     "office": "비즈니스포스트",
+     "publishedAt": "2026-12-20T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMWZDYi1kMXl5NmVjUTJISnN4NVFDSU1xV0RXUVV6WEsyRUIxdzZmTUhIQXk5OFlIZWJ0ZTRyTnhneENfTGxjQTZHUC1EMzNPbnQwc29MSTljSi15NlRfM0hyMGljMnIxUU44SmhkMzRzSWM?oc=5",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환",
-     "office": "디일렉",
-     "publishedAt": "2026-12-19T14:56:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GaTVqQ3RLLW45akdzcktYT1YwMFFNOTdDVlpxLWxsNjA0aF91enE3dWJlNjJ1UENEcEF0NUd0RTRvLWRqdy01RVg1a1lheFotWDloblhyTWVhS3BqS2JxMjFFQXJJZw?oc=5",
+     "title": "[2026결산/반도체] 사상 최대 실적 쓴 K-반도체… `HBM4·비메모리·인프라` 3色 승부수",
+     "office": "디지털데일리",
+     "publishedAt": "2026-12-20T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dEt4ZGFFVWVxQVV2Y2dNS1B6VHhiWFU0dmdTanhMejJsVVVrank5OVdtV2N2YTFhVmMybDhNay1sWmZkTmdOU3d3dGMwRkl1YWp2V1lTMVlkbTJZa3BlbEFyU0M?oc=5",
      "lang": "ko"
     },
     {
-     "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망",
-     "office": "미디어원",
-     "publishedAt": "2026-12-19T14:34:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNKdVJHTEdmUEQ4Q2M1dE52NnNVdnBJTEhHenY5WWtxMVFjRUctcjZUU182OHp0ZGhRbHZabGdKcFhjdGhIaF9xRmhuMjNlcHo1dDdsMHkyVnpnai1pc3JYUWVvUmhGNldNQ3M2WE0tVlZYYmhfZFFiUHAzdGNDWmhyNHc4dFBrX0xoZTJfc3BtOG9q?oc=5",
+     "title": "\"60만전자\" vs \"23만전자\"…SK하닉도 105만~380만원, 증권가 전망 '극과 극' 왜",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2026-12-20T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LNVhNbjBvNWN1SkVLZWp2cDNwRjFQcXJxZmZhcklvSElhZEswYWVMRjJFa1cyLXAtVEtNanZCNVlFYUJjZXloeWd5V1doOVh2cFczSVdYSVUtdw?oc=5",
      "lang": "ko"
     }
    ]
@@ -8724,38 +8854,38 @@ var NEWS_INLINE = {
    "market": "KR",
    "articles": [
     {
-     "title": "SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화",
-     "office": "웹이코노미",
-     "publishedAt": "2026-12-19T15:55:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uckNmTUVBOEQ5M1FZbXcxVlFXcVhZZ0swVjl0cDgydDZSZHZhYl9GU1J4aVg4X0YwYWU3QlBwMks0WG03UnFYeFNCa3E3Z05lT0s4NmpoMlBnTTNTUktJcGVWWjFINzFWVkpTU0J4TnUyZw?oc=5",
+     "title": "기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-20T06:05:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZFRzLUZHcEcwWENMWjlVajN6VnN4TktsSk1fam82V0xzSlJjbmsxNTNJV1MyV3AzMG1JQml3cnk5dXRZMzBOdk42QjA3c3ZqOUZDREpiVnF1S3PSAWBBVV95cUxQUjVreVROSWtrRzJXRGNOUUtNdHJVSjZ5ajJBT0kzdk4tV2pneXhULWJOREpZOG9udmwxQXhyaE9XUFRiQ1ZlU0pCLW9SY05HdUVjNVBjOFJVRWRBMGp4aVE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "경기도, 용인 반도체 방류수 55개 기준 강화…SK하이닉스 고삼저수지 우회",
-     "office": "한국공공정책신문",
-     "publishedAt": "2026-12-19T15:05:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsNzlGWlp1U3lqX3hRck1GODEwWkVLOVAwc0xpUGpYcDBvMUg3a2FTdEJtWlVCUkF4cExPRXlWU3hTMHc?oc=5",
+     "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나",
+     "office": "비즈니스포스트",
+     "publishedAt": "2026-12-20T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMWZDYi1kMXl5NmVjUTJISnN4NVFDSU1xV0RXUVV6WEsyRUIxdzZmTUhIQXk5OFlIZWJ0ZTRyTnhneENfTGxjQTZHUC1EMzNPbnQwc29MSTljSi15NlRfM0hyMGljMnIxUU44SmhkMzRzSWM?oc=5",
      "lang": "ko"
     },
     {
-     "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF...",
-     "office": "한국경제",
-     "publishedAt": "2026-12-19T15:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005367619",
+     "title": "[2026결산/반도체] 사상 최대 실적 쓴 K-반도체… `HBM4·비메모리·인프라` 3色 승부수",
+     "office": "디지털데일리",
+     "publishedAt": "2026-12-20T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dEt4ZGFFVWVxQVV2Y2dNS1B6VHhiWFU0dmdTanhMejJsVVVrank5OVdtV2N2YTFhVmMybDhNay1sWmZkTmdOU3d3dGMwRkl1YWp2V1lTMVlkbTJZa3BlbEFyU0M?oc=5",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환",
-     "office": "디일렉",
-     "publishedAt": "2026-12-19T14:56:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GaTVqQ3RLLW45akdzcktYT1YwMFFNOTdDVlpxLWxsNjA0aF91enE3dWJlNjJ1UENEcEF0NUd0RTRvLWRqdy01RVg1a1lheFotWDloblhyTWVhS3BqS2JxMjFFQXJJZw?oc=5",
+     "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-20T05:34:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5",
      "lang": "ko"
     },
     {
-     "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망",
-     "office": "미디어원",
-     "publishedAt": "2026-12-19T14:34:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNKdVJHTEdmUEQ4Q2M1dE52NnNVdnBJTEhHenY5WWtxMVFjRUctcjZUU182OHp0ZGhRbHZabGdKcFhjdGhIaF9xRmhuMjNlcHo1dDdsMHkyVnpnai1pc3JYUWVvUmhGNldNQ3M2WE0tVlZYYmhfZFFiUHAzdGNDWmhyNHc4dFBrX0xoZTJfc3BtOG9q?oc=5",
+     "title": "\"60만전자\" vs \"23만전자\"…SK하닉도 105만~380만원, 증권가 전망 '극과 극' 왜",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2026-12-20T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LNVhNbjBvNWN1SkVLZWp2cDNwRjFQcXJxZmZhcklvSElhZEswYWVMRjJFa1cyLXAtVEtNanZCNVlFYUJjZXloeWd5V1doOVh2cFczSVdYSVUtdw?oc=5",
      "lang": "ko"
     }
    ]
@@ -8811,14 +8941,7 @@ var NEWS_INLINE = {
      "title": "해킹 공포 올라탄 엔키화이트햇…“단기 급등 과도, 실적 달성이 관건”",
      "office": "에너지경제신문",
      "publishedAt": "2026-12-19T05:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEMEFGMW9UTlBBZ3drT0lBcHNZcVdOMVJ6YzVTTG45cHB4ZldVQTNMbF84V1U1TnJLLUZ6THZKU1hRdEs5WEN5LTROZlE0Ri1iVGVuX0U5ejJaNnREUF9OcU1KMA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[이 주의 차트in] 해킹 막으려 해킹한다… 시장이 주목한 엔키화이트햇",
-     "office": "프레스맨",
-     "publishedAt": "2026-12-18T17:18:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmTTllNFAtY0Exa3J3QWxPMVRzRHFPMWx4clhHUlNlVnpDLXBPakJQVXFCVHMxOVFNWmNTa2JKbC1TTEVhNUVtbDJVbmZfOFRieUE0SFQ3SEE1dk5NZ3pWdVhaN2VUZVZYZ1E?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zb0UyTU9mLVJka0x6OFJoRkhucGxWMlFBV0FKYUFuOVE4WmhoaDVCZkcyNzlqWTEtTXhuS0tKdi01TTVuc3djSmZ6YndRQzBvR2NmT0tLUERCck0?oc=5",
      "lang": "ko"
     },
     {
@@ -8836,10 +8959,17 @@ var NEWS_INLINE = {
      "lang": "ko"
     },
     {
-     "title": "특징주, 엔키화이트햇-정보보안 테마 상승세에 7.77% ↑",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-18T09:13:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HcW1Ubms5Q0pSNWdZeGQ5VXpLWmdrVnZ6Mzk4SWI5d05lZEc0N0FxSm9qcjVEeS10R2kwVzhDendGR1VmQWpOQy05Wm0wcWxpTmc?oc=5",
+     "title": "엔키화이트햇, 해외 보안업체와 19억 규모 취약점 발굴 보안연구 계약",
+     "office": "FA저널",
+     "publishedAt": "2026-12-18T08:57:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OLXJCQy1uRmNpcEw0QzBfaHNaXzNDTHJlNVhoV1FGa3BISTNHMVZGNERVQlFCQW40bF95Qi1MS2dYMV9FdFA1bUhrcmxhOWUtelI2bUxjemNLeWUtNnhvV25JSGlhMm1lS0hz?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[종목 브리핑] 엔키화이트햇, 취약점 연구 18억9112만원 계약",
+     "office": "비건뉴스",
+     "publishedAt": "2026-12-18T05:24:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2cThibkE0M2gwOHhma25DQ2lZa3p4ZGNubHBfUFhhNmk5VlpjaUJ1VFJoRmhKRlFDd0hsUExRQ1hHajVLQWZTSE5wQjlKSWhqZ3BGUWc4d3NwUDlDNlR1SURlYVpxQQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -8872,7 +9002,7 @@ var NEWS_INLINE = {
     },
     {
      "title": "엔비디아·삼성전기, '세종 신공장서 GPU용 패키지 기판 협력'…차세대 AI 기대감",
-     "office": "www.cwn.kr",
+     "office": "CWN",
      "publishedAt": "2026-12-19T10:16:39+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xdkdyWDVZd0lQenBiSXJhbUlpc3BteXZaM3lEc2h0RjBoZVd3SVJyMmNySGFXOFp1OTNsOGtpLWxDTUV2aWduMkZfNDlrakxkYW85dUxmTHpZamNCdDI2OTBB?oc=5",
      "lang": "ko"
@@ -8899,17 +9029,17 @@ var NEWS_INLINE = {
      "lang": "ko"
     },
     {
-     "title": "셀트리온 주가 211000원 마감 최근 5거래일 등락 현황",
-     "office": "중앙이코노미뉴스",
-     "publishedAt": "2026-12-19T11:48:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yT1pQQ3AtV2NGSVhobmVfX3VRYzl3M3BiVFpCVmN4VENIalZJR0pTS3Y0Q2hhVVZfOWFZekNXRml4V2VwUjQxUjlNeEtlaVFGek9xMnhFTHd0NjBsNE40WS0zckFjdWNqSzgxbXY1dEFLdw?oc=5",
+     "title": "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자...",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-19T10:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/001/0016508847",
      "lang": "ko"
     },
     {
-     "title": "‘차이나 러시’ 가속하는 K-바이오…‘가성비 임상·신약 광맥’ 캔다",
-     "office": "더구루",
-     "publishedAt": "2026-12-19T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QaWlBM2JPb2RtNWpKclVFOXdVMEVvcWFxWnN2SFZRX0hTLTVCTjdXdmpVbWpwVGhNTUJoSFpsbGo2a1dOZ1FiWkQ5LU9BUUFaOUI5bmoyN2FOM2ttTVJETnliUQ?oc=5",
+     "title": "셀트리온, 美 첫 오말리주맙 바이오시밀러 '옴리클로' 출시",
+     "office": "메디칼타임즈",
+     "publishedAt": "2026-12-19T04:57:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BRkNrT1B0eGJpUGtjb1Z4MTlqM0ltY1hwSzZLOElGWF95c21ZMkduczE0TDZiX0JkWExRZmJ0WGg0a3Iyb0xmd1k5eHVvMnp4aUdGQkpGeXB0d1Y4eUxRZm93WkdsR2NqSDhjTlZQUUI?oc=5",
      "lang": "ko"
     },
     {
@@ -8931,7 +9061,7 @@ var NEWS_INLINE = {
  }
 };
 /* 빌드할 때 candles.json 내용을 그대로 넣어 둔다 — file://·오프라인에서도 관심종목 일봉 차트를 보여 주기 위해 (v69) */
-var CANDLES_INLINE = {"version":1,"updatedAt":"2026-12-19T16:06:35+09:00","count":10,"items":{"LAES.O":{"name":"실스크","code":"LAES.O","market":"US","bars":[["20260925",2.34,2.37,2.3,2.35,5360069,2.336,2.359],["20260928",2.32,2.35,2.27,2.28,3689409,2.32,2.349],["20260929",2.3,2.34,2.28,2.32,3250579,2.314,2.3405],["20260930",2.35,2.41,2.33,2.34,3265204,2.322,2.338],["20261001",2.32,2.4,2.31,2.36,3041504,2.33,2.338],["20261002",2.429,2.45,2.36,2.37,3806872,2.334,2.3365],["20261005",2.39,2.42,2.33,2.41,3135654,2.36,2.336],["20261006",2.44,2.5,2.42,2.42,4254129,2.38,2.3345],["20261007",2.36,2.37,2.33,2.34,2916231,2.38,2.3315],["20261008",2.31,2.315,2.2,2.25,3813798,2.358,2.325],["20261009",2.25,2.25,2.1,2.11,5136535,2.306,2.3115],["20261012",2.075,2.105,2.01,2.02,4397987,2.228,2.2965],["20261013",2,2,1.9,1.93,4841991,2.13,2.278],["20261014",1.84,1.98,1.83,1.84,7948067,2.03,2.2605],["20261015",1.81,1.93,1.77,1.93,5818946,1.966,2.242],["20261016",1.91,1.91,1.76,1.79,3907034,1.902,2.2195],["20261019",1.87,1.87,1.67,1.67,4346349,1.832,2.185],["20261020",1.61,1.71,1.56,1.66,7894159,1.778,2.1505],["20261021",1.7,1.71,1.63,1.64,3427740,1.738,2.1175],["20261022",1.57,1.64,1.52,1.55,3665158,1.662,2.079],["20261023",1.55,1.58,1.52,1.55,2588830,1.614,2.039],["20261026",1.57,1.5999,1.5,1.52,3799480,1.584,2.001],["20261027",1.57,1.645,1.555,1.63,4199168,1.578,1.9665],["20261028",1.66,1.66,1.585,1.62,3526926,1.574,1.9305],["20261029",1.6,1.61,1.54,1.57,4008718,1.578,1.891],["20261030",1.49,1.49,1.42,1.47,4465064,1.562,1.846],["20261102",1.49,1.49,1.35,1.36,4262314,1.53,1.7935],["20261103",1.4,1.42,1.36,1.37,3484559,1.478,1.741],["20261104",1.375,1.43,1.35,1.43,3749183,1.44,1.6955],["20261105",1.38,1.38,1.2,1.23,6516423,1.372,1.6445],["20261106",1.28,1.35,1.26,1.32,3739219,1.342,1.605],["20261109",1.325,1.47,1.3039,1.45,3830264,1.36,1.5765],["20261110",1.4,1.47,1.38,1.42,3555506,1.37,1.551],["20261111",1.52,1.6,1.4,1.42,5449941,1.368,1.53],["20261112",1.36,1.37,1.2734,1.32,5247574,1.386,1.4995],["20261113",1.33,1.335,1.24,1.25,2916842,1.372,1.4725],["20261116",1.2,1.21,1.12,1.145,4214531,1.311,1.4463],["20261117",1.18,1.18,1.01,1.085,5523213,1.244,1.4175],["20261118",1.13,1.24,1.12,1.2,5393238,1.2,1.3955],["20261119",1.25,1.26,1.12,1.12,3931060,1.16,1.374],["20261120",1.085,1.0999,0.955,0.962,12719427,1.1024,1.3446],["20261123",1.08,1.12,1.01,1.015,4883685,1.0764,1.3194],["20261124",0.9847,1.01,0.9542,0.974,5694018,1.0542,1.2866],["20261125",0.9233,1.07,0.8809,1.07,6053894,1.0282,1.2591],["20261127",1.16,1.38,1.11,1.37,15285266,1.0782,1.249],["20261130",1.815,2.06,1.67,1.74,119714546,1.2338,1.2626],["20261201",1.67,2.34,1.67,2.22,58109654,1.4748,1.3055],["20261202",2.175,3.06,2,3.01,92812554,1.882,1.3876],["20261203",3.955,4.29,3.23,3.53,187536836,2.374,1.4926],["20261204",3.39,3.76,3.2,3.37,56524578,2.774,1.5996],["20261207",3.615,3.98,3.4,3.72,67051423,3.17,1.7195],["20261208",3.565,3.58,2.68,2.93,57716646,3.312,1.7936],["20261209",2.885,3.1699,2.75,3.06,43934952,3.322,1.8756],["20261210",3.51,3.93,3.35,3.39,65347331,3.294,1.9741],["20261211",3.54,3.54,3.15,3.37,29292291,3.294,2.0766],["20261214",3.515,4.2,3.51,3.97,64282147,3.344,2.2125],["20261215",4.14,4.65,3.95,4.005,74483818,3.559,2.3556],["20261216",3.07,3.235,2.821,3,75633534,3.547,2.4513],["20261217",3.055,3.12,2.84,2.9,39704722,3.449,2.5363],["20261218",2.96,3.525,2.67,3.26,116961899,3.427,2.6433]],"totalFetched":113},"ANT.O":{"name":"앤트로픽","code":"ANT.O","market":"US","bars":[["20261119",111.5,115.1,92.72,97.17,857312347,null,null],["20261120",89.86,92.56,83.05,88.91,400460284,null,null],["20261123",93.645,94.24,84.61,87.64,254101726,null,null],["20261124",83.4,83.49,75.61,81.905,313046176,null,null],["20261125",77.93,85.92,73.85,82.79,293740430,87.683,null],["20261127",84.99,93.39,84.51,91.88,143747654,86.625,null],["20261130",96.62,109,95.66,106.45,378657615,90.133,null],["20261201",104.89,113.163,101.4,110.76,180832915,94.757,null],["20261202",106.9,114.77,106.3106,111.78,131169035,100.732,null],["20261203",116.835,123.2,115.5,121.04,178704562,108.382,null],["20261204",120.52,128.27,111.52,126,189537306,115.206,null],["20261207",118.8,120.15,113.73,115.68,111396529,117.052,null],["20261208",114.595,120.24,110.48,116.8,99083619,118.26,null],["20261209",115.855,121.55,114.36,118.47,74623246,119.598,null],["20261210",120.18,124.29,115.05,116.2,83772696,118.63,null],["20261211",117.55,124,114.55,121.64,138306097,117.758,null],["20261214",117.55,131.18,117.25,123.21,153819188,119.264,null],["20261215",125.81,131.84,123.31,129.22,173356927,121.748,null],["20261216",132.76,134.57,125.36,131.4,143169517,124.334,null],["20261217",134.45,139.89,129.96,137.5,135701939,128.594,110.8223],["20261218",137.655,155.99,136.09,155.07,565757769,135.28,113.7172]],"totalFetched":21,"note":"상장 이후 21거래일"},"NVDA.O":{"name":"엔비디아","code":"NVDA.O","market":"US","bars":[["20260925",225.13,226.94,223.1329,225.07,89947712,226.282,221.7545],["20260928",229.75,233.21,228.04,228.86,142344321,226.578,222.32],["20260929",230.97,232.82,227.025,227.21,101494933,226.246,222.6415],["20260930",229.27,232.37,228.17,228.38,121732188,226.82,223.1885],["20261001",229.975,232.285,228.16,230.86,98591411,228.076,223.511],["20261002",236.055,237.88,233.6,233.95,135167817,229.852,223.786],["20261005",236.09,240.0983,235.15,238.9,127171519,231.86,224.213],["20261006",242.1,243.37,238.93,239.24,101701855,234.266,224.8885],["20261007",237.685,239.08,236.38,237.47,81772404,236.084,225.5785],["20261008",234.92,237.07,229.85,230.48,118697435,236.008,226.1845],["20261009",233.835,233.92,229.11,229.28,84645559,235.074,226.734],["20261012",228.73,228.86,224.9,226.32,70690254,232.558,227.502],["20261013",224.34,228.64,223.0602,228.52,84036941,230.414,228.3195],["20261014",225.53,226,219.64,221.3,118730083,227.18,228.6895],["20261015",215.3,218.4692,212.85,217.23,127087854,224.53,228.584],["20261016",216.56,218.676,213.32,214.13,121252522,221.5,228.177],["20261019",218.095,219.62,214.7,217.09,98684721,219.654,227.6625],["20261020",215.98,218.46,212.77,216.47,79609078,217.244,227.0425],["20261021",220.96,222.19,217.66,221.97,87085733,217.378,226.8655],["20261022",217.13,218.88,211.26,212.21,125407615,216.374,226.247],["20261023",210.99,213.85,210.18,210.96,80189765,215.74,225.5415],["20261026",213.105,217.75,212.61,216,90829293,215.522,224.8985],["20261027",218.31,219.19,215.53,217.94,84799695,215.816,224.435],["20261028",219.915,219.99,214.47,215.38,93030154,214.498,223.785],["20261029",214.36,215.33,212.08,213.66,77568070,214.788,222.925],["20261030",208.94,209.06,200.9199,204.64,168386423,213.524,221.4595],["20261102",207.53,209.9769,201.66,202.06,119272174,210.736,219.6175],["20261103",207.96,209.14,205.93,206.69,91943391,208.486,217.99],["20261104",203.5,206.79,199.68,200.13,149033316,205.436,216.123],["20261105",196.07,196.25,181.462,181.6,306127783,199.024,213.679],["20261106",191.1,194.895,185.22,186.64,180212285,195.424,211.547],["20261109",173.065,179.92,170.24,178.67,462719328,190.746,209.1645],["20261110",173.97,174.69,165.89,168.89,429273205,183.186,206.183],["20261111",172.8,177.54,170.77,173.73,339214801,177.906,203.8045],["20261112",151.005,167.14,148.8,166.19,747707648,174.824,201.2525],["20261113",169.905,170,158.39,162.85,365796552,170.066,198.6885],["20261116",159.015,163.2,155.01,156.14,333822062,165.56,195.641],["20261117",156.895,158.19,150.3301,155.46,406985086,162.874,192.5905],["20261118",159.19,159.7,150.4,150.96,349791392,158.32,189.04],["20261119",152.915,158.1301,145.71,145.98,322940099,154.278,185.7285],["20261120",143.52,143.725,124.5,125.53,633418432,146.814,181.457],["20261123",167.035,171.5,156.93,165.05,782593289,148.596,178.9095],["20261124",159.1,159.92,150.5,155.38,386223640,148.58,175.7815],["20261125",144.06,150.37,141.17,149.3,366571889,148.248,172.4775],["20261127",151.895,151.98,145.39,150.49,185759641,149.15,169.319],["20261130",147.32,153.467,146.875,152.55,282858205,154.554,166.7145],["20261201",157.035,159.98,155.5701,156.67,233019827,152.878,164.445],["20261202",153.1,153.43,149.22,151.72,206435675,152.146,161.6965],["20261203",146.17,152.33,146.1,150.57,265504113,152.4,159.2185],["20261204",140.05,141.18,136.51,138.81,345830899,150.064,157.079],["20261207",129.68,132.46,126.54,130.87,330566287,145.728,154.2905],["20261208",130.77,132.93,128.75,129.86,232232348,140.366,151.85],["20261209",129.96,134.39,128.76,132.82,274628607,136.586,150.0465],["20261210",130.735,132.89,125.08,125.57,269217179,131.586,147.6385],["20261211",125.345,128.92,123.88,127.53,273731713,129.33,145.7055],["20261214",127.31,129.67,123.54,123.62,213387707,127.88,143.744],["20261215",123.14,123.565,119.11,119.22,304348375,125.752,141.898],["20261216",121.57,124.44,118.25,123.28,313009179,123.844,140.289],["20261217",130.405,138.46,130.35,137.77,391140005,126.284,139.6295],["20261218",137.685,141.715,134.57,141.22,380979974,129.022,139.3915]],"totalFetched":113},"MRNA.O":{"name":"모더나","code":"MRNA.O","market":"US","bars":[["20260925",195.345,202.67,192.51,198.88,13944982,186.262,155.693],["20260928",195.155,199.825,189.1001,197.28,13359640,191.13,158.6575],["20260929",197.78,208.9032,190,203.46,13277922,195.31,161.8135],["20260930",186.55,196.83,184.58,192.57,20649483,197.402,163.7285],["20261001",186.61,201,186.012,188.94,15437001,196.226,165.635],["20261002",190.26,193.72,183.28,190.01,10289461,194.452,167.692],["20261005",191.41,205.77,185.9,203.21,19313307,195.638,170.575],["20261006",202.09,212.22,186.64,187.46,18794807,192.438,172.9315],["20261007",183.645,197.69,182.5,196.48,14640181,193.22,175.975],["20261008",197,199.92,192.71,197,37399978,194.832,178.994],["20261009",199,225,197.17,225,28947262,201.83,183.0455],["20261012",224.5,227.46,210.91,213.74,12873864,203.936,186.398],["20261013",207.63,218.48,204.7,216.25,13389287,209.694,190.022],["20261014",226.3,227.09,211.24,226.3,16625367,215.658,194.056],["20261015",225.48,242.29,217.0221,236.5,17313520,223.558,197.9775],["20261016",235,237.96,208.92,218.01,21403317,222.16,201.176],["20261019",217.27,236.7699,216,226.89,18788924,224.79,203.8735],["20261020",226.03,243.98,216.6512,242.08,16858882,229.956,206.8495],["20261021",242.2,254.48,239.5501,245.81,16009396,233.858,210.0345],["20261022",240.125,241.2642,180.8,202.63,49947211,227.084,210.425],["20261023",196.69,206.97,183,200.1,21566921,223.502,210.486],["20261026",186.904,203.82,181.65,198.85,17108669,217.894,210.5645],["20261027",192.23,208.87,179.53,207.97,17638151,211.072,210.79],["20261028",204,218.16,202.62,214.165,12038620,204.743,211.8698],["20261029",216.43,225,215.35,222.76,10834628,208.769,213.5608],["20261030",220.53,227.81,217.22,221.72,9009239,213.093,215.1463],["20261102",224.16,230.5199,217.62,220.83,8440799,217.489,216.0273],["20261103",222.015,235.5,220.23,228.44,9515743,221.583,218.0762],["20261104",234.995,258.72,230.21,258.38,14808313,230.426,221.1713],["20261105",258.01,261,237.65,241.46,12032003,234.166,223.3942],["20261106",245.4,267.5,237.8587,254.19,16329129,240.66,224.8537],["20261109",257.855,280.8,253.33,269,12357425,250.294,227.6167],["20261110",265.885,272.9999,250.49,250.83,11149939,254.772,229.3458],["20261111",252.78,254.86,243,248.69,7589229,252.834,230.4653],["20261112",237.88,245.37,229.69,231.35,7021334,250.812,230.2077],["20261113",224.9,231.35,221.7,223.37,8085638,244.648,230.4758],["20261116",216.74,220.5914,212.5,215.27,7023751,233.902,229.8948],["20261117",219.85,222.425,203.835,206.8,8277036,225.096,228.1307],["20261118",206.8,208.68,196.52,196.79,6986325,214.716,225.6798],["20261119",196.03,205.2199,189.98,199.33,8204149,208.312,225.5147],["20261120",200.07,210,191.4601,195,9687633,202.638,225.2597],["20261123",205.3,212.66,202.2905,212.08,8207966,202,225.9213],["20261124",213.2,230,212.08,227.38,9410788,206.116,226.8918],["20261125",222.77,228.69,212.55,220.84,6812887,210.926,227.2255],["20261127",224.75,229.3499,215.7209,228.64,4058066,216.788,227.5195],["20261130",239,249.62,231,243.8,37225421,226.548,228.6235],["20261201",242,251.71,237.87,238.53,7737051,231.838,229.5085],["20261202",238.5,259.73,238.03,252.67,9063623,236.896,230.72],["20261203",247.34,248.03,234.7787,245.96,8336367,241.92,230.099],["20261204",246.4,260,240.5,253.34,7780595,246.86,230.693],["20261207",248.25,258.75,245.79,258.39,5616614,249.778,230.903],["20261208",259.8,261.51,247.6003,256.68,5001705,253.408,230.287],["20261209",258.455,271.39,248.1,250.36,6307523,252.946,230.2635],["20261210",246.75,252.3,235.5,238.7,4654859,251.494,229.764],["20261211",240,245.2,233.06,235.11,10344225,247.848,229.952],["20261214",231.282,238.7,226.64,227.175,5640833,241.605,230.1423],["20261215",231.32,233.43,218.11,218.63,5642456,233.995,230.3102],["20261216",218.865,221.55,208.5101,220.83,6524088,228.089,231.0117],["20261217",262.2,282.5,239.25,242.05,37899127,228.759,233.2747],["20261218",241.88,247.88,226.3,240.76,22331492,229.889,235.3462]],"totalFetched":113},"005930":{"name":"삼성전자","code":"005930","market":"KR","bars":[["20260922",283000,283500,271500,277500,18157410,264400,261000],["20260923",284500,286500,281000,286500,20864376,271000,262250],["20260928",284500,285500,268500,270000,21346064,273800,262450],["20260929",266000,276000,266000,275000,15963864,276800,263350],["20260930",274500,276000,267500,269500,16477580,275700,263825],["20261001",266500,276000,264500,274500,13741073,275100,264500],["20261002",273500,277000,271500,276000,11501250,273000,265775],["20261006",278500,279000,270000,273000,12913819,273600,266925],["20261007",269500,279500,268000,269000,16395504,272400,267600],["20261008",269500,270000,262000,263000,21259056,271100,267250],["20261012",260000,262500,249000,251000,19771955,266400,266325],["20261013",241500,244000,228000,234000,26790913,258000,264550],["20261014",233500,241500,230000,234500,19009052,250300,262825],["20261015",216500,221500,204500,207500,34330565,238000,260225],["20261016",215000,222500,210500,217000,18908560,228800,258650],["20261019",207000,224000,206500,223500,17617415,223300,257300],["20261020",219500,219500,208000,209000,16561224,218300,255075],["20261021",217000,228000,217000,223500,17268762,216100,253450],["20261022",221500,226000,212000,214500,11469322,217500,251175],["20261023",206000,215500,203500,213500,16145972,216800,248100],["20261026",213500,216000,211500,213500,11376006,214800,244900],["20261027",222000,225500,220000,225000,14196879,218000,241825],["20261028",231000,247000,228000,245000,17840544,222300,240575],["20261029",241000,249000,226000,230500,24975596,225500,238350],["20261030",223500,229500,216500,220500,19668075,226900,235900],["20261102",219000,232000,217000,230000,14537981,230200,233675],["20261103",220500,223000,217000,222000,13391670,229600,230975],["20261104",226500,228000,208000,221500,22248738,224900,228400],["20261105",213000,213500,199800,201500,24657743,219100,225025],["20261106",180000,196500,179200,193500,35516270,213700,221550],["20261109",187200,195400,183800,187000,19855892,205100,218350],["20261110",199400,201500,196400,197300,15289184,200160,216515],["20261111",197100,208500,196300,208000,16238236,197460,215190],["20261112",208500,214000,206000,206500,19721557,198460,215140],["20261113",214000,216000,205000,209000,12829515,201560,214740],["20261116",206500,208000,194900,195000,16163286,203160,213315],["20261117",191400,195900,189200,189800,16773338,201660,212355],["20261118",196900,199950,188800,196400,17692254,199340,211000],["20261119",196000,197600,189800,197400,12836690,197520,210145],["20261120",188100,189300,180100,180900,17713847,191900,208515],["20261123",177600,181000,171500,180600,19587800,189020,206870],["20261124",193200,193700,182500,182900,17079045,187640,204765],["20261125",178500,179900,166000,166900,22046619,181740,200860],["20261126",172900,176700,170700,171500,13966982,176560,197910],["20261127",171200,179900,169000,179500,14441255,176280,195860],["20261130",182500,191700,181200,191100,24506445,178380,193915],["20261201",194100,198700,189200,194800,17916945,180760,192555],["20261202",197300,202500,191600,192000,16838236,185780,191080],["20261203",195500,202000,194500,200000,14065306,191480,191005],["20261204",207500,210500,188400,190900,26210588,193760,190875],["20261207",193000,193700,183100,186100,15903784,192760,190830],["20261208",180500,187600,180300,186200,12428867,191040,190275],["20261209",182800,184200,181200,182400,11748076,189120,188995],["20261210",190000,191700,184100,186700,25155133,186460,188005],["20261211",178300,179900,175900,179500,15840719,184180,186530],["20261214",179700,180300,174800,175200,15354220,182000,185540],["20261215",174500,176400,169400,172000,20942419,179160,184650],["20261216",167500,175100,166700,174800,16392468,177640,183570],["20261217",180700,181000,176200,180800,17556721,176460,182740],["20261218",179000,180900,175900,177800,17544681,176120,182585]],"totalFetched":109},"000660":{"name":"SK하이닉스","code":"000660","market":"KR","bars":[["20260922",1909000,1935000,1807000,1841000,3271767,1818400,1743900],["20260923",1899000,1900000,1836000,1863000,2947714,1839600,1752650],["20260928",1825000,1840000,1755000,1761000,3302748,1838600,1754200],["20260929",1755000,1790000,1736000,1790000,2939411,1826800,1761050],["20260930",1789000,1824000,1773000,1783000,3280459,1807600,1766500],["20261001",1762000,1833000,1749000,1828000,2205296,1805000,1773250],["20261002",1830000,1855000,1825000,1842000,2032332,1800800,1784700],["20261006",1835000,1837000,1771000,1784000,2811364,1805400,1794100],["20261007",1728000,1779000,1713000,1715000,2618253,1790400,1797500],["20261008",1722000,1759000,1680000,1686000,3203231,1771000,1792650],["20261012",1640000,1653000,1597000,1605000,3113644,1726400,1783250],["20261013",1538000,1554000,1425000,1456000,5455791,1649200,1763250],["20261014",1458000,1497000,1402000,1425000,3739813,1577400,1741850],["20261015",1304000,1332000,1237000,1238000,5898372,1482000,1713150],["20261016",1290000,1325000,1247000,1265000,4561066,1397800,1692250],["20261019",1212000,1309000,1208000,1304000,3737172,1337600,1671850],["20261020",1265000,1267000,1183000,1190000,3464412,1284400,1643500],["20261021",1260000,1329000,1254000,1288000,4228927,1257000,1619600],["20261022",1273000,1297000,1204000,1234000,2841149,1256200,1588850],["20261023",1200000,1284000,1171000,1263000,3941446,1255800,1558050],["20261026",1279000,1315000,1267000,1290000,2681007,1253000,1530500],["20261027",1346000,1381000,1336000,1374000,3136495,1289800,1506050],["20261028",1390000,1510000,1358000,1508000,4244800,1333800,1493400],["20261029",1511000,1587000,1479000,1516000,4549384,1390200,1479700],["20261030",1444000,1449000,1381000,1391000,3859903,1415800,1460100],["20261102",1402000,1498000,1389000,1480000,2594536,1453800,1442700],["20261103",1410000,1433000,1379000,1414000,2304051,1461800,1421300],["20261104",1458000,1476000,1303000,1420000,4591188,1444200,1403100],["20261105",1320000,1320000,1250000,1262000,4281006,1393400,1380450],["20261106",1089000,1217000,1089000,1176000,7907029,1350400,1354950],["20261109",1130000,1193000,1105000,1115000,4380339,1277400,1330450],["20261110",1214000,1242000,1190000,1198000,3419722,1234200,1317550],["20261111",1206000,1294000,1193000,1291000,3440919,1208400,1310850],["20261112",1280000,1310000,1240000,1241000,4238276,1204200,1311000],["20261113",1292000,1317000,1201000,1233000,3215511,1215600,1309400],["20261116",1216000,1222000,1113000,1118000,4189272,1216200,1300100],["20261117",1098000,1150000,1092000,1100000,3736935,1196600,1295600],["20261118",1154000,1173000,1108000,1164000,3547671,1171200,1289400],["20261119",1154000,1192000,1115000,1190000,2730075,1161000,1287200],["20261120",1117000,1124000,1092000,1100000,3310840,1134400,1279050],["20261123",1079000,1108000,1044000,1101000,3955250,1131000,1269600],["20261124",1212000,1212000,1108000,1113000,3611127,1133600,1256550],["20261125",1094000,1097000,1003000,1014000,3862104,1103600,1231850],["20261126",1053000,1098000,1041000,1055000,3529393,1076600,1208800],["20261127",1040000,1117000,1022000,1111000,3034278,1078800,1194800],["20261130",1165000,1250000,1153000,1249000,7200230,1108400,1183250],["20261201",1275000,1329000,1236000,1286000,5099314,1143000,1176850],["20261202",1304000,1332000,1260000,1265000,3753826,1193200,1169100],["20261203",1286000,1364000,1279000,1332000,3551085,1248600,1172600],["20261204",1387000,1431000,1245000,1268000,5719607,1280000,1177200],["20261207",1280000,1285000,1207000,1227000,3073966,1275600,1182800],["20261208",1190000,1273000,1185000,1261000,3214110,1270600,1185950],["20261209",1238000,1255000,1226000,1232000,2189951,1264000,1183000],["20261210",1298000,1312000,1250000,1253000,3310399,1248200,1183600],["20261211",1189000,1198000,1163000,1194000,3025740,1233400,1181650],["20261214",1202000,1223000,1184000,1187000,2566726,1225400,1185100],["20261215",1181000,1187000,1115000,1150000,3342893,1203200,1187600],["20261216",1110000,1199000,1101000,1179000,3627056,1192600,1188350],["20261217",1240000,1245000,1208000,1245000,2481166,1191000,1191100],["20261218",1229000,1267000,1194000,1224000,3065934,1197000,1197300]],"totalFetched":109},"466100":{"name":"클로봇","code":"466100","market":"KR","bars":[["20260922",23600,23700,22850,22950,161827,23190,24095],["20260923",23800,23850,22800,23050,240579,23220,23892.5],["20260928",22900,23200,22500,22600,162850,23090,23690],["20260929",22850,22850,22050,22450,177373,22920,23532.5],["20260930",22300,22550,22200,22400,104967,22690,23387.5],["20261001",22300,23300,22050,23200,268327,22740,23280],["20261002",23100,23950,22950,23800,234734,22890,23292.5],["20261006",23700,24450,23550,24350,299513,23240,23377.5],["20261007",23950,24050,23000,23150,150426,23380,23302.5],["20261008",23100,23400,22100,22550,258422,23410,23217.5],["20261012",22100,22350,20450,20700,327405,22910,23075],["20261013",19910,20500,19240,20350,273154,22220,22920],["20261014",20050,20900,19910,20250,194860,21400,22712.5],["20261015",19090,19360,18000,18010,305805,20372,22428],["20261016",18570,19840,18530,19360,212771,19734,22278.5],["20261019",18530,20250,18490,20200,146324,19634,22118.5],["20261020",20050,20500,19210,19230,191613,19410,21935],["20261021",19790,20050,19420,19930,118835,19346,21769],["20261022",19890,20150,19050,19120,146154,19568,21560],["20261023",18800,19050,18470,18890,139368,19474,21327],["20261026",18910,19490,18640,18790,140014,19192,21119],["20261027",19110,19490,18820,19040,157312,19154,20918.5],["20261028",19140,20350,19130,20100,261187,19188,20793.5],["20261029",20000,20050,18640,18870,179647,19138,20614.5],["20261030",18120,18490,17800,17840,195967,18928,20386.5],["20261102",17580,18680,17580,18620,87258,18894,20157.5],["20261103",18210,18340,17470,17710,130976,18628,19853],["20261104",18020,18340,17060,18190,209710,18246,19545],["20261105",18060,18420,17010,17150,177495,17902,19245],["20261106",15380,17340,15380,16980,257137,17730,18966.5],["20261109",16560,16890,15890,16070,158166,17220,18735],["20261110",16750,17100,16270,16560,138350,16990,18545.5],["20261111",16770,17420,16770,17410,192968,16834,18403.5],["20261112",17170,17450,16630,16750,132070,16754,18340.5],["20261113",17200,18190,17020,17370,205333,16832,18241],["20261116",17490,17830,16280,16300,113634,16878,18046],["20261117",15880,16050,15280,15290,156393,16624,17849],["20261118",15420,16710,15420,16710,226469,16484,17688],["20261119",16700,17590,16120,17580,156660,16650,17611],["20261120",17000,17140,16010,16060,119274,16388,17469.5],["20261123",15670,16720,15580,16170,267928,16362,17338.5],["20261124",16380,19630,16380,17900,833295,16884,17281.5],["20261125",18100,18450,17330,17750,291060,17092,17164],["20261126",18600,19180,18020,18860,315675,17348,17163.5],["20261127",19860,23650,19830,23650,3084687,18866,17454],["20261130",27300,27450,25000,25550,1343471,20742,17800.5],["20261201",24800,25600,24500,25550,675457,22272,18192.5],["20261202",26200,26600,24300,24350,689724,23592,18500.5],["20261203",24900,25800,24750,25800,493217,24980,18933],["20261204",25350,25350,22850,23300,720621,24910,19249],["20261207",23550,24650,22650,23100,400585,24420,19600.5],["20261208",23000,24650,22650,24400,494155,24190,19992.5],["20261209",26300,26750,25550,26000,1440164,24520,20422],["20261210",26400,27500,24600,26050,1232703,24570,20887],["20261211",24850,26150,24500,25750,537067,25060,21306],["20261214",26750,28400,25350,25900,983784,25620,21786],["20261215",26700,27150,25200,26850,676996,26110,22364],["20261216",26650,26750,24450,25300,606337,25970,22793.5],["20261217",25000,25750,24800,25700,343921,25900,23199.5],["20261218",26000,26150,24600,24950,394099,25740,23644]],"totalFetched":109},"0091L0":{"name":"엔키화이트햇","code":"0091L0","market":"KR","bars":[["20261211",40150,56800,38000,55100,26571371,null,null],["20261214",55500,72800,54400,72800,6216277,null,null],["20261215",84400,89000,67800,73800,11403360,null,null],["20261216",75300,88400,62800,66200,13015624,null,null],["20261217",66000,84100,64800,81500,13782366,69880,null],["20261218",77000,87600,73700,77800,8278197,74420,null]],"totalFetched":6,"note":"상장 이후 6거래일"},"009150":{"name":"삼성전기","code":"009150","market":"KR","bars":[["20260922",1491000,1548000,1452000,1489000,908255,1406400,1394250],["20260923",1543000,1544000,1472000,1501000,496091,1432200,1402800],["20260928",1552000,1587000,1475000,1491000,659946,1460200,1408100],["20260929",1525000,1560000,1493000,1550000,585326,1492600,1414550],["20260930",1560000,1579000,1508000,1514000,505098,1509000,1417350],["20261001",1495000,1563000,1462000,1554000,639371,1522000,1423550],["20261002",1545000,1582000,1532000,1577000,497800,1537200,1432400],["20261006",1628000,1685000,1616000,1684000,784457,1575800,1449200],["20261007",1675000,1699000,1600000,1607000,597877,1587200,1459500],["20261008",1612000,1620000,1546000,1559000,554370,1596200,1464750],["20261012",1551000,1583000,1476000,1493000,630434,1584000,1470900],["20261013",1420000,1447000,1333000,1381000,963162,1544800,1469750],["20261014",1372000,1414000,1348000,1377000,559831,1483400,1468600],["20261015",1243000,1262000,1121000,1122000,1240985,1386400,1454700],["20261016",1218000,1222000,1154000,1184000,720703,1311400,1447800],["20261019",1110000,1220000,1100000,1220000,856321,1256800,1442300],["20261020",1168000,1206000,1123000,1125000,720965,1205600,1429950],["20261021",1182000,1215000,1155000,1184000,614026,1167000,1421600],["20261022",1182000,1234000,1135000,1146000,827483,1171800,1409500],["20261023",1095000,1122000,1048000,1111000,761075,1157200,1393450],["20261026",1097000,1142000,1092000,1118000,480073,1136800,1374900],["20261027",1167000,1234000,1167000,1226000,773323,1157000,1361150],["20261028",1242000,1338000,1208000,1315000,927570,1183200,1352350],["20261029",1310000,1324000,1210000,1282000,1154535,1210400,1338950],["20261030",1221000,1227000,1155000,1166000,877969,1221400,1321550],["20261102",1166000,1214000,1160000,1206000,597119,1239000,1304150],["20261103",1155000,1169000,1097000,1126000,622995,1219000,1281600],["20261104",1155000,1164000,1055000,1119000,873467,1179800,1253350],["20261105",1067000,1073000,934000,950000,1401373,1113400,1220500],["20261106",803000,907000,796000,894000,1584756,1059000,1187250],["20261109",847000,885000,811000,815000,907642,980800,1153350],["20261110",911000,918000,862000,870000,691261,929600,1127800],["20261111",877000,944000,858000,944000,654705,894600,1106150],["20261112",930000,960000,870000,873000,932603,879200,1093700],["20261113",913000,944000,846000,864000,798414,873200,1077700],["20261116",863000,867000,777000,779000,944328,866000,1055650],["20261117",761000,790000,742000,748000,708435,841600,1036800],["20261118",793000,820000,747000,820000,1068251,816800,1018600],["20261119",810000,885000,797000,883000,995396,818800,1005450],["20261120",821000,832000,763000,767000,1041890,799400,988250],["20261123",763000,799000,744000,797000,911747,803000,972200],["20261124",863000,885000,812000,820000,864961,817400,951900],["20261125",815000,816000,740000,748000,849712,803000,923550],["20261126",781000,818000,768000,785000,794205,783400,898700],["20261127",776000,827000,754000,823000,920881,794600,881550],["20261130",836000,920000,830000,914000,1277917,818000,866950],["20261201",929000,975000,903000,958000,1086767,845600,858550],["20261202",980000,1035500,964000,969000,1036537,889800,851050],["20261203",989000,1096000,986500,1069000,1139331,946600,857000],["20261204",1097000,1104000,959000,981000,1563435,978200,861350],["20261207",1003000,1009000,938000,958000,793360,987000,868500],["20261208",923000,970000,915000,964000,715331,988200,873200],["20261209",938000,974000,930000,945000,386450,983400,873250],["20261210",999000,1010000,950000,965000,737926,962600,877850],["20261211",910000,917000,891000,915000,548283,949400,880400],["20261214",916000,924000,904000,907000,282448,939200,886800],["20261215",907000,925000,873000,907000,514299,927800,894750],["20261216",879000,960000,868000,954000,659761,929600,901450],["20261217",996000,998000,964000,994000,483041,935400,907000],["20261218",976000,1019000,963000,980000,615196,948400,917650]],"totalFetched":109},"068270":{"name":"셀트리온","code":"068270","market":"KR","bars":[["20260922",181800,182200,178000,178300,337067,179760,183955],["20260923",179000,179700,176800,178100,294934,179900,183190],["20260928",178400,180700,177600,177900,267873,179220,182520],["20260929",178400,179300,175500,179000,298374,179000,181935],["20260930",179800,179900,177700,177800,352051,178220,181380],["20261001",179100,184200,178200,183300,422088,179220,181145],["20261002",183000,183750,180600,182600,319980,180120,180960],["20261006",185200,186800,181100,182400,346310,181020,180725],["20261007",182800,184000,181200,182600,254258,181740,180450],["20261008",182000,182300,178900,179000,461849,181980,180085],["20261012",182000,184400,179700,180300,386216,181380,179945],["20261013",175700,179800,173700,177900,477972,180440,179685],["20261014",179900,185000,178300,180700,466550,180100,179680],["20261015",178700,183500,175200,181600,839518,179900,179850],["20261016",184500,195500,183800,193900,1112319,182880,180695],["20261019",193900,198400,189500,196300,701654,186080,181610],["20261020",195600,202000,195100,195300,705641,189560,182505],["20261021",200000,203500,196600,197000,601867,192820,183290],["20261022",195700,198400,191200,193500,520793,195200,183960],["20261023",192900,195300,190400,192600,454998,194940,184505],["20261026",192900,196900,188000,190000,431926,193680,185090],["20261027",190400,193300,187500,188900,433983,192400,185630],["20261028",189600,194200,189200,189900,418176,190980,186230],["20261029",190300,192800,187700,190600,372797,190400,186810],["20261030",191200,193500,188200,190200,522562,189920,187430],["20261102",190100,195400,189200,192900,331145,190500,187910],["20261103",191600,194000,189500,190500,310531,190820,188305],["20261104",190700,202500,187500,202000,1091653,193240,189285],["20261105",207500,216000,206000,215000,1999977,198120,190905],["20261106",205000,214500,203500,208500,1036846,201780,192380],["20261109",211500,215000,206500,211000,626672,205400,193915],["20261110",211000,213000,201500,204500,869506,208200,195245],["20261111",205500,216000,205000,206500,745716,209100,196535],["20261112",208500,213000,205000,210500,569041,208200,197980],["20261113",208500,215000,207000,213500,436767,209200,198960],["20261116",216000,219000,212500,214000,352775,209800,199845],["20261117",214000,216500,210500,211000,350466,211100,200630],["20261118",210000,213000,206500,207500,437448,211300,201155],["20261119",207500,215000,207000,214500,503358,212100,202205],["20261120",211000,216500,211000,212500,588339,211900,203200],["20261123",208500,209000,199000,202500,451754,209600,203825],["20261124",201500,211000,200000,207000,389387,208800,204730],["20261125",212000,217000,211000,215000,663222,210300,205985],["20261126",215500,220000,213000,216500,360695,210700,207280],["20261127",220000,223000,218000,221000,644519,212400,208820],["20261130",220500,223000,217000,222000,695916,216300,210275],["20261201",220000,226000,219000,222000,542695,219300,211850],["20261202",225000,225000,218500,222000,554745,220700,212850],["20261203",226500,227500,215500,218000,588104,221000,213000],["20261204",217000,220000,215500,217500,628438,220300,213450],["20261207",219000,221500,216000,217500,274729,219400,213775],["20261208",217500,220000,213000,219500,355321,218900,214525],["20261209",217000,223000,216000,222000,326755,218900,215300],["20261210",220000,223000,218500,222000,525914,219700,215875],["20261211",219000,222000,216500,218500,408809,219900,216125],["20261214",219000,227000,217000,226500,571250,221700,216750],["20261215",226000,226500,210500,214500,740300,220700,216925],["20261216",212000,215000,206000,212000,379793,218700,217150],["20261217",213000,214500,210500,213500,275069,217000,217100],["20261218",215500,217000,207500,211000,687888,215500,217025]],"totalFetched":109}}};
+var CANDLES_INLINE = {"version":1,"updatedAt":"2026-12-20T06:16:54+09:00","count":10,"items":{"LAES.O":{"name":"실스크","code":"LAES.O","market":"US","bars":[["20260925",2.34,2.37,2.3,2.35,5360069,2.336,2.359],["20260928",2.32,2.35,2.27,2.28,3689409,2.32,2.349],["20260929",2.3,2.34,2.28,2.32,3250579,2.314,2.3405],["20260930",2.35,2.41,2.33,2.34,3265204,2.322,2.338],["20261001",2.32,2.4,2.31,2.36,3041504,2.33,2.338],["20261002",2.429,2.45,2.36,2.37,3806872,2.334,2.3365],["20261005",2.39,2.42,2.33,2.41,3135654,2.36,2.336],["20261006",2.44,2.5,2.42,2.42,4254129,2.38,2.3345],["20261007",2.36,2.37,2.33,2.34,2916231,2.38,2.3315],["20261008",2.31,2.315,2.2,2.25,3813798,2.358,2.325],["20261009",2.25,2.25,2.1,2.11,5136535,2.306,2.3115],["20261012",2.075,2.105,2.01,2.02,4397987,2.228,2.2965],["20261013",2,2,1.9,1.93,4841991,2.13,2.278],["20261014",1.84,1.98,1.83,1.84,7948067,2.03,2.2605],["20261015",1.81,1.93,1.77,1.93,5818946,1.966,2.242],["20261016",1.91,1.91,1.76,1.79,3907034,1.902,2.2195],["20261019",1.87,1.87,1.67,1.67,4346349,1.832,2.185],["20261020",1.61,1.71,1.56,1.66,7894159,1.778,2.1505],["20261021",1.7,1.71,1.63,1.64,3427740,1.738,2.1175],["20261022",1.57,1.64,1.52,1.55,3665158,1.662,2.079],["20261023",1.55,1.58,1.52,1.55,2588830,1.614,2.039],["20261026",1.57,1.5999,1.5,1.52,3799480,1.584,2.001],["20261027",1.57,1.645,1.555,1.63,4199168,1.578,1.9665],["20261028",1.66,1.66,1.585,1.62,3526926,1.574,1.9305],["20261029",1.6,1.61,1.54,1.57,4008718,1.578,1.891],["20261030",1.49,1.49,1.42,1.47,4465064,1.562,1.846],["20261102",1.49,1.49,1.35,1.36,4262314,1.53,1.7935],["20261103",1.4,1.42,1.36,1.37,3484559,1.478,1.741],["20261104",1.375,1.43,1.35,1.43,3749183,1.44,1.6955],["20261105",1.38,1.38,1.2,1.23,6516423,1.372,1.6445],["20261106",1.28,1.35,1.26,1.32,3739219,1.342,1.605],["20261109",1.325,1.47,1.3039,1.45,3830264,1.36,1.5765],["20261110",1.4,1.47,1.38,1.42,3555506,1.37,1.551],["20261111",1.52,1.6,1.4,1.42,5449941,1.368,1.53],["20261112",1.36,1.37,1.2734,1.32,5247574,1.386,1.4995],["20261113",1.33,1.335,1.24,1.25,2916842,1.372,1.4725],["20261116",1.2,1.21,1.12,1.145,4214531,1.311,1.4463],["20261117",1.18,1.18,1.01,1.085,5523213,1.244,1.4175],["20261118",1.13,1.24,1.12,1.2,5393238,1.2,1.3955],["20261119",1.25,1.26,1.12,1.12,3931060,1.16,1.374],["20261120",1.085,1.0999,0.955,0.962,12719427,1.1024,1.3446],["20261123",1.08,1.12,1.01,1.015,4883685,1.0764,1.3194],["20261124",0.9847,1.01,0.9542,0.974,5694018,1.0542,1.2866],["20261125",0.9233,1.07,0.8809,1.07,6053894,1.0282,1.2591],["20261127",1.16,1.38,1.11,1.37,15285266,1.0782,1.249],["20261130",1.815,2.06,1.67,1.74,119714546,1.2338,1.2626],["20261201",1.67,2.34,1.67,2.22,58109654,1.4748,1.3055],["20261202",2.175,3.06,2,3.01,92812554,1.882,1.3876],["20261203",3.955,4.29,3.23,3.53,187536836,2.374,1.4926],["20261204",3.39,3.76,3.2,3.37,56524578,2.774,1.5996],["20261207",3.615,3.98,3.4,3.72,67051423,3.17,1.7195],["20261208",3.565,3.58,2.68,2.93,57716646,3.312,1.7936],["20261209",2.885,3.1699,2.75,3.06,43934952,3.322,1.8756],["20261210",3.51,3.93,3.35,3.39,65347331,3.294,1.9741],["20261211",3.54,3.54,3.15,3.37,29292291,3.294,2.0766],["20261214",3.515,4.2,3.51,3.97,64282147,3.344,2.2125],["20261215",4.14,4.65,3.95,4.005,74483818,3.559,2.3556],["20261216",3.07,3.235,2.821,3,75633534,3.547,2.4513],["20261217",3.055,3.12,2.84,2.9,39704722,3.449,2.5363],["20261218",2.96,3.525,2.67,3.26,116961899,3.427,2.6433]],"totalFetched":113},"ANT.O":{"name":"앤트로픽","code":"ANT.O","market":"US","bars":[["20261119",111.5,115.1,92.72,97.17,857312347,null,null],["20261120",89.86,92.56,83.05,88.91,400460284,null,null],["20261123",93.645,94.24,84.61,87.64,254101726,null,null],["20261124",83.4,83.49,75.61,81.905,313046176,null,null],["20261125",77.93,85.92,73.85,82.79,293740430,87.683,null],["20261127",84.99,93.39,84.51,91.88,143747654,86.625,null],["20261130",96.62,109,95.66,106.45,378657615,90.133,null],["20261201",104.89,113.163,101.4,110.76,180832915,94.757,null],["20261202",106.9,114.77,106.3106,111.78,131169035,100.732,null],["20261203",116.835,123.2,115.5,121.04,178704562,108.382,null],["20261204",120.52,128.27,111.52,126,189537306,115.206,null],["20261207",118.8,120.15,113.73,115.68,111396529,117.052,null],["20261208",114.595,120.24,110.48,116.8,99083619,118.26,null],["20261209",115.855,121.55,114.36,118.47,74623246,119.598,null],["20261210",120.18,124.29,115.05,116.2,83772696,118.63,null],["20261211",117.55,124,114.55,121.64,138306097,117.758,null],["20261214",117.55,131.18,117.25,123.21,153819188,119.264,null],["20261215",125.81,131.84,123.31,129.22,173356927,121.748,null],["20261216",132.76,134.57,125.36,131.4,143169517,124.334,null],["20261217",134.45,139.89,129.96,137.5,135701939,128.594,110.8223],["20261218",137.655,155.99,136.09,155.07,565757769,135.28,113.7172]],"totalFetched":21,"note":"상장 이후 21거래일"},"NVDA.O":{"name":"엔비디아","code":"NVDA.O","market":"US","bars":[["20260925",225.13,226.94,223.1329,225.07,89947712,226.282,221.7545],["20260928",229.75,233.21,228.04,228.86,142344321,226.578,222.32],["20260929",230.97,232.82,227.025,227.21,101494933,226.246,222.6415],["20260930",229.27,232.37,228.17,228.38,121732188,226.82,223.1885],["20261001",229.975,232.285,228.16,230.86,98591411,228.076,223.511],["20261002",236.055,237.88,233.6,233.95,135167817,229.852,223.786],["20261005",236.09,240.0983,235.15,238.9,127171519,231.86,224.213],["20261006",242.1,243.37,238.93,239.24,101701855,234.266,224.8885],["20261007",237.685,239.08,236.38,237.47,81772404,236.084,225.5785],["20261008",234.92,237.07,229.85,230.48,118697435,236.008,226.1845],["20261009",233.835,233.92,229.11,229.28,84645559,235.074,226.734],["20261012",228.73,228.86,224.9,226.32,70690254,232.558,227.502],["20261013",224.34,228.64,223.0602,228.52,84036941,230.414,228.3195],["20261014",225.53,226,219.64,221.3,118730083,227.18,228.6895],["20261015",215.3,218.4692,212.85,217.23,127087854,224.53,228.584],["20261016",216.56,218.676,213.32,214.13,121252522,221.5,228.177],["20261019",218.095,219.62,214.7,217.09,98684721,219.654,227.6625],["20261020",215.98,218.46,212.77,216.47,79609078,217.244,227.0425],["20261021",220.96,222.19,217.66,221.97,87085733,217.378,226.8655],["20261022",217.13,218.88,211.26,212.21,125407615,216.374,226.247],["20261023",210.99,213.85,210.18,210.96,80189765,215.74,225.5415],["20261026",213.105,217.75,212.61,216,90829293,215.522,224.8985],["20261027",218.31,219.19,215.53,217.94,84799695,215.816,224.435],["20261028",219.915,219.99,214.47,215.38,93030154,214.498,223.785],["20261029",214.36,215.33,212.08,213.66,77568070,214.788,222.925],["20261030",208.94,209.06,200.9199,204.64,168386423,213.524,221.4595],["20261102",207.53,209.9769,201.66,202.06,119272174,210.736,219.6175],["20261103",207.96,209.14,205.93,206.69,91943391,208.486,217.99],["20261104",203.5,206.79,199.68,200.13,149033316,205.436,216.123],["20261105",196.07,196.25,181.462,181.6,306127783,199.024,213.679],["20261106",191.1,194.895,185.22,186.64,180212285,195.424,211.547],["20261109",173.065,179.92,170.24,178.67,462719328,190.746,209.1645],["20261110",173.97,174.69,165.89,168.89,429273205,183.186,206.183],["20261111",172.8,177.54,170.77,173.73,339214801,177.906,203.8045],["20261112",151.005,167.14,148.8,166.19,747707648,174.824,201.2525],["20261113",169.905,170,158.39,162.85,365796552,170.066,198.6885],["20261116",159.015,163.2,155.01,156.14,333822062,165.56,195.641],["20261117",156.895,158.19,150.3301,155.46,406985086,162.874,192.5905],["20261118",159.19,159.7,150.4,150.96,349791392,158.32,189.04],["20261119",152.915,158.1301,145.71,145.98,322940099,154.278,185.7285],["20261120",143.52,143.725,124.5,125.53,633418432,146.814,181.457],["20261123",167.035,171.5,156.93,165.05,782593289,148.596,178.9095],["20261124",159.1,159.92,150.5,155.38,386223640,148.58,175.7815],["20261125",144.06,150.37,141.17,149.3,366571889,148.248,172.4775],["20261127",151.895,151.98,145.39,150.49,185759641,149.15,169.319],["20261130",147.32,153.467,146.875,152.55,282858205,154.554,166.7145],["20261201",157.035,159.98,155.5701,156.67,233019827,152.878,164.445],["20261202",153.1,153.43,149.22,151.72,206435675,152.146,161.6965],["20261203",146.17,152.33,146.1,150.57,265504113,152.4,159.2185],["20261204",140.05,141.18,136.51,138.81,345830899,150.064,157.079],["20261207",129.68,132.46,126.54,130.87,330566287,145.728,154.2905],["20261208",130.77,132.93,128.75,129.86,232232348,140.366,151.85],["20261209",129.96,134.39,128.76,132.82,274628607,136.586,150.0465],["20261210",130.735,132.89,125.08,125.57,269217179,131.586,147.6385],["20261211",125.345,128.92,123.88,127.53,273731713,129.33,145.7055],["20261214",127.31,129.67,123.54,123.62,213387707,127.88,143.744],["20261215",123.14,123.565,119.11,119.22,304348375,125.752,141.898],["20261216",121.57,124.44,118.25,123.28,313009179,123.844,140.289],["20261217",130.405,138.46,130.35,137.77,391140005,126.284,139.6295],["20261218",137.685,141.715,134.57,141.22,380979974,129.022,139.3915]],"totalFetched":113},"MRNA.O":{"name":"모더나","code":"MRNA.O","market":"US","bars":[["20260925",195.345,202.67,192.51,198.88,13944982,186.262,155.693],["20260928",195.155,199.825,189.1001,197.28,13359640,191.13,158.6575],["20260929",197.78,208.9032,190,203.46,13277922,195.31,161.8135],["20260930",186.55,196.83,184.58,192.57,20649483,197.402,163.7285],["20261001",186.61,201,186.012,188.94,15437001,196.226,165.635],["20261002",190.26,193.72,183.28,190.01,10289461,194.452,167.692],["20261005",191.41,205.77,185.9,203.21,19313307,195.638,170.575],["20261006",202.09,212.22,186.64,187.46,18794807,192.438,172.9315],["20261007",183.645,197.69,182.5,196.48,14640181,193.22,175.975],["20261008",197,199.92,192.71,197,37399978,194.832,178.994],["20261009",199,225,197.17,225,28947262,201.83,183.0455],["20261012",224.5,227.46,210.91,213.74,12873864,203.936,186.398],["20261013",207.63,218.48,204.7,216.25,13389287,209.694,190.022],["20261014",226.3,227.09,211.24,226.3,16625367,215.658,194.056],["20261015",225.48,242.29,217.0221,236.5,17313520,223.558,197.9775],["20261016",235,237.96,208.92,218.01,21403317,222.16,201.176],["20261019",217.27,236.7699,216,226.89,18788924,224.79,203.8735],["20261020",226.03,243.98,216.6512,242.08,16858882,229.956,206.8495],["20261021",242.2,254.48,239.5501,245.81,16009396,233.858,210.0345],["20261022",240.125,241.2642,180.8,202.63,49947211,227.084,210.425],["20261023",196.69,206.97,183,200.1,21566921,223.502,210.486],["20261026",186.904,203.82,181.65,198.85,17108669,217.894,210.5645],["20261027",192.23,208.87,179.53,207.97,17638151,211.072,210.79],["20261028",204,218.16,202.62,214.165,12038620,204.743,211.8698],["20261029",216.43,225,215.35,222.76,10834628,208.769,213.5608],["20261030",220.53,227.81,217.22,221.72,9009239,213.093,215.1463],["20261102",224.16,230.5199,217.62,220.83,8440799,217.489,216.0273],["20261103",222.015,235.5,220.23,228.44,9515743,221.583,218.0762],["20261104",234.995,258.72,230.21,258.38,14808313,230.426,221.1713],["20261105",258.01,261,237.65,241.46,12032003,234.166,223.3942],["20261106",245.4,267.5,237.8587,254.19,16329129,240.66,224.8537],["20261109",257.855,280.8,253.33,269,12357425,250.294,227.6167],["20261110",265.885,272.9999,250.49,250.83,11149939,254.772,229.3458],["20261111",252.78,254.86,243,248.69,7589229,252.834,230.4653],["20261112",237.88,245.37,229.69,231.35,7021334,250.812,230.2077],["20261113",224.9,231.35,221.7,223.37,8085638,244.648,230.4758],["20261116",216.74,220.5914,212.5,215.27,7023751,233.902,229.8948],["20261117",219.85,222.425,203.835,206.8,8277036,225.096,228.1307],["20261118",206.8,208.68,196.52,196.79,6986325,214.716,225.6798],["20261119",196.03,205.2199,189.98,199.33,8204149,208.312,225.5147],["20261120",200.07,210,191.4601,195,9687633,202.638,225.2597],["20261123",205.3,212.66,202.2905,212.08,8207966,202,225.9213],["20261124",213.2,230,212.08,227.38,9410788,206.116,226.8918],["20261125",222.77,228.69,212.55,220.84,6812887,210.926,227.2255],["20261127",224.75,229.3499,215.7209,228.64,4058066,216.788,227.5195],["20261130",239,249.62,231,243.8,37225421,226.548,228.6235],["20261201",242,251.71,237.87,238.53,7737051,231.838,229.5085],["20261202",238.5,259.73,238.03,252.67,9063623,236.896,230.72],["20261203",247.34,248.03,234.7787,245.96,8336367,241.92,230.099],["20261204",246.4,260,240.5,253.34,7780595,246.86,230.693],["20261207",248.25,258.75,245.79,258.39,5616614,249.778,230.903],["20261208",259.8,261.51,247.6003,256.68,5001705,253.408,230.287],["20261209",258.455,271.39,248.1,250.36,6307523,252.946,230.2635],["20261210",246.75,252.3,235.5,238.7,4654859,251.494,229.764],["20261211",240,245.2,233.06,235.11,10344225,247.848,229.952],["20261214",231.282,238.7,226.64,227.175,5640833,241.605,230.1423],["20261215",231.32,233.43,218.11,218.63,5642456,233.995,230.3102],["20261216",218.865,221.55,208.5101,220.83,6524088,228.089,231.0117],["20261217",262.2,282.5,239.25,242.05,37899127,228.759,233.2747],["20261218",241.88,247.88,226.3,240.76,22331492,229.889,235.3462]],"totalFetched":113},"005930":{"name":"삼성전자","code":"005930","market":"KR","bars":[["20260922",283000,283500,271500,277500,18157410,264400,261000],["20260923",284500,286500,281000,286500,20864376,271000,262250],["20260928",284500,285500,268500,270000,21346064,273800,262450],["20260929",266000,276000,266000,275000,15963864,276800,263350],["20260930",274500,276000,267500,269500,16477580,275700,263825],["20261001",266500,276000,264500,274500,13741073,275100,264500],["20261002",273500,277000,271500,276000,11501250,273000,265775],["20261006",278500,279000,270000,273000,12913819,273600,266925],["20261007",269500,279500,268000,269000,16395504,272400,267600],["20261008",269500,270000,262000,263000,21259056,271100,267250],["20261012",260000,262500,249000,251000,19771955,266400,266325],["20261013",241500,244000,228000,234000,26790913,258000,264550],["20261014",233500,241500,230000,234500,19009052,250300,262825],["20261015",216500,221500,204500,207500,34330565,238000,260225],["20261016",215000,222500,210500,217000,18908560,228800,258650],["20261019",207000,224000,206500,223500,17617415,223300,257300],["20261020",219500,219500,208000,209000,16561224,218300,255075],["20261021",217000,228000,217000,223500,17268762,216100,253450],["20261022",221500,226000,212000,214500,11469322,217500,251175],["20261023",206000,215500,203500,213500,16145972,216800,248100],["20261026",213500,216000,211500,213500,11376006,214800,244900],["20261027",222000,225500,220000,225000,14196879,218000,241825],["20261028",231000,247000,228000,245000,17840544,222300,240575],["20261029",241000,249000,226000,230500,24975596,225500,238350],["20261030",223500,229500,216500,220500,19668075,226900,235900],["20261102",219000,232000,217000,230000,14537981,230200,233675],["20261103",220500,223000,217000,222000,13391670,229600,230975],["20261104",226500,228000,208000,221500,22248738,224900,228400],["20261105",213000,213500,199800,201500,24657743,219100,225025],["20261106",180000,196500,179200,193500,35516270,213700,221550],["20261109",187200,195400,183800,187000,19855892,205100,218350],["20261110",199400,201500,196400,197300,15289184,200160,216515],["20261111",197100,208500,196300,208000,16238236,197460,215190],["20261112",208500,214000,206000,206500,19721557,198460,215140],["20261113",214000,216000,205000,209000,12829515,201560,214740],["20261116",206500,208000,194900,195000,16163286,203160,213315],["20261117",191400,195900,189200,189800,16773338,201660,212355],["20261118",196900,199950,188800,196400,17692254,199340,211000],["20261119",196000,197600,189800,197400,12836690,197520,210145],["20261120",188100,189300,180100,180900,17713847,191900,208515],["20261123",177600,181000,171500,180600,19587800,189020,206870],["20261124",193200,193700,182500,182900,17079045,187640,204765],["20261125",178500,179900,166000,166900,22046619,181740,200860],["20261126",172900,176700,170700,171500,13966982,176560,197910],["20261127",171200,179900,169000,179500,14441255,176280,195860],["20261130",182500,191700,181200,191100,24506445,178380,193915],["20261201",194100,198700,189200,194800,17916945,180760,192555],["20261202",197300,202500,191600,192000,16838236,185780,191080],["20261203",195500,202000,194500,200000,14065306,191480,191005],["20261204",207500,210500,188400,190900,26210588,193760,190875],["20261207",193000,193700,183100,186100,15903784,192760,190830],["20261208",180500,187600,180300,186200,12428867,191040,190275],["20261209",182800,184200,181200,182400,11748076,189120,188995],["20261210",190000,191700,184100,186700,25155133,186460,188005],["20261211",178300,179900,175900,179500,15840719,184180,186530],["20261214",179700,180300,174800,175200,15354220,182000,185540],["20261215",174500,176400,169400,172000,20942419,179160,184650],["20261216",167500,175100,166700,174800,16392468,177640,183570],["20261217",180700,181000,176200,180800,17556721,176460,182740],["20261218",179000,180900,175900,177800,17544681,176120,182585]],"totalFetched":109},"000660":{"name":"SK하이닉스","code":"000660","market":"KR","bars":[["20260922",1909000,1935000,1807000,1841000,3271767,1818400,1743900],["20260923",1899000,1900000,1836000,1863000,2947714,1839600,1752650],["20260928",1825000,1840000,1755000,1761000,3302748,1838600,1754200],["20260929",1755000,1790000,1736000,1790000,2939411,1826800,1761050],["20260930",1789000,1824000,1773000,1783000,3280459,1807600,1766500],["20261001",1762000,1833000,1749000,1828000,2205296,1805000,1773250],["20261002",1830000,1855000,1825000,1842000,2032332,1800800,1784700],["20261006",1835000,1837000,1771000,1784000,2811364,1805400,1794100],["20261007",1728000,1779000,1713000,1715000,2618253,1790400,1797500],["20261008",1722000,1759000,1680000,1686000,3203231,1771000,1792650],["20261012",1640000,1653000,1597000,1605000,3113644,1726400,1783250],["20261013",1538000,1554000,1425000,1456000,5455791,1649200,1763250],["20261014",1458000,1497000,1402000,1425000,3739813,1577400,1741850],["20261015",1304000,1332000,1237000,1238000,5898372,1482000,1713150],["20261016",1290000,1325000,1247000,1265000,4561066,1397800,1692250],["20261019",1212000,1309000,1208000,1304000,3737172,1337600,1671850],["20261020",1265000,1267000,1183000,1190000,3464412,1284400,1643500],["20261021",1260000,1329000,1254000,1288000,4228927,1257000,1619600],["20261022",1273000,1297000,1204000,1234000,2841149,1256200,1588850],["20261023",1200000,1284000,1171000,1263000,3941446,1255800,1558050],["20261026",1279000,1315000,1267000,1290000,2681007,1253000,1530500],["20261027",1346000,1381000,1336000,1374000,3136495,1289800,1506050],["20261028",1390000,1510000,1358000,1508000,4244800,1333800,1493400],["20261029",1511000,1587000,1479000,1516000,4549384,1390200,1479700],["20261030",1444000,1449000,1381000,1391000,3859903,1415800,1460100],["20261102",1402000,1498000,1389000,1480000,2594536,1453800,1442700],["20261103",1410000,1433000,1379000,1414000,2304051,1461800,1421300],["20261104",1458000,1476000,1303000,1420000,4591188,1444200,1403100],["20261105",1320000,1320000,1250000,1262000,4281006,1393400,1380450],["20261106",1089000,1217000,1089000,1176000,7907029,1350400,1354950],["20261109",1130000,1193000,1105000,1115000,4380339,1277400,1330450],["20261110",1214000,1242000,1190000,1198000,3419722,1234200,1317550],["20261111",1206000,1294000,1193000,1291000,3440919,1208400,1310850],["20261112",1280000,1310000,1240000,1241000,4238276,1204200,1311000],["20261113",1292000,1317000,1201000,1233000,3215511,1215600,1309400],["20261116",1216000,1222000,1113000,1118000,4189272,1216200,1300100],["20261117",1098000,1150000,1092000,1100000,3736935,1196600,1295600],["20261118",1154000,1173000,1108000,1164000,3547671,1171200,1289400],["20261119",1154000,1192000,1115000,1190000,2730075,1161000,1287200],["20261120",1117000,1124000,1092000,1100000,3310840,1134400,1279050],["20261123",1079000,1108000,1044000,1101000,3955250,1131000,1269600],["20261124",1212000,1212000,1108000,1113000,3611127,1133600,1256550],["20261125",1094000,1097000,1003000,1014000,3862104,1103600,1231850],["20261126",1053000,1098000,1041000,1055000,3529393,1076600,1208800],["20261127",1040000,1117000,1022000,1111000,3034278,1078800,1194800],["20261130",1165000,1250000,1153000,1249000,7200230,1108400,1183250],["20261201",1275000,1329000,1236000,1286000,5099314,1143000,1176850],["20261202",1304000,1332000,1260000,1265000,3753826,1193200,1169100],["20261203",1286000,1364000,1279000,1332000,3551085,1248600,1172600],["20261204",1387000,1431000,1245000,1268000,5719607,1280000,1177200],["20261207",1280000,1285000,1207000,1227000,3073966,1275600,1182800],["20261208",1190000,1273000,1185000,1261000,3214110,1270600,1185950],["20261209",1238000,1255000,1226000,1232000,2189951,1264000,1183000],["20261210",1298000,1312000,1250000,1253000,3310399,1248200,1183600],["20261211",1189000,1198000,1163000,1194000,3025740,1233400,1181650],["20261214",1202000,1223000,1184000,1187000,2566726,1225400,1185100],["20261215",1181000,1187000,1115000,1150000,3342893,1203200,1187600],["20261216",1110000,1199000,1101000,1179000,3627056,1192600,1188350],["20261217",1240000,1245000,1208000,1245000,2481166,1191000,1191100],["20261218",1229000,1267000,1194000,1224000,3065934,1197000,1197300]],"totalFetched":109},"466100":{"name":"클로봇","code":"466100","market":"KR","bars":[["20260922",23600,23700,22850,22950,161827,23190,24095],["20260923",23800,23850,22800,23050,240579,23220,23892.5],["20260928",22900,23200,22500,22600,162850,23090,23690],["20260929",22850,22850,22050,22450,177373,22920,23532.5],["20260930",22300,22550,22200,22400,104967,22690,23387.5],["20261001",22300,23300,22050,23200,268327,22740,23280],["20261002",23100,23950,22950,23800,234734,22890,23292.5],["20261006",23700,24450,23550,24350,299513,23240,23377.5],["20261007",23950,24050,23000,23150,150426,23380,23302.5],["20261008",23100,23400,22100,22550,258422,23410,23217.5],["20261012",22100,22350,20450,20700,327405,22910,23075],["20261013",19910,20500,19240,20350,273154,22220,22920],["20261014",20050,20900,19910,20250,194860,21400,22712.5],["20261015",19090,19360,18000,18010,305805,20372,22428],["20261016",18570,19840,18530,19360,212771,19734,22278.5],["20261019",18530,20250,18490,20200,146324,19634,22118.5],["20261020",20050,20500,19210,19230,191613,19410,21935],["20261021",19790,20050,19420,19930,118835,19346,21769],["20261022",19890,20150,19050,19120,146154,19568,21560],["20261023",18800,19050,18470,18890,139368,19474,21327],["20261026",18910,19490,18640,18790,140014,19192,21119],["20261027",19110,19490,18820,19040,157312,19154,20918.5],["20261028",19140,20350,19130,20100,261187,19188,20793.5],["20261029",20000,20050,18640,18870,179647,19138,20614.5],["20261030",18120,18490,17800,17840,195967,18928,20386.5],["20261102",17580,18680,17580,18620,87258,18894,20157.5],["20261103",18210,18340,17470,17710,130976,18628,19853],["20261104",18020,18340,17060,18190,209710,18246,19545],["20261105",18060,18420,17010,17150,177495,17902,19245],["20261106",15380,17340,15380,16980,257137,17730,18966.5],["20261109",16560,16890,15890,16070,158166,17220,18735],["20261110",16750,17100,16270,16560,138350,16990,18545.5],["20261111",16770,17420,16770,17410,192968,16834,18403.5],["20261112",17170,17450,16630,16750,132070,16754,18340.5],["20261113",17200,18190,17020,17370,205333,16832,18241],["20261116",17490,17830,16280,16300,113634,16878,18046],["20261117",15880,16050,15280,15290,156393,16624,17849],["20261118",15420,16710,15420,16710,226469,16484,17688],["20261119",16700,17590,16120,17580,156660,16650,17611],["20261120",17000,17140,16010,16060,119274,16388,17469.5],["20261123",15670,16720,15580,16170,267928,16362,17338.5],["20261124",16380,19630,16380,17900,833295,16884,17281.5],["20261125",18100,18450,17330,17750,291060,17092,17164],["20261126",18600,19180,18020,18860,315675,17348,17163.5],["20261127",19860,23650,19830,23650,3084687,18866,17454],["20261130",27300,27450,25000,25550,1343471,20742,17800.5],["20261201",24800,25600,24500,25550,675457,22272,18192.5],["20261202",26200,26600,24300,24350,689724,23592,18500.5],["20261203",24900,25800,24750,25800,493217,24980,18933],["20261204",25350,25350,22850,23300,720621,24910,19249],["20261207",23550,24650,22650,23100,400585,24420,19600.5],["20261208",23000,24650,22650,24400,494155,24190,19992.5],["20261209",26300,26750,25550,26000,1440164,24520,20422],["20261210",26400,27500,24600,26050,1232703,24570,20887],["20261211",24850,26150,24500,25750,537067,25060,21306],["20261214",26750,28400,25350,25900,983784,25620,21786],["20261215",26700,27150,25200,26850,676996,26110,22364],["20261216",26650,26750,24450,25300,606337,25970,22793.5],["20261217",25000,25750,24800,25700,343921,25900,23199.5],["20261218",26000,26150,24600,24950,394099,25740,23644]],"totalFetched":109},"0091L0":{"name":"엔키화이트햇","code":"0091L0","market":"KR","bars":[["20261211",40150,56800,38000,55100,26571371,null,null],["20261214",55500,72800,54400,72800,6216277,null,null],["20261215",84400,89000,67800,73800,11403360,null,null],["20261216",75300,88400,62800,66200,13015624,null,null],["20261217",66000,84100,64800,81500,13782366,69880,null],["20261218",77000,87600,73700,77800,8278197,74420,null]],"totalFetched":6,"note":"상장 이후 6거래일"},"009150":{"name":"삼성전기","code":"009150","market":"KR","bars":[["20260922",1491000,1548000,1452000,1489000,908255,1406400,1394250],["20260923",1543000,1544000,1472000,1501000,496091,1432200,1402800],["20260928",1552000,1587000,1475000,1491000,659946,1460200,1408100],["20260929",1525000,1560000,1493000,1550000,585326,1492600,1414550],["20260930",1560000,1579000,1508000,1514000,505098,1509000,1417350],["20261001",1495000,1563000,1462000,1554000,639371,1522000,1423550],["20261002",1545000,1582000,1532000,1577000,497800,1537200,1432400],["20261006",1628000,1685000,1616000,1684000,784457,1575800,1449200],["20261007",1675000,1699000,1600000,1607000,597877,1587200,1459500],["20261008",1612000,1620000,1546000,1559000,554370,1596200,1464750],["20261012",1551000,1583000,1476000,1493000,630434,1584000,1470900],["20261013",1420000,1447000,1333000,1381000,963162,1544800,1469750],["20261014",1372000,1414000,1348000,1377000,559831,1483400,1468600],["20261015",1243000,1262000,1121000,1122000,1240985,1386400,1454700],["20261016",1218000,1222000,1154000,1184000,720703,1311400,1447800],["20261019",1110000,1220000,1100000,1220000,856321,1256800,1442300],["20261020",1168000,1206000,1123000,1125000,720965,1205600,1429950],["20261021",1182000,1215000,1155000,1184000,614026,1167000,1421600],["20261022",1182000,1234000,1135000,1146000,827483,1171800,1409500],["20261023",1095000,1122000,1048000,1111000,761075,1157200,1393450],["20261026",1097000,1142000,1092000,1118000,480073,1136800,1374900],["20261027",1167000,1234000,1167000,1226000,773323,1157000,1361150],["20261028",1242000,1338000,1208000,1315000,927570,1183200,1352350],["20261029",1310000,1324000,1210000,1282000,1154535,1210400,1338950],["20261030",1221000,1227000,1155000,1166000,877969,1221400,1321550],["20261102",1166000,1214000,1160000,1206000,597119,1239000,1304150],["20261103",1155000,1169000,1097000,1126000,622995,1219000,1281600],["20261104",1155000,1164000,1055000,1119000,873467,1179800,1253350],["20261105",1067000,1073000,934000,950000,1401373,1113400,1220500],["20261106",803000,907000,796000,894000,1584756,1059000,1187250],["20261109",847000,885000,811000,815000,907642,980800,1153350],["20261110",911000,918000,862000,870000,691261,929600,1127800],["20261111",877000,944000,858000,944000,654705,894600,1106150],["20261112",930000,960000,870000,873000,932603,879200,1093700],["20261113",913000,944000,846000,864000,798414,873200,1077700],["20261116",863000,867000,777000,779000,944328,866000,1055650],["20261117",761000,790000,742000,748000,708435,841600,1036800],["20261118",793000,820000,747000,820000,1068251,816800,1018600],["20261119",810000,885000,797000,883000,995396,818800,1005450],["20261120",821000,832000,763000,767000,1041890,799400,988250],["20261123",763000,799000,744000,797000,911747,803000,972200],["20261124",863000,885000,812000,820000,864961,817400,951900],["20261125",815000,816000,740000,748000,849712,803000,923550],["20261126",781000,818000,768000,785000,794205,783400,898700],["20261127",776000,827000,754000,823000,920881,794600,881550],["20261130",836000,920000,830000,914000,1277917,818000,866950],["20261201",929000,975000,903000,958000,1086767,845600,858550],["20261202",980000,1035500,964000,969000,1036537,889800,851050],["20261203",989000,1096000,986500,1069000,1139331,946600,857000],["20261204",1097000,1104000,959000,981000,1563435,978200,861350],["20261207",1003000,1009000,938000,958000,793360,987000,868500],["20261208",923000,970000,915000,964000,715331,988200,873200],["20261209",938000,974000,930000,945000,386450,983400,873250],["20261210",999000,1010000,950000,965000,737926,962600,877850],["20261211",910000,917000,891000,915000,548283,949400,880400],["20261214",916000,924000,904000,907000,282448,939200,886800],["20261215",907000,925000,873000,907000,514299,927800,894750],["20261216",879000,960000,868000,954000,659761,929600,901450],["20261217",996000,998000,964000,994000,483041,935400,907000],["20261218",976000,1019000,963000,980000,615196,948400,917650]],"totalFetched":109},"068270":{"name":"셀트리온","code":"068270","market":"KR","bars":[["20260922",181800,182200,178000,178300,337067,179760,183955],["20260923",179000,179700,176800,178100,294934,179900,183190],["20260928",178400,180700,177600,177900,267873,179220,182520],["20260929",178400,179300,175500,179000,298374,179000,181935],["20260930",179800,179900,177700,177800,352051,178220,181380],["20261001",179100,184200,178200,183300,422088,179220,181145],["20261002",183000,183750,180600,182600,319980,180120,180960],["20261006",185200,186800,181100,182400,346310,181020,180725],["20261007",182800,184000,181200,182600,254258,181740,180450],["20261008",182000,182300,178900,179000,461849,181980,180085],["20261012",182000,184400,179700,180300,386216,181380,179945],["20261013",175700,179800,173700,177900,477972,180440,179685],["20261014",179900,185000,178300,180700,466550,180100,179680],["20261015",178700,183500,175200,181600,839518,179900,179850],["20261016",184500,195500,183800,193900,1112319,182880,180695],["20261019",193900,198400,189500,196300,701654,186080,181610],["20261020",195600,202000,195100,195300,705641,189560,182505],["20261021",200000,203500,196600,197000,601867,192820,183290],["20261022",195700,198400,191200,193500,520793,195200,183960],["20261023",192900,195300,190400,192600,454998,194940,184505],["20261026",192900,196900,188000,190000,431926,193680,185090],["20261027",190400,193300,187500,188900,433983,192400,185630],["20261028",189600,194200,189200,189900,418176,190980,186230],["20261029",190300,192800,187700,190600,372797,190400,186810],["20261030",191200,193500,188200,190200,522562,189920,187430],["20261102",190100,195400,189200,192900,331145,190500,187910],["20261103",191600,194000,189500,190500,310531,190820,188305],["20261104",190700,202500,187500,202000,1091653,193240,189285],["20261105",207500,216000,206000,215000,1999977,198120,190905],["20261106",205000,214500,203500,208500,1036846,201780,192380],["20261109",211500,215000,206500,211000,626672,205400,193915],["20261110",211000,213000,201500,204500,869506,208200,195245],["20261111",205500,216000,205000,206500,745716,209100,196535],["20261112",208500,213000,205000,210500,569041,208200,197980],["20261113",208500,215000,207000,213500,436767,209200,198960],["20261116",216000,219000,212500,214000,352775,209800,199845],["20261117",214000,216500,210500,211000,350466,211100,200630],["20261118",210000,213000,206500,207500,437448,211300,201155],["20261119",207500,215000,207000,214500,503358,212100,202205],["20261120",211000,216500,211000,212500,588339,211900,203200],["20261123",208500,209000,199000,202500,451754,209600,203825],["20261124",201500,211000,200000,207000,389387,208800,204730],["20261125",212000,217000,211000,215000,663222,210300,205985],["20261126",215500,220000,213000,216500,360695,210700,207280],["20261127",220000,223000,218000,221000,644519,212400,208820],["20261130",220500,223000,217000,222000,695916,216300,210275],["20261201",220000,226000,219000,222000,542695,219300,211850],["20261202",225000,225000,218500,222000,554745,220700,212850],["20261203",226500,227500,215500,218000,588104,221000,213000],["20261204",217000,220000,215500,217500,628438,220300,213450],["20261207",219000,221500,216000,217500,274729,219400,213775],["20261208",217500,220000,213000,219500,355321,218900,214525],["20261209",217000,223000,216000,222000,326755,218900,215300],["20261210",220000,223000,218500,222000,525914,219700,215875],["20261211",219000,222000,216500,218500,408809,219900,216125],["20261214",219000,227000,217000,226500,571250,221700,216750],["20261215",226000,226500,210500,214500,740300,220700,216925],["20261216",212000,215000,206000,212000,379793,218700,217150],["20261217",213000,214500,210500,213500,275069,217000,217100],["20261218",215500,217000,207500,211000,687888,215500,217025]],"totalFetched":109}}};
 var marketInline = false;
 var marketData = null, marketBusy = false, marketErr = null, marketLiveAt = 0;
 /* 과거 날짜 시장종합 (mkhist-v1) — market_history.json 을 과거 날짜를 볼 때만 읽어 그 날 값을 그린다.
@@ -9033,6 +9163,8 @@ function loadMarketHistory(){
     marketHistErr = marketHist ? null : '형식이 다릅니다';
     marketHistBusy = false;
     renderMarket();
+    /* 거래일 달력 보강 — 요약 탭의 전거래일 비교를 다시 그린다 (cmp-v2 · v75) */
+    if(typeof renderSummaryCmp === 'function' && activeTab === 'summary') renderSummaryCmp(compute());
     return marketHist;
   }).catch(function(e){
     marketHistErr = String((e && e.message) || e);
