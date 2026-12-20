@@ -1,0 +1,832 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-20T15:37:55+09:00",
+ "count": 76,
+ "stockCount": 10,
+ "items": {
+  "LAES.O": {
+   "name": "실스크",
+   "code": "LAES.O",
+   "market": "US",
+   "source": "SEC EDGAR",
+   "disclosures": [
+    {
+     "kind": "US",
+     "form": "6-K",
+     "hint": "외국기업 수시공시",
+     "level": "major",
+     "title": "Report of Foreign Private Issuer",
+     "titleRaw": "REPORT OF FOREIGN PRIVATE ISSUER",
+     "date": "2026-12-18",
+     "reportDate": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130777/ea0316006-6k_sealsq.htm",
+     "accession": "0001213900-26-130777"
+    },
+    {
+     "kind": "US",
+     "form": "424B5",
+     "hint": "증자·공모 설명서",
+     "level": "mid",
+     "title": "Prospectus Supplement",
+     "titleRaw": "PROSPECTUS SUPPLEMENT",
+     "date": "2026-12-17",
+     "reportDate": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+     "accession": "0001213900-26-130325"
+    },
+    {
+     "kind": "US",
+     "form": "6-K",
+     "hint": "외국기업 수시공시",
+     "level": "major",
+     "title": "Report of Foreign Private Issuer",
+     "titleRaw": "REPORT OF FOREIGN PRIVATE ISSUER",
+     "date": "2026-12-17",
+     "reportDate": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130319/ea0315741-6k_sealsq.htm",
+     "accession": "0001213900-26-130319"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-14",
+     "reportDate": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211488826000023/xslF345X06/form4-12142026_041207.xml",
+     "accession": "0002114888-26-000023"
+    },
+    {
+     "kind": "US",
+     "form": "6-K",
+     "hint": "외국기업 수시공시",
+     "level": "major",
+     "title": "Report of Foreign Private Issuer",
+     "titleRaw": "REPORT OF FOREIGN PRIVATE ISSUER",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128952/ea0315190-6k_sealsq.htm",
+     "accession": "0001213900-26-128952"
+    },
+    {
+     "kind": "US",
+     "form": "6-K",
+     "hint": "외국기업 수시공시",
+     "level": "major",
+     "title": "Report of Foreign Private Issuer",
+     "titleRaw": "REPORT OF FOREIGN PRIVATE ISSUER",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128714/ea0315207-6k_sealsq.htm",
+     "accession": "0001213900-26-128714"
+    },
+    {
+     "kind": "US",
+     "form": "6-K",
+     "hint": "외국기업 수시공시",
+     "level": "major",
+     "title": "Report of Foreign Private Issuer",
+     "titleRaw": "REPORT OF FOREIGN PRIVATE ISSUER",
+     "date": "2026-12-09",
+     "reportDate": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea0314731-6k_sealsq.htm",
+     "accession": "0001213900-26-128070"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-09",
+     "reportDate": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211493726000009/xslF345X06/form4-12092026_041228.xml",
+     "accession": "0002114937-26-000009"
+    }
+   ],
+   "cik": 1951222,
+   "secName": "SEALSQ Corp"
+  },
+  "ANT.O": {
+   "name": "앤트로픽",
+   "code": "ANT.O",
+   "market": "US",
+   "source": "SEC EDGAR",
+   "disclosures": [
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-01",
+     "reportDate": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
+     "accession": "0002158002-26-000003"
+    },
+    {
+     "kind": "US",
+     "form": "8-K",
+     "hint": "수시공시",
+     "level": "major",
+     "title": "",
+     "titleRaw": "8-K",
+     "date": "2026-11-25",
+     "reportDate": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+     "accession": "0001628280-26-075973"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-11-23",
+     "reportDate": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000199724426000005/xslF345X06/form4-11232026_101131.xml",
+     "accession": "0001997244-26-000005"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-11-23",
+     "reportDate": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/xslF345X06/form4-11232026_101110.xml",
+     "accession": "0001221820-26-000005"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-11-23",
+     "reportDate": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/xslF345X06/form4-11232026_101148.xml",
+     "accession": "0002158120-26-000003"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-11-23",
+     "reportDate": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/xslF345X06/form4-11232026_101129.xml",
+     "accession": "0002157947-26-000004"
+    },
+    {
+     "kind": "US",
+     "form": "424B4",
+     "hint": "공모 설명서",
+     "level": "mid",
+     "title": "",
+     "titleRaw": "424B4",
+     "date": "2026-11-19",
+     "reportDate": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+     "accession": "0001628280-26-074944"
+    },
+    {
+     "kind": "US",
+     "form": "FWP",
+     "hint": "SEC 공시",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FWP",
+     "date": "2026-11-19",
+     "reportDate": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm",
+     "accession": "0001628280-26-074937"
+    }
+   ],
+   "cik": 2130357,
+   "secName": "Anthropic, PBC"
+  },
+  "NVDA.O": {
+   "name": "엔비디아",
+   "code": "NVDA.O",
+   "market": "US",
+   "source": "SEC EDGAR",
+   "disclosures": [
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FORM 4",
+     "date": "2026-12-16",
+     "reportDate": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml",
+     "accession": "0001696841-26-000022"
+    },
+    {
+     "kind": "US",
+     "form": "144",
+     "hint": "내부자 매도예정",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-14",
+     "reportDate": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001326/xsl144X01/primary_doc.xml",
+     "accession": "0001921094-26-001326"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FORM 4",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml",
+     "accession": "0001243821-26-000011"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FORM 4",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "accession": "0001588670-26-000018"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FORM 4",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/xslF345X06/wk-form4_1797026626.xml",
+     "accession": "0002152188-26-000012"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FORM 4",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/xslF345X06/wk-form4_1797026567.xml",
+     "accession": "0001283854-26-000014"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "FORM 4",
+     "date": "2026-12-11",
+     "reportDate": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/xslF345X06/wk-form4_1797026527.xml",
+     "accession": "0001696841-26-000020"
+    },
+    {
+     "kind": "US",
+     "form": "144",
+     "hint": "내부자 매도예정",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-10",
+     "reportDate": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/xsl144X01/primary_doc.xml",
+     "accession": "0001958244-26-000786"
+    }
+   ],
+   "cik": 1045810,
+   "secName": "NVIDIA CORP"
+  },
+  "MRNA.O": {
+   "name": "모더나",
+   "code": "MRNA.O",
+   "market": "US",
+   "source": "SEC EDGAR",
+   "disclosures": [
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "PRIMARY DOCUMENT",
+     "date": "2026-12-15",
+     "reportDate": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000230/xslF345X06/form4.xml",
+     "accession": "0001682852-26-000230"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "PRIMARY DOCUMENT",
+     "date": "2026-12-08",
+     "reportDate": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000228/xslF345X06/form4.xml",
+     "accession": "0001682852-26-000228"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "PRIMARY DOCUMENT",
+     "date": "2026-12-08",
+     "reportDate": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000226/xslF345X06/form4.xml",
+     "accession": "0001682852-26-000226"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "4",
+     "date": "2026-12-04",
+     "reportDate": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312526488627/xslF345X06/ownership.xml",
+     "accession": "0001193125-26-488627"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "PRIMARY DOCUMENT",
+     "date": "2026-12-04",
+     "reportDate": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000224/xslF345X06/form4.xml",
+     "accession": "0001682852-26-000224"
+    },
+    {
+     "kind": "US",
+     "form": "144",
+     "hint": "내부자 매도예정",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-03",
+     "reportDate": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000195917326008574/xsl144X01/primary_doc.xml",
+     "accession": "0001959173-26-008574"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "PRIMARY DOCUMENT",
+     "date": "2026-12-02",
+     "reportDate": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000222/xslF345X06/form4.xml",
+     "accession": "0001682852-26-000222"
+    },
+    {
+     "kind": "US",
+     "form": "4",
+     "hint": "내부자거래",
+     "level": "other",
+     "title": "",
+     "titleRaw": "PRIMARY DOCUMENT",
+     "date": "2026-12-02",
+     "reportDate": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000220/xslF345X06/form4.xml",
+     "accession": "0001682852-26-000220"
+    }
+   ],
+   "cik": 1682852,
+   "secName": "Moderna, Inc."
+  },
+  "005930": {
+   "name": "삼성전자",
+   "code": "005930",
+   "market": "KR",
+   "source": "KOSCOM",
+   "disclosures": [
+    {
+     "kind": "KR",
+     "id": 218716522,
+     "title": "삼성전자(주) 타법인주식및출자증권취득결정",
+     "datetime": "2026-12-09T07:55:37+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/218716522"
+    },
+    {
+     "kind": "KR",
+     "id": 218716521,
+     "title": "삼성전자(주) 유상증자결정(종속회사의 주요경영사항)",
+     "datetime": "2026-12-09T07:55:25+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/218716521"
+    },
+    {
+     "kind": "KR",
+     "id": 218714570,
+     "title": "삼성전자(주) 타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)",
+     "datetime": "2026-12-09T07:53:45+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/218714570"
+    },
+    {
+     "kind": "KR",
+     "id": 216765663,
+     "title": "삼성전자(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+     "datetime": "2026-12-07T15:42:52+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/216765663"
+    },
+    {
+     "kind": "KR",
+     "id": 216535483,
+     "title": "삼성전자(주) 조회공시 요구(풍문 또는 보도)",
+     "datetime": "2026-12-07T10:05:00+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/216535483"
+    },
+    {
+     "kind": "KR",
+     "id": 206334950,
+     "title": "삼성전자(주) 기타 경영사항(자율공시)",
+     "datetime": "2026-11-27T16:59:43+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/206334950"
+    },
+    {
+     "kind": "KR",
+     "id": 206334947,
+     "title": "삼성전자(주) 기타 경영사항(자율공시)",
+     "datetime": "2026-11-27T16:59:34+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/206334947"
+    },
+    {
+     "kind": "KR",
+     "id": 201324386,
+     "title": "삼성전자(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+     "datetime": "2026-11-25T11:59:22+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/notice/201324386"
+    }
+   ]
+  },
+  "000660": {
+   "name": "SK하이닉스",
+   "code": "000660",
+   "market": "KR",
+   "source": "KOSCOM",
+   "disclosures": [
+    {
+     "kind": "KR",
+     "id": 235336814,
+     "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+     "datetime": "2026-12-17T17:15:07+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/235336814"
+    },
+    {
+     "kind": "KR",
+     "id": 227182372,
+     "title": "에스케이하이닉스(주) 주주명부폐쇄기간 또는 기준일 설정",
+     "datetime": "2026-12-15T16:07:19+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/227182372"
+    },
+    {
+     "kind": "KR",
+     "id": 221516119,
+     "title": "에스케이하이닉스(주) 자기주식 처분 결정",
+     "datetime": "2026-12-10T17:56:07+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/221516119"
+    },
+    {
+     "kind": "KR",
+     "id": 217846230,
+     "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+     "datetime": "2026-12-08T16:42:36+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/217846230"
+    },
+    {
+     "kind": "KR",
+     "id": 209311057,
+     "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+     "datetime": "2026-12-01T16:38:21+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/209311057"
+    },
+    {
+     "kind": "KR",
+     "id": 208926857,
+     "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)",
+     "datetime": "2026-12-01T09:57:57+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/208926857"
+    },
+    {
+     "kind": "KR",
+     "id": 206411771,
+     "title": "에스케이하이닉스(주) 풍문 또는 보도에 대한 해명(미확정)",
+     "datetime": "2026-11-27T17:38:08+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/206411771"
+    },
+    {
+     "kind": "KR",
+     "id": 203667411,
+     "title": "에스케이하이닉스(주) 중간(분기)배당락 기준가격 안내",
+     "datetime": "2026-11-26T15:51:41+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/203667411"
+    }
+   ]
+  },
+  "466100": {
+   "name": "클로봇",
+   "code": "466100",
+   "market": "KR",
+   "source": "KOSCOM",
+   "disclosures": [
+    {
+     "kind": "KR",
+     "id": 234779781,
+     "title": "주식회사 클로봇 주주명부폐쇄기간 또는 기준일 설정",
+     "datetime": "2026-12-17T14:38:50+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/234779781"
+    },
+    {
+     "kind": "KR",
+     "id": 206733475,
+     "title": "주식회사 클로봇 공매도 과열종목 지정(공매도 거래 금지 적용)",
+     "datetime": "2026-11-27T20:11:41+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/206733475"
+    },
+    {
+     "kind": "KR",
+     "id": 168472220,
+     "title": "주식회사 클로봇 추가상장(주식매수선택권행사)",
+     "datetime": "2026-10-27T06:52:33+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/168472220"
+    },
+    {
+     "kind": "KR",
+     "id": 120718118,
+     "title": "주식회사 클로봇 추가상장(주주배정 후 실권주 일반공모)",
+     "datetime": "2026-09-02T06:51:08+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/120718118"
+    },
+    {
+     "kind": "KR",
+     "id": 118641679,
+     "title": "주식회사 클로봇 (정정)타법인 주식 및 출자증권 양수결정",
+     "datetime": "2026-08-31T06:53:31+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/118641679"
+    },
+    {
+     "kind": "KR",
+     "id": 112061587,
+     "title": "주식회사 클로봇 증권 발행결과(자율공시)",
+     "datetime": "2026-08-24T06:51:01+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/112061587"
+    },
+    {
+     "kind": "KR",
+     "id": 110537151,
+     "title": "주식회사 클로봇 유상증자 또는 주식관련사채 등의 청약결과(자율공시)",
+     "datetime": "2026-08-21T06:50:37+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/110537151"
+    },
+    {
+     "kind": "KR",
+     "id": 107627568,
+     "title": "주식회사 클로봇 공매도 과열종목 연장(공매도 거래 금지 연장)",
+     "datetime": "2026-08-18T06:52:54+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/466100/notice/107627568"
+    }
+   ]
+  },
+  "0091L0": {
+   "name": "엔키화이트햇",
+   "code": "0091L0",
+   "market": "KR",
+   "source": "KOSCOM",
+   "disclosures": [
+    {
+     "kind": "KR",
+     "id": 235951053,
+     "title": "주식회사 엔키화이트햇 [투자주의]투자경고종목 지정예고",
+     "datetime": "2026-12-17T20:01:14+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/0091L0/notice/235951053"
+    },
+    {
+     "kind": "KR",
+     "id": 235019623,
+     "title": "주식회사 엔키화이트햇 단일판매ㆍ공급계약체결",
+     "datetime": "2026-12-17T15:46:24+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/0091L0/notice/235019623"
+    },
+    {
+     "kind": "KR",
+     "id": 227017915,
+     "title": "주식회사 엔키화이트햇 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+     "datetime": "2026-12-15T14:07:29+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/0091L0/notice/227017915"
+    },
+    {
+     "kind": "KR",
+     "id": 227017914,
+     "title": "주식회사 엔키화이트햇 주주명부폐쇄기간 또는 기준일 설정",
+     "datetime": "2026-12-15T14:07:24+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/0091L0/notice/227017914"
+    }
+   ]
+  },
+  "009150": {
+   "name": "삼성전기",
+   "code": "009150",
+   "market": "KR",
+   "source": "KOSCOM",
+   "disclosures": [
+    {
+     "kind": "KR",
+     "id": 229564273,
+     "title": "삼성전기(주) 주주명부폐쇄기간 또는 기준일 설정",
+     "datetime": "2026-12-16T11:49:16+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/229564273"
+    },
+    {
+     "kind": "KR",
+     "id": 210543435,
+     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+     "datetime": "2026-12-02T09:42:11+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/210543435"
+    },
+    {
+     "kind": "KR",
+     "id": 207692074,
+     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+     "datetime": "2026-11-30T12:13:21+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/207692074"
+    },
+    {
+     "kind": "KR",
+     "id": 201724484,
+     "title": "삼성전기(주) 주식 소각 결정",
+     "datetime": "2026-11-25T17:30:32+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/201724484"
+    },
+    {
+     "kind": "KR",
+     "id": 201281979,
+     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+     "datetime": "2026-11-25T11:23:03+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/201281979"
+    },
+    {
+     "kind": "KR",
+     "id": 199742126,
+     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+     "datetime": "2026-11-24T09:00:03+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/199742126"
+    },
+    {
+     "kind": "KR",
+     "id": 197198334,
+     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+     "datetime": "2026-11-20T09:48:10+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/197198334"
+    },
+    {
+     "kind": "KR",
+     "id": 195820413,
+     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+     "datetime": "2026-11-19T16:22:36+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/195820413"
+    }
+   ]
+  },
+  "068270": {
+   "name": "셀트리온",
+   "code": "068270",
+   "market": "KR",
+   "source": "KOSCOM",
+   "disclosures": [
+    {
+     "kind": "KR",
+     "id": 225440963,
+     "title": "(주)셀트리온 풍문 또는 보도에 대한 해명(미확정)",
+     "datetime": "2026-12-14T14:25:53+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/225440963"
+    },
+    {
+     "kind": "KR",
+     "id": 225044979,
+     "title": "(주)셀트리온 투자판단 관련 주요경영사항(CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
+     "datetime": "2026-12-14T07:41:02+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/225044979"
+    },
+    {
+     "kind": "KR",
+     "id": 188388330,
+     "title": "(주)셀트리온 추가상장(주식매수선택권 행사)",
+     "datetime": "2026-11-12T17:03:33+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/188388330"
+    },
+    {
+     "kind": "KR",
+     "id": 176021699,
+     "title": "(주)셀트리온 투자판단 관련 주요경영사항(CTP13 SC(짐펜트라) 유럽 임상 3상 시험계획 승인(Part1&2) (류마티스 관절염 환자))",
+     "datetime": "2026-11-02T06:51:09+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/176021699"
+    },
+    {
+     "kind": "KR",
+     "id": 168185180,
+     "title": "(주)셀트리온 (정정)연결재무제표기준영업(잠정)실적(공정공시)",
+     "datetime": "2026-10-27T06:50:12+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/168185180"
+    },
+    {
+     "kind": "KR",
+     "id": 167342114,
+     "title": "(주)셀트리온 자기주식 취득 결정",
+     "datetime": "2026-10-26T06:50:44+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/167342114"
+    },
+    {
+     "kind": "KR",
+     "id": 163644025,
+     "title": "(주)셀트리온 투자판단 관련 주요경영사항(반감기 연장 기술이 적용된 장기 지속형 항APRIL 항체 Licensein 계약 체결)",
+     "datetime": "2026-10-22T06:50:29+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/163644025"
+    },
+    {
+     "kind": "KR",
+     "id": 155672688,
+     "title": "(주)셀트리온 변경상장(주식소각)",
+     "datetime": "2026-10-14T06:51:46+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/068270/notice/155672688"
+    }
+   ]
+  }
+ }
+}

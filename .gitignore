@@ -306,3 +306,11 @@ shots_v80/
 shots_v80_live/
 sites_v80/
 tmp_*.txt
+
+# ⭐ 관심 탭 전자공시 추가 검증 (2026-12-20, v82 · disclosure-v1)
+#  — disclosures.json 은 앱이 읽는 공개 공시 데이터라 저장소에 올린다.
+fetch_disclosures.py
+test_v82.py
+shots_v82/
+shots_v82_live/
+sites_v82/
