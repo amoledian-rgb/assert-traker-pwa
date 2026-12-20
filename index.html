@@ -94,6 +94,14 @@
     padding:0 8px; color-scheme:dark; outline:none;
   }
   .h-field input:focus{border-color:#6f9bff; background:rgba(255,255,255,.14)}
+  /* ---------- 📷 현재 탭 전체 캡처 버튼 (capture-v1 · 2026-12-20 v78) ----------
+     헤더 둘째 줄(평가 기준일·환율) 맨 오른쪽 — 9탭 어디서나 늘 보이고 스크롤 없이 누를 수 있다.
+     캡처할 때 복제한 헤더 그림에서는 이 버튼을 뺀다. */
+  .h-cap{flex:0 0 auto; width:38px; height:34px; margin:0; padding:0; display:flex; align-items:center; justify-content:center;
+    border:1px solid rgba(255,255,255,.2); border-radius:8px; background:rgba(255,255,255,.1); color:#fff;
+    font-size:18px; line-height:1; cursor:pointer}
+  .h-cap:active{background:rgba(255,255,255,.22)}
+  .h-cap:disabled{opacity:.45}
   .h-sum{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:2px 8px; margin-top:9px}
   .h-label{font-size:15.75px; color:#9fb0cd; margin-right:6px}
   .h-total{font-size:clamp(26px, 7.2vw, 31px); font-weight:800; letter-spacing:-.02em; font-variant-numeric:tabular-nums; line-height:1.1; white-space:nowrap}
@@ -596,6 +604,17 @@
   .pk-foot .btn{margin-top:0; flex:1 1 0; min-width:0; height:52px; font-size:17.25px; padding:0 6px}
   .pk-foot .btn.primary{flex:1.35 1 0}
   .pk-foot .btn:disabled{opacity:.45}
+  /* ---------- 📷 현재 탭 전체 캡처 미리보기 · 저장/공유 (capture-v1 · 2026-12-20 v78) ---------- */
+  #cap-modal .pk-panel{max-height:92vh}
+  .cap-body{flex:1 1 auto; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:10px 12px 12px;
+    border-top:1px solid var(--line); background:#e9edf3; text-align:center}
+  .cap-body img{display:block; max-width:100%; height:auto; margin:0 auto; border-radius:10px;
+    box-shadow:0 8px 22px -12px rgba(13,23,41,.55); background:#fff}
+  /* 캡처 그림 맨 아래 '가뛰삶' 워터마크 바 — 캡처 무대(stage) 안에서만 쓰인다 */
+  .cap-foot{display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:12px 16px 16px;
+    background:#f2f4f8; color:#8b93a4; font-size:12.5px; font-weight:700; letter-spacing:-.01em}
+  .cap-foot span{white-space:nowrap}
+  .cap-foot b{color:#5b6577; font-weight:800}
   /* ---------- 추이 탭 과거 날짜 추가 시트 (dateadd-v1) ---------- */
   .da-body{flex:1 1 auto; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:2px 14px 12px}
   .da-lbl{display:block; font-size:14.5px; font-weight:800; color:#5b6577; margin:0 0 6px}
@@ -1974,6 +1993,7 @@
   <div class="h-top">
     <label class="h-field"><span class="h-lbl">평가 기준일<b id="h-upd">—</b></span><input id="h-date" type="date"></label>
     <label class="h-field sm"><span>환율 ₩ / $</span><input id="h-fx" inputmode="decimal"></label>
+    <button type="button" class="h-cap" id="btn-capture" aria-label="현재 탭 전체 캡처" title="현재 탭 전체 캡처"><span aria-hidden="true">📷</span></button>
   </div>
   <div class="h-sum">
     <div><span class="h-label">총자산</span><span class="h-total" id="h-total">0<em>원</em></span></div>
@@ -2389,7 +2409,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 관심 탭 뉴스 읽음 흐림·안 읽은 모아보기 (v77)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 현재 탭 전체 캡처·공유 (v78)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -2441,6 +2461,23 @@
   </div>
 </div>
 <div class="toast" id="toast"></div>
+<!-- ================= 📷 현재 탭 전체 캡처 미리보기 · 저장/공유 (capture-v1 · 2026-12-20 v78) =================
+     캡처한 PNG 는 이 폰 안에서만 만들고, 자동으로 파일 저장한 뒤 이 미리보기에서 공유(Web Share)나 다시 저장을 고른다. -->
+<div class="pk" id="cap-modal" aria-hidden="true">
+  <div class="pk-bd" id="cap-bd"></div>
+  <div class="pk-panel" role="dialog" aria-modal="true" aria-labelledby="cap-title">
+    <div class="pk-head">
+      <b id="cap-title">📷 탭 전체 캡처</b>
+      <button type="button" class="pk-x" id="cap-x" aria-label="닫기">✕</button>
+    </div>
+    <p class="pk-note" id="cap-note"></p>
+    <div class="cap-body" id="cap-body"><img id="cap-img" alt="탭 전체 캡처 미리보기"></div>
+    <div class="pk-foot">
+      <button type="button" class="btn" id="cap-save">💾 파일 저장</button>
+      <button type="button" class="btn primary" id="cap-share" style="display:none">📤 공유</button>
+    </div>
+  </div>
+</div>
 <div class="pk" id="date-add">
   <div class="pk-bd" id="date-add-bd"></div>
   <div class="pk-panel" role="dialog" aria-modal="true" aria-labelledby="date-add-title">
@@ -2481,6 +2518,8 @@
   </div>
 </div>
 
+<!-- 캡처 라이브러리 modern-screenshot v4.7.0 (MIT) — 저장소 안 vendor/ 로컬 파일. 외부 CDN·전송 없음 -->
+<script src="./vendor/modern-screenshot.min.js"></script>
 <script>
 "use strict";
 /* ===== 초기 데이터: 빈 껍데기 — 계좌 틀 6개(0원), 보유종목 없음. 개인 금액 데이터 없음 ===== */
@@ -10758,6 +10797,264 @@ document.getElementById('c-cash-in').addEventListener('input', function(e){
 document.getElementById('c-cash-in').addEventListener('focusout', function(e){ settleNum(e.target, false); });
 coinCacheLoad();
 
+/* ---------- 📷 현재 탭 전체 캡처 · 저장/공유 (capture-v1 · 2026-12-20 v78) ----------
+   지금 보고 있는 탭 전체(헤더 + 스크롤 아래 숨겨진 내용 + 하단 '가뛰삶' 워터마크)를 한 장의 PNG 로 만든다.
+   · 캡처 라이브러리 modern-screenshot v4.7.0(MIT)을 vendor/ 에 로컬 번들 — CDN·외부 전송 없음.
+     페이지 DOM 을 SVG foreignObject 로 복제해 브라우저가 직접 그리므로 관심 탭 일봉 SVG·추이 SVG 그래프도
+     화면과 똑같이 또렷하게 찍힌다(스타일은 요소별로 계산된 값을 그대로 옮김).
+   · 캡처용 무대(stage)는 화면 밖 왼쪽에 잠깐 만들어 둔다 — 복제한 헤더(고정 해제·캡처 버튼 제외) + 활성 탭의
+     전체 섹션 + 워터마크 바만 담는다. 하단 네비·토스트·잠금 화면·미리보기 모달은 들어가지 않는다.
+   · PNG 는 이 폰 안에서만 만들어지고 어디로도 보내지 않는다(사용자가 공유를 눌렀을 때만 Web Share). */
+var CAP_TAB_LABEL = { market:'시장', summary:'요약', input:'입력', cash:'예수금', stocks:'종목', watch:'관심', coins:'코인', trend:'추이', backup:'백업' };
+var CAP_MAX_SIDE = 16000, CAP_MAX_AREA = 16000000;   /* 캔버스 메모리 초과 방지(변 최대 16000px · 1600만 픽셀) */
+var capBusy = false, capUrl = null, capFile = null, capName = '', capLabel = '', capPrevOverflow = '';
+
+function capNowParts(){
+  var k = kstNow();   /* KST 기준 — 폰 시간대 설정과 무관 */
+  return { date: k.date, hh: pad2(k.hour), mm: pad2(k.minute) };
+}
+function capFileName(tab){
+  var k = capNowParts();
+  return '가뛰삶_' + (CAP_TAB_LABEL[tab] || tab) + '_' + k.date + '_' + k.hh + k.mm + '.png';
+}
+/* 복제한 서브트리에 지금 화면의 입력값(value·checked — 속성에는 안 들어가는 값)을 그대로 옮긴다 */
+function capSyncInputs(orig, clone){
+  var a = orig.querySelectorAll('input,textarea,select'), b = clone.querySelectorAll('input,textarea,select');
+  for(var i=0; i<a.length && i<b.length; i++){
+    var o = a[i], c = b[i];
+    if(o.tagName === 'INPUT'){
+      var t = (o.type || '').toLowerCase();
+      if(t === 'checkbox' || t === 'radio'){
+        c.checked = o.checked;
+        if(o.checked) c.setAttribute('checked', ''); else c.removeAttribute('checked');
+      }else{ c.value = o.value; c.setAttribute('value', o.value); }
+    }else if(o.tagName === 'TEXTAREA'){ c.value = o.value; c.textContent = o.value; }
+    else { c.value = o.value; }
+  }
+}
+/* 복제본에서 '지금 화면에 한 줄로 보이는 글'이 SVG 재렌더 때 미세한 글자폭 차이로 줄바꿈되는 것을 막는다.
+   (원본에서 텍스트 영역의 줄 수를 재어 한 줄이면 복제본에 white-space:nowrap) */
+function capLockSingleLines(orig, clone){
+  var a = [orig].concat(Array.prototype.slice.call(orig.querySelectorAll('*')));
+  var b = [clone].concat(Array.prototype.slice.call(clone.querySelectorAll('*')));
+  if(a.length !== b.length) return;
+  var rng = document.createRange();
+  for(var i=0; i<a.length; i++){
+    var o = a[i], c = b[i];
+    if(c.namespaceURI !== 'http://www.w3.org/1999/xhtml') continue;
+    var tag = o.tagName;
+    if(tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || tag === 'BR' || tag === 'IMG' || tag === 'SCRIPT' || tag === 'STYLE' || tag === 'CANVAS') continue;
+    if(!o.textContent || !o.textContent.trim()) continue;
+    var cs = getComputedStyle(o);
+    if(cs.display === 'none' || cs.visibility === 'hidden') continue;
+    if(cs.whiteSpace && cs.whiteSpace !== 'normal') continue;   /* 이미 nowrap·pre 계열 */
+    if(tag === 'TD' || tag === 'TH') continue;                   /* 표 칸은 wrap 그대로 */
+    try{
+      rng.selectNodeContents(o);
+      var rects = rng.getClientRects(), tops = [];
+      for(var k=0; k<rects.length; k++){
+        var r = rects[k];
+        if(r.width < 1 || r.height < 1) continue;
+        var t = Math.round(r.top);
+        if(!tops.length || Math.abs(tops[tops.length-1] - t) > 2) tops.push(t);
+      }
+      if(tops.length === 1) c.style.whiteSpace = 'nowrap';
+    }catch(err){}
+  }
+}
+function capBuildStage(){
+  var tab = activeTab || 'market';
+  var W = document.documentElement.clientWidth || window.innerWidth || 390;
+  var stage = document.createElement('div');
+  stage.className = 'cap-stage';
+  stage.setAttribute('aria-hidden', 'true');
+  stage.setAttribute('data-cap-stage', tab);
+  /* 화면 밖 왼쪽에 둔다 — 레이아웃·계산 스타일은 그대로라 캡처에는 영향이 없고 화면에는 보이지 않는다.
+     (루트 복제본은 라이브러리가 position·margin 을 지우고 width/height 만 남겨 그린다) */
+  stage.style.cssText = 'position:fixed; left:-30000px; top:0; width:' + W + 'px; z-index:-1; pointer-events:none; background:#f2f4f8;';
+  /* 헤더 — 고정(fixed)을 풀어 그림 맨 위에 그대로 붙이고, 캡처 버튼은 그림에서 뺀다 */
+  var hd0 = document.getElementById('hd'), hc = hd0.cloneNode(true);
+  hc.style.position = 'static'; hc.style.left = 'auto'; hc.style.right = 'auto'; hc.style.top = 'auto';
+  hc.style.zIndex = 'auto'; hc.style.boxShadow = 'none';
+  capSyncInputs(hd0, hc);
+  capLockSingleLines(hd0, hc);
+  var hb = hc.querySelector('.h-cap'); if(hb && hb.parentNode) hb.parentNode.removeChild(hb);
+  stage.appendChild(hc);
+  /* 과거 기록 조회 중이면 그 배너도 함께 */
+  var vb0 = document.getElementById('view-banner');
+  if(vb0 && vb0.classList.contains('on')){
+    var vc = vb0.cloneNode(true);
+    vc.style.position = 'static'; vc.style.left = 'auto'; vc.style.right = 'auto'; vc.style.top = 'auto';
+    vc.style.zIndex = 'auto'; vc.style.boxShadow = 'none';
+    stage.appendChild(vc);
+  }
+  /* 지금 보고 있는 탭의 전체 내용(스크롤 아래 숨겨진 부분까지) */
+  var sec0 = document.querySelector('.tab.active');
+  if(sec0){
+    var sc = sec0.cloneNode(true);
+    sc.style.display = 'block';
+    sc.style.paddingBottom = '4px';
+    capSyncInputs(sec0, sc);
+    capLockSingleLines(sec0, sc);
+    stage.appendChild(sc);
+  }
+  /* 맨 아래 '가뛰삶' 워터마크 바 — 찍은 날짜·탭 이름 */
+  var k = capNowParts();
+  var ft = document.createElement('div');
+  ft.className = 'cap-foot';
+  ft.innerHTML = '<span><b>가뛰삶</b> · ' + (CAP_TAB_LABEL[tab] || tab) + ' 탭</span><span>' + k.date + ' ' + k.hh + ':' + k.mm + ' 캡처</span>';
+  stage.appendChild(ft);
+  return { stage: stage, tab: tab, width: W };
+}
+function capRun(){
+  if(capBusy) return;
+  if(document.documentElement.hasAttribute('data-lock')) return;   /* 잠금 화면에서는 캡처하지 않는다 */
+  if(typeof window.modernScreenshot === 'undefined' || !window.modernScreenshot.domToCanvas){
+    toast('캡처 모듈을 불러오지 못했습니다 — 새로고침 후 다시 시도해 주세요', 3200, 'warn');
+    return;
+  }
+  var btn = document.getElementById('btn-capture');
+  capBusy = true;
+  if(btn){ btn.disabled = true; btn.setAttribute('aria-busy', 'true'); }
+  toast('📷 캡처 중…', 20000);
+  setTimeout(function(){
+    var built = null;
+    try{
+      built = capBuildStage();
+      document.body.appendChild(built.stage);
+      /* 레이아웃이 자리 잡은 다음 캡처 */
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ capShoot(built, btn); }); });
+    }catch(err){
+      capCleanup(built && built.stage, btn);
+      toast('캡처하지 못했습니다 — ' + ((err && err.message) || '다시 시도해 주세요'), 3600, 'warn');
+    }
+  }, 30);
+}
+function capCleanup(stage, btn){
+  if(stage && stage.parentNode) stage.parentNode.removeChild(stage);
+  if(btn){ btn.disabled = false; btn.removeAttribute('aria-busy'); }
+  capBusy = false;
+}
+function capShoot(built, btn){
+  var stage = built.stage;
+  var W = built.width;
+  var H = Math.ceil(stage.getBoundingClientRect().height || stage.scrollHeight || 0);
+  if(!H){ capCleanup(stage, btn); toast('캡처할 화면이 없습니다', 2600, 'warn'); return; }
+  /* scale 2(레티나급) — 너무 길면 캔버스 한도 안으로 자동 조정 */
+  var scale = 2;
+  var fit = Math.min(CAP_MAX_SIDE / W, CAP_MAX_SIDE / H, Math.sqrt(CAP_MAX_AREA / (W * H)));
+  if(scale > fit) scale = fit;
+  if(scale < 0.5) scale = 0.5;   /* 최소한의 가독성 */
+  scale = Math.round(scale * 100) / 100;
+  var settled = false;
+  var timer = setTimeout(function(){
+    if(settled) return; settled = true;
+    capCleanup(stage, btn);
+    toast('캡처가 오래 걸려 취소했습니다 — 다시 시도해 주세요', 3600, 'warn');
+  }, 25000);
+  window.modernScreenshot.domToCanvas(stage, {
+    width: W, height: H, scale: scale, backgroundColor: '#f2f4f8',
+    font: false, timeout: 20000, maximumCanvasSize: CAP_MAX_SIDE
+  }).then(function(canvas){
+    return new Promise(function(resolve, reject){
+      try{
+        canvas.toBlob(function(blob){ if(blob) resolve(blob); else reject(new Error('이미지를 만들지 못했습니다')); }, 'image/png');
+      }catch(err){ reject(err); }
+    }).then(function(blob){ return { blob: blob, w: canvas.width, h: canvas.height }; });
+  }).then(function(res){
+    if(settled) return; settled = true; clearTimeout(timer);
+    capCleanup(stage, btn);
+    capDone(res.blob, built.tab, res.w, res.h);
+  }).catch(function(err){
+    if(settled) return; settled = true; clearTimeout(timer);
+    capCleanup(stage, btn);
+    toast('캡처하지 못했습니다 — ' + ((err && err.message) || '다시 시도해 주세요'), 3600, 'warn');
+  });
+}
+function capDone(blob, tab, pxW, pxH){
+  capLabel = CAP_TAB_LABEL[tab] || tab;
+  var name = capFileName(tab);
+  capRevoke();
+  capUrl = URL.createObjectURL(blob);
+  capName = name;
+  try{ capFile = new File([blob], name, { type: 'image/png' }); }
+  catch(err){ capFile = null; }
+  capDownload();                       /* 1) 기본 — PNG 자동 파일 저장 */
+  capOpenModal(blob, pxW, pxH);         /* 2) 미리보기에서 공유·다시 저장 */
+  toast('📷 캡처 완료 — 공유하거나 파일로 저장하세요', 2400);
+}
+function capDownload(){
+  if(!capUrl) return;
+  var a = document.createElement('a');
+  a.href = capUrl; a.download = capName; a.rel = 'noopener'; a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function(){ if(a.parentNode) a.parentNode.removeChild(a); }, 80);
+}
+function capCanShare(){
+  try{ return !!(capFile && navigator.canShare && navigator.share && navigator.canShare({ files: [capFile] })); }
+  catch(err){ return false; }
+}
+function capOpenModal(blob, pxW, pxH){
+  var modal = document.getElementById('cap-modal');
+  if(!modal) return;
+  document.getElementById('cap-title').textContent = '📷 ' + capLabel + ' 탭 전체 캡처';
+  var kb = blob.size / 1024;
+  var kbTxt = kb >= 1024 ? (Math.round(kb / 102.4) / 10) + 'MB' : Math.max(1, Math.round(kb)).toLocaleString() + 'KB';
+  document.getElementById('cap-note').innerHTML = '<b>' + capName + '</b><br>' +
+    pxW.toLocaleString() + '×' + pxH.toLocaleString() + 'px · ' + kbTxt + ' · 파일로 저장했습니다. ' +
+    '이 폰 안에서만 만들었고 외부로 보내지 않습니다.';
+  var img = document.getElementById('cap-img');
+  img.src = capUrl; img.alt = capLabel + ' 탭 전체 캡처';
+  var sh = document.getElementById('cap-share'), sv = document.getElementById('cap-save');
+  var can = capCanShare();
+  sh.style.display = can ? '' : 'none';
+  sh.classList.toggle('primary', can);
+  sv.classList.toggle('primary', !can);
+  capPrevOverflow = document.body.style.overflow;
+  document.body.style.overflow = 'hidden';
+  modal.classList.add('on');
+  modal.setAttribute('aria-hidden', 'false');
+  var body = document.getElementById('cap-body'); if(body) body.scrollTop = 0;
+}
+function capCloseModal(){
+  var modal = document.getElementById('cap-modal');
+  if(!modal || !modal.classList.contains('on')) return;
+  modal.classList.remove('on');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = capPrevOverflow || '';
+  var img = document.getElementById('cap-img'); if(img) img.removeAttribute('src');
+  capRevoke();
+  capFile = null; capName = '';
+}
+function capRevoke(){
+  if(capUrl){ try{ URL.revokeObjectURL(capUrl); }catch(err){} capUrl = null; }
+}
+function capShare(){
+  if(!capFile || !navigator.share){ toast('이 브라우저에서는 공유를 열 수 없습니다 — 💾 파일 저장을 이용해 주세요', 3200, 'warn'); return; }
+  try{
+    navigator.share({ files: [capFile], title: '가뛰삶 — ' + capLabel + ' 탭 캡처' }).catch(function(err){
+      if(err && err.name === 'AbortError') return;   /* 사용자가 공유 시트를 닫음 */
+      toast('공유를 열지 못했습니다 — 💾 파일 저장을 이용해 주세요', 3200, 'warn');
+    });
+  }catch(err){ toast('공유를 열지 못했습니다 — 💾 파일 저장을 이용해 주세요', 3200, 'warn'); }
+}
+(function(){
+  var q = function(id){ return document.getElementById(id); };
+  var btn = q('btn-capture');
+  if(btn) btn.addEventListener('click', capRun);
+  if(q('cap-x')) q('cap-x').addEventListener('click', capCloseModal);
+  if(q('cap-bd')) q('cap-bd').addEventListener('click', capCloseModal);
+  if(q('cap-save')) q('cap-save').addEventListener('click', function(){
+    capDownload();
+    toast('💾 ' + capName + ' 파일로 저장했습니다', 2400);
+  });
+  if(q('cap-share')) q('cap-share').addEventListener('click', capShare);
+  document.addEventListener('keydown', function(e){
+    if((e.key === 'Escape' || e.key === 'Esc') && q('cap-modal') && q('cap-modal').classList.contains('on')) capCloseModal();
+  });
+})();
+
 /* ---------- 시작 ---------- */
 function boot(){
   state = loadState();
@@ -10825,7 +11122,9 @@ function boot(){
                      get watchViews(){ return clone(watchViews); },
                      setWatchViewDefault:function(v){ watchViewDefault = (v === 'chart' ? 'chart' : 'news'); watchViews = {}; renderWatch(); },
                      setWatchView:function(code, v){ watchViews[code] = (v === 'chart' ? 'chart' : 'news'); renderWatch(); },
-                     wSelectBar:function(code, i){ var pl = document.querySelector('#w-cards [data-wchart="' + String(code).replace(/"/g, '') + '"] [data-wplot]'); if(pl && pl.__geo) wSelectBar(pl, i); } };
+                     wSelectBar:function(code, i){ var pl = document.querySelector('#w-cards [data-wchart="' + String(code).replace(/"/g, '') + '"] [data-wplot]'); if(pl && pl.__geo) wSelectBar(pl, i); },
+                     capture:capRun, captureClose:capCloseModal, captureDownload:capDownload, capShare:capShare,
+                     get capBusy(){ return capBusy; }, get capName(){ return capName; }, get capUrl(){ return capUrl; } };
   loadPrices();   /* 열 때 한 번 — prices.json 이 없거나 오프라인이면 조용히 넘어간다 */
   loadNews();     /* 관심종목 뉴스(news.json) — 열 때 한 번 조용히 (v68) */
   loadCandles();  /* 관심종목 60일 일봉(candles.json) — 열 때 한 번 조용히 (v69) */

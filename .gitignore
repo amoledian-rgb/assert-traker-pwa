@@ -287,3 +287,9 @@ test_v76.py
 shots_v76/
 shots_v76_live/
 sites_v76/
+
+# 📷 현재 탭 전체 캡처·공유 검증 (2026-12-20, v78 · capture-v1)
+test_v78.py
+shots_v78/
+shots_v78_live/
+sites_v78/
