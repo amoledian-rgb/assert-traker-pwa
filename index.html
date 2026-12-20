@@ -2430,7 +2430,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 관심종목 전자공시 추가 (v82)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 달러자산 소수 4자리 표시 (v83)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -5901,7 +5901,8 @@ function cPrice(v, mk){
 function cAxis(v, mk){
   if(v == null || !isFinite(Number(v))) return '';
   var n = Number(v);
-  if(mk === 'US') return '$' + n.toLocaleString('en-US', {minimumFractionDigits: n < 100 ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0});
+  /* USD 가격 눈금·크로스헤어 값도 소수 넷째 자리까지 (usd4-axis-v1 · 2026-12-20 v83) — 최소 둘째 자리, 넷째 자리 값은 그대로 보존 */
+  if(mk === 'US') return usd(n);
   return Math.round(n).toLocaleString('en-US');
 }
 function cDateTxt(d){ d = String(d || ''); return d.length === 8 ? (d.slice(4, 6) + '/' + d.slice(6, 8)) : d; }
@@ -5964,8 +5965,6 @@ function wDrawOne(pl){
   var W = Math.floor(pl.clientWidth || wrap.clientWidth || 320);
   if(W < 200) return;
   var H = 214, x0 = 3, x1 = W - 56, y0 = 8, y1 = H - 20;
-  var step = (x1 - x0) / n;
-  var bw = Math.max(1.6, Math.min(9, step * 0.62));
   var lo = Infinity, hi = -Infinity, i, b;
   for(i = 0; i < n; i++){
     b = bars[i];
@@ -5981,10 +5980,20 @@ function wDrawOne(pl){
   lo -= pad; hi += pad;
   var span = (hi - lo) || 1;
   function Y(v){ return y1 - (v - lo) / span * (y1 - y0); }
-  var s = '<svg class="wc-svg" xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H +
-          '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(((candleEntryFor(code) || {}).name || code) + ' 일봉 차트') + '">';
   /* 가격 눈금 — 최고·중간·최저 */
   var ticks = [dHi, (dHi + dLo) / 2, dLo];
+  /* USD 눈금이 소수 넷째 자리까지 길어져도 오른쪽에서 잘리지 않게 오른쪽 여백을 글자 수에 맞춰 늘린다 (usd4-axis-v1 · v83) */
+  if(mk === 'US'){
+    var axLen = 0;
+    for(i = 0; i < 3; i++) axLen = Math.max(axLen, cAxis(ticks[i], mk).length);
+    var axNeed = Math.ceil(axLen * 5.8) + 14;
+    if(axNeed > 56) x1 = Math.max(x0 + 40, W - axNeed);
+  }
+  var step = (x1 - x0) / n;
+  var bw = Math.max(1.6, Math.min(9, step * 0.62));
+  var s = '<svg class="wc-svg" xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H +
+          '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(((candleEntryFor(code) || {}).name || code) + ' 일봉 차트') + '">';
+  /* 가격 눈금 — 최고·중간·최저 (USD 는 소수 넷째 자리까지: usd4-axis-v1 · v83) */
   for(i = 0; i < 3; i++){
     var ty = Y(ticks[i]);
     s += '<line x1="' + x0 + '" y1="' + ty.toFixed(1) + '" x2="' + x1 + '" y2="' + ty.toFixed(1) +

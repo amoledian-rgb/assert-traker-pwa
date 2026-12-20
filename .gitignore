@@ -314,3 +314,9 @@ test_v82.py
 shots_v82/
 shots_v82_live/
 sites_v82/
+
+# 💵 달러자산 소수 4자리 표시 검증 (2026-12-20, v83 · usd4-axis-v1)
+test_v83.py
+shots_v83/
+shots_v83_live/
+sites_v83/
