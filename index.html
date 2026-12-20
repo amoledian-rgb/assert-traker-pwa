@@ -465,10 +465,10 @@
   .w-upd{margin-top:3px; font-size:14.5px; font-weight:600; color:#8b93a4; font-variant-numeric:tabular-nums; word-break:keep-all}
   .w-upd b{color:#4a5468; font-weight:700}
   .whead .px-btn.sm{flex:0 0 auto; margin-top:2px}
-  .wfilter{display:flex; gap:6px; margin-top:11px}
-  .wfilter .chip{flex:1 1 0; min-width:0; height:36px; padding:0 6px; font-size:15.75px;
+  .wfilter{display:flex; gap:5px; margin-top:11px}
+  .wfilter .chip{flex:1 1 0; min-width:0; height:36px; padding:0 4px; font-size:14.25px;
     display:flex; align-items:center; justify-content:center; gap:3px}
-  .wfilter .chip .n{font-size:13.5px; font-weight:700; margin-left:0}
+  .wfilter .chip .n{font-size:12.75px; font-weight:700; margin-left:0}
   #w-search{margin-top:0}
   .wac{display:none; margin-top:7px; border:1px solid #dbe2ee; border-radius:12px; overflow:hidden; background:#fff}
   .wac.on{display:block}
@@ -761,7 +761,7 @@
   }
   /* ---------- 종가 새로고침 버튼 (prices-v1) ---------- */
   .secright{display:inline-flex; align-items:center; gap:7px; flex:0 0 auto}
-  /* ---------- 관심 탭 새 뉴스 배지 · 미열람 강조 (news-badge-v1 · 2026-12-20 v76) ---------- */
+  /* ---------- 관심 탭 새 뉴스 배지 · 미열람/읽음 구분 · 안 읽음 모아보기 (news-read-v1 · 2026-12-20 v77) ---------- */
   nav button{position:relative}
   .navbadge{position:absolute; top:1px; right:1px; min-width:16px; height:16px; padding:0 4px; border-radius:999px;
     background:#F2708C; color:#fff; font-size:10.5px; font-weight:800; line-height:16px; text-align:center;
@@ -771,9 +771,21 @@
     font-family:inherit; font-size:13px; font-weight:800; line-height:1; vertical-align:1px; white-space:nowrap}
   .wreadall:active{background:#ffe9ef}
   .wreadall[disabled]{opacity:.45; color:#8b93a4; border-color:var(--line); background:#f7f9fd}
+  /* 상단 통계 — 전체 기사 수 + 안 읽음 N건 로즈 배지 */
+  .w-statrow{display:flex; align-items:center; flex-wrap:wrap; gap:5px 7px; margin-top:6px}
+  .w-stat-total{font-size:14px; font-weight:700; color:#5b6577; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .w-stat-un{display:inline-flex; align-items:center; gap:4px; height:24px; padding:0 9px; border-radius:999px;
+    background:#F2708C; color:#fff; font-size:13px; font-weight:800; letter-spacing:-.01em; line-height:1;
+    white-space:nowrap; font-variant-numeric:tabular-nums; box-shadow:0 4px 10px -6px rgba(242,112,140,.95)}
+  .w-stat-un em{font-style:normal; font-weight:800; opacity:.95}
+  .w-stat-un .w-stat-un-v{display:inline-flex; align-items:baseline; gap:1px; font-weight:800}
+  .w-stat-un b{font-size:14.5px; font-weight:800; color:#fff}
+  .w-stat-un.zero{background:#eef1f6; color:#8b93a4; box-shadow:none}
+  .w-stat-un.zero b{color:#8b93a4}
   .wcard .wc-new{flex:0 0 auto; min-width:20px; height:20px; padding:0 6px; border-radius:999px; background:#F2708C;
     color:#fff; font-size:11.5px; font-weight:800; line-height:20px; text-align:center; letter-spacing:0;
     font-variant-numeric:tabular-nums}
+  /* 미열람(.wunread) — 또렷하고 선명하게: 연한 로즈 배경 + 왼쪽 바 + NEW 태그 + 진한 제목 */
   .wnws a.wunread, .wnws .wni.wunread{position:relative; background:#fff5f8; margin:0 -8px; padding:8px 8px 8px 13px;
     border-radius:10px; border-bottom-color:transparent}
   .wnws a.wunread:before, .wnws .wni.wunread:before{content:''; position:absolute; left:4px; top:9px; bottom:9px;
@@ -783,6 +795,41 @@
     padding:1px 5px; border-radius:999px; background:#F2708C; color:#fff; font-size:10.5px; font-weight:800;
     line-height:1.35; vertical-align:2px; letter-spacing:.02em}
   .wnws a.wunread .wm, .wnws .wni.wunread .wm{color:#b4536a}
+  /* 읽은 기사(.wread) — 옅어진 회색으로 한눈에 구분: 흰 배경 + 옅은 제목·메타 */
+  .wnws a.wread, .wnws .wni.wread{position:relative; background:transparent; margin:0; padding:7px 0;
+    transition:background-color .25s ease, color .25s ease}
+  .wnws a.wread .wt, .wnws .wni.wread .wt{color:#8b95a5}
+  .wnws a.wread .wm, .wnws .wni.wread .wm{color:#b0b8c5}
+  .wnws a.wread:before, .wnws .wni.wread:before{content:none}
+  .wnws a.wread:active .wt{color:#2f56c8}
+  /* 안 읽음 필터 칩 — 로즈 포인트, 0건이면 회색 */
+  .wfilter .chip[data-mk="unread"]{border-color:#f4c1cf; background:#fff7f9; color:#b0355a}
+  .wfilter .chip[data-mk="unread"] .n{color:#e0456e; opacity:1}
+  .wfilter .chip[data-mk="unread"].on{background:#F2708C; border-color:#F2708C; color:#fff}
+  .wfilter .chip[data-mk="unread"].on .n{color:#fff; opacity:1}
+  .wfilter .chip[data-mk="unread"].zero{border-color:var(--line); background:#fff; color:#8b93a4}
+  .wfilter .chip[data-mk="unread"].zero .n{color:#8b93a4}
+  .wfilter .chip[data-mk="unread"].zero.on{background:#8b93a4; border-color:#8b93a4; color:#fff}
+  .wfilter .chip[data-mk="unread"].zero.on .n{color:#fff}
+  /* 안 읽음 전체 모아보기 (필터 = unread) */
+  #tab-watch .sec>#w-sec2-lbl{margin-left:0; text-align:left; font-size:17.25px; font-weight:700;
+    color:var(--sub); letter-spacing:.01em}
+  .wucard{padding-bottom:11px}
+  .wu-h{display:flex; align-items:center; gap:6px; flex-wrap:wrap; padding-bottom:3px}
+  .wu-ttl{font-size:17.25px; font-weight:800; color:#16233d; letter-spacing:-.01em}
+  .wu-cnt{display:inline-flex; align-items:center; height:22px; padding:0 8px; border-radius:999px;
+    background:#F2708C; color:#fff; font-size:12.5px; font-weight:800; font-variant-numeric:tabular-nums}
+  .wu-sub{font-size:13px; font-weight:600; color:#8b93a4; margin-left:auto; white-space:nowrap}
+  .wulist{margin-top:6px}
+  .wulist a, .wulist .wni{padding:9px 0}
+  .wu-tag{display:inline-block; margin-bottom:3px; padding:2px 7px; border-radius:6px;
+    background:#fde9ef; color:#b0355a; font-size:12px; font-weight:800; letter-spacing:-.01em; line-height:1.3}
+  .wnws a.wunread .wu-tag{background:#fbd9e2; color:#a1264b}
+  .wu-empty{padding:24px 14px 20px}
+  .wu-empty-p{margin:2px 0 0; font-size:14.5px; color:#8b93a4; font-weight:600; word-break:keep-all}
+  .wu-back{width:100%; max-width:260px; height:44px; margin-top:14px; border:0; border-radius:11px;
+    background:var(--navy); color:#fff; font-family:inherit; font-size:15.5px; font-weight:800}
+  .wu-back:active{filter:brightness(1.2)}
   .px-btn{
     border:0; border-radius:999px; padding:4px 8px; font-family:inherit; font-size:13px; font-weight:800;
     letter-spacing:-.02em; color:#1B365D; background:rgba(27,54,93,.09); white-space:nowrap;
@@ -2177,13 +2224,18 @@
         <div>
           <b class="w-ttl" id="w-count">관심종목 (0/10)</b>
           <div class="w-upd">뉴스 업데이트 <b id="w-upd">—</b> <button class="wreadall" type="button" id="w-readall" disabled>모두 읽음</button></div>
+          <div class="w-statrow">
+            <span class="w-stat-total" id="w-stat">기사 —</span>
+            <span class="w-stat-un zero" id="w-unread-stat" aria-label="안 읽은 뉴스 0건"><em>안 읽음</em> <span class="w-stat-un-v"><b>0</b>건</span></span>
+          </div>
         </div>
         <button class="px-btn sm" type="button" id="w-refresh">🔄 새로고침</button>
       </div>
-      <div class="wfilter" id="w-filter" role="group" aria-label="관심종목 시장 필터">
+      <div class="wfilter" id="w-filter" role="group" aria-label="관심종목 뉴스 필터">
         <button type="button" class="chip on" data-mk="all">전체 <span class="n" id="w-n-all">0</span></button>
         <button type="button" class="chip" data-mk="KR">국내 <span class="n" id="w-n-kr">0</span></button>
         <button type="button" class="chip" data-mk="US">미국 <span class="n" id="w-n-us">0</span></button>
+        <button type="button" class="chip zero" data-mk="unread">안 읽음 <span class="n" id="w-n-un">0</span></button>
       </div>
     </div>
 
@@ -2196,14 +2248,14 @@
       <p class="wlimit" id="w-limit" style="display:none">관심종목은 <b>최대 10개</b>까지예요 — 하나를 지우면 다시 추가할 수 있어요.</p>
     </div>
 
-    <div class="sec">종목별 뉴스·차트 <span id="w-stat">—</span></div>
+    <div class="sec"><span id="w-sec2-lbl">종목별 뉴스·차트</span></div>
     <div class="wvbar" id="w-viewbar" role="group" aria-label="관심종목 카드 보기 일괄 전환">
       <span class="wvbar-k">카드 보기</span>
       <button type="button" class="on" data-wg="news" aria-pressed="true">모두 뉴스</button>
       <button type="button" data-wg="chart" aria-pressed="false">모두 차트</button>
     </div>
     <div id="w-cards"></div>
-    <p class="hint" style="margin:0 16px 18px">관심종목 목록은 이 폰(브라우저)에만 저장됩니다. 뉴스는 네이버 증권과 구글 뉴스의 공개 결과를 <b>news.json</b>으로, 60일 일봉 차트(5·20일선)는 네이버 증권 일별 시세를 <b>candles.json</b>으로 모아 둡니다. 앱에서 새로 추가한 종목은 다음 자동 수집(시세 갱신) 때부터 붙습니다. <b>새로 들어온 기사</b>는 미열람 강조와 하단 <b>관심</b> 탭 숫자 배지로 알려 주며, 기사를 열거나 <b>모두 읽음</b>을 누르면 읽음으로 바뀝니다. 읽은 기록은 이 폰에만 저장됩니다.</p>
+    <p class="hint" style="margin:0 16px 18px">관심종목 목록은 이 폰(브라우저)에만 저장됩니다. 뉴스는 네이버 증권과 구글 뉴스의 공개 결과를 <b>news.json</b>으로, 60일 일봉 차트(5·20일선)는 네이버 증권 일별 시세를 <b>candles.json</b>으로 모아 둡니다. 앱에서 새로 추가한 종목은 다음 자동 수집(시세 갱신) 때부터 붙습니다. <b>안 읽은 기사</b>는 로즈 배경·NEW 태그로 선명하게, <b>읽은 기사</b>는 옅은 회색으로 보이며, 상단 <b>안 읽음 N건</b>과 하단 <b>관심</b> 탭 숫자 배지, <b>안 읽음</b> 필터로 모든 종목의 안 읽은 뉴스만 모아 볼 수 있습니다. 기사를 열거나 <b>모두 읽음</b>을 누르면 읽음으로 바뀝니다. 읽은 기록은 이 폰에만 저장됩니다.</p>
   </section>
 
   <!-- ============ 코인 (coins-v2) — BTC·ETH·SOL 3종 전용. 보유 수량·매입단가·예수금은 이 폰에만 ============ -->
@@ -2337,7 +2389,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 관심 탭 새 뉴스 배지·미열람 강조 (v76)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 관심 탭 뉴스 읽음 흐림·안 읽은 모아보기 (v77)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -5105,15 +5157,18 @@ function wGoogleUrl(it){
   return 'https://news.google.com/search?q=' + encodeURIComponent(String(it.name || it.code || '')) + '&hl=ko&gl=KR&ceid=KR:ko';
 }
 
-/* ---------- 관심 뉴스 새 글 배지 · 미열람 강조 (news-badge-v1 · 2026-12-20 v76) ----------
-   "앱에서 뉴스나 속보가 업데이트 되면 관심탭에 늘어난 뉴스만큼 숫자표시 하기, 보지않은 이벤트는 다른색으로 표시하기"
+/* ---------- 관심 뉴스 새 글 배지 · 미열람/읽음 구분 · 안 읽음 모아보기 (news-read-v1 · 2026-12-20 v77) ----------
+   "뉴스 항목에 읽은 뉴스는 옅어진 색으로 읽지않은 뉴스 숫자확인, 읽지않은 전체 뉴스 확인"
    · 읽음 상태는 이 폰 localStorage['asset_tracker_news_seen_v1'] 에만 둔다 (자산 데이터 아님 · 서버로 보내지 않는다).
    · 처음 한 번(저장된 기록이 없을 때)은 이미 내려와 있던 기사를 모두 읽음으로 시드해 처음부터 배지가 쏟아지지 않게 한다.
      그 뒤 news.json 에 새로 들어온 기사부터 숫자가 올라간다.
    · 기사 키 = URL(또는 제목+시각+언론사) 해시 — 같은 기사가 두 종목에 겹쳐도 한 번 읽으면 둘 다 읽음.
-   · 개별 기사를 열면 그 기사만 읽음 + 배지 1 감소, 상단 '모두 읽음'으로 한 번에 정리. */
+   · 개별 기사를 열면 그 기사만 읽음 + 배지 1 감소, 상단 '모두 읽음'으로 한 번에 정리.
+   · v77: 읽은 기사는 .wread(옅은 회색) · 안 읽은 기사는 .wunread(로즈 배경·NEW·진한 제목)로 즉시 전환.
+     상단 요약에 '기사 N건' + '안 읽음 N건' 로즈 배지, 필터에 '안 읽음 N' 칩 → 모든 종목의 안 읽은 뉴스를
+     최신순 한 리스트로 모아 보여 준다(중복은 1건, 종목명 태그). */
 var NEWS_SEEN_KEY = 'asset_tracker_news_seen_v1', NEWS_SEEN_MAX = 500, NEWS_RESUME_MS = 60000;
-var newsSeen = null, newsAt = 0;
+var newsSeen = null, newsAt = 0, wUnreadT = null;
 function newsKeyOf(a){
   if(!a) return '';
   var u = wSafeUrl(a.url);
@@ -5194,6 +5249,32 @@ function newsUnreadForCode(code){
   });
   return n;
 }
+function newsTimeOf(a){
+  var t = a && a.publishedAt ? Date.parse(a.publishedAt) : NaN;
+  return isFinite(t) ? t : 0;
+}
+/* 안 읽은 기사 전체 모아보기 — 관심종목을 가로질러 URL 기준 1건으로 합치고 최신순(날짜 내림차순) */
+function newsUnreadList(){
+  if(!newsData) return [];
+  newsEnsureSeeded();
+  var byKey = {}, out = [];
+  (Array.isArray(watch) ? watch : []).forEach(function(it){
+    var ne = newsEntryFor(it.code), arts = (ne && ne.articles) ? ne.articles : [];
+    arts.forEach(function(a){
+      var k = newsKeyOf(a);
+      if(!k || newsIsSeen(k)) return;
+      var row = byKey[k];
+      if(!row){
+        row = byKey[k] = { key:k, article:a, names:[], codes:[], t:newsTimeOf(a), seq:out.length };
+        out.push(row);
+      }
+      if(row.names.indexOf(it.name) < 0) row.names.push(it.name);
+      if(row.codes.indexOf(it.code) < 0) row.codes.push(it.code);
+    });
+  });
+  out.sort(function(a, b){ return (b.t - a.t) || (a.seq - b.seq); });
+  return out;
+}
 function newsUpdateBadge(){
   var b = document.getElementById('nav-news-badge');
   if(!b) return;
@@ -5208,8 +5289,25 @@ function newsUpdateBadge(){
     b.setAttribute('aria-label', '새 뉴스');
   }
 }
+/* 상단 통계의 '안 읽음 N건' 로즈 배지 + 필터 칩 숫자 함께 갱신 */
+function newsUpdateUnreadNums(n){
+  if(n == null) n = newsUnreadCount();
+  var us = document.getElementById('w-unread-stat');
+  if(us){
+    us.innerHTML = '<em>안 읽음</em> <span class="w-stat-un-v"><b>' + n + '</b>건</span>';
+    us.classList.toggle('zero', n === 0);
+    us.setAttribute('aria-label', '안 읽은 뉴스 ' + n + '건');
+  }
+  setTxt('w-n-un', String(n));
+  var uc = document.querySelector('#w-filter button[data-mk="unread"]');
+  if(uc){
+    uc.classList.toggle('zero', n === 0);
+    uc.setAttribute('aria-label', '안 읽은 뉴스 ' + n + '건만 보기');
+  }
+}
 /* 화면 즉시 갱신 — 링크 기본 동작을 막지 않도록 DOM 만 고친다 (재렌더 없음) */
-function newsUpdateWatchUi(){
+function newsUpdateWatchUi(opts){
+  opts = opts || {};
   var unreadN = newsUnreadCount();
   var stat = document.getElementById('w-stat');
   if(stat && newsData && newsData.items){
@@ -5218,8 +5316,9 @@ function newsUpdateWatchUi(){
       var e = newsData.items[k];
       if(e && e.articles) totalA += e.articles.length;
     });
-    stat.textContent = '기사 ' + totalA + '건' + (unreadN ? ' · 새 뉴스 ' + unreadN + '건' : '');
+    stat.textContent = '기사 ' + totalA + '건';
   }
+  newsUpdateUnreadNums(unreadN);
   var ra = document.getElementById('w-readall');
   if(ra){ ra.disabled = unreadN === 0; ra.classList.toggle('hasnew', unreadN > 0); }
   Array.prototype.forEach.call(document.querySelectorAll('#w-cards .wcard[data-wcode]'), function(card){
@@ -5228,16 +5327,27 @@ function newsUpdateWatchUi(){
     if(el){
       el.textContent = n ? String(n) : '';
       el.style.display = n ? '' : 'none';
-      if(n) el.setAttribute('aria-label', '새 뉴스 ' + n + '건');
+      if(n) el.setAttribute('aria-label', '안 읽은 뉴스 ' + n + '건');
       else el.removeAttribute('aria-label');
     }
-    Array.prototype.forEach.call(card.querySelectorAll('[data-nkey]'), function(a){
-      a.classList.toggle('wunread', !newsIsSeen(a.getAttribute('data-nkey')));
-    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#w-cards [data-nkey]'), function(a){
+    var un = !newsIsSeen(a.getAttribute('data-nkey'));
+    a.classList.toggle('wunread', un);
+    a.classList.toggle('wread', !un);
   });
   newsUpdateBadge();
+  if(watchFilter === 'unread'){
+    if(opts.deferList){
+      /* 클릭한 링크의 이동이 끝나도록 잠깐 두었다가 목록에서 뺀다(옅어진 뒤 0.28초) */
+      if(wUnreadT) clearTimeout(wUnreadT);
+      wUnreadT = setTimeout(function(){ wUnreadT = null; if(watchFilter === 'unread' && activeTab === 'watch') renderWatch(); }, 280);
+    }else{
+      renderWatch();
+    }
+  }
 }
-function newsMarkSeen(key){
+function newsMarkSeen(key, opts){
   if(!key) return false;
   var st = newsSeenLoad();
   if(!st){ newsEnsureSeeded(); st = newsSeen; }
@@ -5245,7 +5355,7 @@ function newsMarkSeen(key){
   if(st.seen[key]) return false;
   st.seen[key] = Date.now();
   newsSeenSave();
-  newsUpdateWatchUi();
+  newsUpdateWatchUi(opts);
   return true;
 }
 function newsMarkAllSeen(){
@@ -5263,6 +5373,7 @@ function newsMarkAllSeen(){
 function newsRefreshUi(){
   if(newsData) newsEnsureSeeded();
   newsUpdateBadge();
+  newsUpdateUnreadNums();
   if(activeTab === 'watch') renderWatch();
 }
 function watchAddRow(r){
@@ -5583,6 +5694,33 @@ function wBarFromEvent(e, pl){
   return idx;
 }
 
+/* 안 읽음 전체 모아보기 — 모든 관심종목의 안 읽은 기사만 최신순 한 리스트로 (중복 1건 · 종목명 태그) */
+function wUnreadListHTML(){
+  var rows = newsUnreadList();
+  if(!rows.length){
+    return '<div class="card empty wu-empty" id="w-unread-empty">' +
+      '<b>안 읽은 뉴스가 없습니다</b>' +
+      '<p class="wu-empty-p">새 기사가 들어오면 이곳에 모아 보여 드려요.</p>' +
+      '<button type="button" class="wu-back" data-wback="1" id="w-unread-back">전체 보기로 돌아가기</button>' +
+      '</div>';
+  }
+  var s = '<div class="card wucard" id="w-unread-card">' +
+    '<div class="wu-h"><span class="wu-ttl">안 읽은 뉴스</span>' +
+      '<span class="wu-cnt" id="w-unread-cnt">' + rows.length + '건</span>' +
+      '<span class="wu-sub">모든 관심종목 · 최신순</span></div>' +
+    '<div class="wnws wulist" id="w-unread-list">';
+  rows.forEach(function(r){
+    var a = r.article, u = wSafeUrl(a.url);
+    var meta = esc(a.office || '') + (a.office ? ' · ' : '') + esc(wFmtWhen(a.publishedAt));
+    var inner = '<span class="wu-tag">' + esc(r.names.join(' · ')) + '</span>' +
+      '<span class="wt">' + esc(a.title || '') + '</span><span class="wm">' + meta + '</span>';
+    var acls = ' class="wunread" data-nkey="' + r.key + '" data-wucodes="' + esc(r.codes.join(',')) + '"';
+    if(u) s += '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer"' + acls + '>' + inner + '</a>';
+    else s += '<div class="wni"' + acls + '>' + inner + '</div>';
+  });
+  s += '</div></div>';
+  return s;
+}
 function renderWatch(){
   var cards = document.getElementById('w-cards');
   if(!cards) return;
@@ -5612,9 +5750,13 @@ function renderWatch(){
   }
   setTxt('w-secwhen', newsData ? (haveStocks + '종목 · 기사 ' + totalA + '건') : (newsErr ? '뉴스 불러오기 실패' : '뉴스 불러오는 중…'));
   var unreadN = newsUnreadCount();
-  setTxt('w-stat', newsData ? ('기사 ' + totalA + '건' + (unreadN ? ' · 새 뉴스 ' + unreadN + '건' : '')) : '—');
+  setTxt('w-stat', newsData ? ('기사 ' + totalA + '건') : '기사 —');
+  newsUpdateUnreadNums(unreadN);
   var raBtn = document.getElementById('w-readall');
   if(raBtn){ raBtn.disabled = unreadN === 0; raBtn.classList.toggle('hasnew', unreadN > 0); }
+  var vbar = document.getElementById('w-viewbar');
+  if(vbar) vbar.style.display = (watchFilter === 'unread') ? 'none' : '';
+  setTxt('w-sec2-lbl', watchFilter === 'unread' ? '안 읽은 뉴스 모아보기' : '종목별 뉴스·차트');
   /* 추가 영역: 10개가 차면 입력칸을 감추고 안내 문구 */
   var full = watch.length >= WATCH_MAX;
   var box = document.getElementById('w-addbox'), lim = document.getElementById('w-limit');
@@ -5622,6 +5764,12 @@ function renderWatch(){
   if(lim) lim.style.display = full ? 'block' : 'none';
   setTxt('w-addn', full ? '10/10 · 가득 참' : (nAll + '/10'));
   if(full) wacClose();
+  /* 안 읽음 필터 — 종목 카드 대신 전체 안 읽은 뉴스를 한 리스트로 모아 보여 준다 */
+  if(watchFilter === 'unread'){
+    cards.innerHTML = wUnreadListHTML();
+    newsUpdateBadge();
+    return;
+  }
   /* 필터 적용된 종목 카드 */
   var list = watch.filter(function(it){
     return watchFilter === 'all' || watchMarket(it) === watchFilter;
@@ -5638,7 +5786,7 @@ function renderWatch(){
         '<span class="wc-nm">' + esc(it.name) + '</span>' +
         '<span class="wc-tk">' + esc(tk) + '</span>' +
         '<span class="wc-mk' + (mk === 'US' ? ' us' : '') + '">' + mk + '</span>' +
-        '<span class="wc-new"' + (stockUnread ? ' aria-label="새 뉴스 ' + stockUnread + '건"' : ' style="display:none"') + '>' + (stockUnread || '') + '</span>' +
+        '<span class="wc-new"' + (stockUnread ? ' aria-label="안 읽은 뉴스 ' + stockUnread + '건"' : ' style="display:none"') + '>' + (stockUnread || '') + '</span>' +
         '<span class="wc-px">' + esc(pxTxt) + '</span>' +
         '<button type="button" class="wc-del" data-wdel="' + esc(it.code) + '" aria-label="' + esc(it.name) + ' 관심종목 삭제">✕</button>' +
       '</div>';
@@ -5658,7 +5806,7 @@ function renderWatch(){
         var nk = newsKeyOf(a);
         var un = !!nk && !newsIsSeen(nk);
         var meta = esc(a.office || '') + (a.office ? ' · ' : '') + esc(wFmtWhen(a.publishedAt));
-        var acls = (un ? ' class="wunread"' : '') + (nk ? ' data-nkey="' + nk + '"' : '');
+        var acls = (un ? ' class="wunread"' : ' class="wread"') + (nk ? ' data-nkey="' + nk + '"' : '');
         if(u){
           html += '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer"' + acls + '>' +
             '<span class="wt">' + esc(a.title || '') + '</span><span class="wm">' + meta + '</span></a>';
@@ -5701,7 +5849,7 @@ function loadNews(opts){
     function done(res, msg, kind){
       newsBusy = false;
       if(res && res.ok) newsAt = Date.now();
-      newsRefreshUi();          /* 새 뉴스 배지·미열람 강조 즉시 다시 계산 (v76) */
+      newsRefreshUi();          /* 새 뉴스 배지·미열람 강조 즉시 다시 계산 (v76~v77) */
       if(msg && !opts.quiet) toast(msg, 2800, kind);
       resolve(res || null);
     }
@@ -5772,9 +5920,12 @@ document.getElementById('w-filter').addEventListener('click', function(e){
   renderWatch();
 });
 document.getElementById('w-cards').addEventListener('click', function(e){
-  /* 기사를 열면 그 기사만 읽음 — 링크 이동은 그대로 두고 표시만 즉시 바꾼다 (v76) */
+  /* 기사를 열면 그 기사만 읽음 — 링크 이동은 그대로 두고 표시만 즉시 바꾼다 (v76 → v77: .wunread → .wread) */
   var nkEl = e.target.closest ? e.target.closest('[data-nkey]') : null;
-  if(nkEl) newsMarkSeen(nkEl.getAttribute('data-nkey'));
+  if(nkEl) newsMarkSeen(nkEl.getAttribute('data-nkey'), {deferList: watchFilter === 'unread'});
+  /* 안 읽음 모아보기의 빈 상태 — 전체 보기로 돌아가기 */
+  var wb = e.target.closest ? e.target.closest('[data-wback]') : null;
+  if(wb){ watchFilter = 'all'; renderWatch(); return; }
   var vb = e.target.closest ? e.target.closest('button[data-wview]') : null;
   if(vb){
     var wc = vb.closest ? vb.closest('.wcard') : null;
@@ -5837,7 +5988,7 @@ document.getElementById('w-readall').addEventListener('click', function(){
   var n = newsUnreadCount();
   if(!n) return;
   newsMarkAllSeen();
-  toast('새 뉴스 ' + n + '건을 모두 읽음으로 표시했습니다', 2200);
+  toast('안 읽은 뉴스 ' + n + '건을 모두 읽음으로 표시했습니다', 2200);
 });
 document.getElementById('w-refresh').addEventListener('click', function(){
   var b = this;
