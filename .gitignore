@@ -293,3 +293,9 @@ test_v78.py
 shots_v78/
 shots_v78_live/
 sites_v78/
+
+# 📈 추이 그래프 X·Y축 눈금 세밀화 검증 (2026-12-20, v79 · axis-fine-v1)
+test_v79.py
+shots_v79/
+shots_v79_live/
+sites_v79/
