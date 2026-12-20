@@ -299,3 +299,10 @@ test_v79.py
 shots_v79/
 shots_v79_live/
 sites_v79/
+
+# 📈 추이 X축 월 단위·최고/최저 자산일 표시 검증 (2026-12-20, v80 · axis-month-v1 · trend-minmax-v1)
+test_v80.py
+shots_v80/
+shots_v80_live/
+sites_v80/
+tmp_*.txt
