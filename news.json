@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T06:15:05+09:00",
- "count": 50,
+ "updatedAt": "2026-12-21T08:15:27+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,38 +52,38 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 차기 오퍼스부터 AI 사전학습 작업 차단…업계 \"권력 집중\" 반발",
+     "office": "디지털데일리",
+     "publishedAt": "2026-12-21T08:06:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPRHVEdHU2blY0UXZ0WHdxcnpMUkhkbjJzY2ZkRDRzT3Vsd3l4T2RxNmhHQzVHaDJiMWJHVTZuV19xSTJzNkk4N3NwbjRjbGVENGUwUkRla29kNzh3eUtrWE5qZ3A?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[서학개미 레이더] 스페이스X 주가 154달러…챗GPT ‘앤트로픽보다 낫다’",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-21T07:04:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ETHI3M0JCdVQ0bUM0a0xnX2FKZndOVEE0ejBYR3dVSnlVbkFONkkyMjk3YnEtTkxtQTdXMmUwNzExVmVhbmJrdGZB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, 클로드의 AI 사전학습 연구 지원 차단…반응 374건 중 291건이 반대",
+     "office": "위키트리",
+     "publishedAt": "2026-12-21T06:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTWVzam04d3pqTGlaSkxCUXpHUnQxV2RXd0FMRXByT0V3WnkwaWtKZXgxdUpXRDV2bDZiTGRSc2tzM0dhbVFvQ0RXZ1Z3MUxqaU9qVGZR?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "오늘 나스닥100 입성하는 앤트로픽…주가 날개 달까",
+     "office": "SBS Biz",
+     "publishedAt": "2026-12-21T06:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qV3dSY1NxZ0Y5d0VialZzY1ZrSUpYRHg1RmlwMjBnbWk2eU9VOWY4VHZBV2x0RExOWEtzMHpCVG91TzRwdnBldEw5XzdhbTNwdjlr0gFYQVVfeXFMUHlYOEk4WjhRSTg0dy0wcUVFcW43bzg0eXBMMWl1R2lsZ3JzcVlGT09tWmZjOTZBN29wd2c5SjlhOGlTZk15MllJSzkwUGt0X1ZUVVo4ekNtcA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "코어위브 7% 뛰고 앤트로픽 12% 급등…AI 투자 열기 다시 달아올랐다",
      "office": "핀포인트뉴스",
      "publishedAt": "2026-12-21T04:43:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NNkRXamFhM19uUHlZY1VZVEF2aV8tWk13cFFDUmJOOWhTbFYwemRPVUxJdjZQLUdzYVZWTXd1WFJXTTduenNzRGRIbkNNczctX1hQRFpYcTZhSXVRczFHYTZpWDRsbGZEeTZJdko5T1dxcjDSAXdBVV95cUxNZWpFaG12TEhlU2taZWoxb0V0ZWEyLTAxNlpkRHdFS1lSTFBKMmt2d1Z0czY1M0l3U2ZNaWVGQ0NiYkRxV2hYTjdmdklPWEpSWmtfWFlHZzEyeld1ZlhTV3Vhbm1kSnVtMjJXWkFnWXBCaEZ6M0Vzbw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 주가 12.78% 상승 사상 최고가…나스닥100 편입 앞두고 155달러 돌파",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-21T01:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03OGk0eVN0WXpuMmM1RzdvcFJwRHE4dGROSzJjbFd2aDJVV1JBTTIyWTJySVg4Z0UwMzZYWXpLcE1LMkx4V1V3eVdVVXJXTXV3SHpiNnVGeHJzY0lmYy12MnN0NW9Xa0Y3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "“중국과 기술 격차 길어야 1년” …‘AI 베끼기’ 막아선 앤트로픽",
-     "office": "경향신문",
-     "publishedAt": "2026-12-20T21:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uTVYzYVdsZDhLSHlZMHlYYThfdGM4UjBoWS1uckswQXlvaXNlZGhIUHZuS2Z0S281ZWJFV2s0c3ZYc0R2TnQ4RVZoT2swYlBQZFZFdVdyaTJsQdIBX0FVX3lxTFBWc0NiUVJMVkV3eGFOa1pZN0J6dkdac19JM2RjZjZMeGQtRkpnQXRaSjM0aXZVb2dFUTV0SE1HWWF1akptRW5odTJjcG9Bc0NDWmZmQXJmbDVMcGR1Yno0?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-20T19:57:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03cFR5WGd5TXhmSmlNanZNWUFfR1FwQ0wtMWZhQWVrMG5DclBfdjExZ3M5UUVFSmNEcEN2Mkd0Q01jb1NVeUR3cVQzVG0tT1hPVHR0RGN1TjBvM0Z4bVlUOHNNQlJBM1J4cnc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "하루 만에 2억 달러 몰렸다…앤트로픽 제치고 서학개미 돈 쓸어 담은 '1위 종목'",
-     "office": "위키트리",
-     "publishedAt": "2026-12-20T18:43:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjRm8tYnIyZElUNVgtVUZITG4zREw5Z0NBc1oxYi1XNUdZMUQyNnFXLThyWjJpVy1sSm52ODlNWjRIcUhOWFdtZ1N0U2lQRjZkNzhBWHFn?oc=5",
      "lang": "ko"
     }
    ]
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "‘엔비디아 사태’ 러트닉에 美정치권 초당적 비판…사임 요구까지",
-     "office": "헤럴드경제",
-     "publishedAt": "2026-12-21T06:09:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96RGpwdHhMcTlNTDk1c3EyclFNNENvMGpkU29iY3ZfdW13Z0dyUkFfZVBRYjdIcVZzMThFM3VvX0dfLU84SktKRV9VN1FjbXVMUE03b3RzOA?oc=5",
+     "title": "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-21T08:12:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnc2JRTmtzU1M5MzBFeTdtcFRaXzFOcklSTE5NVEY5ZTNIbVQwaXlZQ05ObE9iZ1pyTmZJLXVZM2NtV2VYTXdlWVpUcTVuMzJ2TTZSazFZTUZtSWNJZlU1bVJJb3VZUnFM0gFuQVVfeXFMT01pVXo4TVRxaTR0d0libHVFcU92VW5oY2RMZUpWXzhpc0tVUDMwcEF6YmJDbFV5R1Qya3ZTeGxtd2hQcTVKTEswdUNyNDJXdWhmNVBBWXVuX0liQmVSSkVVWktmd2JsMnBOTFltNXc?oc=5",
      "lang": "ko"
     },
     {
-     "title": "공사 지연 속출하자… AI 데이터센터도 컨테이너로 배달한다",
-     "office": "조선일보",
-     "publishedAt": "2026-12-21T06:08:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRDlkT3RFaTNodDZlcXJFRTZKNGZXWHRDTlFsaHZWWFY0ZWpueGpQaHN2TTZpR0xEdDg3VzhGSDJIYlpFS2JnSzdpcHpNaEtKTl9EMkJBbFNhV1hxOWluSThxeUFFY2xGSU15UW1MQzZLVk4yR0c5c0VSQmFCVjh1T1ZGYw?oc=5",
+     "title": "'빅쇼트' 버리, 엔비디아 하락 베팅 접고 콜옵션 매수…\"대규모 반등 대비\"",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-21T07:46:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HZmZDWkpRdDFaelRDOXZEc2Z3NkdUX05zRmVXUTV6MXllQW94aFZOWjY3cko3OWtTb0JheEExM0MtZGRkb1VmOExaVWE1VzhyU1FqOEp2ZFJsU2h5MHZxRnJIUWJZTzVZNDh5RjNJWmo?oc=5",
      "lang": "ko"
     },
     {
      "title": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조치",
-     "office": "KB Think",
-     "publishedAt": "2026-12-21T05:39:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rYWRjelg4N2Y2VTNvN3VsSTlmLWNGcEhvWGk3R1BmcUpwQlVXUHVhSUR1TzlkcXZ2Z2lobDNQdVZ4LWZVRGRmMHlfNXQ0WWZ5YVIyMUlXMEpFSVZXa0ZGdGx2M09vUlg4MlJub19xdlpkdw?oc=5",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-21T07:39:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55N25rcHhXMVhkNWNSNmRzVFFWMDk5cC1sREdWRXZhcnpwbFIzSXpCdDFyNnBTTVVkVl9hTDNCbWpTRWFRV1kwS0tTVmdZcDFxZVRwaFJzWE5BX1pONnZqMTZFbXg4OUwxWm9wbmptZVc?oc=5",
      "lang": "ko"
     },
     {
-     "title": "美 상원, 엔비디아 겨냥 반도체 수출통제법 만장일치 통과…삼성·SK도 '촉각'",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-21T05:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEFMa1hSMEYweHhMRTFlVk5TV0hXUktzMjFGZml6WERRSTRRY1p0b1p5dmJOdlBYaHlTR0l0TWdUc3psdlV1b25YdkZPZ2JUWlFUUDZTdVRqUkpq?oc=5",
+     "title": "아이씨뱅큐, MDS테크와 파트너·리셀러 계약…엔비디아 젯슨 산업용 AI 솔루션 공급 확대",
+     "office": "테크월드",
+     "publishedAt": "2026-12-21T07:38:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rSGJNRmhpU3BYUHJNZUhScmo4NUxYckpqdktHYlhRZU5RNW1INUl2UU5icTBFRjRCOWhzZ0tIREdkcGotNnREZUNaRTVDSEZ0b0lMd1ltSXd5TFZZcXJKNENRYjJPaXhJ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "美정치권, '엔비디아 책임 전가' 러트닉 향해 초당적 비판",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-21T05:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wanlFeHFkMlJwNktyRzBLRUFYOXcxZjNpUzU5LWVuM2czVDVXOXhNYXVWWWlsOXcwUF95cFFyTFVVVVdVSGo2TDZRUnBkZWozT1FF0gFYQVVfeXFMTjlqdUQtNEQ3aEhxV21VSEtlQXZOY2VuZE44SmpFclN4U29wZ3lpUFFkV09FdW50RFVidTRwazE3aVJxTWQxcFVYNTFJN2k1azAwVjJjdW83ZQ?oc=5",
+     "title": "엔비디아 관련 우려 속 미국 상원, 수출 통제 법안 통과",
+     "office": "로이터",
+     "publishedAt": "2026-12-21T07:31:47+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2856278",
      "lang": "ko"
     }
    ]
@@ -178,38 +178,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수",
-     "office": "연합뉴스",
-     "publishedAt": "2026-12-21T06:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/001/0016510288",
+     "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
+     "office": "이데일리",
+     "publishedAt": "2026-12-21T08:10:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006428428",
      "lang": "ko"
     },
     {
-     "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-21T06:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sd3RwM25XU0F4Zk1LV2NYdDJPSjAxclpycFpyZXZCemlxOGFzdFVpVUxjUGg3V3hLakdrRzd5M2dKelBjQ0hTZlExOHp3ODk1cGc?oc=5",
+     "title": "美 반도체 강세에 프리마켓서 삼전·닉스 소폭 상승",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-21T08:06:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014395412",
      "lang": "ko"
     },
     {
-     "title": "美 상원, 엔비디아 겨냥 반도체 수출통제법 만장일치 통과…삼성·SK도 '촉각'",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-21T05:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEFMa1hSMEYweHhMRTFlVk5TV0hXUktzMjFGZml6WERRSTRRY1p0b1p5dmJOdlBYaHlTR0l0TWdUc3psdlV1b25YdkZPZ2JUWlFUUDZTdVRqUkpq?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[2026 결산] ①반도체·AI",
-     "office": "대한경제",
-     "publishedAt": "2026-12-21T05:00:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1Y2JWUHBJQ1pvOGpNNmZ0cmJpbTBUTkJfY2JpaVUxVWZPYXhLWkZ3Zi1fVi1OQzFMV0lleWNnRm8xek15aXIwemdYTzFWM0Z6RVBWLXdndUJwSVUwSWMxRmZIaE11eXgzYV9TRzRIOUM3VnM?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "공장 혁신부터 스타트업 육성까지…삼성전자, 상생 지원 넓힌다 [상생경영]",
-     "office": "이투데이",
-     "publishedAt": "2026-12-21T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiNklhT1hqUnpUWjMtYzFMbUtla19oQ3Bycm9fb2dLa05PM2Y5eGE5R3puSjFnR1ZxQk1PeDhlNmVGUzFxMnYyU0hLdDlTNEJ2VTVmeg?oc=5",
+     "title": "\"2028년까지 메모리 공급 부족 지속…삼전닉스 최선호주\"-KB",
+     "office": "한국경제",
+     "publishedAt": "2026-12-21T08:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005367871",
      "lang": "ko"
     }
    ]
@@ -220,38 +206,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "대중 반도체·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도...",
-     "office": "디지털타임스",
-     "publishedAt": "2026-12-21T06:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/029/0003065447",
-     "lang": "ko"
-    },
-    {
-     "title": "AI 9.4조 어디에 쓸까…모델 넘어 ‘돈 버는 AI’ 키워야",
+     "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
      "office": "이데일리",
-     "publishedAt": "2026-12-21T06:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006428376",
+     "publishedAt": "2026-12-21T08:10:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006428428",
      "lang": "ko"
     },
     {
-     "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-21T06:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sd3RwM25XU0F4Zk1LV2NYdDJPSjAxclpycFpyZXZCemlxOGFzdFVpVUxjUGg3V3hLakdrRzd5M2dKelBjQ0hTZlExOHp3ODk1cGc?oc=5",
+     "title": "美 반도체 강세에 프리마켓서 삼전·닉스 소폭 상승",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-21T08:06:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014395412",
      "lang": "ko"
     },
     {
-     "title": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까",
-     "office": "이투데이",
-     "publishedAt": "2026-12-21T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TcURoWlN1bFpoU0NmRnVSbHlCNTdic1JTeHNnUUcwX1A1dVlsZmlfaWlQMGYzWExTZnpFeEplbW1QekNEdDdBM1JTNFBZcUxHRi1Jeg?oc=5",
+     "title": "[AI MY 증시전망] 코스피, 美 기술주 강세에 반등 전망…외국인 수급 주목",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-21T08:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rSUFkRWxtNTNXT2haVUJ1RW5UbnZHNWptbHd0c3JjR29idXZZa1ppd19mNGVOUzZHby1fMjdJYm1tVEluYWllamVfVXdZN09POXNuc3dkT2Qzd09u?oc=5",
      "lang": "ko"
     },
     {
-     "title": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다",
-     "office": "뉴스1",
-     "publishedAt": "2026-12-21T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNzZpNVBXQmpSMVpUYmlkVVEyOXdvZFZBdjNoWHpCSFNDd1V3aVhqTUVjQUtVTUM2RUVLSWhKckZVc0dEVEJzcktzdjAtZXNyWkdGcDBVbFYyWUE?oc=5",
+     "title": "“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능”",
+     "office": "Chosunbiz",
+     "publishedAt": "2026-12-21T07:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "호텔 침대 싹 빼고 마카롱까지…SK하이닉스 면접장 어떻길래",
+     "office": "한국경제",
+     "publishedAt": "2026-12-21T07:44:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oTTU3VTdzLXRBSFVfYlkzeHZBbURVZ2xkb0JTOHBmdW5DSDhTZS1YNmU2Z0JSeWhfbkpaeXVKWDF1RlhNbnNLYXh4T29Tbl9jVU91amtRcmFFdw?oc=5",
      "lang": "ko"
     }
    ]
@@ -321,7 +307,14 @@
      "title": "해킹 공포 올라탄 엔키화이트햇…“단기 급등 과도, 실적 달성이 관건”",
      "office": "에너지경제신문",
      "publishedAt": "2026-12-19T05:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zb0UyTU9mLVJka0x6OFJoRkhucGxWMlFBV0FKYUFuOVE4WmhoaDVCZkcyNzlqWTEtTXhuS0tKdi01TTVuc3djSmZ6YndRQzBvR2NmT0tLUERCck0?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEMEFGMW9UTlBBZ3drT0lBcHNZcVdOMVJ6YzVTTG45cHB4ZldVQTNMbF84V1U1TnJLLUZ6THZKU1hRdEs5WEN5LTROZlE0Ri1iVGVuX0U5ejJaNnREUF9OcU1KMA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[이 주의 차트in] 해킹 막으려 해킹한다… 시장이 주목한 엔키화이트햇",
+     "office": "프레스맨",
+     "publishedAt": "2026-12-18T17:18:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmTTllNFAtY0Exa3J3QWxPMVRzRHFPMWx4clhHUlNlVnpDLXBPakJQVXFCVHMxOVFNWmNTa2JKbC1TTEVhNUVtbDJVbmZfOFRieUE0SFQ3SEE1dk5NZ3pWdVhaN2VUZVZYZ1E?oc=5",
      "lang": "ko"
     },
     {
@@ -329,13 +322,6 @@
      "office": "아이투자",
      "publishedAt": "2026-12-18T17:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05WmhPQTVCTHlfSHA1Vk1PM0dFbDRxUjU0ZWZrREJlZ0M3cEJtUzBUOFExS0FxS0Q1RGhxb0xQZmVSUzV5VnY0?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔키화이트햇, 美 보안 공룡 팔로알토와 AI 사이버보안 기술 결합…금융권 내부망·폐쇄망 시장 정조준",
-     "office": "파이낸셜포스트",
-     "publishedAt": "2026-12-18T14:12:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ka2RVSFVpdFhPMjB1eWVFRXM0ZFRheHNEYTFiTTFoSFlBR0s2cTJGNjAwazVSMVczRFpsWjVmaEJzaTVQZ3B5b09pbzFtd0NSS3BkTWtVSjB2MnQ1V3JoMVU1M2d3TEFaeUdLUHIwM0J4MzVJ?oc=5",
      "lang": "ko"
     }
    ]
@@ -388,6 +374,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "美 바이오시밀러 ‘임상 빗장’ 푼다⋯ 셀트리온·삼성에피스 ‘화색’",
+     "office": "브릿지경제",
+     "publishedAt": "2026-12-21T06:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNkRDN05Kcl8zbFBSUzVXYjk5TVhUbTlfSXk1MHhyUkx5WHpDODR0S1ZpNTgxUlczLUNIOG5RSVA4U2hWU3BxOGxsZl9neDB4RDU3NWM4aUFWZw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[특별기획] 셀트리온 5000억 투자…협약식 뒤에 숨은 이야기",
      "office": "굿모닝충청",
      "publishedAt": "2026-12-20T17:36:28+09:00",
@@ -397,8 +390,8 @@
     {
      "title": "美 '임상 간소화 호재'에 셀트리온·삼성바이오에피스 향후 행보는?",
      "office": "이코노미스트",
-     "publishedAt": "2026-12-19T14:43:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/243/0000107378",
+     "publishedAt": "2026-12-19T14:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nV0duaXhMNUwzR19ZQW9BWEJkbTV3cW42MjhNbFc5T2FDVGFxbDNKUUM2aU5hdWw0VWV6OTdyRlBxcGtuX2NXYkI0cFlFYzJPWC1USEFETHdGZHNvSHZEdEJR?oc=5",
      "lang": "ko"
     },
     {
@@ -413,13 +406,6 @@
      "office": "더구루",
      "publishedAt": "2026-12-19T07:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QaWlBM2JPb2RtNWpKclVFOXdVMEVvcWFxWnN2SFZRX0hTLTVCTjdXdmpVbWpwVGhNTUJoSFpsbGo2a1dOZ1FiWkQ5LU9BUUFaOUI5bmoyN2FOM2ttTVJETnliUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온, 美 첫 오말리주맙 바이오시밀러 '옴리클로' 출시",
-     "office": "메디칼타임즈",
-     "publishedAt": "2026-12-19T04:57:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BRkNrT1B0eGJpUGtjb1Z4MTlqM0ltY1hwSzZLOElGWF95c21ZMkduczE0TDZiX0JkWExRZmJ0WGg0a3Iyb0xmd1k5eHVvMnp4aUdGQkpGeXB0d1Y4eUxRZm93WkdsR2NqSDhjTlZQUUI?oc=5",
      "lang": "ko"
     }
    ]

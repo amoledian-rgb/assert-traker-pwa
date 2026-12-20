@@ -1,48 +1,48 @@
 {
- "updatedAt": "2026-12-21T06:15:04+09:00",
- "bizdate": "20261218",
+ "updatedAt": "2026-12-21T08:15:26+09:00",
+ "bizdate": "20261221",
  "sections": {
   "index": {
-   "asOf": "2026-12-18T20:15:00+09:00",
+   "asOf": "2026-12-21T08:15:19+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
      "value": 5150.48,
-     "change": -3.18,
-     "pct": -0.06,
-     "tradingValue": 17512801000000,
-     "asOf": "2026-12-18T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "tradingValue": null,
+     "asOf": "2026-12-21T08:15:19+09:00",
+     "marketStatus": "PREOPEN",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
      "value": 746.92,
-     "change": 3.46,
-     "pct": 0.47,
-     "tradingValue": 8164306000000,
-     "asOf": "2026-12-18T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "tradingValue": null,
+     "asOf": "2026-12-21T08:15:19+09:00",
+     "marketStatus": "PREOPEN",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "KPI200",
      "name": "코스피 200",
      "value": 790.88,
-     "change": 0.04,
-     "pct": 0.01,
-     "tradingValue": 16052077000000,
-     "asOf": "2026-12-18T20:15:00+09:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "tradingValue": null,
+     "asOf": "2026-12-21T08:15:19+09:00",
+     "marketStatus": "PREOPEN",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
@@ -63,24 +63,24 @@
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 27370.68,
+     "value": 28195.25,
      "change": null,
      "pct": null,
      "tradingValue": null,
-     "asOf": "2026-12-18T16:00:00-06:00",
-     "marketStatus": "CLOSE",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "asOf": "2026-12-20T17:05:00-06:00",
+     "marketStatus": "OPEN",
+     "status": "OPEN",
+     "statusText": "장중",
      "dec": 2,
      "delay": null,
-     "month": "26.12."
+     "month": "27.03."
     },
     {
      "key": "FUT",
      "name": "코스피 200 선물",
      "value": 782.55,
-     "change": -2.2,
-     "pct": -0.28,
+     "change": 0,
+     "pct": 0,
      "tradingValue": 21695096000000,
      "asOf": "2026-12-18T15:34:59+09:00",
      "marketStatus": "CLOSE",
@@ -96,19 +96,19 @@
      {
       "key": "KOSPI",
       "name": "코스피",
-      "rising": 389,
+      "rising": 267,
       "upper": 0,
-      "unchanged": 50,
-      "falling": 468,
+      "unchanged": 45,
+      "falling": 22,
       "lower": 0
      },
      {
       "key": "KOSDAQ",
       "name": "코스닥",
-      "rising": 936,
-      "upper": 6,
-      "unchanged": 95,
-      "falling": 716,
+      "rising": 222,
+      "upper": 0,
+      "unchanged": 26,
+      "falling": 15,
       "lower": 0
      }
     ],
@@ -192,44 +192,44 @@
    "note": "미국 정규장 마지막 체결 기준입니다(장 상태는 네이버 증권 표기). 러셀 2000은 야후 파이낸스·CNBC(^RUT / .RUT) 시세입니다."
   },
   "funds": {
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "src": "네이버 증권 증시자금동향",
    "unit": "억원",
    "rows": [
     {
      "key": "deposit",
      "name": "고객예탁금",
-     "value": 879928,
-     "change": -17954
+     "value": 873128,
+     "change": -6800
     },
     {
      "key": "credit",
      "name": "신용잔고",
-     "value": 249674,
-     "change": 338
+     "value": 252620,
+     "change": 2946
     }
    ],
    "ready": true,
    "note": null
   },
   "program": {
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-21",
    "src": "네이버 증권",
    "unit": "백만원",
    "rows": [
     {
      "key": "KOSPI",
      "name": "코스피",
-     "arb": 84829.7,
-     "nonArb": 379315.6,
-     "total": 464145.2
+     "arb": 0.0,
+     "nonArb": 0.0,
+     "total": 0.0
     },
     {
      "key": "KOSDAQ",
      "name": "코스닥",
-     "arb": 10744.2,
-     "nonArb": 70574.9,
-     "total": 81319.2
+     "arb": 0.0,
+     "nonArb": 0.0,
+     "total": 0.0
     }
    ],
    "ready": true,
@@ -343,16 +343,16 @@
    "note": null
   },
   "market": {
-   "asOf": "2026-12-18T18:10:00-05:00",
+   "asOf": "2026-12-20T18:05:18-05:00",
    "src": "네이버 증권 · CNBC",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 106.29,
-     "change": 0.25,
-     "pct": 0.23,
-     "asOf": "2026-12-18T18:10:00-05:00",
+     "value": 106.39,
+     "change": 0.1,
+     "pct": 0.09,
+     "asOf": "2026-12-20T18:05:18-05:00",
      "unit": "pt"
     },
     {
@@ -399,7 +399,7 @@
    "note": null
   },
   "energy": {
-   "asOf": "2026-12-18T23:00:00Z",
+   "asOf": "2026-12-20T23:05:19Z",
    "src": "네이버 증권",
    "rows": [
     {
@@ -414,10 +414,10 @@
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 90.02,
-     "change": 0.36,
-     "pct": 0.4,
-     "asOf": "2026-12-18T23:00:00Z",
+     "value": 90.37,
+     "change": 0.35,
+     "pct": 0.39,
+     "asOf": "2026-12-20T23:05:19Z",
      "unit": "USD/Bbl"
     },
     {
@@ -435,35 +435,35 @@
    "note": "난방유는 네이버 증권 원자재 시세에서 받지 못했습니다"
   },
   "crypto": {
-   "asOf": "2026-12-21T05:49:13+09:00",
+   "asOf": "2026-12-21T07:47:33+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 46753.21,
-     "change": -383.35,
-     "pct": -0.81,
+     "value": 45860.44,
+     "change": -1276.12,
+     "pct": -2.71,
      "unit": "USDT",
-     "asOf": "2026-12-21T05:49:13+09:00"
+     "asOf": "2026-12-21T07:47:33+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1557.97,
-     "change": 1.72,
-     "pct": 0.11,
+     "value": 1522.66,
+     "change": -33.59,
+     "pct": -2.16,
      "unit": "USDT",
-     "asOf": "2026-12-21T02:31:02+09:00"
+     "asOf": "2026-12-21T07:47:34+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 60.4,
-     "change": -0.02,
-     "pct": -0.03,
+     "value": 59.31,
+     "change": -1.11,
+     "pct": -1.84,
      "unit": "USDT",
-     "asOf": "2026-12-21T05:10:27+09:00"
+     "asOf": "2026-12-21T07:31:52+09:00"
     }
    ],
    "ready": true,
@@ -509,33 +509,33 @@
   }
  },
  "coins": {
-  "asOf": "2026-12-21T06:14:58+09:00",
+  "asOf": "2026-12-21T08:15:20+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1345,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 63326000.0,
-    "usdt": 46652.86,
-    "pct24": -1.171,
-    "kimp": 0.92
+    "krw": 62817000.0,
+    "usdt": 46200.01,
+    "pct24": -1.922,
+    "kimp": 1.09
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2100000.0,
-    "usdt": 1546.8,
-    "pct24": -0.699,
-    "kimp": 0.94
+    "krw": 2089000.0,
+    "usdt": 1534.48,
+    "pct24": -1.708,
+    "kimp": 1.22
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 81500.0,
-    "usdt": 60.04,
-    "pct24": -0.299,
-    "kimp": 0.92
+    "krw": 80550.0,
+    "usdt": 59.2,
+    "pct24": -1.726,
+    "kimp": 1.16
    }
   ],
   "ready": true,
