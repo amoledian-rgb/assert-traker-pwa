@@ -281,3 +281,9 @@ test_v75.py
 shots_v75/
 shots_v75_live/
 sites_v75/
+
+# ⭐ 관심 탭 새 뉴스 배지 · 미열람 강조 (2026-12-20, v76 · news-badge-v1)
+test_v76.py
+shots_v76/
+shots_v76_live/
+sites_v76/
