@@ -901,29 +901,6 @@
   .tr-chart .ax0{stroke:#ccd5e3; stroke-width:1; stroke-dasharray:2 4}
   .tr-chart .tt4{fill:#5eead4; font-size:12px; font-weight:800}
   .tr-chart .tt5{fill:#c4b5fd; font-size:12px; font-weight:800}
-  /* 최고·최저 자산일 마커·라벨·요약 칩 (trend-minmax-v1 · 2026-12-20 v80) */
-  .tr-chart .mmhalo{stroke:none; pointer-events:none}
-  .tr-chart .mmhalo.hi{fill:#e11d48; opacity:.15}
-  .tr-chart .mmhalo.lo{fill:#4338ca; opacity:.15}
-  .tr-chart .mmp{pointer-events:none}
-  .tr-chart .mmp.hi{fill:#fff; stroke:#e11d48; stroke-width:2.4}
-  .tr-chart .mmp.lo{fill:#4338ca; stroke:#fff; stroke-width:1.8}
-  .tr-chart .mmlb{fill:#fff; fill-opacity:.95; stroke-width:.9}
-  .tr-chart .mmlb.hi{stroke:#f2a7b8}
-  .tr-chart .mmlb.lo{stroke:#a5b4fc}
-  .tr-chart .mmtx{font-size:8.5px; font-weight:800; letter-spacing:-.02em}
-  .tr-chart .mmtx.hi{fill:#be123c}
-  .tr-chart .mmtx.lo{fill:#3730a3}
-  .tr-mm{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:1px 6px;
-    margin-top:6px; font-size:11px; font-weight:700; line-height:1.35; letter-spacing:-.02em;
-    font-variant-numeric:tabular-nums; color:#5b6577}
-  .tr-mm .hi{color:#be123c}
-  .tr-mm .lo{color:#3730a3}
-  .tr-mm .sep{color:#b3bccb}
-  .tr-mm b{font-weight:800}
-  .tr-mm i{display:inline-block; width:7px; height:7px; margin-right:3px; border-radius:50%; vertical-align:0}
-  .tr-mm .hi i{background:#fff; border:2px solid #e11d48; box-sizing:border-box}
-  .tr-mm .lo i{background:#4338ca}
   .tr-note{margin:2px 2px 0; font-size:11px; line-height:1.35; color:#98a1b3; text-align:right; letter-spacing:-.01em}
   /* 범례 = 그래프 요소 선택 칩 (trend-toggle-v1 · 2026-12-10 v62)
      · 항목을 누르면 그 요소만 꺼지고 다시 누르면 켜진다. 켜짐 = 색 테두리·옅은 배경·진한 글자,
@@ -949,12 +926,6 @@
   .tr-kg span{display:block; font-size:14.5px; color:#8b93a4; margin-bottom:2px; word-break:keep-all}
   .tr-kg b{display:block; font-size:17.25px; font-weight:800; font-variant-numeric:tabular-nums; letter-spacing:-.03em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .tr-kg em{display:block; font-style:normal; font-size:14.5px; font-weight:700; margin-top:1px; font-variant-numeric:tabular-nums}
-  /* 최고·최저 칸은 그래프 마커와 같은 색으로 이어 준다 (trend-minmax-v1) */
-  .tr-kg .mmhi b, .tr-kg .mmhi em{color:#be123c}
-  .tr-kg .mmlo b, .tr-kg .mmlo em{color:#3730a3}
-  .tr-kg .mmhi span::before, .tr-kg .mmlo span::before{content:""; display:inline-block; width:7px; height:7px; margin-right:4px; border-radius:50%; vertical-align:0}
-  .tr-kg .mmhi span::before{border:2px solid #e11d48; background:#fff; box-sizing:border-box}
-  .tr-kg .mmlo span::before{background:#4338ca}
   .tr-row{display:flex; align-items:center; gap:7px; padding:11px 0; border-bottom:1px solid var(--line)}
   .tr-row:last-child{border-bottom:0; padding-bottom:2px}
   .tr-row:first-child{padding-top:2px}
@@ -2364,8 +2335,8 @@
       <div class="tr-kg">
         <div><span>기간 변동</span><b id="tr-chg">—</b><em id="tr-chgpct">—</em></div>
         <div><span>최근 (마지막 기록)</span><b id="tr-last">—</b><em id="tr-lastd">—</em></div>
-        <div class="mmhi"><span>최고</span><b id="tr-hi">—</b><em id="tr-hid">—</em></div>
-        <div class="mmlo"><span>최저</span><b id="tr-lo">—</b><em id="tr-lod">—</em></div>
+        <div><span>최고</span><b id="tr-hi">—</b><em id="tr-hid">—</em></div>
+        <div><span>최저</span><b id="tr-lo">—</b><em id="tr-lod">—</em></div>
       </div>
     </div>
 
@@ -2441,7 +2412,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 추이 X축 월 단위·최고/최저 자산일 표시 (v80)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-20 · 가뛰삶 — 추이 X축 월 단위 눈금 정리 (v81)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -3711,8 +3682,7 @@ function trendChart(series, range){
   /* 켜진 요소만 그린다 — 꺼진 요소의 선·점은 아예 빠진다 (trend-toggle-v1) */
   var showT = trOn('total'), showP = trOn('principal'), showK = trOn('kospi'), showN = trOn('ndx');
   var showL = showT || showP, showR = showK || showN;
-  /* 상단 T 를 조금 늘려 최고·최저 라벨·마커가 위쪽에서 잘리지 않게 한다 (trend-minmax-v1) */
-  var W = 320, H = 172, T = 18, B = 26, ih = H - T - B;
+  var W = 320, H = 168, T = 16, B = 26, ih = H - T - B;
   var vals = [];
   series.forEach(function(p){
     if(showT) vals.push(p.total);
@@ -3881,75 +3851,6 @@ function trendChart(series, range){
       out += '<circle class="dot' + (sel ? ' sel' : '') + '" cx="' + X(i).toFixed(1) + '" cy="' + Y(p.total).toFixed(1) + '" r="' + (sel ? 3.6 : 2.4) + '"/>';
     }
   });
-  /* 최고자산일 · 최저자산일 (trend-minmax-v1 · 2026-12-20 v80)
-     · 총자산 선이 켜져 있고 기록이 2개 이상이며 최고·최저 금액이 다를 때만 표시한다(같으면 생략).
-     · 최고 = 로즈 테두리 흰 원, 최저 = 인디고 채운 원. 라벨은 점 주변(위·아래·좌·우)에서
-       그림 밖으로 나가지 않고 마커·다른 라벨과 겹치지 않는 자리를 골라 놓는다. */
-  var mm = null;
-  if(showT && series.length > 1){
-    var iHi = 0, iLo = 0;
-    for(var mi = 1; mi < series.length; mi++){
-      if(series[mi].total > series[iHi].total) iHi = mi;
-      if(series[mi].total < series[iLo].total) iLo = mi;
-    }
-    if(series[iHi].total > series[iLo].total) mm = { iHi:iHi, iLo:iLo, hi:series[iHi].total, lo:series[iLo].total };
-  }
-  if(mm){
-    var mYears = {};
-    series.forEach(function(p){ mYears[p.date.slice(0, 4)] = 1; });
-    var mMultiY = Object.keys(mYears).length > 1;
-    var mmFont = 8.5, mmH = 15, mmPad = 4.5, mmGapP = 7;
-    var mmDate = function(dstr){
-      if(range === 'year') return dstr.slice(2, 4) + '년';        /* 년 보기는 한 점이 한 해 */
-      if(mMultiY) return dstr.slice(2, 4) + '.' + dstr.slice(5, 7) + '.' + dstr.slice(8, 10);
-      return dstr.slice(5, 7) + '/' + dstr.slice(8, 10);
-    };
-    var mmRect = [], mmMark = '', mmText = '';
-    var mmList = [
-      { cls:'hi', tag:'최고', i:mm.iHi, v:mm.hi, pref:['below', 'right', 'left', 'above'] },
-      { cls:'lo', tag:'최저', i:mm.iLo, v:mm.lo, pref:['above', 'right', 'left', 'below'] }
-    ];
-    var mmPts = mmList.map(function(m){ return { x:X(m.i), y:Y(m.v) }; });
-    var mmClamp = function(r, w){
-      r.x = Math.max(L + 1, Math.min(L + iw - w - 1, r.x));
-      r.y = Math.max(2, Math.min(T + ih - mmH - 1, r.y));
-      return r;
-    };
-    var mmBad = function(r, w){
-      for(var q = 0; q < mmRect.length; q++){
-        var o = mmRect[q];
-        if(r.x < o.x + o.w + 2 && r.x + w + 2 > o.x && r.y < o.y + o.h + 2 && r.y + mmH + 2 > o.y) return true;
-      }
-      for(var q2 = 0; q2 < mmPts.length; q2++){
-        var qx = mmPts[q2].x, qy = mmPts[q2].y;
-        if(qx > r.x - 3 && qx < r.x + w + 3 && qy > r.y - 3 && qy < r.y + mmH + 3) return true;
-      }
-      return false;
-    };
-    mmList.forEach(function(m, idx){
-      var px = mmPts[idx].x, py = mmPts[idx].y;
-      var txt = m.tag + ' ' + mmDate(series[m.i].date) + ' · ' + wonShort(m.v);
-      var w = trTextW(txt, mmFont) + 1.5 + mmPad * 2;
-      var cands = {
-        above: { x:px - w/2, y:py - mmGapP - mmH },
-        below: { x:px - w/2, y:py + mmGapP },
-        right: { x:px + mmGapP, y:py - mmH/2 },
-        left:  { x:px - mmGapP - w, y:py - mmH/2 }
-      };
-      var picked = null;
-      for(var c = 0; c < m.pref.length && !picked; c++){
-        var r0 = mmClamp({ x:cands[m.pref[c]].x, y:cands[m.pref[c]].y }, w);
-        if(!mmBad(r0, w)) picked = r0;
-      }
-      if(!picked) picked = mmClamp({ x:cands[m.pref[0]].x, y:cands[m.pref[0]].y }, w);
-      mmRect.push({ x:picked.x, y:picked.y, w:w, h:mmH });
-      mmMark += '<circle class="mmhalo ' + m.cls + '" cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="8"/>' +
-                '<circle class="mmp ' + m.cls + '" cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (m.cls === 'hi' ? 4.4 : 4.1) + '"/>';
-      mmText += '<g class="mmg"><rect class="mmlb ' + m.cls + '" x="' + picked.x.toFixed(1) + '" y="' + picked.y.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + mmH + '" rx="4"/>' +
-                '<text class="mmtx ' + m.cls + '" x="' + (picked.x + mmPad).toFixed(1) + '" y="' + (picked.y + 10.5).toFixed(1) + '">' + txt + '</text></g>';
-    });
-    out += mmMark + mmText;
-  }
   if(trSel != null && series[trSel]){
     var p2 = series[trSel], x = X(trSel);
     /* 툴팁·선택 점도 지금 켜진 요소의 값만 담는다 (trend-toggle-v1) */
@@ -3992,12 +3893,6 @@ function trendChart(series, range){
     out += '</g>';
   }
   out += '</svg>';
-  /* 그래프 아래 한 줄 요약 칩 — 360px 좁은 폭에서도 정확한 날짜·금액을 한눈에 (trend-minmax-v1) */
-  if(mm){
-    out += '<div class="tr-mm"><span class="hi"><i></i>최고 <b>' + series[mm.iHi].date + '</b> (' + wonShort(mm.hi) + ')</span>' +
-           '<span class="sep">·</span>' +
-           '<span class="lo"><i></i>최저 <b>' + series[mm.iLo].date + '</b> (' + wonShort(mm.lo) + ')</span></div>';
-  }
   return out;
 }
 function renderTrend(m){
@@ -7331,7 +7226,6 @@ function trSelect(i){
 }
 trChartEl.addEventListener('pointerdown', function(e){
   if(!trendSeries.length) return;
-  if(e.target && e.target.closest && e.target.closest('.tr-mm')) return;   /* 최고·최저 요약 칩은 툴팁 대상이 아니다 */
   var p = trPointAt(e);
   if(!p) return;
   if(p.x < trGeom.L - 24 || p.x > trGeom.L + trGeom.iw + 24) return;   /* 카드 옆 여백은 무시 */
