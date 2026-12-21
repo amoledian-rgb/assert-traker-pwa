@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T02:15:19+09:00",
+ "updatedAt": "2026-12-22T03:15:12+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-22T02:51:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyeEtZWEtwR21QNUd6N1lRUTNOQ2xtNUhjVXJ2aF83X1dhZEc0eUZQMV94Qmk4eW9peU5RUU9KQWgxaWVPeDZadl9QdWZxdXh1R1NHaUd4RmdOaUtYNUt2a0tBdUVQc0Q3cU96d3p0bUU?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, 나스닥100 편입 첫날 장중 11% 급락…상장 이후 최대 낙폭 위기",
+     "office": "블루밍비트",
+     "publishedAt": "2026-12-22T02:49:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LODNUS0hLc0xNS0FUUERnT0FrOHRPSUltZzJfQ1FLSGlTNnN3bkd2T25JM3V5Y0xYWTVJT0NBUkdQWU43S2JSS0ZLdFJDX2F2?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, AI 외 사업 구조서 빅테크와 차이",
      "office": "토큰포스트",
      "publishedAt": "2026-12-22T01:38:23+09:00",
@@ -71,20 +85,6 @@
      "publishedAt": "2026-12-22T01:01:07+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857591",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 나스닥100 편입 첫날 11% 급락…'클로드 제한' 논란도",
-     "office": "이데일리",
-     "publishedAt": "2026-12-22T00:53:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEk2Q2VrNVBoR2tqSS1KZzBSaU5sTHAwdzRtVVJQRms2UEVCeXNVcnVfd1ExdVdWc2FtYXZfWURQVmlLZmVvYWs0SjRHNWZxM1VhLVkwYmEzZDhqUDFyYzhXaGFnYjlVUXo4dDFSdFVTZHdOSXZla3dvM1VLcV9yMg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 나스닥100 편입…4670억달러 규모 QQQ도 담는다",
-     "office": "블루밍비트",
-     "publishedAt": "2026-12-22T00:51:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81TG9Zc085Nm5PcTVCZmd1SkQzV3A3bHd4QlpHNEVVdkQteGNJYUgxRWJfcHY5ZW5pZWZkX2h3RXh0eEo5czROMWNmVjBTMDRm?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽]",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-22T01:54:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UZ0p0bnduaTNHVnl0aTh4bWxERGptcjY3VzBuQzZraTBtMF9oRjlWR1B2ekl6OEJkYUVmS0lHaGNFNXg1NGhtR09FMndyTDIyV1Y4bmpiR1ZhaWs3d0tKYWFqd0hlREF50gFuQVVfeXFMT0lZaEhWTWNINzZMOE16NG1SanE0cGRVNUNXS1hIVkFNV2lzTzhSSGUwNTZ0endrUWRGa0t1UFBXbTJzYzA1ZktXRDYwSlE1R3AyNDZTc2xaVlZFUzJqMnJOMVJzaUltcG8wX0RKMHc?oc=5",
+     "title": "[美특징주]엔비디아, 美 상원 반도체 수출규제 강화 법안 통과에도 주가 강보합",
+     "office": "이데일리",
+     "publishedAt": "2026-12-22T03:03:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblpyZFl4ZFJKVXkyUGNlMUtIX2dJZjF5a0JEVlJSbzJTNU0tdmNPajBXUV95WVdWQVU2VUpTazNERFY3ZGlkWW5xVWhBblM1U3NVQ2JDZ05ldDhlNTg4OVRUdTV4dlo2Y2hBRDhhZ0JVanpKVk5ZMDdEOUtkMzNMMA?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아 ‘컨트롤 레조넌트’ 무료 데모 공개·’연운’ DLSS 지원... 지포스 나우 타이틀 확대",
-     "office": "미디어픽",
-     "publishedAt": "2026-12-22T01:37:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RTG42bTE5cGZiQlVvRFBBNVo5dDNhdkN5Ul9SbDhQYTE3Z1FwZEh1SnpUN2lING1QVXRqcHZqMDFGM2N4MDJ2SWYxUXpRYldGbFQ4LVZQVkZ5WUMxY3hGVVY2SllCeXRQZ19R?oc=5",
+     "title": "미 상원, 대중국 첨단 AI 반도체 수출 규제 강화 법안 통과",
+     "office": "VOA 한국어 홈페이지",
+     "publishedAt": "2026-12-22T02:47:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1TnZuUUlSTVBzTHNEUlM3WTBTRFNqMTF3bXlNWHZWcHowMEhRZlpHcEl6QWlfUmhuTzdkOEVpZld6X05WSTA0ZTFQOU9PYm5LaEV1dmhDSW5NUzVEdkI1OUQ1MjNHRXp0cUZwTWMzZ1pMZGvSAXZBVV95cUxOUkg5X21pOEc4OTRjOXQyYUNwZDFQSnFLS1hpajNqbVJuQUhlM21KRzVraml0NXgyTlJXQ0dfVG5HY0c4dTJIb3hBU24xbUkyLW9RWjFZRFdDMHZLZm1DOTRVYWNRY0gtQ3lkMC15cU9XM0c1SjN3?oc=5",
      "lang": "ko"
     },
     {
-     "title": "미국 하원, 반도체 수출 통제 관련 포괄적 법안에 대한 표결 예정",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T01:23:21+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857617",
+     "title": "엔비디아 동남아 고객사에 '중국인 배제' 요구",
+     "office": "재경일보",
+     "publishedAt": "2026-12-22T02:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93QUNUNnlzNWVtbTVKZ2llOWdLcXhZd0s2cEhmeHlEcmk1QTl5QVdYVTNER25PYy1BenJIaGtjMC1EWTZNX3lDemRwSQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "\"2주면 설치\"… 컨테이너형 데이터센터 뜬다",
-     "office": "조선일보",
-     "publishedAt": "2026-12-22T00:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWtTaGRnSk9rWFo5OURHdkZ3QXFIYUprR3I4U0R0TkFOMTZ6blhKcnpqckRLd2ZTaUQ2R2hOVEw0LXRRbXR2YlE0Q1U3QzVFMUlSOVVGeFc5dHNTTVFNbXJDeDE0cm5QRXVDVy0zSnhCNUQ4aVFRanJQeVYtZzNZSzg3NA?oc=5",
+     "title": "엔비디아, 중국 우회 거래 차단 위해 동남아 고객 검증 강화",
+     "office": "재경일보",
+     "publishedAt": "2026-12-22T02:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FOWdCSkE5R293V2NBRzZYTjNfN18zREFteW1vdDRpRkhSSkQyNVZxa2VFUU0zTE5YWURLb3E1NGxKVjFzaV9ZSU9YQQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "미국 하원, 포괄적인 반도체 수출 통제 법안에 대한 표결 예정",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T00:24:58+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857539",
+     "title": "검증없이 中호객하더니…엔비디아, 고객사에 '중국인 퇴출' 요구",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-22T02:16:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WHdrOUt5QVhpb1I2SlRYMUtJYkxreHAyWHdJWmlSREJPNDFNSnhURERleW5TTDNPRWI5YXduS21ld1phd0hzanNxUER5bWFld0E?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자·SK하이닉스, 악재에도 올랐다…증권가가 ‘1월 말’ 주목하는 이유",
+     "office": "데일리25",
+     "publishedAt": "2026-12-22T02:23:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLZjVKZzJqNHlkMHBHTk1tNWVrSkRaZnlfRDFKVmdodjJsV1FXbndXRUhYV3RnODM5dzE4X3UtZXFGeEQ0OXFmMHJUejhtQmtTMy1EXzNLajBzTkdJSGlseUhOdHhxMTYwbnBVckR3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "\"드러누워서라도\"…레버리지 ETF 어쩌다 상폐 논의까지",
      "office": "더스쿠프",
      "publishedAt": "2026-12-22T01:34:00+09:00",
@@ -199,13 +206,6 @@
      "lang": "ko"
     },
     {
-     "title": "삼성 ‘나눔키오스크’ 11년… 144억 온정 전해",
-     "office": "서울신문",
-     "publishedAt": "2026-12-22T00:15:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iYTdka1ROYVVFc3U3SlVFd09adXZsN0pwNXVlODdVNDFGV1BBQUl6dG9LLXZlQklWZmtrS3ZNOHFHaVJLZHZpSTRGWWFVUTZLZUJtUkZhaUZjYXRCbmJ3ckRocWJfd0x6b0h1bE1IOXY0azVhenp3dGFXaw?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "삼성전자 주주들 웃고 SK하이닉스 주주들 긴장?…HBM 세계 1위 뒤집힐 전망",
      "office": "데일리25",
      "publishedAt": "2026-12-22T00:05:00+09:00",
@@ -219,6 +219,20 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "[美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사람이 급하다…2030년 15만 7000명 모자라",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-22T03:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHM4eDRwOExEakVfTG5NUkhPWXBQcVVYNlN1SlJwTmgtbTl2djRjVGtYbFpBSUJnQjRTWWFYdUVHN0p2UHYxSm9GY3JkZFFETUVZWk14RUpoVVZQdDg5dUl2UlliVTB6RGR1TG1ybW5QLWw5elZDSjBMWk1DSkVjdENB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 악재에도 올랐다…증권가가 ‘1월 말’ 주목하는 이유",
+     "office": "데일리25",
+     "publishedAt": "2026-12-22T02:23:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLZjVKZzJqNHlkMHBHTk1tNWVrSkRaZnlfRDFKVmdodjJsV1FXbndXRUhYV3RnODM5dzE4X3UtZXFGeEQ0OXFmMHJUejhtQmtTMy1EXzNLajBzTkdJSGlseUhOdHhxMTYwbnBVckR3?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "마이크론, 영업이익률 82.9%…SK하이닉스와 비교 시점 달라",
      "office": "토큰포스트",
@@ -238,20 +252,6 @@
      "office": "Investing.com 한국어",
      "publishedAt": "2026-12-22T00:32:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoRHplZXhRWnZERFFROUhkM0dmYTlwY09XSXBiRTZXR2cycEkzS2ZiWjhWMUJaSGFqVU43NzNqT1pOa3dKeGcwdTdvdThwSkF0OTV0S1dMQkJlUHVmVzRjNnRzLUxwNkxVQmV4b0kzNzZvSHpUdzJj?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 레버리지 ETF 퇴출 논의…개미들 투자금은 어쩌나",
-     "office": "데일리25",
-     "publishedAt": "2026-12-22T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lUlljT2NJUnlySU51NklqYXgtNElkQmZ4OHM1cnQxQzVYcV83aXdVZTg0RUd4bU1KX1ZuUEQ3dWRiRUJ6a01JeWQxTGRfd1Y0bUNqVTRkTUlUYkYxREpLdlFacXFWTEhsVlRfWndn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 주주들 웃고 SK하이닉스 주주들 긴장?…HBM 세계 1위 뒤집힐 전망",
-     "office": "데일리25",
-     "publishedAt": "2026-12-22T00:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xX3BrTUFramo1bi1BQko0QWZuMUc1VFh5X0pobkVFNXBXMjQ3Mmc0aFlaRG1ndzRZWXgtNllXTE8zY3VHSm9PeUExNkQyQ1hDUldEU0hrM0VkdDlUX3hSdldBUUVHMjVUb0J4NXJB?oc=5",
      "lang": "ko"
     }
    ]
