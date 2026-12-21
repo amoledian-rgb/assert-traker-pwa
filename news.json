@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T03:15:12+09:00",
+ "updatedAt": "2026-12-22T04:15:33+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,10 +52,24 @@
    "market": "US",
    "articles": [
     {
-     "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-22T02:51:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyeEtZWEtwR21QNUd6N1lRUTNOQ2xtNUhjVXJ2aF83X1dhZEc0eUZQMV94Qmk4eW9peU5RUU9KQWgxaWVPeDZadl9QdWZxdXh1R1NHaUd4RmdOaUtYNUt2a0tBdUVQc0Q3cU96d3p0bUU?oc=5",
+     "title": "앤트로픽, 클로드 헌법에 AI 협업 규범 추가",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-22T04:01:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83WHdselJKTTlSVlZsM3MycEN3QkNvbnNrWmRKSmZkd2N2THlaLTFNMWJJdzN1dlFXTHZLVERCVXdPdjB5OHRodmFINlUwU3RE0gFWQVVfeXFMUDh4MzZNVmRmaVloWjR4X2p5UDdjSHExbDZ2TlpCU2xUSjY2RGU3V2toVVB5S1FFQjBtWkotUlBnUFBVamFwbmN5bkFKN1ZqUjhVTkdEUHc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, AI 에이전트의 오남용 방지 위해 클로드 헌장 개정",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T03:17:21+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857867",
+     "lang": "ko"
+    },
+    {
+     "title": "[속보] 앤트로픽, 클로드의 헌법 개정",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T03:12:35+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857863",
      "lang": "ko"
     },
     {
@@ -66,24 +80,10 @@
      "lang": "ko"
     },
     {
-     "title": "앤트로픽, AI 외 사업 구조서 빅테크와 차이",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-22T01:38:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ndXE4NVRWUTdyeTJQU1dvSlJGT1Bwc1k0YmR1Mi01MlFqdUVxbzRqaTFYRDBwZFJzN2twMHRqeGs4UWpTMEYyalNFVDZfQWJT0gFWQVVfeXFMUHNXdVROdDhSam82ZE5vN1UwLTBMVFd6UUhDRjcwVm1NbWl0Ri1RZDRZaERIRGtBTGNUQU9xckh0a1JSQTJpaFJTN1hGRkhDbHFTLWNrbHc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 나스닥100 편입 첫날 장중 10%대 하락",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-22T01:11:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iSFNScExpZGpvMktBTmFjT3pQbXFtZlhqTElxVlVhd2JwUG13SHRjckVabGJ6S3lfR2NNNXJKVHZmMklZeEplMjR3YlBnRmFodFBnYzZMV24?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "2026년 12월 21일 오전 11시 01분(미국 동부 표준시) 기준 나스닥 상승률 및 하락률 상위 종목",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T01:01:07+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857591",
+     "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
+     "office": "블로터",
+     "publishedAt": "2026-12-22T02:36:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5ckFic2xMTDU1U1F3ckh0dXZNRDdVYzdpY2ZMUXVVTkk0azVGRkdGby05VlJtOXk4T011MWZnOU5TcHBmemxNWGZRZC1fX0hlWFlLOFNvLWJ4ZnY0Vmg3TW5zendNaHV20gFsQVVfeXFMUFhKSHRYZFhWUXhnZTJNNEtqOFVKNDBSNmRjTTRSNnlLU19HZFluZktmVFBhZlVjaDd0MXZmSmdnNEJoQTQwWmp2SDlFQmRWalVveXd4WmFnSEZyZmlwdDZrYzhQcTFiWkk4bEJX?oc=5",
      "lang": "ko"
     }
    ]
@@ -93,6 +93,20 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[단독] 엔비디아 복귀한 젠슨 황, 직원들에 사과…“신뢰 되찾겠다”｜Global Money Club",
+     "office": "중앙일보",
+     "publishedAt": "2026-12-22T04:10:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tb0hsa0VmSDZyVWp3Sl9lTjliV3UxM21IM0p6dTlXVW9faWJxN0xNcWJ5RXphcVVKb2RqQjFqNDZKSDBWZU9aWmhYNTBMTUJrQWVlMmNib3BRTU0?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "중국 AI 특수 누리다…엔비디아, 고객사에 ‘중국인 퇴출’ 요구",
+     "office": "KBS 뉴스",
+     "publishedAt": "2026-12-22T03:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWQXA4SHgtbWNfTUZOeGRLNFNYN3Blbmp5S2FLX294b3BZT2VvSVJUMzI5aFE4eGpQaFFoMkNudnk4NE90cFk0YWZkeHZxN0RmNmxMZkw2Y3lnQnc?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[美특징주]엔비디아, 美 상원 반도체 수출규제 강화 법안 통과에도 주가 강보합",
      "office": "이데일리",
@@ -113,20 +127,6 @@
      "publishedAt": "2026-12-22T02:31:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93QUNUNnlzNWVtbTVKZ2llOWdLcXhZd0s2cEhmeHlEcmk1QTl5QVdYVTNER25PYy1BenJIaGtjMC1EWTZNX3lDemRwSQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔비디아, 중국 우회 거래 차단 위해 동남아 고객 검증 강화",
-     "office": "재경일보",
-     "publishedAt": "2026-12-22T02:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FOWdCSkE5R293V2NBRzZYTjNfN18zREFteW1vdDRpRkhSSkQyNVZxa2VFUU0zTE5YWURLb3E1NGxKVjFzaV9ZSU9YQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "검증없이 中호객하더니…엔비디아, 고객사에 '중국인 퇴출' 요구",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-22T02:16:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WHdrOUt5QVhpb1I2SlRYMUtJYkxreHAyWHdJWmlSREJPNDFNSnhURERleW5TTDNPRWI5YXduS21ld1phd0hzanNxUER5bWFld0E?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -138,8 +138,8 @@
     {
      "title": "Forget Merck: Moderna Has More Riding on a 2027 Cancer Vaccine Approval",
      "office": "TIKR.com",
-     "publishedAt": "2026-12-21T20:41:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDhNdXljTVA3NElSUUt3NDQ5TWplamtzd1ZvdG81TVNXa1k1TmpGNl93dUJSV0dtMVg4bDhpeVpaZG5qNTdKWk15a0tjekpVc1hNZ0V3SGlNdHZhVTM3MmF1QWN6d0NGaURNSUNEelJVVkVWb0UwLW1mMm82d3FGam9Vc1owMW5qSFZzZjVVVkRsUmt5LUl6TXRLN3VCX3A1VUE?oc=5",
+     "publishedAt": "2026-12-21T21:59:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ2tUWUs1T1dHYVloWWRGaldNdFBHQTJXcHdtb3ctRlRpMHVTa0NMaE1uQVFWZUR6b0pFSGJPX0pET3F2MXdGTmNhUHNSS2JIWWNWSGpaaXhITkJtaTZPa19XbmR5UlNoeVQxQ1FIZE1NXzJaaXNXVVdkN1dza3ZjRGgtU2hfT1FXZzQ1QmRGSEV2TlZOY1ZYQ1dia2thaEoz?oc=5",
      "lang": "ko"
     },
     {
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "중국발 메모리 수요둔화… 삼전닉스, 빅테크 의존도 커진다",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-22T03:49:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005458469",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자·SK하이닉스, 악재에도 올랐다…증권가가 ‘1월 말’ 주목하는 이유",
      "office": "데일리25",
      "publishedAt": "2026-12-22T02:23:11+09:00",
@@ -204,13 +211,6 @@
      "publishedAt": "2026-12-22T00:23:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iaXVkOUYySWtSRDl5dlNpRDVVSGRKUjZFM1lLQmtEN0RCQ3dpTFphN1dUTDYwWGc1YlU3X09qZjRJRkt0YmVkcWVEZ21WWWVoZ01WMGtaSk5PNHo2MkppNS0wX0owTEg1c0FsaG4wZGswSDNpSUhzRFRudw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전자 주주들 웃고 SK하이닉스 주주들 긴장?…HBM 세계 1위 뒤집힐 전망",
-     "office": "데일리25",
-     "publishedAt": "2026-12-22T00:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xX3BrTUFramo1bi1BQko0QWZuMUc1VFh5X0pobkVFNXBXMjQ3Mmc0aFlaRG1ndzRZWXgtNllXTE8zY3VHSm9PeUExNkQyQ1hDUldEU0hrM0VkdDlUX3hSdldBUUVHMjVUb0J4NXJB?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -219,6 +219,27 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "중국발 메모리 수요둔화… 삼전닉스, 빅테크 의존도 커진다",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-22T03:49:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005458469",
+     "lang": "ko"
+    },
+    {
+     "title": "[기획 메모리 호황의 수명을 묻다 ②] SK하이닉스·삼성 중국 공장, 미국 '1년 허가'로 장비 들인다",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-22T03:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFJDQWVTcmlzRU5GVk84SG1yYW5IMC1FUThXeHp4ZmRmV1pBUWZyWDJKdF9LMUpnWHVBTmJ3RE1DS2xmMGpfU0NMYkV0RU9GeExlX1M4cjNSTE9iWnVjQTBOYjEteVpoRldBWGdXZzVDZnJNck4yTnAzbW1mcXlYX0tB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘",
+     "office": "데일리25",
+     "publishedAt": "2026-12-22T03:07:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNEtqQW8tZUpOWGZnTlB3THZnbHpLV05zQXppYm81bGgtc2dMVnlIUjM0TzhCcm5JTDI3R2pza3JQN0JLVUh4N2xyVm93NElac016aHcxZ0hjVWowdnBiMW1QanJXNzNxSDdlQTF3?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사람이 급하다…2030년 15만 7000명 모자라",
      "office": "글로벌이코노믹",
@@ -231,27 +252,6 @@
      "office": "데일리25",
      "publishedAt": "2026-12-22T02:23:11+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLZjVKZzJqNHlkMHBHTk1tNWVrSkRaZnlfRDFKVmdodjJsV1FXbndXRUhYV3RnODM5dzE4X3UtZXFGeEQ0OXFmMHJUejhtQmtTMy1EXzNLajBzTkdJSGlseUhOdHhxMTYwbnBVckR3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "마이크론, 영업이익률 82.9%…SK하이닉스와 비교 시점 달라",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-22T01:55:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQjRSQklBUHliS3NDOWx1b2lqR04yZ21Ia3BqZFI5Ylhfb1NqdzJ4NzdTSWtRZW1pWi1wbjgxVXVnbzlUZlNqZmt3Zzl3MUtzU0w3Tmt30gFbQVVfeXFMT0lqVFZyWktWVTNldEV0TDlmZU16T0Jaam90dFdFNm5VWGEzUnVSeFZ3cnM3MlBuVXZBbDhGVkVuaXJ0RUpJbF9RbWFZaFY3OGk0UFdQUERaZmhaZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"드러누워서라도\"…레버리지 ETF 어쩌다 상폐 논의까지",
-     "office": "더스쿠프",
-     "publishedAt": "2026-12-22T01:34:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/665/0000008816",
-     "lang": "ko"
-    },
-    {
-     "title": "오늘 SK하이닉스 주가가 하락하는 이유는?",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-22T00:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoRHplZXhRWnZERFFROUhkM0dmYTlwY09XSXBiRTZXR2cycEkzS2ZiWjhWMUJaSGFqVU43NzNqT1pOa3dKeGcwdTdvdThwSkF0OTV0S1dMQkJlUHVmVzRjNnRzLUxwNkxVQmV4b0kzNzZvSHpUdzJj?oc=5",
      "lang": "ko"
     }
    ]
