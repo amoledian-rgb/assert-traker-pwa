@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T01:15:09+09:00",
- "count": 49,
+ "updatedAt": "2026-12-22T02:15:19+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -10,31 +10,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "실스크, 약 천만 달러의 연구 개발 투자로 포스트-퀀텀 반도체 개발 완료",
-     "office": "로이터",
-     "publishedAt": "2025-01-29T01:06:53+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2006348",
+     "title": "실스큐 주가 25% 폭락…1억 5,000만 달러 자금 조달에 투심 악화",
+     "office": "제민일보",
+     "publishedAt": "2026-12-17T11:34:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mTS1ySThyVlVXTHdhYXVNd2RJTURoM1JjMTdXUEtuUDNOakVTS3gtWWxmaEpwSTFZT01CRHYtUVlVMUdQYzg3a0ItLTVvYkl6NTd6bFJCeUZRMU5WXzNTQTlPU08yU3M?oc=5",
      "lang": "ko"
     },
     {
-     "title": "실스크, 영국에서 수백만 대의 스마트 계량기에 볼틱 408 보안 마이크로컨트롤러를 장착하도록 선정됨",
-     "office": "로이터",
-     "publishedAt": "2025-01-06T23:52:32+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1980918",
+     "title": "실스크 주가 22% 급락…1억5000만 달러 유상증자, 더 큰 문제는?",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-16T20:25:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BNGpnTkxrOW9xU0ZHbXJRVG9peXZLeHd2cWRWQ2x4TGtQc0pZNk1fSjJWQmxGMG1TWldpUFhYZlBzZlVlOEZkaHRHTFNFRWU5VHdxOWFYQVhZQTRYcDRJOWdOajhhRGwybjI4QmxYU00tZw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "나스닥의 최저 입찰 가격 요건을 다시 준수하는 BRIFT-SEALSQ",
-     "office": "로이터",
-     "publishedAt": "2024-12-27T06:47:16+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1975223",
+     "title": "실스크, 텍사스인스트루먼트에 양자보안칩 원가 공급…로열티로 번다",
+     "office": "데이터투자",
+     "publishedAt": "2026-12-11T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VeTVPN0tPQjNPWXg4RVNtWU5yNmtDV0NQdUt4dUhzN3lvcEpnY0FlcDdTYXV1empqc0RucjY3OXlZZFJ4aVpoZGw1WVNSR2pnQ3pLMkRIRU5OYWJuYTlveVhZaU5RTm1ZNUxSdlJQZ2pXQ2c?oc=5",
      "lang": "ko"
     },
     {
-     "title": "Sealsq, 나스닥 규정에 따라 시장보다 높은 가격의 1,000만 달러 등록 직접 공모 가격 발표",
-     "office": "로이터",
-     "publishedAt": "2024-12-13T10:05:03+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1962709",
+     "title": "실스크, 텍사스인스트루먼트와 양자내성 반도체 계약",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-10T08:51:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZcDVLRG1VekRnQjBDMlpWUV92bldYT2VJa1RjRENmM19uYTBHYi1KeFo1ZzhRQmtiSjdsUUhQem84VlZ4Ym9RVTZhRVo2Um50TWJR0gFYQVVfeXFMTjJVaFp6U0Nab3U4NkZSMXYzT3hZRFhtUzJsOFZuemFSZzVENGVPUXhKdmo2ejJzd20xaks2SEUxa2pPUnVIY2l0aU5SSE9MQUJVbGJWa0N3bg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[특파원] 오픈AI·앤스로픽 ‘암호 취약점’ 확인…“다년 교체장 개막, 장비·인증주 옥석 가려야” By 알파경제 alphabiz",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-07T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlB3anE0TU94MlVsUUVjYVFfNTB0c1A1SmRZSjNSbDR6bVlKaFlnY2YtOWJ6OWhSM3JNdmxqT3NfSUpoNmQwWlo3cEVNOXVHUlh5NlFRMHF6ZmdFS2xjeHotWUstdkpYSkYyX3BWbTU?oc=5",
      "lang": "ko"
     }
    ]
@@ -44,6 +51,27 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "앤트로픽, AI 외 사업 구조서 빅테크와 차이",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-22T01:38:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ndXE4NVRWUTdyeTJQU1dvSlJGT1Bwc1k0YmR1Mi01MlFqdUVxbzRqaTFYRDBwZFJzN2twMHRqeGs4UWpTMEYyalNFVDZfQWJT0gFWQVVfeXFMUHNXdVROdDhSam82ZE5vN1UwLTBMVFd6UUhDRjcwVm1NbWl0Ri1RZDRZaERIRGtBTGNUQU9xckh0a1JSQTJpaFJTN1hGRkhDbHFTLWNrbHc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, 나스닥100 편입 첫날 장중 10%대 하락",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-22T01:11:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iSFNScExpZGpvMktBTmFjT3pQbXFtZlhqTElxVlVhd2JwUG13SHRjckVabGJ6S3lfR2NNNXJKVHZmMklZeEplMjR3YlBnRmFodFBnYzZMV24?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "2026년 12월 21일 오전 11시 01분(미국 동부 표준시) 기준 나스닥 상승률 및 하락률 상위 종목",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T01:01:07+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857591",
+     "lang": "ko"
+    },
     {
      "title": "앤트로픽, 나스닥100 편입 첫날 11% 급락…'클로드 제한' 논란도",
      "office": "이데일리",
@@ -57,27 +85,6 @@
      "publishedAt": "2026-12-22T00:51:40+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81TG9Zc085Nm5PcTVCZmd1SkQzV3A3bHd4QlpHNEVVdkQteGNJYUgxRWJfcHY5ZW5pZWZkX2h3RXh0eEo5czROMWNmVjBTMDRm?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "뉴욕증시, 대형 기술주 강세에 상승…알파벳 4.6%↑·앤트로픽 11%↓",
-     "office": "뉴시안",
-     "publishedAt": "2026-12-22T00:41:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNUxGR2hYSUMwT01JZFBHWFdhVTV5QWNNTlNIcHl6ZHIxQml1RFc0R05XNnVyR3k0bms2R2s5U0RDQ3A4ZXpEcVE4Wjd0aFpqb0VNZldvTVc3NnJEcFN5aUZRam0xYl9Ec3FZVQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 클로드 연구 활용 제한…AI 업계 “경쟁사 견제” 반발｜Global Money Club",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-22T00:39:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84MFpfRXpaeXY0elNwM3RBZW5DWHRnUlU1dXJiNUduTUNBTnpveVRvMnJCaXg0b2xDOFZDdF9CRUhLVXZJaEFHZGVyTXo2eTNkT1hTYnczOHFJeDQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 나스닥 100 지수 편입…지수 비중 2% 안팎 예상",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-22T00:23:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0aG1Bdl9WaHdQVEJOSnEzYzlBa0xlSk5nNFJiYXZ4bkh2b29pSVZtZUFtT0xXd1FJUG9ldXlsY3Y5Vks3Ynh3bWRiNm81UThSZWRRV1p4bEhxVndiaXJTZWsxbE0xajlveFFvM1FLQTU?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -86,6 +93,27 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽]",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-22T01:54:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UZ0p0bnduaTNHVnl0aTh4bWxERGptcjY3VzBuQzZraTBtMF9oRjlWR1B2ekl6OEJkYUVmS0lHaGNFNXg1NGhtR09FMndyTDIyV1Y4bmpiR1ZhaWs3d0tKYWFqd0hlREF50gFuQVVfeXFMT0lZaEhWTWNINzZMOE16NG1SanE0cGRVNUNXS1hIVkFNV2lzTzhSSGUwNTZ0endrUWRGa0t1UFBXbTJzYzA1ZktXRDYwSlE1R3AyNDZTc2xaVlZFUzJqMnJOMVJzaUltcG8wX0RKMHc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아 ‘컨트롤 레조넌트’ 무료 데모 공개·’연운’ DLSS 지원... 지포스 나우 타이틀 확대",
+     "office": "미디어픽",
+     "publishedAt": "2026-12-22T01:37:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RTG42bTE5cGZiQlVvRFBBNVo5dDNhdkN5Ul9SbDhQYTE3Z1FwZEh1SnpUN2lING1QVXRqcHZqMDFGM2N4MDJ2SWYxUXpRYldGbFQ4LVZQVkZ5WUMxY3hGVVY2SllCeXRQZ19R?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "미국 하원, 반도체 수출 통제 관련 포괄적 법안에 대한 표결 예정",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T01:23:21+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857617",
+     "lang": "ko"
+    },
     {
      "title": "\"2주면 설치\"… 컨테이너형 데이터센터 뜬다",
      "office": "조선일보",
@@ -98,27 +126,6 @@
      "office": "로이터",
      "publishedAt": "2026-12-22T00:24:58+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857539",
-     "lang": "ko"
-    },
-    {
-     "title": "AI 신약개발 테레이, 1.57억 달러 시리즈C 투자유치…엔비디아·제인 스트리트 참여",
-     "office": "와우테일",
-     "publishedAt": "2026-12-22T00:23:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43VUZVR3VSMW9PLUpodV9CbVNEQTdzRXk1bWJsdGJ2Vk5QNG5xSFpJUjFNSnlvOUNlQlplUWJpUm9WcTFxck5GRzJSOE92TkU?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 강화에도 연말 랠리 기대",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-21T23:29:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOUd4djI4RGdVR3ZEVFlPRjhFMG1EQ3Azelg3UUxIZFRJNmtjVm5GVVpzM1hCcTRZRm1kclZSRGZHM2dBcTJOQUxMVUY3YWJnN2didFFDd21qWkhL?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 주주들, 이사 해임 문턱 완화·로비 지출 공개 요구",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-21T23:09:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiTDU0ejBTdGRMbTI3c1EwOThXYUN6Vkp6cFJPSTBDRnRFMm5PTmJIODFkdEdCOVBzc2RRSEJFTkVvVGxVRUxDQW5RbV8zdVp2bjVxcFE3Q24?oc=5",
      "lang": "ko"
     }
    ]
@@ -171,10 +178,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "이찬진 \"단일종목 레버리지 ETF 도입 지금도 후회\"…일부 상품 상폐 검...",
-     "office": "주간조선",
-     "publishedAt": "2026-12-22T01:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/053/0000064035",
+     "title": "\"드러누워서라도\"…레버리지 ETF 어쩌다 상폐 논의까지",
+     "office": "더스쿠프",
+     "publishedAt": "2026-12-22T01:34:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/665/0000008816",
      "lang": "ko"
     },
     {
@@ -213,10 +220,17 @@
    "market": "KR",
    "articles": [
     {
-     "title": "이찬진 \"단일종목 레버리지 ETF 도입 지금도 후회\"…일부 상품 상폐 검...",
-     "office": "주간조선",
-     "publishedAt": "2026-12-22T01:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/053/0000064035",
+     "title": "마이크론, 영업이익률 82.9%…SK하이닉스와 비교 시점 달라",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-22T01:55:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQjRSQklBUHliS3NDOWx1b2lqR04yZ21Ia3BqZFI5Ylhfb1NqdzJ4NzdTSWtRZW1pWi1wbjgxVXVnbzlUZlNqZmt3Zzl3MUtzU0w3Tmt30gFbQVVfeXFMT0lqVFZyWktWVTNldEV0TDlmZU16T0Jaam90dFdFNm5VWGEzUnVSeFZ3cnM3MlBuVXZBbDhGVkVuaXJ0RUpJbF9RbWFZaFY3OGk0UFdQUERaZmhaZw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "\"드러누워서라도\"…레버리지 ETF 어쩌다 상폐 논의까지",
+     "office": "더스쿠프",
+     "publishedAt": "2026-12-22T01:34:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/665/0000008816",
      "lang": "ko"
     },
     {
@@ -238,13 +252,6 @@
      "office": "데일리25",
      "publishedAt": "2026-12-22T00:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xX3BrTUFramo1bi1BQko0QWZuMUc1VFh5X0pobkVFNXBXMjQ3Mmc0aFlaRG1ndzRZWXgtNllXTE8zY3VHSm9PeUExNkQyQ1hDUldEU0hrM0VkdDlUX3hSdldBUUVHMjVUb0J4NXJB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "소유, 10년 전 하이닉스 투자 진실은 \"수익 조금 났을 뿐\"",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-22T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wOWlUQ2JZQ1FqQ2lNSk1iVzhFLXh1ejlTUEozbk9GclNUdXR3ZGIxVFZYU2szQlpKWG41TE1SRGFOUXR1TEF4a3JKM3Z1NnV4ekhVdmtLOGM2ekhmWk5Vb9IBeEFVX3lxTFBGU3hWX1ZqQ1lWd3FBTF9lU0lHaU9OMlVfRGVYQmd6ai02ZGI4MG9nOUN4SUZ5ekUwSjhvSGJBQnhRdEFsazNTc1Rvc2RLLVBDSVE4Q0Rzb2JweHd3a05KOVpvRWx6N3J0LWNwSzN6dlR5ODB1cEV6Rw?oc=5",
      "lang": "ko"
     }
    ]
@@ -402,17 +409,17 @@
      "lang": "ko"
     },
     {
-     "title": "[마감분석] 셀트리온 2%대 약세 보이며 20만7000원 마감",
-     "office": "재경일보",
-     "publishedAt": "2026-12-21T16:39:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JM0E0NS12QlFyRVBnZDhrclJJcmtQWDZLWjBObjhjRXpnRkFQRUYxdE1ITnVTSkpwUVY0b1REdzduMHdkNmc2ZVQxMA?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "새 시장 열고 기존 입지 강화하고…국내 제약·바이오기업 유럽 공략 '속도'",
      "office": "매경헬스",
      "publishedAt": "2026-12-21T15:47:50+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWllqRWx6MFJpNVJEOUs1YV9UcXZFSVl0VlRvYkl5aG5sc2xiTnI0LWhFVHFKcjVUSmU2S0xXdjZpZTN6OXRQUVkwUTFLam1JQ0Fwai1aaXR3dW5ya0dTTFNYX3ZvbHlfQVMzVw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온제약, 주당 300원 현금배당 결정·총 132억원 규모",
+     "office": "데이터투자",
+     "publishedAt": "2026-12-21T15:43:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q1RvLXRHbWZubzlBSWZIb040ZFVseXpCQ3hweDMtZFJCdHBfSkZnNU1hMk1PaDVkMUJBZjRBaS1sQkFHV19GRzVFd2pWdVcwcDB6cTZVTk5tTnJLblNVei1waWp6V1JPLXludXJnU3hUZkk?oc=5",
      "lang": "ko"
     }
    ]
