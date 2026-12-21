@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T22:15:02+09:00",
+ "updatedAt": "2026-12-21T23:14:57+09:00",
  "count": 45,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,27 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 나스닥100 편입 첫날 개장 전 2% 약세…기대감 선반영",
+     "office": "마켓인",
+     "publishedAt": "2026-12-21T22:52:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YM1hPQ2J0eURvSTlETUZWM1Y5M3FxSnFuSng0TVFIcnlSNWowVGhGWF9NeFBUMUVETTJzZ2U5cktrbnhYSExiVTVXNEsxUFEyR1B0aDBFbjljZ0xiVzQ0dXNOX2RmTlZoU1lLT09sdWJzZms?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "Axios 보도에 따르면, OpenAI와 Anthropic이 미공개 모델에 대한 접근 권한을 수백만 달러 규모의 거래로 판매하고 있다",
+     "office": "로이터",
+     "publishedAt": "2026-12-21T22:49:30+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857270",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, 나스닥 100 지수 편입을 앞두고 주가가 하락",
+     "office": "로이터",
+     "publishedAt": "2026-12-21T22:15:29+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2857208",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽의 Valuation",
      "office": "네이버 프리미엄콘텐츠",
      "publishedAt": "2026-12-21T22:07:00+09:00",
@@ -64,27 +85,6 @@
      "publishedAt": "2026-12-21T21:49:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jR09UNVo4RzJzazFjdFd1RURtRWw1eWx0NkVPY1BjT093UG5Wek9aWHBoZk1CeklrQkRUOFBSVVhRaFlKXzZpZlB1TkZ3Tm5FRU9uT3dFWkhOUnljRG4zdnNJNHNhTFhUOVQ5VzA4Z0tSQQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 자체 호스팅 클로드 코드용 에이전트 프록시 베타 공개",
-     "office": "CCBS뉴스",
-     "publishedAt": "2026-12-21T21:28:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jaXl4Y0RYWjVWb3Exc1VhQkxFZEV2NUVNM0ZRLTZ5X0F4MUJ0X0M0c3o5SjN6U0dFVllaT3VQLTA0RkNqWHUwQlNBT0NHMkE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[서학개미 레이더] 앤트로픽 주가, 목표가 뚫었다…편입 25조 변수",
-     "office": "코인리더스",
-     "publishedAt": "2026-12-21T21:04:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51eFpzdEd4MWJZNmpzQU0xRFpNMnJzLXhMaWdxVWJ0SkRjMndLOXhkRjd2cXYzU2s4bHdQTkx2MVBhN0c1alRsSEx3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "안트로픽, 나스닥 100 지수 편입 첫날 주가 하락 예상…지수 연동 지지력 시험대에 올라",
-     "office": "로이터",
-     "publishedAt": "2026-12-21T19:53:45+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2856857",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,27 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 주주들, 이사 해임 문턱 완화·로비 지출 공개 요구",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-21T23:09:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiTDU0ejBTdGRMbTI3c1EwOThXYUN6Vkp6cFJPSTBDRnRFMm5PTmJIODFkdEdCOVBzc2RRSEJFTkVvVGxVRUxDQW5RbV8zdVp2bjVxcFE3Q24?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "뉴욕증시 개장 전 특징주...엔비디아·오라클·코어위브↑ VS 나이키↓",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-21T22:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95aFZoZURRcjBGZk93WXV1LWRrUGdCRTlKQVFERXdZYm9MbWw3cU8wOUltV1ZRdXdMNmxXZ3UxcjZ0dGN2SU5UMTVjcm9YVUp1ZEJ6WmJNU2pzSUdo?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "코스피서 10조 팔아치운 개미...엔비디아에 1조 몰렸다",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-21T22:21:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLQzJ2dl91YnFCNmhjLWlhYXNqRDZuTnhXVmVGZFVFd19QN3llbjdOc0NZbnhlbnFiV081cDBNU2lQTzJ5T2FvalBMeFNINm1rUXMwZ0FLUktNT0FPUWJuUngyMkhkcnFOM2JuNlJXWkdjNGc?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "오늘 엔비디아 주가가 오르는 이유는?",
      "office": "Investing.com 한국어",
@@ -105,27 +126,6 @@
      "office": "www.ebn.co.kr",
      "publishedAt": "2026-12-21T20:59:29+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sV0lYb18xV1Q5TUVxbmRxd1F6WXk5ZjV1WmNsc3RlRzJRUXA3TlpBTE1NeVN0ek5LakRBOC1lUmlhcGlfNWVZWjhqTnAwVnhTQkRfcjZ2ZDFOU09oQWE1aE0xM3dSMnZF?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "싱가포르, 메가스피드 조사 대상 기업을 3곳 더 확대",
-     "office": "로이터",
-     "publishedAt": "2026-12-21T20:57:05+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2856953",
-     "lang": "ko"
-    },
-    {
-     "title": "NIA, AI-RAN 혁신이 현실로… 국내 최초 엔비디아 ARC-PRO 적용 연구실증망 가동",
-     "office": "영남신문",
-     "publishedAt": "2026-12-21T20:56:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ZFV6X1lvSnJOdVhlcHR6cFpZR3VrV2dqSlRnaXE1dzdBQ0V5OEMtNzlqcTBaaGp5Tk9BNEtrX2FneE1pX2xZa2puOFFXZkVLTU55OWpzYUNKWXFxc3BlbVB0MTZOcUpaVkljcktn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "NIA, 국내 첫 엔비디아 ARC-PRO 도입…AI-RAN 실증",
-     "office": "이데일리",
-     "publishedAt": "2026-12-21T20:16:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUUdkQVJDcHk1Z0N3amU1X09sb1J1ZGd0Vjd1eFNyTG43UVllcXU1a090cXFvcGYwUlE1c2VwakF1UmMtQnh2QTBZNXRzXzBuRm11eUFMeGRzUVlDazdGVGMyZjZwYWQ1VEVoWThQOFJZZmY1UDc0VlZsS0JUcXN1RQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,6 +220,27 @@
    "market": "KR",
    "articles": [
     {
+     "title": "코인시장서도 뜨거운 SK하이닉스…한 달 거래액만 98조원",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-21T23:12:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277026",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수혜 주목",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-21T22:18:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yYjVhSlRnRU1UY2JCeFNBdkxHbUQ2akVDQ1Y5bHU1S0dhenRkY0JNWTVDR1hLbDl6ekRHYVFCSWRITzBPcG92OExYTUtzOGROWkNTNmNLd3RLdlJrNGtaMzhYQnFRWXBzSzY3UURaQzZRZw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "해외 가상자산 거래소 SK하이닉스 무기한 선물, 지난달 거래대금 98조원…본주와 맞먹어",
+     "office": "https://www.sisaworld.kr/",
+     "publishedAt": "2026-12-21T22:10:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xQ1k3Z2FubTV4cUxKYU04Sndpb3F5VDV6cVFDZkxtUU0xX0xGdHZVSUhjZExoWHVzUmVUam1rcGpSVnc2TW1Sa1hVRzJVbjRyWlZxUy1ZRGFwQmt0dVBkTkJZakxvQm56UFE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성·SK하이닉스, 올해 반도체 설비투자 120조원대…내년에도 확대 지속",
      "office": "https://www.sisaworld.kr/",
      "publishedAt": "2026-12-21T21:54:54+09:00",
@@ -231,27 +252,6 @@
      "office": "지디넷코리아",
      "publishedAt": "2026-12-21T21:46:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/092/0002450475",
-     "lang": "ko"
-    },
-    {
-     "title": "[초점] 미국 상원 반도체법 가결…삼성·SK하이닉스 촉각",
-     "office": "자본시장뉴스",
-     "publishedAt": "2026-12-21T21:42:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWTVwYkdmb2p3YnlfSFN1QWZsMWtQdllFNE9oNjduWGNRaVVtXzBUT0lsNHZRZGpXY2cydE5WaEUxRDFDeXlMM04wNHVXM1Q1MERrYXI2N2hLbk9zVWNrOU5QczY5QmxP?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "소유 “10년 전 하이닉스 투자 사실 아냐” 해명",
-     "office": "매일경제",
-     "publishedAt": "2026-12-21T21:11:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84MkxJVV9TSk1rWllJLUlMRUJVWDhDdVFpcU03bFJYSFZKbnhSdTBjVGFZWXpxVU43a2N5XzB2MmFBRzVMREpPOHRFQ29DMjdLU3VKbzU2OFE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 레버리지 ETF 위기…금감원 퇴출 만지작 > 뉴스",
-     "office": "지데일리",
-     "publishedAt": "2026-12-21T21:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oQ0NEblFETzZCa1JvQ2dSclBQT3Qxd0EyVkt5bHBVQ0FuMVUzaWd2QUViYjRTNlJGRHFYcEQ3SnhLYWpDeWw3bDh4bU03dTNIWE9nZnltcllIaDMtUkJhUVZFY2puLXBlT2xMdA?oc=5",
      "lang": "ko"
     }
    ]
@@ -283,17 +283,17 @@
      "lang": "ko"
     },
     {
+     "title": "미래에셋證, 클로봇 실적 성장 전망…DLS 인수 시너지 주목",
+     "office": "뉴스포스트",
+     "publishedAt": "2026-12-14T14:36:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lNnVmRjZmbWVNV0hVbnlKcEtoQWlyZDQ3Ny1YZGlERzMtbkw4bVRpbU9TbnhRRTJMSVY3Z2M1VkVUdWpuM0t3QUh6a2tjTVVPOENaNDl2Sy1KLWhoYUFOMWN1NFVpMjhYRUE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
      "office": "CBC뉴스",
      "publishedAt": "2026-12-14T09:47:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBld2ZuQW1jWXUyNUpMaUUtWjh5U3RfajdyaFJkUklXS0ZvLWR4bWpSbHB1akpwQTJUOEdRTC1ZZU1kc19DbTVIOWJGR2RYT3Q5NU5OQm9XVm13YlpadnlBNVpqME0wT2lJ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-14T09:16:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
      "lang": "ko"
     }
    ]
@@ -353,6 +353,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "美의회 규제완화…셀트리온 바이오시밀러 확대 검토",
+     "office": "재경일보",
+     "publishedAt": "2026-12-21T22:41:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mUzM3OWJyVnhwTWJsYTk4UUhJVjBSbVFnV0VaakNpTTRuXzE5cGprX2FQXzllblRIdUJ0NUltdHlQMFJiT0hueThPMA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "美 바이오시밀러 빗장 푼다 … 44조 '키트루다' 시장 경쟁 격화되나",
      "office": "뉴데일리 경제",
      "publishedAt": "2026-12-21T17:23:19+09:00",
@@ -378,13 +385,6 @@
      "office": "매경헬스",
      "publishedAt": "2026-12-21T15:47:50+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWllqRWx6MFJpNVJEOUs1YV9UcXZFSVl0VlRvYkl5aG5sc2xiTnI0LWhFVHFKcjVUSmU2S0xXdjZpZTN6OXRQUVkwUTFLam1JQ0Fwai1aaXR3dW5ya0dTTFNYX3ZvbHlfQVMzVw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온제약, 주당 300원 현금배당 결정·총 132억원 규모",
-     "office": "데이터투자",
-     "publishedAt": "2026-12-21T15:43:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q1RvLXRHbWZubzlBSWZIb040ZFVseXpCQ3hweDMtZFJCdHBfSkZnNU1hMk1PaDVkMUJBZjRBaS1sQkFHV19GRzVFd2pWdVcwcDB6cTZVTk5tTnJLblNVei1waWp6V1JPLXludXJnU3hUZkk?oc=5",
      "lang": "ko"
     }
    ]
