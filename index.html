@@ -1056,10 +1056,10 @@
   .mk-tbl th + th, .mk-tbl td + td{padding-left:6px}
   .mk-tbl td em{display:block; font-style:normal; font-size:15.75px; font-weight:700; margin-top:1px; letter-spacing:-.01em}
   .mk-tbl td.na{color:#c0c6d0; font-weight:600}
-  /* 국채수익률 한국 3년물 라벨 (2026-12-21 v84) — 한국 행 세 번째 칸 값 왼쪽에 붙는 작은 회색 배지.
-     390px 의 세 번째 칸(92px)에 숫자와 한 줄로 들어가도록 글자를 작게 줄였다. */
-  .mk-tbl td .mk-b3{display:inline-block; font-size:10.5px; font-weight:700; color:#8b93a4;
-    letter-spacing:-.02em; margin-right:2px; vertical-align:1.5px; line-height:1.2; white-space:nowrap}
+  /* 국채수익률 두 표 분리 (2026-12-21 v85) — 위: 한국(30·10·3년), 아래: 일본·미국(30·10·2년).
+     v84 의 작은 회색 기간 배지는 전용 헤더가 생겨 제거했다. */
+  .mk-tbl + .mk-tbl{margin-top:9px}
+  .mk-tbl.mk-bonds-sub thead th{padding-top:9px; border-top:1px dashed #e3e8f0}
   /* 4열(코스피·코스닥·선물·주식선물) — 390px 에서 숫자가 잘리지 않게 첫 칸 폭과 자간만 조정 */
   .mk-tbl.mk-tbl-4 th{font-size:15.75px; letter-spacing:-.03em; line-height:1.15; padding:0 0 6px}
   .mk-tbl.mk-tbl-4 th:first-child{width:44px}
@@ -2434,7 +2434,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-21 · 가뛰삶 — 한국 국채 2년물→3년물 대체 (v84)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-21 · 가뛰삶 — 국채수익률 한국·미일 분리 표시 (v85)</span></div>
     </div>
 
     <div class="sec">초기화</div>
@@ -11309,31 +11309,39 @@ function renderMarket(){
   ih += mkNote(iv.warn, true) + mkNote(iv.note, false);
   document.getElementById('mk-investors').innerHTML = ih;
 
-  /* 4 · 국채수익률 (30년·10년·2년 — 2026-12-21 v84: 한국만 3년물로 대체, 일본·미국은 2년물 그대로) */
+  /* 4 · 국채수익률 — 2026-12-21 v85: 한국(30·10·3년) 표와 일본·미국(30·10·2년) 표를 상·하로 분리.
+        헤더가 기간을 분리해 보여 주므로 v84 의 하단 안내문과 작은 기간 배지는 제거. */
   var bd = S.bonds || {};
   var bEl = document.getElementById('mk-bonds-when'); if(bEl) bEl.textContent = mkWhen(bd.asOf);
-  var bcols = (bd.cols && bd.cols.length) ? bd.cols : ['30년', '10년', '2년'];
-  var bh = '<table class="mk-tbl"><thead><tr><th></th>';
-  bcols.forEach(function(c){ bh += '<th>' + esc(c) + '</th>'; });
-  bh += '</tr></thead><tbody>';
-  var kr3 = false;
-  (bd.rows || []).forEach(function(r){
-    bh += '<tr' + mkhAttr('bonds', r.key) + '><td>' + esc(r.name) + '</td>';
-    /* v84: 한국 행은 3년물(y3/c3) 우선. 과거 기록에 y3가 없으면 기존 2년물(y2/c2)로 폴백하고 라벨도 2년. */
-    var has3 = (r.y3 !== null && r.y3 !== undefined);
-    if(r.key === 'KR' && has3) kr3 = true;
-    var sY = has3 ? r.y3 : r.y2, sC = has3 ? r.c3 : r.c2;
-    [[r.y30, r.c30], [r.y10, r.c10], [sY, sC]].forEach(function(p, i){
-      var badge = (i === 2 && r.key === 'KR' && p[0] !== null && p[0] !== undefined)
-        ? '<span class="mk-b3">' + esc(has3 ? (r.shortLabel || '3년') : '2년') + '</span>' : '';
-      bh += '<td>' + (p[0] === null || p[0] === undefined ? '—' : badge + mkFixed(p[0], 3) + '%')
-        + (p[1] === null || p[1] === undefined ? '' : '<em class="' + (p[1] > 0 ? 'up' : (p[1] < 0 ? 'down' : 'flat'))
-          + '">' + mkSigned(p[1], 3) + '</em>') + '</td>';
+  var bCell = function(y, c){
+    if(y === null || y === undefined) return '<td class="na">—</td>';
+    return '<td>' + mkFixed(y, 3) + '%'
+      + (c === null || c === undefined ? '' : '<em class="' + (c > 0 ? 'up' : (c < 0 ? 'down' : 'flat'))
+        + '">' + mkSigned(c, 3) + '</em>') + '</td>';
+  };
+  var bh = '';
+  var bRows = bd.rows || [];
+  var krRow = null;
+  bRows.forEach(function(r){ if(r.key === 'KR') krRow = r; });
+  if(krRow){
+    /* 상단 표 — 한국: 30년·10년·3년. 과거 기록에 y3가 없으면 기존 2년물(y2/c2)로 폴백하고 헤더도 '2년'. */
+    var has3 = (krRow.y3 !== null && krRow.y3 !== undefined);
+    bh += '<table class="mk-tbl"><thead><tr><th></th><th>30년</th><th>10년</th><th>' + (has3 ? '3년' : '2년') + '</th></tr></thead><tbody>'
+       + '<tr' + mkhAttr('bonds', krRow.key) + '><td>' + esc(krRow.name) + '</td>'
+       + bCell(krRow.y30, krRow.c30) + bCell(krRow.y10, krRow.c10)
+       + bCell(has3 ? krRow.y3 : krRow.y2, has3 ? krRow.c3 : krRow.c2) + '</tr></tbody></table>';
+  }
+  var bOthers = bRows.filter(function(r){ return r.key !== 'KR'; });
+  if(bOthers.length){
+    /* 하단 표 — 일본·미국: 30년·10년·2년 (기존 그대로) */
+    bh += '<table class="mk-tbl mk-bonds-sub"><thead><tr><th></th><th>30년</th><th>10년</th><th>2년</th></tr></thead><tbody>';
+    bOthers.forEach(function(r){
+      bh += '<tr' + mkhAttr('bonds', r.key) + '><td>' + esc(r.name) + '</td>'
+         + bCell(r.y30, r.c30) + bCell(r.y10, r.c10) + bCell(r.y2, r.c2) + '</tr>';
     });
-    bh += '</tr>';
-  });
-  bh += '</tbody></table>' + mkNote(bd.note, true)
-      + mkNote(kr3 ? '한국은 3년물, 일본·미국은 2년물 기준입니다.' : null, false);
+    bh += '</tbody></table>';
+  }
+  bh += mkNote(bd.note, true);
   document.getElementById('mk-bonds').innerHTML = bh;
 
   /* 5 · 시장지표 */
