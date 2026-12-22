@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T22:16:37+09:00",
- "count": 44,
+ "updatedAt": "2026-12-22T23:15:59+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "[조타수] AI 코드 검증해준다더니…앤트로픽 판정 도구 끝까지 읽은 사람은 없어",
+     "office": "콕스뉴스",
+     "publishedAt": "2026-12-22T22:21:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQUnI0RDQ1YzlxbVd1aU1idWtRUWNXUGxUY3RzdkxELXJDeGcxbWpWOWx5QURmeWhGRG9IdEo0RzFOTGJJeXJJZHR5WUN3THYyWExOaXFabk94V1JCdkYtWmNOS0FyQ3g0MkE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "AI 개발 늦추겠다던 앤트로픽…매출 12배, 기술 발전은 2배 빨라졌다",
      "office": "OBC 뉴스",
      "publishedAt": "2026-12-22T21:21:08+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-22T20:16:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SdjlBcENlTFgzWUdqX2hFWDVPRU1OTzJkR1NlVU5HMThWdzJGT0tMUlZiOTlGYUlSMFRxLVFxY0RQazFia0FWSzJNSElESjJWOXAyVGUweWdHaUNxM21UbzdJQks?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "민주당 의회 장악을 앞두고 AI 거대 기업들이 미국 규제 방향 설정에 나서고 있다",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T20:00:00+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858894",
-     "lang": "ko"
     }
    ]
   },
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
+     "title": "[서학개미 레이더] 엔비디아 주가 4% 털렸다…中 AI칩 수출 제한 강화",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-22T23:03:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90eHFKUksxbFd2Ry1DT2VYN3ZKeFRCUG44cWNpUW1lR2RWRjdYRmJ2VGppRTBoM1NxU0pQTkxfNV8wQVd5bV9pUUdB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[개장전특징주]엔비디아, 인텔, 길리어드 사이언스 外",
+     "office": "이데일리",
+     "publishedAt": "2026-12-22T22:34:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3VYSDFYUEg1YWZSLWFNVEhYLURYZ2RBLVROR3o1NFAycExHR0FjRkgwRUJEdUJxbWFBajBxcVZ2dWNVZWlpaFNsRkJhOEpCVHpyUHplR1lrdGwyT3NqbnItRnhYLXpaM0p4aGNHbENsTU9OOTRPXzhEdTBQeVllNg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·SK하이닉스에도 변수",
+     "office": "뉴스투데이",
+     "publishedAt": "2026-12-22T22:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YSndOVDZ5M1M1Tno0TlEzYVE2UnFidDhCaWNBSHFKeTVERy1hX1QwWTJtTjYtX1M1NVhrSDFHVEkwUkkwNjJ6NkRMUHZYd3MwMlA3VzVGc0RfRm1RR0E?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "뉴욕증시 프리마켓, 반도체주 일제히 급락…엔비디아 5.2%·AMD 5.1% 하락",
+     "office": "제민일보",
+     "publishedAt": "2026-12-22T22:01:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oSkxmMWR2RFlaU1l1SUhGQjc1RjZxUXd3Ny1WWFhMU0stOWh2ckZ6aExVZUxHY3ExQVFwLWpKWno1RkhfbHNRS3pTekc1LTRkVFdPZ2x1TUFSdEtZVFlNUzRFOTlXWEE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "심층｜엔비디아 막으려다 한국 장비까지…美 반도체 봉쇄. 누가 웃고 잃나",
      "office": "OBC 뉴스",
      "publishedAt": "2026-12-22T21:40:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95dnQ1cHQ5YThUdTE1YWhjWG9Vclh2VHFfY2xPck9QVkQ4eGRXcVZMQzh4b2JEZ3FzM25mbThDYjFTbzh6eVQ4bTgwWUFzbnNXVzNrRWYyZkRyeXV0SGRFYlNwYlZWbnRtQ0E?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
-     "office": "디일렉",
-     "publishedAt": "2026-12-22T21:37:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QVDJvTDdDdVpMUGplaVJQY2V5UGtWTzdhbmZaM3pLMVAyQ2lUNlhGZGpVc09JdTM4YnhyaDNKbVBNbVdkdTZPeTU2czQ0ODN5LUpBbmxzM1VRYWpYcnppZEhQSFJ6dw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 \"10년에 한 번 올 기회\" vs \"아직 피난처 아니다\", 누가 맞을까? (퀀트 분석)",
-     "office": "Howl.link",
-     "publishedAt": "2026-12-22T21:27:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QWV9XWWs2QU8tN29XNjVMYlZCa3dXMnJ5aUUzVVVSUno1YnBYQmNLQnJNWXJpd2tBdmpJ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "미국 증시 동향-반도체주, 로블록스, 암라이즈",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T21:26:56+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2859024",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 팔아? 테슬라 살까?…2027년 ‘매그니피센트7’ 주식 전망",
-     "office": "서울신문",
-     "publishedAt": "2026-12-22T21:09:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tZnV3U25CWDZmVGhqX3FvZUFsTVM4Rk5IdUl0ZGtvQVJzbjBnTlJSaE9MRUNUU3ZlY1RhZkFTbW9QQnQ1WlhybUFJSnFHWndQX1MxTktkTXJwMzZtZkxyX0lYTlhGQlgwcmhNSktvc2ZUVlRGYzJMa2NCd0lXZw?oc=5",
      "lang": "ko"
     }
    ]
@@ -135,6 +135,13 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "미국 FDA, 머크와 모더나의 맞춤형 암 백신에 우선 심사 승인",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T22:06:38+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2859098",
+     "lang": "ko"
+    },
     {
      "title": "Merck and Moderna’s Cancer Vaccine Could Be Approved in 2027, per Scott Gottlieb. That’s a Year Before Keytruda’s Cliff",
      "office": "TIKR.com",
@@ -162,13 +169,6 @@
      "publishedAt": "2026-12-19T19:12:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94QUtIVEk5Q1pyZmE2VnV6dEJrNHQyeW9zRDczYWpwbDBzOWhEbjgzVm1Zb1phakREckxhRE1WdmRySFU?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "MSD-모더나, mRNA 암 백신 방광암 2상서 긍정적 결과",
-     "office": "의약뉴스",
-     "publishedAt": "2026-12-19T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qYkdUQmxHb19pNGtwZHRrVFotN3E2NGZVQnFlTnhsNlU3c0E4S3BTOXFlS1psN09fSjBTVW5pelc0N3BDRmxnb1E3NE9BWVhUZFloUFZzLWNPajdJTGdxNVQwTzROaVJ0?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -177,6 +177,13 @@
    "code": "005930",
    "market": "KR",
    "articles": [
+    {
+     "title": "노태문의 삼성전자, '더 퍼스트룩 2027'서 새 비스포크 AI 선보인다",
+     "office": "팍스경제TV",
+     "publishedAt": "2026-12-22T22:21:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mcE13cWZ6WWYzMWJDT1NuaTJTRlpKRXRFTjFJSGlCUXVOTHBIUU4zLU40YkRJOENZS1R2Ty1TVFZHUlRMRXo5SjhjbDNGRlVmT09CSWplRXZyb0RWTE9aNlBfOHJTNFE?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "삼성전자 하반기 성과급 최대 8배差…메모리 100%·가전 12.5%",
      "office": "쿠키뉴스",
@@ -192,24 +199,17 @@
      "lang": "ko"
     },
     {
+     "title": "노태문 \"가전·모바일 전반에 에이전틱 AI\"…삼성 DX 전략 본격화",
+     "office": "스마트투데이",
+     "publishedAt": "2026-12-22T21:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmN3MzX18wZ3JyYThBeEVYRlNlU3RpbkNFTDNnbmZnZGdXZ3M5dVRaSk8zbHphTi1rNWVOV1MzRXZTTnVySmYxcWt0Yll0ZDI1Um5ucHgxb283WmdrQ2Nv?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자 메모리 TAI 100%…내년 1월 OPI·3월 자사주 성과급 추가",
      "office": "대한경제",
      "publishedAt": "2026-12-22T19:37:21+09:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lb1lnTFBPbm5NY19GQnZIWmhZX3BwR0MzQy0wUlFkTFQtUkt2bzROLU9uTzZ2S0JaTDBxNVg2cmprVVhWbWQwZ0ZIVXNDOHZ1ZV9pcko0T3lscmQyNXVJbVh1VElRQnhzWkxCaXZNWEhEOFg2?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "中 잡으려는 美에 `새우등`…삼성전자·SK하이닉스 주가 동반 하락",
-     "office": "매일신문",
-     "publishedAt": "2026-12-22T18:31:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNWw1UGc2SGNtN0hnNmhZbHY0U2w0YXd2elJ2WTdyalhscmI2enlpMjZnTjRFVkVueURmT1o0c0ltTFluT3duV0t2YUI2VkNza0VYbGZVbzNWTjZQdll2NllB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-22T18:22:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -219,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "하이닉스도 노렸던 손정의…AI 올인이 초래한 최대 위기, 생존 전망은",
+     "office": "재외동포신문",
+     "publishedAt": "2026-12-22T23:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OX3VKZFVhcU1BWTAwQ3JJaUVnbVllOE0zeWU3YnU2RGQ1ZU5NdWxNdDI2Y3ZhLVhXR05hdGRPU1dtbFk0MThYQ2xYRDFYNkJRdGZYUXBTb0FteXdqejZuSUJwVFVLV3NlMFdndA?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "소유 \"10년 전 하이닉스에 넣었으면 연예인 안 해\"…1억 투자 '대박설' 해명",
      "office": "뉴시스",
@@ -246,13 +253,6 @@
      "publishedAt": "2026-12-22T20:47:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/022/0004185137",
      "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 美실리콘밸리에 AI메모리 테스트베드 구축..고객사와 협력 강화",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-22T20:20:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BWjNlN0hhRVhqSFYxT1pudUU4Q3NGZGZPcGhzS0U1cGtCRWlwQUxvbjZscjhPMW5BSjdNRHFfS0QzZDJ5UXROam1ZYkdGc0dCRFdlZktoRnVxUQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -262,10 +262,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "클로봇 NXT 애프터마켓 2만6850원…KRX보다 450원 높아",
+     "office": "비건뉴스",
+     "publishedAt": "2026-12-16T03:17:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STWIwbVdvQlJWWjRnZGRDSjFqaC1xcHBVY1I2RXNiRHJfb1NveHVmR0NGSmg3ejRTQkJJRkw1eTFpZDlXeDBJaDFLaUZXbk83dkdkaHpLRjM5STZTZ3RGLTFGZGs3UQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”",
+     "office": "로봇신문",
+     "publishedAt": "2026-12-15T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rVER5ekhKb3lOaktRRXpDcEtmRVAzZU5IRkpUSDhNQk1tYUEyMWhRR1E5enV0TlU5VjN5NU0yU1lZeHhMdHlwUHBHQjFKRzAwWURMRi1uX3VTUng3T2FEOE1rOUo2NV83My1zUw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업 전환…DLS 실적 반영 본...",
      "office": "이데일리",
      "publishedAt": "2026-12-14T17:00:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/018/0006425137",
+     "lang": "ko"
+    },
+    {
+     "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
+     "office": "CBC뉴스",
+     "publishedAt": "2026-12-14T09:47:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBld2ZuQW1jWXUyNUpMaUUtWjh5U3RfajdyaFJkUklXS0ZvLWR4bWpSbHB1akpwQTJUOEdRTC1ZZU1kc19DbTVIOWJGR2RYT3Q5NU5OQm9XVm13YlpadnlBNVpqME0wT2lJ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-14T09:16:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
      "lang": "ko"
     }
    ]
