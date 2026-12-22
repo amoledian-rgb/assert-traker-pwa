@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T20:16:14+09:00",
- "count": 46,
+ "updatedAt": "2026-12-22T21:16:04+09:00",
+ "count": 43,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,10 +52,24 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 3D 설계 기능 강화한 신규 AI 출시…오토데스크·시놉시스 우려↑",
+     "office": "마켓인",
+     "publishedAt": "2026-12-22T20:24:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9neHI3emNMWGx3NXlsWloyX1NTYTZUbFItclN3bmpiOE0yaTlNVUkwbkxGWE5DVTlrUjlYZENiZ1BheVFpQTlIWFF6SGxNSG1fZVFvYnhhNmpXTEpLSy1nS0VNTXJ1ekxLNTBIWDJESmxseGc?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "남 연구는 막고…AI 신모델 낸 앤트로픽",
      "office": "경향신문",
      "publishedAt": "2026-12-22T20:08:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RVFFlc1NCMGhOYkJCRVUxaFNYdldlOFI1RmQ4RTRLbi12VnA1S2dlamFhcjdKdHhrN2llb0RPX251Vk9maWRPSEV2ajFJdFpwMmc3TVExNnJid9IBX0FVX3lxTE9aSURxOFk2V1FkLVhSa0s4aV9DUVFyV3FfaGVOTmhYaXN2Uzg5YVZWR1ZKNzl0dUV3VlotSjlVZTJYMHpEVzdqbk1XTXVUMGFTZFZHUzd6S3I4T0lEMGln?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "민주당 의회 장악을 앞두고 AI 거대 기업들이 미국 규제 방향 설정에 나서고 있다",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T20:00:00+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858894",
      "lang": "ko"
     },
     {
@@ -71,20 +85,6 @@
      "publishedAt": "2026-12-22T18:40:09+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zM2VnWEV1dk5zZ1dPemJ5WC1TSlJkVUNJNGhpWEIxc1RvMWJCWG1VaVpmU2I5Sm5ha2t5S3VvM2dFRGxwbTdoaHlQQ2VIbUk?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "오픈AI, 미공개 모델 이용료에 성과 배분 검토…앤트로픽도 판매 제안",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-22T18:18:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13Vk1rUHNEV3lWLTVQX3JsRVREQjJIRW5DZi1QaFFuS0NkMW5uQlJFM3UwTDVTamJPVVJwc2l3TUtQZGVDU3Ffa25MMjE0QjI1RHZlcw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 사내 AI 에이전트 4만 3,000개…직원 1명당 8개",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-22T18:15:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hTlpyMmk3VWlQR3hlcVdWMk0wUW1FUmcwa05DMnlDMllmRWRmdXp0WTNESl9LRUZwX01sb3FQNzBScUx1ZUU4ZElmbENmWVJHcUFRVg?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,20 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[서학개미 레이더] 엔비디아 주가 3.6% 털렸다…중국 반발에 반도체 휘청",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-22T20:46:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IM2Vza2N5OGJjZzV3WTRJNEJFT00wSER3eUpfMmRadENnZTVYcV90RmwwdXJ1ZEpVbWlzcDhGVDlxdmJ0ZGNKem5R?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아 반도체 우회 공급 의혹…동남아로 번지는 미중 기술전쟁",
+     "office": "인터내셔널포커스",
+     "publishedAt": "2026-12-22T20:30:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ic3k5OVR0WXZSQ1BoQm5DOVBhUXRuTzNKUEtjbXJraFA5OFFVQXJuYjkyLVVXc0ktVWVUdk9SRjVmdUhtUnd4OWZ2WUUwS2pYblh6TlFn?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "中 하이곤, 3000W AI 가속기 공개…엔비디아 B300 넘기엔 역부족",
      "office": "디지털투데이",
@@ -113,20 +127,6 @@
      "publishedAt": "2026-12-22T19:46:24+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858865",
      "lang": "ko"
-    },
-    {
-     "title": "엔비디아부터 ASML까지…반도체 주도주 골라 담는 ETF 나왔다",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-22T19:39:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wcWN6OVRHbUZVaVdPdkoybWdUZldvNmNFNGlpZlpwX1lZVW9BbVNxbU9ycFNqZlVIRFFzV2F6b1ZXQVJmbWxvX3I5WFRwLVBDdnd0Tng3N04tc3lRTWJITzZvd2hjeUZnN0RpYXNUVkpyVDTSAXdBVV95cUxNX205VHV5ZlZVSHpOc1Y3WC1rTnk0emF1NEEtQlg2RDJQTWRUem5xYjh2SnZldjkwRHh4UnVZSUpwVDZKZ181RzZZY3U4WlNXZUhRMEhTS3c1Q1Y1WHpEZUpmSzM5NllUWHVHaGVnM2Q4aXJhVUI4RQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 'AI칩 성능 최적화' 실리콘밸리 테스트베드 구축…엔비디아·AMD 동시 겨냥",
-     "office": "www.cwn.kr",
-     "publishedAt": "2026-12-22T19:34:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fS0t5ZTBUaFd3Yzdxb0ktT2dNcDJUd1RkS2NBOHFPWEZxYmJxTk04NmhTVTlDdVJmMEdGMkh2ZHNjdm5SN2lCY0ExSXMzcDNIMjkwNGY5OHhFUHZBTWdzLXhR?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -136,39 +136,39 @@
    "market": "US",
    "articles": [
     {
-     "title": "Moderna Market Valuation Increases by $54 Billion Following Cancer Vaccine Trial Results",
-     "office": "www.geneonline.com",
-     "publishedAt": "2026-12-22T16:50:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2FXWmxQMDQzb1dqdUtFd2EwNkUySDVlaDZQcGJBTUpRRGVRUS1WLTgtTU9tcXluN2FrMW1YNkN2RHhFVG1WQXZsQzhncTlQZ2xsM3hraFl4bXNId2FUZGdST2RFTEFzUmtWWDl5ZlpURlBsRk5kaVhkSmh5dWxQTVpXOUhpRDhPS2Znd1VPYmlWVC15TkpfY1NOX3ZyTmtnMEh5OXljODV3ZkEydjdjNUExcV94Zw?oc=5",
-     "lang": "en"
+     "title": "미국 FDA, 머크와 모더나의 맞춤형 암 백신에 우선 심사 지정",
+     "office": "로이터",
+     "publishedAt": "2026-12-22T20:45:00+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858951",
+     "lang": "ko"
     },
     {
-     "title": "Where Moderna (MRNA) Goes After A 680% Climb",
+     "title": "머크·모더나 mRNA 암 백신, 방광암 임상 성공…한국 바이오 R&D에 던지는 과제",
+     "office": "얼리어답터뉴스",
+     "publishedAt": "2026-12-20T04:34:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfTmllaDdlREJBRk5tN050TXdNLWo1bURYRXVFWkVvbE4wN1R3NTg3V3RxODktU1duUFJCam01blJaM2xUQnJOQnhB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "방광암 2상 중간분석 기준 충족…모더나 주가 다시 급등",
+     "office": "한국공공정책신문",
+     "publishedAt": "2026-12-19T19:12:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94QUtIVEk5Q1pyZmE2VnV6dEJrNHQyeW9zRDczYWpwbDBzOWhEbjgzVm1Zb1phakREckxhRE1WdmRySFU?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "MSD-모더나, mRNA 암 백신 방광암 2상서 긍정적 결과",
+     "office": "의약뉴스",
+     "publishedAt": "2026-12-19T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qYkdUQmxHb19pNGtwZHRrVFotN3E2NGZVQnFlTnhsNlU3c0E4S3BTOXFlS1psN09fSjBTVW5pelc0N3BDRmxnb1E3NE9BWVhUZFloUFZzLWNPajdJTGdxNVQwTzROaVJ0?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "모더나(MRNA)는 급등세 이후 이미 완벽한 주가를 반영하고 있는 것일까?",
      "office": "Simply Wall St",
-     "publishedAt": "2026-12-22T07:09:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDk4d2lQQzJaS0pfOHJ6ZUFhNVFnRDJFaFFkWGZmVmNJVWRvZTR4VUx4ZndsclNmeXZNLWZndFkxdzRIQnozWWhVRUZJSngwcVo2ckFoa3lHLS0taTdfdlM3QTBQTmtfRmhLd0hGQThMM1V5bUhodXAzeWZKcnB1Sl94Q3p3UlNtdXdBV1MtR1FsZVVCa1NpTXB1QlItQzdxZXVfbHBLcXpsdjNzSl9xUVgxVjlackpuZHJSUjdOWdIBxAFBVV95cUxQV3JFV21yb1djNHVVTnhvMmsxYUk1SDg5bzctVjR6SlBFYUo5VU5ZZFJGNlBZb2ZtckptZzkyMV9lSXlkZV9Dc1R4TWdjU1JXMTRjbkxjYzFYUW9VMVg1b25wRmJFRlhFM0UwRExUQWN2aDFURlNlZkRqNTlqWmhCWUNpYUlFeWpvR1FvY0ZvUWNDT2RpVVNmWDJpN2M2b1luc2F3VEVnRS15cjRxZTVhaU90T0doUEc2Y0JsQzZSLU5ReGNw?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "Beyond Moderna and Merck: 3 Stocks Poised to Benefit From Cancer Vaccines",
-     "office": "Yahoo Finance",
-     "publishedAt": "2026-12-22T04:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEJmZnRzVkZERU5ELXJLOTU1VDBYdENaQW1uMS0xQUdWcDNkZnpGM0dscHIwMHhQRndkWlZSaktXWm9CLXFvZ1A5TWdZR0EwczFpR05RcWJhakgxNDM1dFZlZC00d25JZjc4SU5ZZzJ4Q0lrMkEyLTgxV0FYTmlvTTdadi1HY3VBOV9RcjZQekNiVVI5?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "Same Vaccine, Moderna Up 284% And Merck 2%",
-     "office": "Trefis",
-     "publishedAt": "2026-12-22T02:53:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1dBcmZGRERidDUxQ0ZodVNrV0FvN3kyaUFlWVkyWkdWeXRoTWdyOUNYQUcxTDB0WXAwc2h4X1Njb2s2a1h0LTk3M2dDWWlsRGN1eW5tZmd5WEJMd3NrTEFRT1V4aTdPMGh3S1FXVElrd3hoM015bFVTa292ZktZaFZFX0VxXzBwMkdDUjhSZE0yWm1uUDRERDdHYzlyRm5jaDFTUA?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
-     "office": "Zacks Investment Research",
-     "publishedAt": "2026-12-22T01:11:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkhFQU1GbVZ2N0NpdnhJRGgxaHpUR1V0ckNJWVVleGo5bXZnODZYd20yc1owMVo3Qjc5eVBPUW1fTWk1NkFIMjU4N2lUekU0V3FNNS1BUzdwbjN0bnFyR2J0OE56UDJPVHhScHVNSkUwM1V5eGx1XzQxc0h3NmhST2JRMXZYRFV2NUtVeEVfZXk4dHEwTUFIUVp6NEpTdUo5?oc=5",
-     "lang": "en"
+     "publishedAt": "2026-12-19T08:10:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdEpfSHdOS1VWWTgzTzQ1eHB0dkpNUGJUNjd6V1o5NkRXZ1pIa1RydE5CcFVVTGF1RnlfbDNBQ0RzZ2RETTFhMC1fekJ0UF9SUXZISTVLZWw5MUdocXhjczNMUlM4NzJoSjl4RUNmWmlaOTIyTmJnQVNDa2wtck03b0RYRER6Wi1ERGx6ZDJzS05MWEg0ZjRuWXhOelFrV05TRGfSAacBQVVfeXFMTzdBN3pocWxtVnJCRmo4b2Q5ZlJXWmdfcnhSTTdOeWdDVkpuLTNqWl80MVQ4LTRsUU10R21wc1FVRDZEeWZqc3l2THVhNDRsNDFLcDFZdHpyYU9adVBSR3RzeDVGZkkxWmh0Ylo5a1lCdUVyY3dGOHB5M0RYdWFlWmRBZFZzMGM1amFhb1BUOXBBOHZOZHlLR1dFRVRIY0FoZE9ySk94TkU?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -178,24 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "“HBM, 내년엔 삼전 > 닉스”",
-     "office": "경향신문",
-     "publishedAt": "2026-12-22T20:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/032/0003490620",
+     "title": "누군 기본급 한 달치 받는데…삼성전자 연말 보너스 '극과 극'",
+     "office": "한국경제",
+     "publishedAt": "2026-12-22T20:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VmJzUmhxSmRKUENXMHJwSC1JV0NRaUxQVXNXLVpIUUxJVXJ4VUU5VktQbDhSNFhxX2J2ODQtNTA4RWIzWGRRcG04ZmdQOGFfakd2V2VFYUstUQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "‘보안’ 강조한 노태문 “기준 높아져야”",
-     "office": "경향신문",
-     "publishedAt": "2026-12-22T20:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/032/0003490621",
+     "title": "삼성전자 메모리 TAI 100%…내년 1월 OPI·3월 자사주 성과급 추가",
+     "office": "대한경제",
+     "publishedAt": "2026-12-22T19:37:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lb1lnTFBPbm5NY19GQnZIWmhZX3BwR0MzQy0wUlFkTFQtUkt2bzROLU9uTzZ2S0JaTDBxNVg2cmprVVhWbWQwZ0ZIVXNDOHZ1ZV9pcko0T3lscmQyNXVJbVh1VElRQnhzWkxCaXZNWEhEOFg2?oc=5",
      "lang": "ko"
     },
     {
-     "title": "실적따라 갈렸다… 삼성전자 엇갈린 성과급 희비",
-     "office": "세계일보",
-     "publishedAt": "2026-12-22T19:55:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004185120",
+     "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-22T18:59:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "中 잡으려는 美에 `새우등`…삼성전자·SK하이닉스 주가 동반 하락",
+     "office": "매일신문",
+     "publishedAt": "2026-12-22T18:31:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNWw1UGc2SGNtN0hnNmhZbHY0U2w0YXd2elJ2WTdyalhscmI2enlpMjZnTjRFVkVueURmT1o0c0ltTFluT3duV0t2YUI2VkNza0VYbGZVbzNWTjZQdll2NllB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자, 협력사 가족들과 영화관 나들이",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2026-12-22T18:20:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wb1g4YlJsd081WHlya2Z0ejlOMEMtOG5tZmN2UVBTUXpqdGhpRlZiYmZBRlRvOFY4MzVPZFdWQVBWS2VPNWRDaEp6ZC1kcmVTaEt4MEJCX1BOQQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -206,38 +220,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",
-     "office": "연합뉴스",
-     "publishedAt": "2026-12-22T20:13:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/001/0016515166",
+     "title": "소유 \"10년 전 하이닉스에 넣었으면 연예인 안 해\"…1억 투자 '대박설' 해명",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-22T20:51:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tM1BQeW9lbTVhWkNiY0hoZTg3N0NSUlF4NUd3QUQwNDR0a3FSdkpjbVp5X2ZNSDF6T1dNNDZISFl6SUlMQl81QlFoaUZmbWJKeTE3R3dDWnVPTGoyZTJ6VtIBeEFVX3lxTE5sR1RRTElQTkc4S3dJZDZnQ05ERkhLT0QtMHRsTzhwZlBBWFdySUd6NEtaZWl4UFBCQ0FuUHRyQjJXLU15bnhLbXIweUxSSVlfeU04WS1mNG11WUo1MkU0dWJndVRhR3UwMmU3MU1mTWtRX0J1UXlSUA?oc=5",
      "lang": "ko"
     },
     {
-     "title": "“HBM, 내년엔 삼전 > 닉스”",
-     "office": "경향신문",
-     "publishedAt": "2026-12-22T20:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/032/0003490620",
+     "title": "SK하이닉스, ‘AI칩+메모리’ 실전 검증 거점 美에 만든다",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-22T20:49:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGlRQk9CWTJ2Q0JzMmtZTUV4SmUxNDN1ckhVcVdjVEhxZjB3Y09mWk5xZUgwOHNkcndNN2U1OVlETF92RW9Fd2VaZkVhSHIyVEVBUFlYMTFRbWppQko0OTVDQnl2ekRUTDhWMkVKY3FMTkdHVDNUNlF3dlRIdEdHOWJkVkQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 美 실리콘밸리에 AI 칩 테스트 베드 구축",
-     "office": "뉴데일리 경제",
-     "publishedAt": "2026-12-22T20:04:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jY0dOOG9HaTZRUldtM3ZKcWw0aHRwQjRubjBRNjdoRnRkenJidWVnUjBEd0cxQUMyVS14OGJzZGtNS0ZLeFFlQkN6eHFwbmU4OFIwck1WcTl6emxpUFcwQ3RaYmNoSnFYYk8wYXJhRUlvbGlvQmViajYtVdIBgAFBVV95cUxQaGptMEZnbGphTGEzUnBVWHNxc2M1eTdmMjlRQXJ4RzhiM19rcUpORXFHa05iMXJjdmh1aTlQdWtfX0Vuc2FES1FoNVUyOEItSXdiNFVUNWE2TGpBekhRVEs4VXVFN3RaWnJzZ2g4RUNneG9Oa0xCZlUtcnRpelpDeA?oc=5",
+     "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
+     "office": "세계일보",
+     "publishedAt": "2026-12-22T20:47:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/022/0004185137",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스 미국 실리콘밸리에 'AI 테스트베드' 구축, 고객사 칩과 조합 실험",
-     "office": "비즈니스포스트",
-     "publishedAt": "2026-12-22T19:46:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UQ21lYUJrSGRjclFoeTktZV9iX1NEQk40RElMRDdsY2RKcXk4czRrcHdWbGhwRWNPeGN0VFRhcHphNFpVaDM0T0lRcG9aMEVaY2pZVk5vU3l1QXlTWmlCeHhXaGFlODVDNHRCRURKU01STkU?oc=5",
+     "title": "SK하이닉스, 美실리콘밸리에 AI메모리 테스트베드 구축..고객사와 협력 강화",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2026-12-22T20:20:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BWjNlN0hhRVhqSFYxT1pudUU4Q3NGZGZPcGhzS0U1cGtCRWlwQUxvbjZscjhPMW5BSjdNRHFfS0QzZDJ5UXROam1ZYkdGc0dCRFdlZktoRnVxUQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 'AI칩 성능 최적화' 실리콘밸리 테스트베드 구축…엔비디아·AMD 동시 겨냥",
-     "office": "www.cwn.kr",
-     "publishedAt": "2026-12-22T19:34:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fS0t5ZTBUaFd3Yzdxb0ktT2dNcDJUd1RkS2NBOHFPWEZxYmJxTk04NmhTVTlDdVJmMEdGMkh2ZHNjdm5SN2lCY0ExSXMzcDNIMjkwNGY5OHhFUHZBTWdzLXhR?oc=5",
+     "title": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락",
+     "office": "MBC 뉴스",
+     "publishedAt": "2026-12-22T20:13:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZk1BSTFTaXhiTFZ1a3IzWVdLZmZxaXJjajY4MEI3SnpJb3NRaHFaR3docHhKdWI5QTlYYk9kNURHQjFsaGVhX2hIenQxU3ZGMm8zaW05VTgxZHNKX2xtMUVRR2plVnhVd2g1WkgzaGI2ek1BcUJPR0pR0gF6QVVfeXFMTjlCckw5enNneEZ3YzF5aVNRdmZ5c2loVUlWR3BQc1RsT3FKOW0yMEJjRG93bXlyVkpfeUpTRjVNaWZlWXl2ZllzeWRYUG5ZU3d4emQtZVd4QkswU1hJQkNrdkZDdmZINHdLcWNJZGR3dGhzNmg0bVNKSWc?oc=5",
      "lang": "ko"
     }
    ]
@@ -288,49 +302,21 @@
    "name": "엔키화이트햇",
    "code": "0091L0",
    "market": "KR",
-   "articles": [
-    {
-     "title": "엔키화이트햇 주가 공모가 대비 426% 상승…SV펀드 635억 회수·보호예수 해제 임박",
-     "office": "톱스타뉴스",
-     "publishedAt": "2026-12-22T14:09:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tb1pRV3ZfV050RlZGTThjaTN5S09VQi10STBLcHk3eUlDeXpfelgyMnowMF9WY2psY1Q0VlFCckQ5eVg3SDd6Z01DQVgwNS1vTUpaMmp0WUdfTTIxdUtjajhzaTBFX1FZSWtaeWRpRUVrQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SV인베스트먼트, 엔키화이트햇 투자로 원금 20배 잭팟 터뜨린다",
-     "office": "데이터투자",
-     "publishedAt": "2026-12-22T14:08:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CMnBwNk91N0JLcDJqT1I1bUtZTkpaWkgxRVNDaVMtZVZJYjV2S0hYLTdsVDh4MEJaTmwzcTlxcUZaXzg5WDJBYXR3MFBCUFE2bzlPTUpzNFdwTFVWNmFqNFFoV3hoNlhfMnEzdktLRE5sQm8?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "IPO 한파 뚫었다…SV인베, '엔키화이트햇' 투자로 20배 엑시트 예고",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-22T13:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SN1Z4WkpYLVVyejI3a0d5MWlWMTZSSjZyeGhYSnM2WWVfeDdZM09hQUtneVRIUk1rYmctdjJyNnphQklPRHNlZHFUYm5FMUdyN2tyTXNfYjlwZGN4TWIzNl92TFpILU45UFB5WXBXZEc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[ET특징주] 엔키화이트햇, 코스닥 상장 첫날 214% 급등… 공모가 3배",
-     "office": "전자신문",
-     "publishedAt": "2026-12-22T00:02:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPejNQQjZKaldhR0wxNkQzZW4yQ3VRdTU5MHEydGQxb0pvLTMya0FlRmZUemszM1NEb2pkS0Q4ZEZ1UlI5MjdXSXlZX1ozUW5ZSngtb3JGUFhEc1lEWEZ3WGlrZmpIYVFIVTdud28zYjI2Q2hSNVU3OFdkbnkteE5FR2xvSlRqRzN2c3RGamRRUklPLWpIaTVWcWt5c1pJVTE3bmxHXzc5aFFMV0NJQ0cwUS1TbTBwRjRWa2lfbjFjRFVHeGgxMlFmNVE3MlNvUjM0eGJRY09BLU00dS05clRiZGdwRkw1Y25YLUlVcVAxbE44Uml4eDMzVUNHdVJPaWptYnBVbFVHd0xnWDNFUVdOSFdvY3VBUVdCaGIzVGYxd0RNc1BoLXVHQXg4OUQtOXM0aUtKX1FxZ1dZTkR0V29GMGVpY1Vma0hYMHNETzQtR1Rjb3FuTmlGaUNDTks2a240VlYxX0trZEdRUm1SVWpDUE9MbWx3OVQxN19TTmxJd2xKcjFCUFpXQ2hEa1NQc0I1ekJRUUh1T3dZOGxCVXlFcnBwb3IzdFJ1Z2dQc0ktN3FDUnh6aWtqTU9wcnFXUktVRzg2MGNwcUtyNEd5dnVteUw0Z0lSQzZDalgySGw3Y3R0RGtuc05aVGw3bGtITThOamhSSEdKYlBNczRzX0Q4bXdWUDZvb0FQbWZRQWRIdkNJZTc4SW5ZeGtYeGt3MUJaWVF2US1CSjVwWVVOWDBrM3IxTWRhc2h0U0FEXzFZM0RlV2JMakowSnFfQzhkY0VOWUk0WlJFdnUzVTg1TEtJYnNlcFlubEtRSVlvWGZTam1WeWlnS3BHVC1wX2NyMVktcUJzQm43MWxFWFF5cUkyMHVNUGVGSU9jcm9nbEY1ZXgzNlVla29SNUUwa0pyRlFWbENNcU0wWHhacmpzY05xWlpkQjc3N0NtWGVrZy1HU21XMGh0TzF0YmZIZU1sOEFKanRuYU5KRXFvM2JydzlibzZmZDhXaDAzS05WM1AwQ3c3XzFIOHVuRmM5Y3hQZ3F6Tm5ScDFsT3Iyb2JpQTJHRHlacG1nRjZqVVlsZXFnVVJOQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "1조원 찍고 상승분 반납…엔키화이트햇, 4분기 실적이 시험대",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-21T16:40:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WlFwSW9ROVVPTWFYUE11M2VCckVZWjM3YXZ1dTVZM1hGakJFZGc2aUlXYV9iT0pOM0JzX3ZwSTZ1RGlzT0laX1FtSk9ZVGFkQVpkNjdDLXFYZw?oc=5",
-     "lang": "ko"
-    }
-   ]
+   "articles": [],
+   "note": "수집 실패 — 다음에 다시 시도합니다"
   },
   "009150": {
    "name": "삼성전기",
    "code": "009150",
    "market": "KR",
    "articles": [
+    {
+     "title": "8조 세종은 착공, 15조 부산은 제자리?",
+     "office": "부산경남대표방송 KNN 뉴스",
+     "publishedAt": "2026-12-22T20:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSm4ybk9jVkdwTEY4ekZ3dG9qcGx4Y2Y4OUFzYUtuR1BvZnJTYTlrZV8xdXR2NjJiYUxGUVJKdlEtZXEtM1NOeEd2Q3ZnNFY5Z0Y3eQ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "AI 흐름 올라탄 삼성전기·LG이노텍, 지난해보다 2배 벌었다",
      "office": "전자신문",
@@ -357,13 +343,6 @@
      "office": "마켓인",
      "publishedAt": "2026-12-22T15:30:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xNmpRc2M4SkpLVEdvcEpUSHZTUWd6elhXQkczanlMajVxOWg2RVdIdGM3Q0V1dWZ4OGZkQk1NeEVwLXFIWThWa0czcGRNSG1ZOFVZakFndFZpLTVZYlpoNDJlWGlJMm4wWTVTTFNTRGJHaFE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "반도체 100%, 모바일 25%…삼성전자 24일 성과급 지급",
-     "office": "코리아리포트",
-     "publishedAt": "2026-12-22T14:56:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tZlV4R3hzZkdPVE51bm1pdHB2YjJtTDR6Vzhza01TT0QtWGtSclBub2lFeUJ4a3k1dS1MMHRvNTNxZU1pY0FjX2pZMHo3dTdyX29FUjFLTE5lUkZtWDg4ZHdaY1J3dkFNZTBHZnc4dFI?oc=5",
      "lang": "ko"
     }
    ]
