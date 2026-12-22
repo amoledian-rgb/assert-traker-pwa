@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T01:16:42+09:00",
- "count": 42,
+ "updatedAt": "2026-12-23T01:46:42+09:00",
+ "count": 49,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -143,13 +143,6 @@
      "lang": "ko"
     },
     {
-     "title": "Merck and Moderna’s Cancer Vaccine Could Be Approved in 2027, per Scott Gottlieb. That’s a Year Before Keytruda’s Cliff",
-     "office": "TIKR.com",
-     "publishedAt": "2026-12-22T21:25:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWWtsMV9CTGU3S1FwdTg0cHVCMlNMTkZKX0dlaGUxOTJxS0g2Um9ocFBQMmx4QTZQdjNZQUZwVWpoMS1tUWR1cmRVMERYMFN4cVpCbEdTakUwc0tPZDlfTUc3OXg2RWgweFkwV29uUXFYZXYzT3VtX2VpVm1tYVd6b29GZWxnYmJVVnhxbFBacW9ETXZmODBrU3V4ZndvSGpmN3B2ZDNUaC1oUlF3bld1ZUliQS00WDRpZlBWREJnZURUaHg2QV9vbEtOVk9SZXItTUNPOVVZSDRaUnVp?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "미국 FDA, 머크와 모더나의 맞춤형 암 백신에 우선 심사 지정",
      "office": "로이터",
      "publishedAt": "2026-12-22T20:45:00+09:00",
@@ -169,6 +162,13 @@
      "publishedAt": "2026-12-19T19:12:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94QUtIVEk5Q1pyZmE2VnV6dEJrNHQyeW9zRDczYWpwbDBzOWhEbjgzVm1Zb1phakREckxhRE1WdmRySFU?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "MSD-모더나, mRNA 암 백신 방광암 2상서 긍정적 결과",
+     "office": "의약뉴스",
+     "publishedAt": "2026-12-19T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qYkdUQmxHb19pNGtwZHRrVFotN3E2NGZVQnFlTnhsNlU3c0E4S3BTOXFlS1psN09fSjBTVW5pelc0N3BDRmxnb1E3NE9BWVhUZFloUFZzLWNPajdJTGdxNVQwTzROaVJ0?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -178,10 +178,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "누군 기본급 한 달치 받는데…삼성전자 연말 보너스 '극과 극'",
+     "office": "한국경제",
+     "publishedAt": "2026-12-23T01:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VmJzUmhxSmRKUENXMHJwSC1JV0NRaUxQVXNXLVpIUUxJVXJ4VUU5VktQbDhSNFhxX2J2ODQtNTA4RWIzWGRRcG04ZmdQOGFfakd2V2VFYUstUQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "노태문 “AI는 필요한 순간 도움 주는 존재”",
      "office": "동아일보",
      "publishedAt": "2026-12-23T00:32:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/020/0003771756",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자 1000주에 배당금 627만원이라는데…1150만원까지 나온 계산, 현실은?",
+     "office": "데일리25",
+     "publishedAt": "2026-12-23T00:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fTHBvRnFyOHY4Tkt0R3VkQTBNb1laNWI3a3l5c0JFTUIyaE9mdG52Z1QzRmIzd1ctaTd0NlZSaU1CdE9UMmZvWC1EMWZxMGo1YjVtcHVBcTFRcTZobXRoNzc2QUEtU2t1Zy1hcjVB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "외국인이 팔아치운 SK하이닉스, 삼성전자의 2배 넘어…내년 코스피 반등 관건은",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-23T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeU9qZk1qSGhzTDFKN3Z4X1l6WVFCQ3J6UnpDQVhCZjlnTkIzb0xxWUZtdnFvRWNLWWtrYTJ5aVZzbGdzdnFYN0RKcFpsbncyd3dWR1AwaER0cjZCa25ORdIBeEFVX3lxTE4yWW1JVjFCZEdiTm5BNTNsTTRnalZFUmRITnFFOXk4WElTVFAzai1aUG1mMXk4OC1ZNWc3TmhRaGVLUHg2UUFZV2ttcGRlODJVZ2lHcEQyWmFRaUFMVHZ1Y283cHJWbUNPRk9Vd2lBaUdEVEh5NTY3NA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스, HBM 점유율 1년 새 12%p 하락…내년 삼성전자에 출하량 1위 내주나",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-22T23:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzZ2aC01ak5vWEZOVGJEUm1HS3BtZElEVDFhSTVyYUVFZ2N2TGZSUnlIVWVvYmdKbDVWRzMwNFFvRWdLaDczY19HZVliYkJoX3NkSmsxSXVtN3lubFR5cFM3Wnk4eDJnQ040YU9GUEl3SHRPWUtld3Q1MVBxNnNiNlpJT1RXSW1sVE82Qm9QcHVmUQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -279,7 +307,7 @@
      "title": "코스닥 '하락'...펩트론·안랩·엔키화이트햇·AP위성은 '급등'",
      "office": "초이스경제",
      "publishedAt": "2026-12-22T16:27:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIbVl6Sm5nclE3S181aVVNcmhOc3pzSEdnR3JrRUREX0VKVC1SdGFzOUNrcEVOTkJaUmJIVEtEMDNWZDRUYmZDVUQzOWp1RGFLQ3E3WWNkWkZFeXJzWTFKZWVYUDJ2X0lvWGpCVTVKUznSAXNBVV95cUxOaGhxc0JYQU0tZ01NX1dfal9UZ3FSdGExc1RjN3ZUSlRxWTJRR0ZoVWRmTWpGUGdKM3d2am1qOXNoVEN3YzJhSlNmWm45WUJkNU53eW1VMVZBWXFXRWNnZVhuLWxBNnhOQTlPX3hlQlJMamsw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5M0hEMzhXSk5oU2pDLXFNS3owNXFodngxN0xlUll3WWhpcVB0cjdTOFJKVFp1eTZkSGpsT0laN0FWQ3AxSGNHWmN2Qm1SakpmU01iektNcVBVMElWMGhpaUtlYWRRaklJMGJLdEkza9IBc0FVX3lxTE5oaHFzQlhBTS1nTU1fV19qX1RncVJ0YTFzVGM3dlRKVHFZMlFHRmhVZGZNakZQZ0ozd3ZqbWo5c2hUQ3djMmFKU2ZabjlZQmQ1Tnd5bVUxVkFZcVdFY2dlWG4tbEE2eE5BOU9feGVCUkxqazA?oc=5",
      "lang": "ko"
     },
     {
@@ -318,10 +346,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "코스피, 2%대 낙폭에 5200선 밑으로...SK스퀘어, 삼성전기 등 하락",
+     "office": "이코노뉴스",
+     "publishedAt": "2026-12-22T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zTENGTkZPT3pIY284YW81MTNTemlmcGZKQ1JNUGJCTngyYzdTNHgxTXJKRU55U280eUdKVXNZX3VjSnpkTE1sSEtLQi1LZ0Q5a0JKZ1JmRTBBaGFOU29oYVZZOXFWUHdGN3hqd213?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "8조 세종은 착공, 15조 부산은 제자리?",
+     "office": "부산경남대표방송 KNN 뉴스",
+     "publishedAt": "2026-12-22T20:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSm4ybk9jVkdwTEY4ekZ3dG9qcGx4Y2Y4OUFzYUtuR1BvZnJTYTlrZV8xdXR2NjJiYUxGUVJKdlEtZXEtM1NOeEd2Q3ZnNFY5Z0Y3eQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "AI 흐름 올라탄 삼성전기·LG이노텍, 지난해보다 2배 벌었다",
      "office": "전자신문",
-     "publishedAt": "2026-12-22T17:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003499785",
+     "publishedAt": "2026-12-22T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoT1ZuVHdEN3ltWEN2UmJqZ1pRb0JBZ0RVcnFKRzNreDYxVll4QkxiUThBQnVOd3BlWDBYUmw5YVVqNWdnZFcwSjdiNHZSQQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "외인 매도 코스피, 2.2% 내린 5173 마감...美 반도체 수출 통제에 '삼전닉스' ↓",
+     "office": "오피니언뉴스",
+     "publishedAt": "2026-12-22T16:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUzhYYjFhQzRXcHp4YzFfZ3dzYm9fSzg1NWdfZzJRUnRyZGJScklRU2NuNmFxQ3ZaZTBOSGpBTzdBNGQ5WFYzdnZYMmJDTDJ3S0tWdzhtRFB6NmpwUi0yS0thZnBJa3Y4ck0xOTA2THQ3UQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전기 주가 57,000원 하락 후 장마감",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-22T16:00:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZSmNVbnFITXBtcTBTUXdydW9FN2J4a0QwYm9RanRZTjF0M1pzRzdTNHk4RnRIb1lZVzNWTU9IQ21WOE5iWXFuMHNyekItMHlNUk1lWVFjd2RFUVk0ZkdQUmFLRmt2Q1N3MWNFUV93WElFZXVf?oc=5",
      "lang": "ko"
     }
    ]
@@ -350,13 +406,6 @@
      "office": "한국경제",
      "publishedAt": "2026-12-22T18:21:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/015/0005368693",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온 차세대 비만약... 글로벌 임상준비 본격화",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-22T18:13:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005623231",
      "lang": "ko"
     },
     {
