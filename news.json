@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T01:46:42+09:00",
+ "updatedAt": "2026-12-23T02:46:20+09:00",
  "count": 49,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 클로드에 평가 여부 묻자 86~95% 확률 답변",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-23T01:46:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00YWE2ajBBSXNkNlZnV3RlQUk0V2RlZml6X0pIMVRLRktzNUY0aHRqMXNCRUx0cVEtZF9wVVdyNlY5MTF5RFNtbjNSS1ZndmRt0gFWQVVfeXFMUGxuX2tSVHBTYURicU1sb2J1VXJ5TERhR0kxVmN2Q2VRT0RTVE5FQzZ0eDMxYTFPaFpCMkVhYzJBTURTZGhwSldhMnk5LTIzRk5feS1GTEE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 최고 클로드 공개…주가 하락 이유?",
      "office": "BeInCrypto",
      "publishedAt": "2026-12-22T23:11:48+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-22T21:21:08+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkMjh2b2ZtS2dCYWZKOVAyMWJaQkdBaHdVOFJqT1hvcm8tUUVWbi1Fbjd5bEMzMFNWY0s2aWUzYTRLb0QzdF9Md2QyM3pjMUdxNnJqOEFUdmdXUDh5cU9JVk9aRjVBX0FLNkE?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, AI 자기개발 시대 눈앞…2027년 중반 기술적 전환점 전망",
-     "office": "제민일보",
-     "publishedAt": "2026-12-22T21:11:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WaVZOWUtOQjRKWG8wU0ZNVHRNU1hYd0lhWExLVFh3SGlhUVF4R3hOQThDOUhvYkVUN04yRHRhenF3ME1SZlFHTnNvc1pCRHh6VDlsMjFrOVhmbWl3QktPVWZGWFpESjQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "\"엔비디아는 총기상\" 영업총괄 충격 발언…中 수출통제 '방조'했나",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-23T01:01:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOOHRVTUJZQThoc3g4RnRUVE8tSUhLM04yNzJ6UmZaVmNnLWI2TU9HclNtWUNtb2MtTnBPblhqdnpJNDFhS3lvN185QWhMaUpkeDVDUnNjcW5JT0l1dGVDT1ZvZWZPQmw00gFuQVVfeXFMT3FjeUhPa3ZPREZRcGNrRVdidEpqYm5yZTFSbWQyNVM4NXpydGlLMlFPd05GN25ZQkg4eFcxeWY5ZFhzeVdIXzdTaU8tN0gwMEQxdk5zUUxvR0E4OUVtQ3BBb2ZhXzBIMXgwbFUzZGc?oc=5",
+     "title": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+     "office": "KB Think",
+     "publishedAt": "2026-12-23T02:37:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zRTNieVBpMXVaYmtIZjdLaDR4WFRKSmkzMjdNLTd4MlEtTEFvbmtFT21NcHV1TDdUUTAtdWxCa0FfV2t2bGFvSnd3TW9SVmhmNXRoeFZ1aTlFQUR6bVF5TVpOY0tLMk8tNVBDTVFVd2RrUQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아 공백 노린 인텔⋯중국 AI 칩 200만개 약정 확보-로이터",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-23T00:43:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5peHd3b21VdHdBellROFRpajA1UVBud3Z5M2ZKX05paXhWbVc4Nk9xUnAwR3VhLXJLUlNIZ1NtVEw0aG5lLTN4ZTJudmRDWmhVSW5CRjA5MjU?oc=5",
+     "title": "S&P, 엔비디아 신용등급 'AA→AA-' 강등…\"경영·지배구조 위험↑\"",
+     "office": "뉴스1",
+     "publishedAt": "2026-12-23T02:37:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NWjJWajVjOEYxWTBzclV5UlFFNHVtRHFGR2hGcnI4TWtxQ3ZvYnhGNENFLUdKTk15WXNvLVJkdUJ4clppTkd6RURscVZoc2U5cnV4SkthcEE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\"",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-23T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Dc3MxcWdDX2hCd3I2Zy1tZ08yUGM4c2x1VVJ5THJUWnplN0JDY2VsZkxKNHB2cFZnMVdWTWlRZlRJVnBYc1FYblJlbXE5d0hvSDJZVmQ2T2w2VVZtVGFhag?oc=5",
+     "title": "[속보]S&P, 엔비디아 신용등급 강등",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2026-12-23T02:26:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sc05Ub1JIVmlpWmNXbmxQQU03czdjTDhIc25YMGduT1FDak5fRnNwTm4zbWVRWUdvYk1HSEtidXBzczRWdWVjeXNSY1pHRGdTbjlxZzY5cVFBdw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아",
-     "office": "동아일보",
-     "publishedAt": "2026-12-23T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jZGxTM05WMmVwbWI0QVpqVWtVaU45TXVDVzZPV29zVGZtRndIMUpjMXQ1X2hDWVZwODdKbVN5bDktYll5eVhRQjhFYnFGWUkwdGlIWGRReEFGT3BrS1BMMkxGak1rWmN2OGdKVm1GOGduYVBQTWfSAWZBVV95cUxQTDI1VUxyVXZLc0xDbzBFd0VDcDZJVW8wX1g0cTFoZU1xdkU3Z01Tay1RNE9xYnhpMVNZUC1hdEVkSXZIZ21pUDJOSW03U1A3WVpjWTlzQm1tSGxjaGJ3Z3VkSEh1SGc?oc=5",
+     "title": "S&P, Nvidia 신용등급 ‘AA-’로 강등…지배구조 우려에 전망 ‘부정적’",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-23T02:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPbUlXSWtLU2x4cm5HSVNXR3ZlVEpUdU9iSzc2SzI3dVZ1Q29SZkhHbHJGUWJKVDlPRUlIWUpYX00xWGM3Q3VnR2MzbEJrUHYtdGRjWnc1NlhSeXlTNE1RTlBFQzk4WDJVbmpySHhXXy0?oc=5",
      "lang": "ko"
     },
     {
-     "title": "美 의회, 대중 반도체 수출 규제 강화…AMD 7%·엔비디아 4% 급락",
-     "office": "블루밍비트",
-     "publishedAt": "2026-12-23T00:22:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DY3gzZmpocmp6eGlCeV9vcWhIWk9rVXVhQnBEM0Jac1ZFVnpqMEJvdnItVUpiOWxXU2otLXgxMWpJYVNXM2N2UmRQb01GU1NQ?oc=5",
+     "title": "S&P, 엔비디아 신용등급을 ‘AA-’로 하향 조정",
+     "office": "로이터",
+     "publishedAt": "2026-12-23T02:07:22+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2859592",
      "lang": "ko"
     }
    ]
@@ -178,17 +178,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "누군 기본급 한 달치 받는데…삼성전자 연말 보너스 '극과 극'",
-     "office": "한국경제",
-     "publishedAt": "2026-12-23T01:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VmJzUmhxSmRKUENXMHJwSC1JV0NRaUxQVXNXLVpIUUxJVXJ4VUU5VktQbDhSNFhxX2J2ODQtNTA4RWIzWGRRcG04ZmdQOGFfakd2V2VFYUstUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "노태문 “AI는 필요한 순간 도움 주는 존재”",
-     "office": "동아일보",
-     "publishedAt": "2026-12-23T00:32:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/020/0003771756",
+     "title": "삼성전자·SK하이닉스에만 7447억원 던진 외국인…반등해도 안심 못 하는 이유",
+     "office": "데일리25",
+     "publishedAt": "2026-12-23T01:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RSFpEb1JLZGZPTXo5VzM2UkhMVzEteEkwaWpqU29SSlgtVDNqWHliSGRVbkJBOXAzRHlFOERTb00zT2d2WXNYRHQ0Vm1RTHQwLWtHWEJyZHpuTkJ3OE52bEV1bHBScjdQM0J6RV9B?oc=5",
      "lang": "ko"
     },
     {
@@ -196,6 +189,55 @@
      "office": "데일리25",
      "publishedAt": "2026-12-23T00:30:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fTHBvRnFyOHY4Tkt0R3VkQTBNb1laNWI3a3l5c0JFTUIyaE9mdG52Z1QzRmIzd1ctaTd0NlZSaU1CdE9UMmZvWC1EMWZxMGo1YjVtcHVBcTFRcTZobXRoNzc2QUEtU2t1Zy1hcjVB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 오래 들고 있으면 세금 줄어들까…정부, 장기투자자에 혜택 추진",
+     "office": "데일리25",
+     "publishedAt": "2026-12-23T00:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40aHpLVGRFTTI0U2xaSXNLMWxyNkZpX0JNWGEybGo4UHd3SlRYRlo1NWJ6dHoyd1B5blU4YUFMSXlhVkFvZi1oRkNfckpRTUQ5cWZBS0VMTHIzeURaeXp5Z2Z0dnBkV2U2cXV6YjJB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "외국인이 팔아치운 SK하이닉스, 삼성전자의 2배 넘어…내년 코스피 반등 관건은",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-23T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeU9qZk1qSGhzTDFKN3Z4X1l6WVFCQ3J6UnpDQVhCZjlnTkIzb0xxWUZtdnFvRWNLWWtrYTJ5aVZzbGdzdnFYN0RKcFpsbncyd3dWR1AwaER0cjZCa25ORdIBeEFVX3lxTE4yWW1JVjFCZEdiTm5BNTNsTTRnalZFUmRITnFFOXk4WElTVFAzai1aUG1mMXk4OC1ZNWc3TmhRaGVLUHg2UUFZV2ttcGRlODJVZ2lHcEQyWmFRaUFMVHZ1Y283cHJWbUNPRk9Vd2lBaUdEVEh5NTY3NA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "노태문의 삼성전자, CES 2027서 3단 입체음향 사운드바 'HW-Q1000J' 공개",
+     "office": "팍스경제TV",
+     "publishedAt": "2026-12-22T23:20:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuMGpUMENvV3h0dXdNRi1hVTlHQUNtc0dfMVNYajZSYkVmOExBYndvb25wRzdaYXdOdlRmVmVvZ3AyRy1KRUtMR0hMUjlqVGd3LTJXYmdYbmFPUVpSVS13em1XMUZzNjg?oc=5",
+     "lang": "ko"
+    }
+   ]
+  },
+  "000660": {
+   "name": "SK하이닉스",
+   "code": "000660",
+   "market": "KR",
+   "articles": [
+    {
+     "title": "삼성전자·SK하이닉스에만 7447억원 던진 외국인…반등해도 안심 못 하는 이유",
+     "office": "데일리25",
+     "publishedAt": "2026-12-23T01:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RSFpEb1JLZGZPTXo5VzM2UkhMVzEteEkwaWpqU29SSlgtVDNqWHliSGRVbkJBOXAzRHlFOERTb00zT2d2WXNYRHQ0Vm1RTHQwLWtHWEJyZHpuTkJ3OE52bEV1bHBScjdQM0J6RV9B?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "코스피 2.21% 하락 5,173…SK하이닉스 6.2% 하락·안랩 6.5% 상승",
+     "office": "CBC뉴스",
+     "publishedAt": "2026-12-23T00:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZVRfeGh4RlBsZzBlaUY1M1Q4d2laUFUxa0JuWVhWaFd3aGJPbDUtUFNQTnhsc3hxYVJENThZWWRPSk5kRVl5cC1qM05aenU2MVAtRlVBT2d3Umk3MmdZV1huREUtUkpZ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 오래 들고 있으면 세금 줄어들까…정부, 장기투자자에 혜택 추진",
+     "office": "데일리25",
+     "publishedAt": "2026-12-23T00:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40aHpLVGRFTTI0U2xaSXNLMWxyNkZpX0JNWGEybGo4UHd3SlRYRlo1NWJ6dHoyd1B5blU4YUFMSXlhVkFvZi1oRkNfckpRTUQ5cWZBS0VMTHIzeURaeXp5Z2Z0dnBkV2U2cXV6YjJB?oc=5",
      "lang": "ko"
     },
     {
@@ -214,60 +256,11 @@
     }
    ]
   },
-  "000660": {
-   "name": "SK하이닉스",
-   "code": "000660",
-   "market": "KR",
-   "articles": [
-    {
-     "title": "코스피 2.21% 하락 5,173…SK하이닉스 6.2% 하락·안랩 6.5% 상승",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-23T00:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZVRfeGh4RlBsZzBlaUY1M1Q4d2laUFUxa0JuWVhWaFd3aGJPbDUtUFNQTnhsc3hxYVJENThZWWRPSk5kRVl5cC1qM05aenU2MVAtRlVBT2d3Umk3MmdZV1huREUtUkpZ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "“중국 추격 늦출 수 있지만, K반도체 설 자리 좁아질 수도”",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-23T00:23:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/025/0003574549",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 오래 들고 있으면 세금 줄어들까…정부, 장기투자자에 혜택 추진",
-     "office": "데일리25",
-     "publishedAt": "2026-12-23T00:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40aHpLVGRFTTI0U2xaSXNLMWxyNkZpX0JNWGEybGo4UHd3SlRYRlo1NWJ6dHoyd1B5blU4YUFMSXlhVkFvZi1oRkNfckpRTUQ5cWZBS0VMTHIzeURaeXp5Z2Z0dnBkV2U2cXV6YjJB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "외국인이 팔아치운 SK하이닉스, 삼성전자의 2배 넘어…내년 코스피 반등 관건은",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-23T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeU9qZk1qSGhzTDFKN3Z4X1l6WVFCQ3J6UnpDQVhCZjlnTkIzb0xxWUZtdnFvRWNLWWtrYTJ5aVZzbGdzdnFYN0RKcFpsbncyd3dWR1AwaER0cjZCa25ORdIBeEFVX3lxTE4yWW1JVjFCZEdiTm5BNTNsTTRnalZFUmRITnFFOXk4WElTVFAzai1aUG1mMXk4OC1ZNWc3TmhRaGVLUHg2UUFZV2ttcGRlODJVZ2lHcEQyWmFRaUFMVHZ1Y283cHJWbUNPRk9Vd2lBaUdEVEh5NTY3NA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "외국인, 왜 삼전·하이닉스 던지나…\"실적 정점 우려, 주가 과하게 빠져\"",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-23T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vNWI5aHBjOE9WalNxdGhyQXVXMnFVWmU3WDM4RjRhd1FIRkxiOElSYmRyOTREWFZCbzdPaHgwM3llWXVYUmpRMVdYMTNrekpma0lfN1FuSlNERkhXUW9FQdIBeEFVX3lxTE5yVGctWWJ0eVo5SXJ4Tk9DV3NJSHVkX0JTaTg5eldrNjRPeDNhQlltQU5yM0pxMXN3VjNyVVpZZF9FVWZGRERDeG5Uby1JOV9jV3ozM1FqVVVKU2J6VWVtaXpNUV9uaVdTOENiOGtxTXdRZ0pxYTdseA?oc=5",
-     "lang": "ko"
-    }
-   ]
-  },
   "466100": {
    "name": "클로봇",
    "code": "466100",
    "market": "KR",
    "articles": [
-    {
-     "title": "클로봇 NXT 애프터마켓 2만6850원…KRX보다 450원 높아",
-     "office": "비건뉴스",
-     "publishedAt": "2026-12-16T03:17:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STWIwbVdvQlJWWjRnZGRDSjFqaC1xcHBVY1I2RXNiRHJfb1NveHVmR0NGSmg3ejRTQkJJRkw1eTFpZDlXeDBJaDFLaUZXbk83dkdkaHpLRjM5STZTZ3RGLTFGZGs3UQ?oc=5",
-     "lang": "ko"
-    },
     {
      "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”",
      "office": "로봇신문",
@@ -294,6 +287,13 @@
      "office": "매일경제 마켓",
      "publishedAt": "2026-12-14T09:16:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "'적자 전환’ 클로봇, 'DLS' 인수 완료...로봇 솔루션 기업 전환",
+     "office": "금융소비자뉴스",
+     "publishedAt": "2026-12-11T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLbG1xejcxYWR5ajBQd1VIZkhscF96TG9kVVBKQ2JHcUFFRzVOeEZDaGhvUVdnSVpZWk02ZDFhZ2NUN2R4akV5VE1iUElyWFZYMjFCbTVVbXBVZGp1TGRKVzd6Ti1XcXA5OGc?oc=5",
      "lang": "ko"
     }
    ]
