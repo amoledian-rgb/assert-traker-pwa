@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T14:16:55+09:00",
- "count": 47,
+ "updatedAt": "2026-12-22T15:15:56+09:00",
+ "count": 44,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,38 +52,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "앤트로픽, 클로드 오퍼스∙소넷 5.6 공개…코딩∙분석∙디자인 역량↑",
-     "office": "아이티비즈",
-     "publishedAt": "2026-12-22T14:08:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TMVU2TjQtV1lNWjh0YzVJaTZYOHp3aDN0aF81bVBoOXRLbk1LQ3E2QU1PcW5vYlhtd2VCRnQ0S2lkX1JTWkw5YTFFQ0x1eGVMcDNLNUdSYzhWTldta2pzOE1iUGtsQUU?oc=5",
+     "title": "나스닥100 입성하자 11% 추락…앤트로픽, 월가는 왜 팔았나",
+     "office": "OBC 뉴스",
+     "publishedAt": "2026-12-22T15:08:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lNTZObU5rbENnVTRuT2tmWTJxV3ZtdzZ1SlVFUTdlNTdWUGdTanpDQjFsX2V4M1NuMTBoNGRvTFJMRnVyaW83T0pxNWxTMENJRks1c0FyMm5FbE5tWFc1TlpYWWpOZ21EeUE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "‘숨겨둔 AI’로 기업들 줄 세운다…오픈AI·앤트로픽, 미공개 모델 판매 추진",
-     "office": "에너지경제신문",
-     "publishedAt": "2026-12-22T14:04:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WZThNYlYtSnJlNEZSd25pSjFTZld2aUhEYUtCb2VsS2x1MGxxT2VSNGRzOVR3eGFodHlkMWhMbktMUjEtRkowdkV5cU9HUDdLTnpuYTQ0VVRPZE0?oc=5",
+     "title": "앤트로픽, ‘클로드 오퍼스·소넷 5.6’ 공개…성능 높이고 가격 동결",
+     "office": "IT조선",
+     "publishedAt": "2026-12-22T15:07:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xUDdWaDVWX25QYW5pNVZETUx4R0Y4OFliQTFGazZ5RGJoOFhxMVczWHU0dWVyQVF4QjFwSjl6aklndHY3OHRkRDctZy1rRzlveUpEZWp5aGFKOEJGMHRVTWx6Z0toRzBtWUFBLWx6NnTSAXRBVV95cUxOdzZ2Y3JJbnhfQTBiTkwwX3N3aV9nNGxDSVB4LUQ4VFlkMHJaLVRHOWd5SEFTOVhoMVBTcXhhRDVTMEdheWJTYmVzMklFNzVWdnlXMTZHT3dPemZ6OEdoMi1GQ1pKWW1pMlNpV3ZCVzdIdDBMbg?oc=5",
      "lang": "ko"
     },
     {
-     "title": "\"다른 AI가 잘못된 요구하면 거부하고, 사람에 보고해야\"…'클로드 헌법' 개정 [이슈+]",
+     "title": "앤트로픽 \"AI 개발 속도조절 법제화해야…안전 검증 시간 필요\"",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-22T14:51:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YVnk3WFdvZndsNXc5dTQ1Z2xTU1lRTXh6SlVCYjFsMzVpYzNnMFJWemE0YXVYM3lCUnZINWtvTnJ1SXZEZThFcENBUWJFYzZ6OEhWaEhGOF9ueXfSAWBBVV95cUxPRkhqY1NsSFc5ZmNfLUZwUVlFQ190ZmlfV0tITnRMUGFiaXNrQ2VXVkU0ZDNLLWdSM1dHZ0hVOGRkc0tKRjlGSzdPemZ0T1JKTFJHLUsxS3QzdHdGSFZ2Rmw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, '클로드 헌법' 개정…\"다른 AI가 사람 속이면 거부·보고\"",
+     "office": "와이드경제",
+     "publishedAt": "2026-12-22T14:40:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2UmFxaGlrSHZINW9zZTJHY3BmbHVEUGN3S0R2cXM0Y2YwUzJJR3IteWRxV1Bid2RuVEc5WkhiRTRmVF9HOVpPdkFIYjNqUUZ4cDBFbFA5d2hNQkRDeG1VVTdpclNMRUtRT0h1Qw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "올해의 인물로 뽑히면 주가 하락하는 '타임지의 저주', 앤트로픽은 피해갈 수 있을까?",
      "office": "한국경제",
-     "publishedAt": "2026-12-22T13:44:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkNkdGd2x0TkVpZ0tXTDVVakNHVnpESk5oRXZvamhaT2Vab0NOaU1vUGJYM3FzZXI1a3BubUwtOEZfbVcyOGNwR21Zc0ZYVTdPT283MTRoU2JHUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 클로드 5.6 출시 ··· 코딩·공간 추론 성능 강화",
-     "office": "데이터넷",
-     "publishedAt": "2026-12-22T13:36:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iMldsVmkzNWxRYzlWUnNOaGE0T0pBa3c0ekhDLXhPdFZSb24wcFNTXzBiNWlkQzhXZjVaY3haUlVSejlVaUhIbUR0RzhWUlNmekdyalRFUFZXME5XcEVqbkNSaXNhYUtQTHNoZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 나스닥100 입성…주가 날개 달까? [직설]",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-22T13:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySVNXSHRZRjI5blpaN01haWJQd1VwMDlwWlpfVzNfc2tYUHlGQ1FqZTRNQXlRcjBpVFpxeHFqQWtSQ0h5X2tDRmN5eGJmY2dUeFZN0gFYQVVfeXFMUHVLMEdma0V5emtJdERsc0Z2cXlrdm9PbW02SXdhVnYzSXZfZ0RkRTA2OTdBLS1YQ0twdC12T0k5anlSWnVKNnluOTZYOVNjOUpYNjdueVlhUQ?oc=5",
+     "publishedAt": "2026-12-22T14:26:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNkZRWWM1VnM1cGNVbHQxd080anp3ZDBDdEpQRzVqRFloTXdSRFVxOHNYbUw3aC04TGZuZWFnR25pTDgyTUI1eEVfYVdBZDE0WUd3MXFBcWtaUQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "서학 초고수들, 엔비디아 하루만에 ‘팔자’…나스닥100 상승 추종에 베팅",
-     "office": "한국경제",
-     "publishedAt": "2026-12-22T14:09:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1abTZSZXVQWFFWbFRGeXFKdVFQd1A5ZFBNdDBydkM4dzAyRVFwM1ZydDU3TkJSMTE3MkdsdHpGZjBhQndCeE5KaG5nVnRaS3VyX08xS3JUTzktUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아, AI 제국 확장에 제동?…美 상원의원들 허깅페이스 인수 조사 요구",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-22T14:06:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HQVJJeWtLaHdFTTdFcC1LckEwa01fbWRQRVJCcWI3SXpuV1I0YWRLSUhoRU9EQ0N3clB1cjByLVNXUGtGeXJnd3R2UnpKX2lmeXN2M01jelhWQ3VGQmU2eHRHYnBRRlNwbXhxVjVnSDVRczA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "캐시 우드, 엔비디아·팔란티어 팔고 항공택시 '아처 에비에이션' 폭풍 매수",
+     "title": "엔비디아 낙관론 vs 비관론...'곰'들이 본 것은 무엇일까?",
      "office": "글로벌이코노믹",
-     "publishedAt": "2026-12-22T14:01:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNTk3aHlMdmFfOHVwci0wbHJWREY2QUc2N0hqWklidEFwV3ZYcGtpaHl4SC1OdlhsMlFFT0tGMnpLR2RXWFZIQWFfTHl1TDAxVDE3Y3YwcjRVc0lqUi1zaTFnQkpZbjRVRWQzajVSQjZVWVZZQ2VuRDJmNDJEYXNCS05B?oc=5",
+     "publishedAt": "2026-12-22T14:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNzRPRXhnQWJDQWhZNDJLWDFhQzB5MDNabHFvYUx4T3F2QjUtT1NtRGRYS0h6aUJuZVVjbHluTGhXMjNGNG5lSTQ5b2Q1UVVkXzl5SkExVE04UVRRb2E4bkxVMno0c01JdGladEhrSExUa21TQ1NMdGJVdFpsbDAtNkNn?oc=5",
      "lang": "ko"
     },
     {
-     "title": "드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽]",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-22T13:58:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UZ0p0bnduaTNHVnl0aTh4bWxERGptcjY3VzBuQzZraTBtMF9oRjlWR1B2ekl6OEJkYUVmS0lHaGNFNXg1NGhtR09FMndyTDIyV1Y4bmpiR1ZhaWs3d0tKYWFqd0hlREF50gFuQVVfeXFMT0lZaEhWTWNINzZMOE16NG1SanE0cGRVNUNXS1hIVkFNV2lzTzhSSGUwNTZ0endrUWRGa0t1UFBXbTJzYzA1ZktXRDYwSlE1R3AyNDZTc2xaVlZFUzJqMnJOMVJzaUltcG8wX0RKMHc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "중국 규제 당국이 엔비디아 칩 거래 공시와 관련해 탄선(Tansun)에 제재 조치를 취함에 따라 주가가 하락했다",
+     "title": "월스트리트 저널 - 12월 22일",
      "office": "로이터",
-     "publishedAt": "2026-12-22T13:52:26+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858403",
+     "publishedAt": "2026-12-22T14:57:25+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858463",
+     "lang": "ko"
+    },
+    {
+     "title": "AWS·엔비디아, 피지컬 AI 스타트업 육성 ··· 펠로우십 3기 모집",
+     "office": "데이터넷",
+     "publishedAt": "2026-12-22T14:55:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VemhHeUxUcndDVXVJcE9rTWEyUkQ2TEx0YWN1QkhPdEV1R3lLYzExczlHbkFYaDZnMGR0OHEtVzROTEswWThqQ0E4UVVZM3JBWVlrNUVJZjE5RHhCbTQxMjBJcGgwRU5FSW01Wg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "AWS·엔비디아, 피지컬 AI 스타트업 육성…로봇 상용화 지원",
+     "office": "지디넷코리아",
+     "publishedAt": "2026-12-22T14:49:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ySjJYRF9VWGdYZk5NUFlOUExJam41dm1Rdkpuc0dwMXo3NHZiOVp1aEpJZkdNN3MxYXVUMEc4RWR0N0ZyNnlUV1J4MW5pTk4zLXhpVkxR?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "AWS·엔비디아, 매스로보틱스와 `피지컬 AI 펠로우십` 3기 모집",
+     "office": "디지털데일리",
+     "publishedAt": "2026-12-22T14:44:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqd0JuUjNwcEVqSGhickdOS2hjUmhpdXkyRWI1YXlVeUpuLVpFcjVzM3oxdHlWLVU0YkNMeWFUYzctMFJYbkt4UmdkQ204T2xiUXpoWEZQbFBlUlFYUy1Bc2YzeXc?oc=5",
      "lang": "ko"
     }
    ]
@@ -136,39 +136,39 @@
    "market": "US",
    "articles": [
     {
-     "title": "머크·모더나 mRNA 암 백신, 방광암 임상 성공…한국 바이오 R&D에 던지는 과제",
-     "office": "얼리어답터뉴스",
-     "publishedAt": "2026-12-20T04:34:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfTmllaDdlREJBRk5tN050TXdNLWo1bURYRXVFWkVvbE4wN1R3NTg3V3RxODktU1duUFJCam01blJaM2xUQnJOQnhB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "방광암 2상 중간분석 기준 충족…모더나 주가 다시 급등",
-     "office": "한국공공정책신문",
-     "publishedAt": "2026-12-19T19:12:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94QUtIVEk5Q1pyZmE2VnV6dEJrNHQyeW9zRDczYWpwbDBzOWhEbjgzVm1Zb1phakREckxhRE1WdmRySFU?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "MSD-모더나, mRNA 암 백신 방광암 2상서 긍정적 결과",
-     "office": "의약뉴스",
-     "publishedAt": "2026-12-19T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qYkdUQmxHb19pNGtwZHRrVFotN3E2NGZVQnFlTnhsNlU3c0E4S3BTOXFlS1psN09fSjBTVW5pelc0N3BDRmxnb1E3NE9BWVhUZFloUFZzLWNPajdJTGdxNVQwTzROaVJ0?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "모더나(MRNA)는 급등세 이후 이미 완벽한 주가를 반영하고 있는 것일까?",
+     "title": "Where Moderna (MRNA) Goes After A 680% Climb",
      "office": "Simply Wall St",
-     "publishedAt": "2026-12-19T08:10:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdEpfSHdOS1VWWTgzTzQ1eHB0dkpNUGJUNjd6V1o5NkRXZ1pIa1RydE5CcFVVTGF1RnlfbDNBQ0RzZ2RETTFhMC1fekJ0UF9SUXZISTVLZWw5MUdocXhjczNMUlM4NzJoSjl4RUNmWmlaOTIyTmJnQVNDa2wtck03b0RYRER6Wi1ERGx6ZDJzS05MWEg0ZjRuWXhOelFrV05TRGfSAacBQVVfeXFMTzdBN3pocWxtVnJCRmo4b2Q5ZlJXWmdfcnhSTTdOeWdDVkpuLTNqWl80MVQ4LTRsUU10R21wc1FVRDZEeWZqc3l2THVhNDRsNDFLcDFZdHpyYU9adVBSR3RzeDVGZkkxWmh0Ylo5a1lCdUVyY3dGOHB5M0RYdWFlWmRBZFZzMGM1amFhb1BUOXBBOHZOZHlLR1dFRVRIY0FoZE9ySk94TkU?oc=5",
-     "lang": "ko"
+     "publishedAt": "2026-12-22T07:09:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDk4d2lQQzJaS0pfOHJ6ZUFhNVFnRDJFaFFkWGZmVmNJVWRvZTR4VUx4ZndsclNmeXZNLWZndFkxdzRIQnozWWhVRUZJSngwcVo2ckFoa3lHLS0taTdfdlM3QTBQTmtfRmhLd0hGQThMM1V5bUhodXAzeWZKcnB1Sl94Q3p3UlNtdXdBV1MtR1FsZVVCa1NpTXB1QlItQzdxZXVfbHBLcXpsdjNzSl9xUVgxVjlackpuZHJSUjdOWdIBxAFBVV95cUxQV3JFV21yb1djNHVVTnhvMmsxYUk1SDg5bzctVjR6SlBFYUo5VU5ZZFJGNlBZb2ZtckptZzkyMV9lSXlkZV9Dc1R4TWdjU1JXMTRjbkxjYzFYUW9VMVg1b25wRmJFRlhFM0UwRExUQWN2aDFURlNlZkRqNTlqWmhCWUNpYUlFeWpvR1FvY0ZvUWNDT2RpVVNmWDJpN2M2b1luc2F3VEVnRS15cjRxZTVhaU90T0doUEc2Y0JsQzZSLU5ReGNw?oc=5",
+     "lang": "en"
     },
     {
-     "title": "머크·모더나, mRNA 암 백신 방광암 임상 2상 확장 기준 충족… 흑색종 넘어 고형암 치료 가능성 입증",
-     "office": "얼리어답터뉴스",
-     "publishedAt": "2026-12-19T04:42:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MZlFMdHVVQ3REM0dKSFo0Mk0yWWRnaVdQc05aT0JTVkxlcEVUdDY5LVFtY0YxNUFiNHoyZnBhNWRGb1JtNjh2WTNB?oc=5",
-     "lang": "ko"
+     "title": "Beyond Moderna and Merck: 3 Stocks Poised to Benefit From Cancer Vaccines",
+     "office": "Yahoo Finance",
+     "publishedAt": "2026-12-22T04:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEJmZnRzVkZERU5ELXJLOTU1VDBYdENaQW1uMS0xQUdWcDNkZnpGM0dscHIwMHhQRndkWlZSaktXWm9CLXFvZ1A5TWdZR0EwczFpR05RcWJhakgxNDM1dFZlZC00d25JZjc4SU5ZZzJ4Q0lrMkEyLTgxV0FYTmlvTTdadi1HY3VBOV9RcjZQekNiVVI5?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
+     "office": "The Globe and Mail",
+     "publishedAt": "2026-12-22T03:43:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWEZmai1LWlZCY1g5UmNMR3FKZUJTQ1RqMU5FTndhb1dDOTFud3d5dy1FZnA3QWNNeDFTSmY0M2dDRThZcFFraFV2MXBKZXhXVUxGYWVpSmdEMy1mZHVwWk5XRVJOczhyaktqZ0JndjJHRTNVa2JkWFNLMjFCYVZYLXduOG84X01UNnBpdXNDWGJMZ1dzcmxxcWRhbXZpR082RFNpZXZfUHhoMHl3dnZXY1J0WTlfZjE1OEJrWWwtcjFqVHRSSGFBRl92ZjhUT2RhZVROaTFWSUxxd3FwVVNTRmJMcVZwQjg?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Same Vaccine, Moderna Up 284% And Merck 2%",
+     "office": "Trefis",
+     "publishedAt": "2026-12-22T02:53:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1dBcmZGRERidDUxQ0ZodVNrV0FvN3kyaUFlWVkyWkdWeXRoTWdyOUNYQUcxTDB0WXAwc2h4X1Njb2s2a1h0LTk3M2dDWWlsRGN1eW5tZmd5WEJMd3NrTEFRT1V4aTdPMGh3S1FXVElrd3hoM015bFVTa292ZktZaFZFX0VxXzBwMkdDUjhSZE0yWm1uUDRERDdHYzlyRm5jaDFTUA?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
+     "office": "Zacks Investment Research",
+     "publishedAt": "2026-12-22T01:11:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkhFQU1GbVZ2N0NpdnhJRGgxaHpUR1V0ckNJWVVleGo5bXZnODZYd20yc1owMVo3Qjc5eVBPUW1fTWk1NkFIMjU4N2lUekU0V3FNNS1BUzdwbjN0bnFyR2J0OE56UDJPVHhScHVNSkUwM1V5eGx1XzQxc0h3NmhST2JRMXZYRFV2NUtVeEVfZXk4dHEwTUFIUVp6NEpTdUo5?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -178,31 +178,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자 노태문 \"AI에 어디까지 맡길지는 사용자가 결정\"…클라우드...",
-     "office": "JTBC",
-     "publishedAt": "2026-12-22T14:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/437/0000526815",
+     "title": "삼성전자 성과급 격차 더 벌어졌다…메모리 100%·스마트폰 25%",
+     "office": "데일리안",
+     "publishedAt": "2026-12-22T15:06:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/119/0003169360",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, CES서 진화한 '비스포크 AI' 공개…요리·세탁부터 가전 관...",
-     "office": "전자신문",
-     "publishedAt": "2026-12-22T14:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003499651",
+     "title": "결정은 사람 몫…노태문 삼성전자 사장, 기고문서 ‘신뢰기반 AI’ 강...",
+     "office": "동아일보",
+     "publishedAt": "2026-12-22T15:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/020/0003771630",
      "lang": "ko"
     },
     {
-     "title": "“D램 1조 달러 돌파” 삼전닉스 큰 장 서나",
-     "office": "한경비즈니스",
-     "publishedAt": "2026-12-22T14:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/050/0000114795",
-     "lang": "ko"
-    },
-    {
-     "title": "노태문 삼성전자 사장 \"AI 핵심은 신뢰와 선택권\"",
-     "office": "YTN",
-     "publishedAt": "2026-12-22T14:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/052/0002450350",
+     "title": "\"자녀 손잡고 영화관으로\"…삼성 반도체, 협력사 가족에 연말 선물 전...",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2026-12-22T15:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/014/0005623072",
      "lang": "ko"
     }
    ]
@@ -213,38 +206,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "SK하이닉스 주가, 오늘 왜 하락하나?",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-22T14:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UT1k2Um1PZjBXUlZHWFNmSnNUU09qRXJxZUkzOVBUNUM5WXB4U0paUnNPa0ttYnk0WmlXeG9FVG5nMWNITWZ5cy1GazltUXdZUFNyZXZsTF9Xcjh2Q2poeEcxbnFGYklJODZJRW1MNjVtWnFCVFhr?oc=5",
+     "title": "[곽노정 2기 시험대②] SK하이닉스…범용 D램 원가 숙제",
+     "office": "자본시장뉴스",
+     "publishedAt": "2026-12-22T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTWtTRUxBZUh0UE5iLWplZFFiX3VTNGJFMEJWVF9MUEhMalJnc19BdGMxY2lxV1JaVFdYVkxkaXdNZlpUc0FaYUU4eVdrbldvalphLURROWpocTJDZmNJNzBYM0sxTnZk?oc=5",
      "lang": "ko"
     },
     {
-     "title": "“D램 1조 달러 돌파” 삼전닉스 큰 장 서나",
-     "office": "한경비즈니스",
-     "publishedAt": "2026-12-22T14:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/050/0000114795",
+     "title": "[서학개미 레이더] SK하이닉스 주가 4.5% 급락…코스피 장중 5,200 깨졌다",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-22T14:47:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfMUI5b1JVMUFacnV0cHI2dW03Y3N1T0NWSkw2cHMxcGszVUk0TTUtTTJiQTZFTzg2LUg4dldCSURVM2N6THB2R2p3?oc=5",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 내년 1분기 P&T6에 'HBM4 테스터' 48대 반입 윤곽",
-     "office": "FETV",
-     "publishedAt": "2026-12-22T13:50:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wUGxOSkZCY1dCaHZBUXlCY0NYczBFV25HY3Zsa0NnNF9pYTZnS0tPNjVRZDM5R3R6UzZlaGdaMFl5bXZXTHpQQWVVTTB1aHZhSEdxN09fY2R2SVZERkdYLXg4YS1MVmV3?oc=5",
+     "title": "코스피 다시 밀렸다.. 삼성전자 내려가고 SK하이닉스 급락 > 뉴스",
+     "office": "지데일리",
+     "publishedAt": "2026-12-22T14:46:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rbUtnR2NKVWRxSFBQZUdCY09PSWxtY0xDQXdFNDRTU2JUemRuNjRYbEE4UG1PQ1JnbHljLW5aVDdZbHhoNnl2M2U1Uk14QmNGTzYtbjgyU1NMY2FhNmtSN1lTWU1HUnR1VGhfRA?oc=5",
      "lang": "ko"
     },
     {
-     "title": "美 대중 반도체 통제 강화…삼전·SK하닉 주가 동반 하락",
-     "office": "매일경제",
-     "publishedAt": "2026-12-22T13:45:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oRG5XeTk5X2lWME9mN3p2b2VXWVI3MUxKNTlsamVGZmtGd0pjN3d4N0lBU1NfMTZyb0U1ZE1pWFoyM0hkZlRUYTBtckM3YUN1VFE?oc=5",
+     "title": "SK하닉, 실리콘밸리에 AI 테스트베드 구축",
+     "office": "이데일리",
+     "publishedAt": "2026-12-22T14:39:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006429338",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스 ADR 美 상장 5개월…국내 주식과 가격 격차 확대",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-22T13:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43Y09TWk1ycVJEbFoycTJBbGRkcTYwRDVJekRjRUVhMloteWZ3ZkFlRzNfYVRvWHhLWWd1YlMxdW5nNVdIR2hPdmQzT3E5aGViSE5NaDgyQXpuTWZ6?oc=5",
+     "title": "삼성·하이닉스 中 공장은 예외지만…美 수출통제법, 매각·증설에 조...",
+     "office": "조세일보",
+     "publishedAt": "2026-12-22T14:38:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/123/0002396732",
      "lang": "ko"
     }
    ]
@@ -304,6 +297,13 @@
      "lang": "ko"
     },
     {
+     "title": "SV인베스트먼트, 엔키화이트햇 투자로 원금 20배 잭팟 터뜨린다",
+     "office": "데이터투자",
+     "publishedAt": "2026-12-22T14:08:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CMnBwNk91N0JLcDJqT1I1bUtZTkpaWkgxRVNDaVMtZVZJYjV2S0hYLTdsVDh4MEJaTmwzcTlxcUZaXzg5WDJBYXR3MFBCUFE2bzlPTUpzNFdwTFVWNmFqNFFoV3hoNlhfMnEzdktLRE5sQm8?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "IPO 한파 뚫었다…SV인베, '엔키화이트햇' 투자로 20배 엑시트 예고",
      "office": "연합인포맥스",
      "publishedAt": "2026-12-22T13:41:19+09:00",
@@ -323,13 +323,6 @@
      "publishedAt": "2026-12-21T16:40:42+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WlFwSW9ROVVPTWFYUE11M2VCckVZWjM3YXZ1dTVZM1hGakJFZGc2aUlXYV9iT0pOM0JzX3ZwSTZ1RGlzT0laX1FtSk9ZVGFkQVpkNjdDLXFYZw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔키화이트햇, 국립한국해양대와 지역 정보보호 인재 양성",
-     "office": "바이라인네트워크",
-     "publishedAt": "2026-12-21T15:19:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52YlB3SVh4VXdjVV8yS1RRVWV3ak5KUkJDTjEtNV8ycVZ1c1RBcG4weFVYQ0V5MklNNWZRMEotbGl1YVVEUkFmU0xsTFJCdk0?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -339,38 +332,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성·LG, 베트남에 3조7000억 베팅…반도체 기판 공급망 선점 경쟁",
-     "office": "재외동포신문",
-     "publishedAt": "2026-12-22T13:48:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95dGdzc0tDVzMwQnljamNZRXVHbTlVS2N3eldMQVFUcmFhalotYjRDZWtPTV9FV2ZaalZzMV8tN2lRa0M1VDZYcDM0aXc4LXhMdl9rUUFuNk5aX2d3UGFGTjduU0dEa2h4ek5uSg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전기, 96만원대 하락…주주명부 폐쇄 기준일 설정",
-     "office": "재경일보",
-     "publishedAt": "2026-12-22T10:21:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84TjNvb3l4ellOVFR1YUVnS0JaM3FpU1ZNa0NtZV8zM1BQdXlSLUdPcndmWUJqV2htQi02MzJGT2V4TzVPbXBPb3pjZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "DS·DX '극단적 양극화'…노노·주주 분쟁 '후폭풍'",
-     "office": "톱데일리",
-     "publishedAt": "2026-12-22T08:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Sc3RCX1VCSkNYNHRMbkwwVlBoNkwzZmYwbzJnUVMwZXhTbmh6Z3Q3bGsxYm9veVMzMkNnUlhGaERpd3JPZ0FBM3NNMnoyVHNv?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "IBK투證 \"삼성전기, 내년 영업이익 5조 시대 전망\"",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-22T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1feTNkRnJIX0o0NUJNM1hxN1lBdlhYZjBNbExmZVplSF9WRlFVTWRMaXVnLW5VRDVCTlREd3ZUUE5QR2FMZjB0aU56U2ozN2YxeWIxNElDeXhGQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "소니 이미지센서 경쟁력 강화… LG이노텍·삼성전기 노려볼까",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-22T05:08:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uR1BVUUhobFlEVHZ5UzNmRk1kSGZTM1BoUk16dlc3MU9xaU5RWjFmX3NfT1NwR2g0bDcwT0wyWmktQTRWLXBMMDhseDhDWlVTZHdfOXBrZnVjYnlyQmdrdl9JcndWUkJFZXpnbEpiS0xWT0XSAXdBVV95cUxNeEctMmRwZnVrVUE3cjJxRWFIY0ZrRUlMV2puN0dMU2VhZGd1UG9MZWU4bzZDYjlENjFwQWhpMWpnS0VOZnYwTk16TVFMOWJLaFU0UF9VdmdJZEVnMExQemY2S2FvS3AyYU1mZkdEUHBrZlpWZzBVaw?oc=5",
+     "title": "연말에도 채용 계속…사업 확장 대비 AI 기판·전력망 전문인력 확보",
+     "office": "뉴스1",
+     "publishedAt": "2026-12-22T14:32:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/421/0009359321",
      "lang": "ko"
     }
    ]
@@ -381,24 +346,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "셀트리온 4중 작용 비만약, 내년 1월 美 임상 신청...개발 속도",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-22T14:08:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005623005",
+     "title": "셀트리온, 4중 작용 비만 신약 후보 'CT-G32' 주요 독성시험 완료 外",
+     "office": "톱데일리",
+     "publishedAt": "2026-12-22T15:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzd0EzV0xrVTgyYkEtczBPWldBcndob2VzajBfQ3VqU0dPODk5RWp3VWM3em03RF9hX2puSkcxRUc2YW50Y0NhNFJDQW5acDVS?oc=5",
      "lang": "ko"
     },
     {
-     "title": "셀트리온, 4중 작용 비만치료제 개발 속도…내년 1월 美 IND 제출",
-     "office": "디지털데일리",
-     "publishedAt": "2026-12-22T14:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/138/0002253014",
+     "title": "셀트리온, 4중 작용 비만약 'CT-G32' 내년 1월 FDA에 임상 신청",
+     "office": "서울타임즈뉴스",
+     "publishedAt": "2026-12-22T15:08:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96Rm5feEMyckVCVGxFeDk4cVJsRjRVX2RLWWMyaktyOXlIMmRqMVBwSnlDZE5zaDJMdUhZWkI0YWxUUnFwbTMwZFFRV3pwLTh1U2FESHZOZXFyWmFOS0gyekM3czAzSVFhaWpB?oc=5",
      "lang": "ko"
     },
     {
-     "title": "셀트리온 \"4중작용 비만 신약 후보 'CT-G32' 독성시험 완료 … 1월 美 ...",
-     "office": "한국경제",
-     "publishedAt": "2026-12-22T11:19:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005368420",
+     "title": "셀트리온, 4중 작용 비만신약 美 임상 신청 앞당긴다",
+     "office": "PRESS9",
+     "publishedAt": "2026-12-22T15:05:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96UVpqUWlRSHZmaEc2UFVhLTdNdHUtMnl2NkdsbWRQVHUxMUlTMUpHbVR2a3pmN0ZPcDNucUtyNmJiWGtZaVNNOEVnYWYwRUlfZmQ5dXBzVVJqM2ZMZkRuQUtRUUNGZw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온 4중 작용 비만 신약, “내년 1월 美 임상 신청”",
+     "office": "조선일보",
+     "publishedAt": "2026-12-22T14:51:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/023/0004016896",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온, 4중 작용 비만 신약 개발 일정 당겨...내년 상반기 임상 첫 투약 목표",
+     "office": "소비자가 만드는 신문",
+     "publishedAt": "2026-12-22T14:42:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NNTlTczV0OHpGR29QVlBzVnNxc2xiWVBzMG5PZ2wtV0lINTlLT3dtc19RMkJrVVVvdUQ4RnBzeXgyS0ZRd24wWGM2U09DeGFFUjk5OWF3VjUxb1g0OFVDaWxiV2xxc3RtSXNPTzBzcDQ1UTA?oc=5",
      "lang": "ko"
     }
    ]
