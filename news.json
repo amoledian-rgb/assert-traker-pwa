@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T11:16:38+09:00",
- "count": 50,
+ "updatedAt": "2026-12-22T12:15:55+09:00",
+ "count": 41,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-22T11:42:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQWZHVnJZcGlvYkhpVzMteURvaDdhWWhqNmlTR3lneUQwbExjNzQ2ZHlHRjk3RGNaTDVGc2l0T0wwWDBqOFF2U3VST0NGSGFOLXE2MEdzOS1hUi16aFZNX25MWGY1Zmw1VlE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 외부용 클로드 AI 개발 능력 제한에 업계 반발",
      "office": "시사매거진",
      "publishedAt": "2026-12-22T11:14:44+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-22T10:58:25+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1T1hiSlRWSVljLUxJdllxTnhucVVBX2Rxck5sWHpQZFVwdThNWUdxOUdsazZRMDZSWVg4ZGZKbElQbjF5eDNXVVV3WWNuMVJjbThheFJHeUlObGl4dHY1RtIBeEFVX3lxTE42elROZmZiNnM0SkEzQ2tYb2JURnJ4VXVOamluUVMxQmQ5UjRTN2FnbUxmYkZJYmFGR1BVanpOWUNfeU56N0E2VlV5WHlXNTJGWjYxRXdoWi1GdzFZa2tyOE90bE0yREdzVFNXVDQwUHRFcTJRTHdXSQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 클로드 행동 규범 개정안 공개… AI가 다른 AI 불법 행위 감시",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-22T10:56:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrSmdER0V1TlJNTUp5ODR4ckgxUDMtQkhuUzNZemhRMTBDTE5rQmxCcmJTRkFVd2ROZXlPZm9yOHZyMjRPYm8yR1J5U05OMDAwelhkLTBsMGpNZTktR1dBZDIwMDhrVk9BVlNFS1ZvTnZocWc?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
+     "title": "엔비디아 사태가 흔든 백악관, 여당 장악력도 약화",
+     "office": "재경일보",
+     "publishedAt": "2026-12-22T12:02:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1keXZZR0xWeURmR2VsMm1lV0VTcHhadXdST1A5MVIxejZRY2hYTFFfYmE5MU41NlhLNy1XN3o3UlRuUm9LRGg4MkJRVQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
+     "office": "BBC",
+     "publishedAt": "2026-12-22T12:01:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’",
+     "office": "매일일보",
+     "publishedAt": "2026-12-22T11:36:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "‘젠슨황 사태’에 엔비디아 주주들 “로비활동 공개하고 이사해임 쉽게”",
+     "office": "헤럴드경제",
+     "publishedAt": "2026-12-22T11:29:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WMmVpQ0xtQzdvZU96cVB0dzc5S3BHWE8yeUM5WUNLbE9scnplMlNtZFF3ems4M2MzV2xwSDN0ZlNoYkF1XzhOZEkwVDV3dEtGS0pmbzJR?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "KT, ‘AX 수익화’ 시험대…AIDC 임차부터 엔비디아 6G까지",
      "office": "더밸류뉴스",
      "publishedAt": "2026-12-22T11:11:22+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11SHFucTE1NTdNckVpN3dzbkozZkxWV0dHeEkyWkJpSkRaVVVKa1VrNUR2UXFiQzQ3RnlmUHNnU012eE5FOHZWVVBGRjd0MWkwMlZYbg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "한화자산운용, 애플·메타·엔비디아 담은 나스닥100 ETF 출시",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-22T11:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9INUhBcTBtbk84NVdUU0VJeVE0NWF4NGRaSXdRdUZmZGtZaHRtOEpVZU1ENURGT2R4WE9IZlpqR011ZEdOUVp2TkdJRDZ4VDJCOHNrUTVKbHROZ0lu?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "'황 사태' 엔비디아에 주주 반격…\"이사 해임 쉽게\" 압박",
-     "office": "코인리더스",
-     "publishedAt": "2026-12-22T11:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42akdiN1d6WkJ5QVg3eC1qT3lPdVRkRWRpckJxQV9Jc3RBdS12MWN2Wlk4TXJCbjBhQ0ZvSzh6RWI0UzBJd2xHMExn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽]",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-22T10:57:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UZ0p0bnduaTNHVnl0aTh4bWxERGptcjY3VzBuQzZraTBtMF9oRjlWR1B2ekl6OEJkYUVmS0lHaGNFNXg1NGhtR09FMndyTDIyV1Y4bmpiR1ZhaWs3d0tKYWFqd0hlREF50gFuQVVfeXFMT0lZaEhWTWNINzZMOE16NG1SanE0cGRVNUNXS1hIVkFNV2lzTzhSSGUwNTZ0endrUWRGa0t1UFBXbTJzYzA1ZktXRDYwSlE1R3AyNDZTc2xaVlZFUzJqMnJOMVJzaUltcG8wX0RKMHc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "NIA, 국내 첫 엔비디아 ‘ARC-PRO’ 적용한 연구실증망 가동",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-22T10:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UcnVMcXpOaG54VElFbEl6d1JwcG9vS0doQWhkYWlrM3lMbmtyMnR1V19SSWc0dEdoTkNzNFNzYVhlWWNhTUsyZnZuSDE1NWtSM200bnRn?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,38 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "\"위에서 발밑까지 입체음향\"⋯삼성전자, '3단 입체음향' 사운드바 공개",
-     "office": "아이뉴스24",
-     "publishedAt": "2026-12-22T11:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/031/0001086108",
+     "title": "삼성 노태문, 에이전틱 AI 시대 “보안의 기준도 높아져야”",
+     "office": "경향신문",
+     "publishedAt": "2026-12-22T12:08:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/032/0003490487",
      "lang": "ko"
     },
     {
-     "title": "최원준 삼성전자 사장 \"다음 폰도 갤럭시로\"⋯삼성 새 MX 수장 경영 방...",
-     "office": "아이뉴스24",
-     "publishedAt": "2026-12-22T11:14:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/031/0001086107",
+     "title": "삼성 첫 휴머노이드, AI 동반자 시대 연다",
+     "office": "문화일보",
+     "publishedAt": "2026-12-22T12:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/021/0002841787",
      "lang": "ko"
     },
     {
-     "title": "최원준 삼성전자 MX사업부장, \"다음 갤럭시 기다려지게 만들 것\"",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-22T11:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Gd1pzYXZGR1VRQmJoUnl5WkRnemhaNmJxRG1FMnpGaXFReFdCdHJydUZ3eklsRmkyajZ6ODRnOGV5UU5UZVdTMDNKbHcxTXVVVEMyXzIzYzJxekpf?oc=5",
+     "title": "노태문 삼성전자 사장, “가전·TV·스마트폰에 에이전틱 AI 확대 적용”",
+     "office": "Korea IT Times",
+     "publishedAt": "2026-12-22T11:51:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kY283RnFyT21NaDVnSkxBekkwTVhzQVdrc2d1RXo3S081Q2V2cW5HLTdNSEpmTFhwSUx4V0hUNjBueUJXUzgzeEU1MFNJalM2RkFWenBJTXZlVHhBcXJIX3RNMmF2YXJMdktvbjNkWG8?oc=5",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, CES 2027 앞두고 ‘비스포크 AI’ 신기술 예고…요리부터 가전 관리까지",
-     "office": "이투데이",
-     "publishedAt": "2026-12-22T11:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DNEtVUlU3ZnZmR3FENG9lUVlPVkhPTEZHVFdOQ29Nckg0eUNsaHNRaDhkR3JMR3FsWW9GWks5TVQ5d1VUVVVwSnFrWndJbVFmV05lMQ?oc=5",
+     "title": "삼성전자, CES 2027 앞두고 '비스포크 AI' 예고 영상 공개",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-22T11:40:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1FHa0dPTHoybHJNU2hjU3h2bjUzdXgxNjBSQmZIOVI1dGhZSHJwSDFnUW9LOTZXNnRqSG1zeTdnSldRbUozWnV6NmdaMDBicjFERkpMcUZpTzB0SlZSc3ZyYTRQNFIwdHRzaGp1aURobmt2bWRLUnZqV2hxOFhwZ3BFY04?oc=5",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, CES 2027서 비스포크 AI 가전 경험 공개",
-     "office": "PRESS9",
-     "publishedAt": "2026-12-22T11:05:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNnNwN0t4NS1ic3AwdE1RX1EwQ24zd1RmeTRZYm9sUDBNcWxVcGpNcmZxQ293MklkYzgzNEF0Vk9YMi02WmtrRThhakJOcU5RRTZ0ZGN4bzdJc2llT0JtWnBIV1ZXQQ?oc=5",
+     "title": "삼성전자, '비스포크 AI' 새 경험 예고 … 일상 돌보는 가전 선보인다",
+     "office": "뉴데일리 경제",
+     "publishedAt": "2026-12-22T11:37:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfeXlwMnpHbzc0d3poSFRpLV82MlRKMjZ6RXJQdHJsYTg5bGI3SHZUYXdvdHM5SWp2ZzBrNzNoeXg0VW9Yc2drX0Zpd21mOFBYbzFPUzRRV0hZMVVES04zU3RzWWRBdlRxSldpdlFwbGNxZTRNaUYyR1psVdIBgAFBVV95cUxObXRZRkFidGJlcXJzSUVyQmt0UUpiXzJvbVNfd0lSeS1nVWtpNHlnUG9KSmhLZnVWMEtDdTc3ekZfTjVxaklnN1ItbzVaa1BaZ0hDN1ZPUmpJMjhUb2xFMlVSQzFHcE1lU2VrVHVrRlB3OHR3N0dzMHVXQW5PLWtnTw?oc=5",
      "lang": "ko"
     }
    ]
@@ -218,43 +218,8 @@
    "name": "SK하이닉스",
    "code": "000660",
    "market": "KR",
-   "articles": [
-    {
-     "title": "SK하이닉스, 솔리다임 인수 조건 해제 눈앞…中 낸드사업 더 유리해진...",
-     "office": "블로터",
-     "publishedAt": "2026-12-22T11:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/293/0000095213",
-     "lang": "ko"
-    },
-    {
-     "title": "퇴직연금 1억 '삼전닉스 몰빵' 했다가…반토막 눈물 [머니팁]",
-     "office": "한국경제",
-     "publishedAt": "2026-12-22T11:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005368416",
-     "lang": "ko"
-    },
-    {
-     "title": "젠슨 황 사태 후폭풍, 삼성·SK하이닉스까지…中공장 장비 반입 ‘빨간불’",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-22T11:01:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWVVrdHRCQncwdG5SeUFtN3ZiNFpFY0tkZ2dTejk1dWx1WjBPeXlkbjVfT1Q3RXpGTW5oc09GaERKeWEtS0tNbThOdjJDQTA1OWxQN29B?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "미래에셋운용, 글로벌 메모리 톱10 ETF 상장…삼성전자·SK하이닉스 등 편입",
-     "office": "비욘드포스트",
-     "publishedAt": "2026-12-22T10:46:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90aHZqRFppbHVxUFZvOFFmTml3Q05HQXBSTjRmbVRaakxBNzFraW5LVndjYW9kSFU2MEN4Tm0wN21Hdl80cjRUNXI4SWdLaTJNZGlZMDJiVGthUlp6dkFHeHNwbjlpdTB5NS1yLXljam5QOHJEeGlmQzlpcTk?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[글로벌 이슈K] 美, 중국 메모리 증설 막는다…삼성·SK 초호황 장기화 변수",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-22T10:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mWXZkbjNhdFVzeFpsM1Fwa3Y1eDU4T1VvQTk5S0RPZmhreFpVNVZKLWh1ZUdVSnZsazQ1R2hqT2NyUjJYc3c0cHN1c1AzSUtQUVl0dzZfX1VQTXF2?oc=5",
-     "lang": "ko"
-    }
-   ]
+   "articles": [],
+   "note": "수집 실패 — 다음에 다시 시도합니다"
   },
   "466100": {
    "name": "클로봇",
@@ -262,38 +227,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "클로봇 NXT 애프터마켓 2만6850원…KRX보다 450원 높아",
-     "office": "비건뉴스",
-     "publishedAt": "2026-12-16T03:17:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STWIwbVdvQlJWWjRnZGRDSjFqaC1xcHBVY1I2RXNiRHJfb1NveHVmR0NGSmg3ejRTQkJJRkw1eTFpZDlXeDBJaDFLaUZXbk83dkdkaHpLRjM5STZTZ3RGLTFGZGs3UQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”",
-     "office": "로봇신문",
-     "publishedAt": "2026-12-15T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rVER5ekhKb3lOaktRRXpDcEtmRVAzZU5IRkpUSDhNQk1tYUEyMWhRR1E5enV0TlU5VjN5NU0yU1lZeHhMdHlwUHBHQjFKRzAwWURMRi1uX3VTUng3T2FEOE1rOUo2NV83My1zUw?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업 전환…DLS 실적 반영 본...",
      "office": "이데일리",
      "publishedAt": "2026-12-14T17:00:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/018/0006425137",
-     "lang": "ko"
-    },
-    {
-     "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-14T09:47:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBld2ZuQW1jWXUyNUpMaUUtWjh5U3RfajdyaFJkUklXS0ZvLWR4bWpSbHB1akpwQTJUOEdRTC1ZZU1kc19DbTVIOWJGR2RYT3Q5NU5OQm9XVm13YlpadnlBNVpqME0wT2lJ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-14T09:16:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
      "lang": "ko"
     }
    ]
@@ -388,38 +325,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "셀트리온 \"4중작용 비만 신약물질 미국 임상계획 1월 제출\"",
-     "office": "더팩트",
-     "publishedAt": "2026-12-22T11:13:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/629/0000564208",
+     "title": "셀트리온, 차세대 비만치료제 임상 진입 속도… 4중 작용 신약 1월 FDA 신청",
+     "office": "Korea IT Times",
+     "publishedAt": "2026-12-22T12:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FbzdiYmNobUE3bGZhRlk5cE1XRl9SVEVqZWNCWTFJXzg5NGtoVThrX0tBNnc3T1dUSjNsTjRFOXAyc0lfeFFVZEV6cU5mN2FEUmJnUTNORDNuUjFlcklzR240NVdmNGd1blBtUmEtdW0?oc=5",
      "lang": "ko"
     },
     {
-     "title": "셀트리온, 4중 작용 비만 1상 IND \"2달 앞당겨, 내년 1월 FDA 제출\"",
-     "office": "파이낸스스코프",
-     "publishedAt": "2026-12-22T11:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01X1FOeXE2a3Bta29SajFpdzVJUkdZYWNVQjFCNFIxRUZiTXd1WUNITGVDUzFrdGkzdUpRUjdMWmMzOGYzWk04TmVHOHVQRW02Z3JwWUV3bjZQTnRYQm9hRFM2VjlQRlB1cFE?oc=5",
+     "title": "셀트리온, '글로벌 첫 4중 표적' 비만신약 임상 추진…동물실험서 체중감량 성과",
+     "office": "CWN",
+     "publishedAt": "2026-12-22T12:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CMnZUc21NN29ETFBoeWdkY0FfZTBHQk9QN3BneUxESDg3bGNDTXVhSWRDSnplbzZsZGRqVFR2NnhWOVRNMnR3bnVXUWFpdnUzZjl1MHdlRmNiQTlIN19fUWZR?oc=5",
      "lang": "ko"
     },
     {
-     "title": "셀트리온, 4중 작용 비만 신약 개발 속도..‘CT-G32’ 주요 독성시험 완료",
-     "office": "한국정경신문",
-     "publishedAt": "2026-12-22T11:08:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lVjZwTnhWRXBQd2FaRVVrYjdkSEFtYlhxbzhsTUZieEY3MG1GR0FNaXVXQV9aN0NPYThHR3hnT1l5RlAxMzdhV0ljWl9raWpWamc?oc=5",
+     "title": "셀트리온, '4중 작용' 비만약 주요 독성시험 완료",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-22T11:49:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014399285",
      "lang": "ko"
     },
     {
-     "title": "셀트리온 'CT-G32' 주요 독성시험 완료…美 IND 제출 예정",
-     "office": "MEDI:GATE NEWS",
-     "publishedAt": "2026-12-22T11:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6amlBMEplQkFmVW5fUVRYWWpySjF4c2V3MUNmaWxxZkxIaE5kMTYwVUFKcXFvUzdmN05TS1lqV1R2UExDRy1tSFFwcGZRenhIOUlDbg?oc=5",
+     "title": "셀트리온 '세계 최초' 4중 작용 비만 신약, 내년 1월 美 임상 신청",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-22T11:44:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FUF8xUkxvNmY3bWZBb1R5NmdpMll5QzBqMS1NN2ZnaEdnclMxcGh5UVBfS3FXeV9Gb05MSFRkcF94NlZ2eXUzNnhINS1oeFZpYVFhQWI2UlhRMnkxVTZBMjZwUjN6MWYxZnfSAW9BVV95cUxPeWkwam0xR1Y5TmxYTVYySDBteE80aU5VS2tQVkZKY0sxNzdsQXIzNGMxQVVQUEZqaklmanNJTWpNdWdhTFVqMkM5YndNYUFrZk5taER2eThtQUF3Wm9xR2JlcEFQX1g1aGg0MkFxT28?oc=5",
      "lang": "ko"
     },
     {
-     "title": "셀트리온, 세계 첫 4중 작용 비만 신약 ‘CT-G32’ 美 IND 1월 제출…임...",
-     "office": "헤럴드경제",
-     "publishedAt": "2026-12-22T11:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/016/0002740241",
+     "title": "셀트리온, 4중 작용 비만 신약 CT-G32 독성시험 완료…내년 1월 美 IND 제출",
+     "office": "바이오타임즈",
+     "publishedAt": "2026-12-22T11:43:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14WVplZ19JSnpYa2p6RFEwSl9VeG9LS1lrNVFzNkZaN0JZb19MVzAtR1JSVVRiMEc1ejR4MkdhWHVhbE5DeUE1YlhwVGdvOVFyX3VfUmhZaWJOSHNzejRhbDM4eXkzWHdlVUlaSw?oc=5",
      "lang": "ko"
     }
    ]
