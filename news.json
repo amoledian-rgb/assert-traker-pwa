@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T23:16:59+09:00",
- "count": 50,
+ "updatedAt": "2026-12-24T00:17:36+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,27 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 장 초반 8%대 급등세…전날 낙폭 만회",
+     "office": "블루밍비트",
+     "publishedAt": "2026-12-24T00:08:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40Nk53VFZWS0xUcUdQdEVMcU1BcGZqcVRxcDNkRG9aSUdyZ1dRY3JqSHpHUnExeWFlanFwRlVsd3J1TTVjR05mQnBEVjdLenMt?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성자산운용, ‘돈 버는 AI’에 주목...메타·앤트로픽 42.55% 편입",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-23T23:55:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mRXo2d2JJQ2dNV3NvbktZd0J0M3A1S0pDbFM4a0xaMHdlMjhXeXZscGlGQVpkZDMwUnNMTjNLLVpwVEtrX2lfejRNYnExakRRVUhyZF8wQVRGb3YzQVJSbW54ekNIWVYzRHJqcGp2QkxpUjjSAXdBVV95cUxQR1lTMFRxV2xqdms4Qkw2cm1kVjU5SndGV3ZOT0Y0Wll0cnRYRGJ1YkNPUlBRWDRSYTNnQkNvb1lOd2M5V1NiQjlLUWduVzZlLVFsU0xnVXZraklaSkdiX1d0Q0RkaDQtcmRXeDJIWHlqX2N0MWMxaw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "AI 답변 안으로 들어가는 광고, 구글·오픈AI·앤트로픽의 서로 다른 선택",
+     "office": "플래텀(Platum)",
+     "publishedAt": "2026-12-23T23:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CRjczcjhHcVlRTTM2dHJfTW0tZFRwNnM5VFhhenpqVktBOHB5MHI5ZHRjdnZCeVpWVjRSVXlMdnFOQmx5d1dSeA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성운용 KODEX 미국AI에이전트액티브, 메타ㆍ앤트로픽 TOP2 집중 투자",
      "office": "마일드경제",
      "publishedAt": "2026-12-23T22:48:31+09:00",
@@ -64,27 +85,6 @@
      "publishedAt": "2026-12-23T22:48:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcnZkMHM2cndDWTRka3Q4d29TalVHNmphbG9NZjFna1IyZVlwbWdtbzdrMHk1V2VydGdmaVlBT0h0WHZ2dkdPdzdoRE5SMUVjS2k2TGxQVGVzQnIxZ0ROMGtiem5CTHh4MFVxVGc5dG8yeDNTNUlzQmFRcmZwWk1JOUF5S1FXdzdGdjVzUEU4RC1iRGs0SFUwYTlwaE1PQdIBsgFBVV95cUxPX3JmZTZnek5aRTZyV0FyU2NXemJRWW5Pa2dISnhHQzBmZXNiWTIxMVRjeEtNRnRpNm1rT0hRRTd0Y1ZqRHg4UUEyaEZyZlNweXlCVnBjYzlkWGpiZnkxeHd1RnBtaGRjRUdDZ0t0TEN5WGVXc2E2SWxiX29TT2pVZVRxRW1FbTRsbTJSV2lyUmhESzNySWdHN1A2RlhvN0JiVnp3S3dMSWkxTThEUm9ybmpn?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 AI, 이미 인간의 손을 떠났나…작동 원리도 모르는 지능의 통제 딜레마",
-     "office": "톱스타뉴스",
-     "publishedAt": "2026-12-23T21:48:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIU2NFaUZvZEhhM0JMNl9wTDg0QkROd3NIeXUtWlRRSVVtbWlIQjNVWURiazM2TTFtUy1CRExNY3ItNHRITWlIR3NKMU8xUk0tU2ZxalVlRzA5c21GcWozYmdwU2ZHSnJPZWpRN2hCNVNvZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[오늘의글로벌PICK!] 파이낸셜타임스 '올해의 인물'에 앤트로픽 아모데이 남매",
-     "office": "코리아포스트 한글판",
-     "publishedAt": "2026-12-23T20:51:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wa3RXalc4NGhIR2prUENOZ0FPLWtweTdDY1NTWHJXRnRqU0FYaUF3M1pBbWxBM25hTzh0cjRHa0ZOX2ltUGtWNjNLUG9VN3UxMUVoNGMwMVdiWnNUcE55clBrNmk0eUpLX3hhZGln?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 2조 달러 몸값 시험대…AI 투자 수익성에 쏠린 시선",
-     "office": "제민일보",
-     "publishedAt": "2026-12-23T20:27:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBONGVpRXhUcTRpby0wWGlhM3F1MTUwcTNQaUdGbHRiblhQVlYybUttSm9WZVFoN2o3UmY2anZVQ1A1M1VMcWVYdVJwc0pjLVNsTU5JWTBZdmNfUmRhb0h3UTBkNkpCVnM?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,10 +94,10 @@
    "market": "US",
    "articles": [
     {
-     "title": "엔비디아, 브로드컴, 애플",
-     "office": "마켓인",
+     "title": "[개장전특징주]엔비디아, 브로드컴, 애플",
+     "office": "이데일리",
      "publishedAt": "2026-12-23T22:15:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BWFNULWhxX0pXN2dGYmhiTHBBWWJpdWtYbFJuZGFuZTg5UEFuYVV1emJ6LTNFcU9yOFhvc196OU1vYWtKanAwbWJOd2ExUV94aU50N1lOekIyNWlGTHVycy0ybVhYQlRDazU1a1cwSWpmMmc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXZQdnVqbEFadGlXM096SV9wdEVVUExDOTIxcDc3d29WX1RUbVJpMjJOOXhvZkJxc1hrOFR4U3JyN3dDTmJlUjV3UWZlQU4yeTNrak9LVGJxRG14WjVwRnBXcTF6X25LOEcxMFVrUThlN0pZLVduQUFmYmtONk1WRQ?oc=5",
      "lang": "ko"
     },
     {
@@ -115,17 +115,17 @@
      "lang": "ko"
     },
     {
+     "title": "엔비디아, 스페이스X 2,500억 달러 칩 구매설에 장전 반등",
+     "office": "제민일보",
+     "publishedAt": "2026-12-23T21:07:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OMEFtbTNhbFRMTXlNZjAtVzNvalZ3eGZGcFY1aHRicEh2OS1oMWtSLVZPdU9aWm1Vdk9XeGtRb2pzbUZHV09Wa1ozZVJjSnZKZkZ6LWVUbTVsblpBeFJtaXNZRFdWeTQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[서학개미 레이더] 엔비디아 94조 쐈다…‘AI 중앙은행’ 내년엔 고른다",
      "office": "코인리더스",
      "publishedAt": "2026-12-23T21:04:11+09:00",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbmJOWG1DQVM0SVNPWDBUbThuT00yVm8xZlBiZW9rODZCQUpGaWdGUDIyT05XSGJCemJaSmdDSzNCeHJ0LTItZ1ZR?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "스페이스X, 엔비디아 AI 칩 2,500억 달러 확보 추진…우주 컴퓨팅 협력 확대",
-     "office": "제민일보",
-     "publishedAt": "2026-12-23T20:52:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WnhFdHlzNDV4R0wxTUN3SFlEMWFDZm9Ma3ltMHQ0NURzZXZMLUdBaW1XdEVkMFJWVXlXRlBYeHRJcWdkbzgwTE5LZzNpZFJnRnRaaXlTd1JmMlBoemMyMGI0aTF6Vms?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,38 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성·SK 메모리 7년 계약, 2033년 물량인데 조건은 '매년 갱신'",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-23T23:04:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjlmVnNPaXAzTkNMRVl6RHNBUjZNVW1JTko3Z1A1TW5mY2FEQ0JfNnB6b0RyOGx3MW1ZZUZGbWtrTG9GM2xBTllST2JaTUlWVGVSWmlUeHZHenB0RUZCLWhKT2NKb3o1eDROUFFyT05UNkpVMFp2d2gxem9VX0k5LUk5VkVLdERwNXhWQ2pvUQ?oc=5",
+     "title": "중국서 29조 따냈다…‘엔비디아 공백’ 파고든 인텔",
+     "office": "중앙일보",
+     "publishedAt": "2026-12-24T00:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/025/0003574813",
      "lang": "ko"
     },
     {
-     "title": "멜콘, 삼성전자에 62억 규모 초정밀 정제제어시스템 공급",
-     "office": "FA저널",
-     "publishedAt": "2026-12-23T21:57:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ScUNCSzBENUxHdTNxQ1BZbThILTd4aWEtRlZnMHJsaHZuOUJXY1otU1JnMXA5VUtiZmNNYXVuOE5hU3NuQVc3SmVxUURHZDIySFRCN2tGcVRTSkpQcWF5QzFSVDlNU0hWN3h3?oc=5",
+     "title": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투...",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403984",
      "lang": "ko"
     },
     {
-     "title": "‘난 겨우 0.7% 올랐는데?’ 똑같은 삼전 주식인 줄 알았더니…무려 ...",
-     "office": "헤럴드경제",
-     "publishedAt": "2026-12-23T21:40:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/016/0002741138",
+     "title": "\"외국인이 가장 많이 판 종목은 삼성전자\"…반도체주 흔드는 불안한 ...",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403989",
      "lang": "ko"
     },
     {
-     "title": "전력효율 15%↑…삼성전자, 2나노 '뒷면 배선' 美 특허 등록",
-     "office": "한국신용신문",
-     "publishedAt": "2026-12-23T21:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mY1VmamxFVXR3ZEQxTi1SZ2Zma3I3R3RQU2VSVUstSnBDS1JwRVBsdUtZZ0RhZlpPTmVwRFhWRnlCTWd5NjAzaV83S2t5cU5hdnMyZHV4cngwVHpSRVlEdFR3MmFHam5PcFNR?oc=5",
+     "title": "삼전, 1월 주주환원 발표 앞두고 기대감↑…배당 확대·주가 상승 주목",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403992",
      "lang": "ko"
     },
     {
-     "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-23T21:30:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5",
+     "title": "\"1억 넣었는데 7000만원 됐다\"…삼전닉스 계속 버텨도 될까",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403986",
      "lang": "ko"
     }
    ]
@@ -220,38 +220,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "SK그룹, 금융취약계층 자립에 800억원 출연…SK하이닉스가 90% 부담",
-     "office": "더글로벌기빙뉴스",
-     "publishedAt": "2026-12-23T22:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45aXdlRDNYbFpsb2pYRTNjSW5kNnhvdFU1bS1iNG00UzRJUnp0VXM4cnNMZ3FaT1dmZ185cmNaOG1hUDMwM3NCS2U1c1hOZmxMQlEwSw?oc=5",
+     "title": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투...",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403984",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 보증 현대건설 숨통",
-     "office": "조선비즈",
-     "publishedAt": "2026-12-23T22:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/366/0001213729",
+     "title": "\"외국인이 가장 많이 판 종목은 삼성전자\"…반도체주 흔드는 불안한 ...",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403989",
      "lang": "ko"
     },
     {
-     "title": "선도전기, SK하이닉스에 23억 규모 청주 P&T7 인버터 패널 설치공사 수주",
-     "office": "FA저널",
-     "publishedAt": "2026-12-23T21:52:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VSlYzRlZTanlwdS1ndGZldXdlNjNSOEJNOEIyMV94SXFoM1FsVmFKckN5VlBabFFuUG12TmdpTnlTdndQcXRBTUVXaGtTX1lVNEdVdVJLdnotZzVlRjFxY3B1WXlqbEVEM0dF?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 2026 미래포럼…\"고객 시선서 새 가능성 찾자\"",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-23T20:24:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ka0dGQjdNekR1aWFKX2RweHlDSVN4UHRldk5TakltbHJuN1huY3F3RXpFN2Ywcmc5czlNblhTUU9wa05JMTVwa3NLN1hIeXZYU2c?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
-     "office": "조선일보",
-     "publishedAt": "2026-12-23T20:18:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
+     "title": "\"1억 넣었는데 7000만원 됐다\"…삼전닉스 계속 버텨도 될까",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-24T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403986",
      "lang": "ko"
     }
    ]
@@ -416,10 +402,10 @@
      "lang": "ko"
     },
     {
-     "title": "올해 232조 판 외국인이 가장 많이 담은 종목, 셀트리온…적정주가까지 남은 거리는 3%",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-23T16:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ReENFSFk1VE12M1QwcHdNTFdPNXRFdk94ZGZOWmNmbUswd05hSW1wS3haTkFyNE85U2U4SzZIamtvRDZIZHhYdkYySTNzUG1OQ2JyWWY0NUFKZWNieGFRSjNNdmdSNXdMc2hhUHR3TlI?oc=5",
+     "title": "셀트리온 '유럽 처방 1위'의 역설…글로벌 매출은 뒷걸음",
+     "office": "포쓰저널",
+     "publishedAt": "2026-12-23T16:02:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YN3pCc0JLeUxRcWpZalFiSlFIM2pJYkZWZkJzVGhmLWpCQXdQWGZqbHdwYU1MZlVxeHlhWkR6TlE5dmJ5bVBEbGdCOFFibXJNX25sdWQ1ejNESnZjQW40QkozdzI?oc=5",
      "lang": "ko"
     }
    ]
