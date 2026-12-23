@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T05:17:26+09:00",
+ "updatedAt": "2026-12-24T05:47:52+09:00",
  "count": 48,
  "stockCount": 10,
  "items": {
@@ -94,6 +94,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "미국 동부 표준시 기준 오후 3시 30분경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
+     "office": "로이터",
+     "publishedAt": "2026-12-24T05:30:06+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2861517",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아 주가, 오늘 반등한 이유는?",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-24T05:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tamthVFg0b3dDRnlBS2dVR0ZFVTdVTDh1Zl9aTlhnQkgzS2tDcDdsM2dPeFRoSHdzN2h4eFcxOHFaTXVnOGt2clVkWEtvWmdWVVk5ZmY0clJoT0VLMHluQ2VWdmpoZjZfWlJoRnZ3a2hEWmlLbG1j?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아, 303조원 규모 자사주 매입 추진…분기 매입액 애플 기록의 1.8배",
      "office": "블루밍비트",
      "publishedAt": "2026-12-24T05:01:55+09:00",
@@ -112,20 +126,6 @@
      "office": "미디어펜",
      "publishedAt": "2026-12-24T04:42:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBya3Rldkc5SGhaSmRCaEZKZzlTNmFVcnh1X3BNaTZHcGFTdHo0SlJFa3A2c1E2SWlsaGJSTVc3NUYzOHVzdFltZnVnYUY0ekV4ek8ybtIBWEFVX3lxTE1RWUJxSncxeW1iVFVGWm9IQldIUGx3YS1jaWs0ZFdrSEpRdVNzcmxGWG9ZeWRRclNYdVh3Wkt4VEh1dDNudFZwMXg2b0FUXzJVLXpOaTRkU1Y?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "보석·주류업체까지 엔비디아 칩 밀거래…중국군 개입 의혹에 국내 반도체주 긴장",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-24T04:31:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVaGJZMjVLc21jZHE3ckItVjJlaG4zZnUtNHhGOFZXcHdTVUdiMGxYQW4tSGFodEF2RGYzYkpvdHlpQnJ5LUxnTjc4VEU0T2d3VTRlTk5RNkk5TjBOTUhGSDRvSzNNaExTX1VnZ2JNNVlwZVHSAXdBVV95cUxOTUVvbkhIV3pJOHIyUUo1aGpaRlNxWllwazlXZGR3VkhxdHhMTFVxZk5Ga0VoUl9FNG91YjBNWThnWTJpVHFiVkVGX3ptdTlHbHAyelJteTVjbkFfalNpOFJVOFBYblIwdGJueHU0M3JOWmc3TFQ5MA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "‘젠슨 황 리스크’에 엔비디아 신용등급 강등",
-     "office": "동아일보",
-     "publishedAt": "2026-12-24T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82YkJHWjRmSlBpUnI3QUtpYnFBMFlaa1JhX2VabkZkR20teXllWVdsUE9vTUVlNG1TWnZHQU83SnRqYzFES2JuRWpvamxac2ZYOThJTzY3M09URjBHcHhDalB3d0VhRFExaENv0gFmQVVfeXFMT01vcVhnX0lNLXJMY3dPaTFBcFJLaHdvelJDVTI2dFdUbV9YMm9KRHd6Mk5zZGN0T3ZqSlM5VnVtZ1ktc2t5MHduejh0cE85dHJRazJnUjZpNFFFN19PNXduVGFGcWF3?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "코스피, 0.97% 상승 마감…기관 9천억 매수",
+     "office": "연합뉴스TV",
+     "publishedAt": "2026-12-24T05:24:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/422/0000939284",
+     "lang": "ko"
+    },
+    {
      "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레...",
      "office": "세계일보",
      "publishedAt": "2026-12-24T05:02:00+09:00",
@@ -189,13 +196,6 @@
      "office": "뉴시스",
      "publishedAt": "2026-12-24T05:00:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/003/0014404043",
-     "lang": "ko"
-    },
-    {
-     "title": "배당-자사주 소각… 주주환원에 투자",
-     "office": "동아일보",
-     "publishedAt": "2026-12-24T04:33:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/020/0003772141",
      "lang": "ko"
     }
    ]
