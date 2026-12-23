@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T07:19:23+09:00",
+ "updatedAt": "2026-12-24T08:19:21+09:00",
  "count": 76,
  "stockCount": 10,
  "items": {
@@ -508,6 +508,14 @@
    "disclosures": [
     {
      "kind": "KR",
+     "id": 245396451,
+     "title": "에스케이하이닉스(주) 투자판단 관련 주요경영사항",
+     "datetime": "2026-12-24T07:37:20+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/245396451"
+    },
+    {
+     "kind": "KR",
      "id": 235336814,
      "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
      "datetime": "2026-12-17T17:15:07+09:00",
@@ -561,14 +569,6 @@
      "datetime": "2026-11-27T17:38:08+09:00",
      "author": "KOSCOM",
      "url": "https://m.stock.naver.com/domestic/stock/000660/notice/206411771"
-    },
-    {
-     "kind": "KR",
-     "id": 203667411,
-     "title": "에스케이하이닉스(주) 중간(분기)배당락 기준가격 안내",
-     "datetime": "2026-11-26T15:51:41+09:00",
-     "author": "KOSCOM",
-     "url": "https://m.stock.naver.com/domestic/stock/000660/notice/203667411"
     }
    ]
   },
