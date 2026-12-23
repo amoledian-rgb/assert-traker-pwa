@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T01:17:08+09:00",
- "count": 50,
+ "updatedAt": "2026-12-24T02:17:35+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "METR 감사서 앤트로픽 모델이 한 평가 40% 넘는 시행에서 위반 증거를 숨기려 했다",
+     "office": "위키트리",
+     "publishedAt": "2026-12-24T01:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53S0M4SDRDSjRyVUhOS2tHUVdXZC02U0tud1pGandoZFhsNjZ5N21DdU5NMlhrS2JrWnB4WmdSeG5QMzZDVTAtMjg3LW1EQVRCSUttcTBn?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽 주가 상승, 이번 주 손실의 대부분을 만회할 기세",
      "office": "로이터",
      "publishedAt": "2026-12-24T00:49:40+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-24T00:08:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40Nk53VFZWS0xUcUdQdEVMcU1BcGZqcVRxcDNkRG9aSUdyZ1dRY3JqSHpHUnExeWFlanFwRlVsd3J1TTVjR05mQnBEVjdLenMt?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성자산운용, ‘돈 버는 AI’에 주목...메타·앤트로픽 42.55% 편입",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-23T23:55:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mRXo2d2JJQ2dNV3NvbktZd0J0M3A1S0pDbFM4a0xaMHdlMjhXeXZscGlGQVpkZDMwUnNMTjNLLVpwVEtrX2lfejRNYnExakRRVUhyZF8wQVRGb3YzQVJSbW54ekNIWVYzRHJqcGp2QkxpUjjSAXdBVV95cUxQR1lTMFRxV2xqdms4Qkw2cm1kVjU5SndGV3ZOT0Y0Wll0cnRYRGJ1YkNPUlBRWDRSYTNnQkNvb1lOd2M5V1NiQjlLUWduVzZlLVFsU0xnVXZraklaSkdiX1d0Q0RkaDQtcmRXeDJIWHlqX2N0MWMxaw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,20 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "‘미군 공격’ 이란 드론에 엔비디아 칩이…“중국·동남아서 밀수”",
+     "office": "애틀랜타 중앙일보",
+     "publishedAt": "2026-12-24T01:30:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IQWlxYk5ubFltOHJkZFhqNzdIY1pydk5Eanp6VVlpU2MtWXh2cThkZjlSUGdsamlyaDloLTNqZnhsZmdlLVZwUjhLa3dzMkU?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "에스오에스랩, CES 2027 참가… 엔비디아 연동 자율주행•피지컬 AI 경쟁력 부각",
+     "office": "로봇신문",
+     "publishedAt": "2026-12-24T00:47:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zc3hxTW1FeXlCNWRWT3pUSjJlblpOU1B4LXd3TWZoQ0lOMHQzdWY4b0ppbzE2Y1hRUFA0dFRZeFJYbGgxOU1vcEE1Z1dpRlJ0NUZpX2sxX1FoSjdraGFVMFRMZnlXbVJzbll4dA?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "\"엔비디아 사태는 시작일 뿐\"…미·중 AI 패권 경쟁 전면전 가나",
      "office": "뉴시스",
@@ -113,20 +127,6 @@
      "publishedAt": "2026-12-24T00:23:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXU1B2RExYZFlYQ1piWWxuQkl1MVhCWkFab0JmY0syNWRzelRZU3ZuYVdRRVA4UkNiakV4LU5UcGZhQVNVQkVKR191OU9QdU1mb29QY241ejRsbjI2T1dRTm1rNk5sTnpxTUE?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "스페이스X 엔비디아 칩 2,500억달러 장바구니…매출 3분의 1",
-     "office": "OBC 뉴스",
-     "publishedAt": "2026-12-24T00:18:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ESy1NS1ZpSnhIUTVyaDFHS2VPVzJ1aUlkV3RuQkpUVUpKNHVjNFVhaHRCVjlOT3lETkhhOHFPTnYzT1FRQnpRdzYyaFdmYTB2RTlXTHVQNURZeG1aSTZSRGhOajdUQ0M4X2c?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아, 못 믿을 고객엔 칩 팔지 않고 빌려준다…임대료 첫 5달러는 엔비디아 몫",
-     "office": "위키트리",
-     "publishedAt": "2026-12-23T22:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJcWhmbkZUV2lkWmc4RFJHei1IRUtqUF83V042SS15YWNKeWItdGFubjlNaVpTQXNrb1JIYTJPM2w0aHV1aktveDlJOWZoUHN6dXFia0Rn?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -135,6 +135,13 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "FDA, MSD·모더나 맞춤형 mRNA 암 백신 ‘인티스메란 오토진’ 우선심사 지정",
+     "office": "헬스오",
+     "publishedAt": "2026-12-24T02:15:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tT1pldEFsX0l3MkI5R1A1T1hIYkZpVmdkNFpNN3JzT2hXLUhldnlwUWVJMnI0MFotU2ctR2xCQ2t2UzhnaVY3ampsemV3WWprWm5PRUlITjE?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "모더나 주가, 오늘 하락하는 이유는?",
      "office": "Investing.com 한국어",
@@ -162,13 +169,6 @@
      "publishedAt": "2026-12-23T16:48:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EaHFuSzZIZE1DV0k0XzRBQ01kbXlla0VXVktHalcwUVVmNEhwSkNmNjJXaTN2anhLQ2diWm94czdnREVDd3lXM2t4aDhzVGxUYXh2QldUS0R1X2ItX3FxV1lGbFl2RFBDUWNlRTA0Y9IBZkFVX3lxTE9kMVctV0l5VEVnZ1duVWowVEtzOHB5dV93X0RCX3lmNGhMRWRUM0F3UjhJeGJteFZnLTF5TDNVZ3gzTlJRZlFkNUozLV9KN0NWR3ZudE15czJHbkRmQlZlS1JRQ2xQQQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "모더나, 올해 주가 700% 넘게 폭등···테슬라 2020년 743% 랠리 뒤이을까?",
-     "office": "Benzinga",
-     "publishedAt": "2026-12-23T16:21:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMHBVdVlpVG5RVjlBcGhwS2VFN0N4ZzQ1dkFkdnViS29oZzZQZ05mTDhvUDVLN2JBZ3ZGUlF4VmFwc3c5YXJPa3QwaEZFdEJKOHNkeUVmTTlINWZNTHFadDQ4U3N5cnpSYmpaakIyUk9rRENqcjNWOUNKd0ZaazlFc1BxVjVFWHF0UGdzdHNScG5CdXJPMFNXODJzYTRrQ2lSV2lkWlBJdGcxZFZ1d2Myb0FyOGstOGRUeFZ2RUJQVTVBaURfRVRvX1o5TFFpUjBMeDFWVGZZRDd2X1dFZzg0VDhhS0VBbW9QY0hES2lidlJSZFd4d3lBekNLQng5eXBqamlDWXNrTU9PdFprX1JVYUc5Y1JQR2p2SEp1UWhGS25aa1dUdFFEME1WVjluYUNicWZGZlBqVU5mbnZsV0dyYlE1ZWtodw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성가 삼남매 주식 65조… 이재용 39조 1위",
+     "office": "국민일보",
+     "publishedAt": "2026-12-24T01:28:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893155",
+     "lang": "ko"
+    },
+    {
      "title": "공학한림원 신입 정회원 48명 선정",
      "office": "조선일보",
      "publishedAt": "2026-12-24T00:40:00+09:00",
@@ -185,31 +192,10 @@
      "lang": "ko"
     },
     {
-     "title": "[경제 PICK] 삼성전자·SK하이닉스 10조원 가까이 던진 외국인…14거래일 만에 돌아왔다",
-     "office": "데일리25",
-     "publishedAt": "2026-12-24T00:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "삼성전자 배당 받으려면 28일까지 사야",
      "office": "조선일보",
      "publishedAt": "2026-12-24T00:36:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/023/0004017234",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 배당금 11배 뛸 전망…같은 돈 투자해도 더 많이 받는 주식 있다",
-     "office": "데일리25",
-     "publishedAt": "2026-12-24T00:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSVVYM0FCdmlBeEdPbTJhMjByRWFsd19kYWRfN2F3NVp0NXZUQk5pRmtlekNWZF9qT0w4Sk1JcTJIMk8zZEdBb1huNk1MN3NtS1dHWGIzenViYnJGcUZHdkpVVzg5YWs0X0ZXeXBn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"외국인이 가장 많이 판 종목은 삼성전자\"…반도체주 흔드는 불안한 신호",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLdG5mOVREbnBaazN0aDZJQW53OEhzSG82UTVrWjlfLVdSSmRKeTVfUFA1QWRzVkxkTHhNUjQ2QTFpVWZ2a0N5OHVkVVNQb05TdUt5bWVBejJqUUg0Zi1zNdIBeEFVX3lxTE8xVk9UMnVFQ1p4dDdCakRQNF9VcEhjcmRtXzJOVDhtSzd0NzdjTm9pOFdmVWVUR2E1eGtLVU5sSUxYZ0xxcWI3SFhLQVV2d1FlWXhKWHRqUEs2VmRPY2pUV2p3X0FfVkpvdThBSkJmV1NiVVVhdmpXQQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,6 +206,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "SK하이닉스 100주에 배당금 169만원 들어온다는데…15조원 넘는 배당 또 남았나",
+     "office": "데일리25",
+     "publishedAt": "2026-12-24T01:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43cDRyNzNYVmRUMkNieXNUVEhLN0lldFI5OEpiVXpNeHltQ0F3WjJXZXNURF9ac3RKNzBaR0M2d19USnNqSFVFMENBYW82UXZ5Q25TQlpZUmxuVGc4RHEzYlVpZ2tMSEVRNWUzNnNn?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[경제 PICK] 삼성전자·SK하이닉스 10조원 가까이 던진 외국인…14거래일 만에 돌아왔다",
      "office": "데일리25",
      "publishedAt": "2026-12-24T00:40:00+09:00",
@@ -227,31 +220,24 @@
      "lang": "ko"
     },
     {
-     "title": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투...",
+     "title": "외국인 매도세 꺾였나…삼성전자·SK하이닉스 연말 반등할까",
      "office": "뉴시스",
      "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014403984",
-     "lang": "ko"
-    },
-    {
-     "title": "\"외국인이 가장 많이 판 종목은 삼성전자\"…반도체주 흔드는 불안한 ...",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014403989",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403997",
      "lang": "ko"
     },
     {
      "title": "\"1억 넣었는데 7000만원 됐다\"…삼전닉스 계속 버텨도 될까",
      "office": "뉴시스",
      "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMWxHd2NpaFZZVmVJZUdOcGxPeUtJSldUekZMUWFqVkNGUWh1QWtLYlVlX1BudW42T0VFX0tnUFpEOEN2RUx2U0VhM3JlOFF0QmR5b3FHcHctVEJPSTkxRtIBeEFVX3lxTE45MVBLNzhLcVQ3Ni04YVVpYms3RkFnMTVYNzg2ek0yVGZjQUJCUDNONVRUTi0wVlBiVW5hYWFxQXJwYktvN0pUZWh4RmZsamhoTWdDT1hYMW1JVExVNnlEaVZtLVVBOGxuY2c5Qy1iRkJKeUJXczhERA?oc=5",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403986",
      "lang": "ko"
     },
     {
-     "title": "외국인 매도세 꺾였나…삼성전자·SK하이닉스 연말 반등할까",
+     "title": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투자로 풀어야\"",
      "office": "뉴시스",
      "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YTFpHc2lBTzVkVkU4T0xaNHFnVEVETlRSWGdRQURyclg0VVV2Vi1FTFZjd0Q1c2dBdGFfbURNTFZVQmhXOHVGeXVoZUVrRmZsb1VFSUdwMnVqeDBFdENMWNIBeEFVX3lxTFAwdEVkUTdtRVNNbERWdjFjZEpIRTdmb3Ffak5UbXJOTXFlT3pPcUdneF9CeUZ6S2twZXZYRG8xUVdsWmRtTlUzdlZtSmd3T29BUkpNY2xZbVBLZjFRZGJoMjJkbHBhS0ZEdTFFRE41VmZ2SWFkUWV6TA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XNmVHUEtKTlZTejlGZVJlM2t3RVB0RUh6VTI0S3F2eExBQkNSLU5xTm5iUjJkbzE3SXBvWVRMdmllaGZzUHpqMml0T0RBaGxGYk9wY1ZxUEJvcTZLNlBhT9IBeEFVX3lxTFBGVXJEc0I1MmY5ZXlmblpWNWVubngxYmVSS3JQS1R4akptdDFnWjdCNFhSMndJTS01LWpVSnBqc0JVOE9UM19PR0VBbG5EQTQzeDNQU1YyQ0Q5NlhWVVZVMU5PY1dFOUlVa1JHS3BIeTZDN0sxTHZnTg?oc=5",
      "lang": "ko"
     }
    ]
@@ -276,17 +262,17 @@
      "lang": "ko"
     },
     {
+     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-14T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
      "office": "CBC뉴스",
      "publishedAt": "2026-12-14T17:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBld2ZuQW1jWXUyNUpMaUUtWjh5U3RfajdyaFJkUklXS0ZvLWR4bWpSbHB1akpwQTJUOEdRTC1ZZU1kc19DbTVIOWJGR2RYT3Q5NU5OQm9XVm13YlpadnlBNVpqME0wT2lJ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
-     "office": "매일경제",
-     "publishedAt": "2026-12-14T09:17:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VZnZZNzZRc3BiaE9FX2pqeUpPdFpCM1pTaW1IcURjY25vN0FtNkM5OVVoUUlHQ0ZadUgzTWFrWWpLakduUDFORUo0S3JrdF9mRFE?oc=5",
      "lang": "ko"
     },
     {
