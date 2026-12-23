@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T03:17:20+09:00",
- "count": 46,
+ "updatedAt": "2026-12-24T04:17:37+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "미국 증시 동향-스페이스X, 앤트로픽, 미국 희토류 채굴 기업들",
+     "office": "로이터",
+     "publishedAt": "2026-12-24T03:45:46+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2861387",
+     "lang": "ko"
+    },
+    {
      "title": "R&D 자동화 51% 껑충... AI는 AI 개발을 어떻게 바꾸고 있나",
      "office": "TheMiilk",
      "publishedAt": "2026-12-24T02:56:25+09:00",
@@ -77,13 +84,6 @@
      "office": "로이터",
      "publishedAt": "2026-12-24T00:49:40+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2861097",
-     "lang": "ko"
-    },
-    {
-     "title": "[딘독] 앤트로픽·스페이스X 공모 흥행에…미즈호, 日 개인 대상 美 주식 공모 확대 추진｜Global Money Club",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-24T00:34:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GR1ZMX0dGTFRRcWxONnpTa3Q2dDdsNUl1S1I5UHZ6NXN3ekVpTDNULTAtaktDRjZNbG5sV3Q1eVNGOE1MSXk2MDJHTGplVXZqOV9IeEdfXzRxdGc?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-24T03:19:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459715",
+     "lang": "ko"
+    },
+    {
      "title": "삼성가 삼남매 주식 65조… 이재용 39조 1위",
      "office": "국민일보",
      "publishedAt": "2026-12-24T01:28:00+09:00",
@@ -190,13 +197,6 @@
      "publishedAt": "2026-12-24T00:40:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/023/0004017262",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전자 배당 받으려면 28일까지 사야",
-     "office": "조선일보",
-     "publishedAt": "2026-12-24T00:36:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/023/0004017234",
-     "lang": "ko"
     }
    ]
   },
@@ -206,10 +206,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "외국인 매도세 꺾였나…삼성전자·SK하이닉스 연말 반등할까",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014403997",
+     "title": "엔비디아는 반등했는데…SK하이닉스·마이크론, 뉴욕서 이틀째 약세",
+     "office": "녹색경제신문",
+     "publishedAt": "2026-12-24T02:35:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVci1icWhEenh2ZkhObTNqSGdFNlN1djRmOGVjd3ZVQ1Z0d2RjQkJfbzlWalcxOGNHb3czTjc1cmdoV1FPYm51SXVDTTRiQmZiRC1QOWpaUm5rX2gydHdxVGNaMmViTUdC?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스 100주에 배당금 169만원 들어온다는데…15조원 넘는 배당 또 남았나",
+     "office": "데일리25",
+     "publishedAt": "2026-12-24T01:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43cDRyNzNYVmRUMkNieXNUVEhLN0lldFI5OEpiVXpNeHltQ0F3WjJXZXNURF9ac3RKNzBaR0M2d19USnNqSFVFMENBYW82UXZ5Q25TQlpZUmxuVGc4RHEzYlVpZ2tMSEVRNWUzNnNn?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[경제 PICK] 삼성전자·SK하이닉스 10조원 가까이 던진 외국인…14거래일 만에 돌아왔다",
+     "office": "데일리25",
+     "publishedAt": "2026-12-24T00:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5",
      "lang": "ko"
     },
     {
@@ -220,10 +234,10 @@
      "lang": "ko"
     },
     {
-     "title": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투...",
+     "title": "외국인 매도세 꺾였나…삼성전자·SK하이닉스 연말 반등할까",
      "office": "뉴시스",
      "publishedAt": "2026-12-24T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014403984",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403997",
      "lang": "ko"
     }
    ]
@@ -276,6 +290,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[마감영상] 12/24(목) 관심종목 6선 — 엔키화이트햇 10만원 안착 시 돌파매매",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-23T22:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk4zd3JMRW9CWGFfWXJDNFoxSnFnYzNoUERsbENCc3F5WXV3blJtckthbFE3R0N3bERScTUxWlRJajZWc08ybTdVM19majJYd1EwTHlBcTFXb0VVQmlWZ1ZZMVhJd0taZGstT3RSZUQ5cFRqUG00TGNKb21CSkh6aFBMTnN6NUhGQXpXNjUyZjI?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔키화이트햇, 시총 1조 돌파...PER 250배, 美 1등 보안업체도 제쳤다",
      "office": "디일렉",
      "publishedAt": "2026-12-23T20:02:49+09:00",
@@ -302,13 +323,6 @@
      "publishedAt": "2026-12-23T14:21:50+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IaGhITm1IaTZqZmxNQ0M0RG1lY01kOU5PTl9TeDlTSjA5dmt2T1E4RkZnN2pUNG4yeldTTDlsVEdPSTZWUnVtamFRTQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔키화이트햇 한때 10만원 돌파…오후 9만5400원",
-     "office": "잡포스트",
-     "publishedAt": "2026-12-23T13:58:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11UDVYUUNkSjJBdFRMRUZwZU5LT2paUkVObkMzNjNIRzZVWmprZ01tNktfQkpKUzBKMGJJNHhJMFNlNzE3UXV2dmVwNy1FNHFxNnpoQVRteWZoeURLa2lIVUMtUWZTZWN3VnF4bm5B0gFyQVVfeXFMTzItYTZ6UW5SRXlhMzRQZHZobURSZzJNck40WjJnSUlfNGdUbW1SUlRHUWIwV3FMMXFJMW0wX0pLZzlSUGcwemNHVE1Nb2owNUNFTWhYQVhKY3Q0TnRFSzQ2bTd3ZS1iMS11S2JJWnFYcmtB?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -322,13 +336,6 @@
      "office": "핀포인트뉴스",
      "publishedAt": "2026-12-23T16:35:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UZkJ0SHBnY1NXTmlSbkdzV1M5WUhDbm91TmdCVjZGQm1TR2FONkZFZGI2ZFdFc2dxY3p1YmdQZTF2NGRYZ1lCY3Z5bk1ZYXRPSnJQVGNxRi1ZQS00R2M5QXRnTFVmQzd3aWVCQzd6SHZYSWPSAXdBVV95cUxOYzRmTmVCQmFZb2Y3Z0RXOVN4bWczMk85bS14R2E3MXVTUXBrVjZTaFNKdDl3R1BqQm4wSHVFZVFkTEdUT0l0dDRZRVV4QUloaEdJbkdJRUJtS2ZSelhDZ2NYdlZEMEZMdkNCVEEtWjJFY1paLUtPQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[거래소 기관] 삼성전자·SK하이닉스 집중 매수…삼성SDI·삼성전기는 팔았다",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-23T16:00:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yNS1XN09rdlVnV2ZOWkRDM1VSNnFxeDl0UV9ldWpobmpsdTBBZUw2NXM1V3dBdFBhcUtJRjRuVkJoVVhUcFEtZ3Y3dDhQZHFNd0JsQURrcTJ4MW1xQWZ4YlNBc0Q3Yi1GX0p1eXhuLW4tTUXSAXdBVV95cUxNWGtBTlZ6OU9MMmFBNGdXMzMxLUtfalFPYU5QX0VnNFZYRVoxUURqWUNxZnY4OHBCZ1ljZzBaRXY3YW1Pbmxla2ZUM1N1RnFTT3NUTzNSLUlkQTFoU0ZYVkZaU1RwU0dsYkRxT0JtaFlNc3NLZ19YTQ?oc=5",
      "lang": "ko"
     },
     {
@@ -351,6 +358,13 @@
      "publishedAt": "2026-12-23T15:25:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ySlZEOEZSN2hzSV9jNzdudlVNVXgzeGpRQU9yWDZJQTIwRExCMldiMnZ1ZE1GVVcxX3g0SGpXVGptclQwcFNGMTdWSFBGcDhkNEpjVmVKQk9BTXl3YkVfMEMzNVFTMDJlVUE?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "삼성전기 '중-일 갈등' 기회 삼나, 장덕현 'MLCC 세계 1위' 일본기업 희토류 리스크 공략한다",
+     "office": "비즈니스포스트",
+     "publishedAt": "2026-12-23T15:05:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WbmFGbzV3WExRQUlIZUhta0VNNTBURzJiQ1N0empWSGNEdVRKN09UQXVMQi1feFBSVEcyalFUYVRTQWJxTGJ6dU5mZlFlZk94R1A2Q2IweVlDNzRSYXlmc2t1amJuR3Z2QTdQWE5BZkYtOVk?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -359,6 +373,13 @@
    "code": "068270",
    "market": "KR",
    "articles": [
+    {
+     "title": "EU 11월 의약품 허가 공표… 셀트리온·삼성바이오에피스 3건 반영",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-24T03:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVFyc1Ffa0U2dGZPc01Qd3pCeGdTbXpWalZJZV9UcjNjWk9adkx6SHBPZElVRzRpNFV0b1BldDJTUm12YUI4bGtmQVdidWZCLXd0b1dVTXpZbWo1elJQUlFRQ3pUNWg4cW1Ha0FyTktLa0RkZkxVUURLV1dkOG4yWkt3?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "셀트리온 항암제, 유럽 전역서 처방 성과 기록",
      "office": "한국의약통신",
@@ -385,13 +406,6 @@
      "office": "CEO스코어데일리",
      "publishedAt": "2026-12-23T17:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TWWlRdERSZVIwSlFfSXZ2M3RMMG43dVlXYVZMM0JROWswVXpsdDdYTGJJNEtsT3preVN0bFpSS3MzaTZ0YmpTZFNDcXk4UVBRMXFqNTl1dDBkdXJXRG9zMktJdzFsOUE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온 '유럽 처방 1위'의 역설…글로벌 매출은 뒷걸음",
-     "office": "포쓰저널",
-     "publishedAt": "2026-12-23T16:02:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YN3pCc0JLeUxRcWpZalFiSlFIM2pJYkZWZkJzVGhmLWpCQXdQWGZqbHdwYU1MZlVxeHlhWkR6TlE5dmJ5bVBEbGdCOFFibXJNX25sdWQ1ejNESnZjQW40QkozdzI?oc=5",
      "lang": "ko"
     }
    ]
