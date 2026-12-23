@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T19:17:04+09:00",
+ "updatedAt": "2026-12-23T20:12:04+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "지캐시 840달러까지 폭등…앤트로픽은 왜 지캐시에 주목했나",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-23T19:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wUXNUbDdMVHJhekxmMHV2YVEtajRuMEVzcXViclBxUEZLcnN0ZEpFNWd2UGFoWEF6bEdVNDk1V0NDdzVCX0RONW1B?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 내년 여름 ‘AI가 AI를 키우는’ 모델 노린다",
      "office": "천지일보",
      "publishedAt": "2026-12-23T18:51:57+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-23T18:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JbmZNWWp5M2x0elJhT3NIMFRXVl9KWFR5bHY0S0dyNEtYeFJHWnJGNWJIR0duZjRHV05GdU9XNF95dGh1STZhX2Y3Rk41d1ZHd0U5SGdyRWwzT1BwMkFEWjlEY05XRmtwSHRDSnR0X3ZfMTA?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\"",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-23T17:59:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBONmxYVDFfd01tVk0tZFhxMV8yY0d6Qkk1ZkRWbWM5d1g2VkZTN0pqTFB5QXlpbnRqTVVwX2tJXzRLNlpuX2Q3eXFoN3YxckY5Uk1WUmtGd0RPVDVWZWVEZkhJX0wxVHE2Nnc?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,20 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[TODAY엔비디아]고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑",
+     "office": "이데일리",
+     "publishedAt": "2026-12-23T19:59:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3dDTXVpZHFydVNpMFZ2SVZVQ01ERE5jMGFTYVlyRTF1WlZRQllTWTNkbjRJR3RreUxTVXF4c043cjlBT3FPREhMVkNkbDZmVEZYS29CZnJNZldUR2dydFE3VDZfMTNsbkFjWGpBbmlIVmVEZzMwMDJ5aFVBb3hjeg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "미군 공격한 이란산 드론서 엔비디아 AI 칩 발견",
+     "office": "OBS경인TV",
+     "publishedAt": "2026-12-23T18:55:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oNVZyQlJuc2VGaFJrSjgwWThaMUdBcE9RVVVZTUlERUIzUEcxY05hRVRPUjJrT3Zzdi1VNFhMdG52bkxKemw4eTVzSFFrSzVyaUdsYmtVRUJxdDhRUy1GOVJrbDVQdnBlNkFPTWpR?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아 신용등급 강등…\"경영진 감독체계에 결함\"",
      "office": "블루밍비트",
@@ -108,24 +122,10 @@
      "lang": "ko"
     },
     {
-     "title": "엔비디아 반도체, 이란 무인기서 발견…미국 수출통제 허점 드러나",
-     "office": "제민일보",
-     "publishedAt": "2026-12-23T18:29:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iWmJMU3FkZkp1ME03cHM3cjNxOWlUR0JlQ0tyWWpFRkc0bTA2OGthLS1Wc3M1QVU4aHY5cVZZeGMtNmFIbHZWZ3IxRzFwRER4bm5MS2RrbVRaUDJFcHc5RjRXOU9aQ2c?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
      "office": "AI타임스",
      "publishedAt": "2026-12-23T18:17:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RWWhFZ01KUTdZTHc2ZWFBaDVLRlB4d09zSUtsSlVSNHQ4SUdfYUlUOFg2bXB3cHM4aXhUT19PTGRVU3NlVk9id0pJQ2tZajNmaXJkRjZpcjQtbDVLdTZxSXhtOUlmY3p0Tnc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "미군 공격 드론서 엔비디아 칩 발견…미 수출 규제 우회 정황",
-     "office": "스페셜타임스",
-     "publishedAt": "2026-12-23T18:10:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DV2VpZDNFX21keTNacjZOc2pwR2lQSFNUU3hVS2tzcV9SQWE5akYxQ2dCN3d6VTlyV2M3Z0RfMW53NS02QzQtMzZhUzFDY0NwblZYMFZjTFktSFlwR1p4ZFdNWUowU1dLcmF3WU85Q1MzRDQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "주식부호 100인 주식가치 18조 증가…이재용 39조 ‘1위’",
+     "office": "조세일보",
+     "publishedAt": "2026-12-23T19:15:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/123/0002396849",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자, 스마트빌딩 설계·인증 묶어 B2B 공략",
+     "office": "매일일보",
+     "publishedAt": "2026-12-23T19:14:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeTRQTEQ1eUYwN2RDNE1aazllQ0hvN0drMnpEdUJlQXJkTk1KYm1YNVhiR1duV0JYM0ZOajVuNWlDeEt4QktYV0dLbVMya0VBTVNHZnNmZWNoWlNxazUwaE1VN2M?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "에피스넥스랩 새 대표에 김용국 삼성전자 부사장",
      "office": "전자신문",
      "publishedAt": "2026-12-23T18:55:04+09:00",
@@ -197,20 +211,6 @@
      "publishedAt": "2026-12-23T18:28:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jbnQyQmRneUhlcy0zS0FYbVJ2OUtRMk54UnQxd1R3WXhtajBQZFZaOTJUZHhGdFFmOEN1RG9VNHNUSl9mRVVYM0Vkd0p1OUROX1A5RmR0UF8yaC1EZ0JpeTBnWjdQS2QxcFNj0gFvQVVfeXFMUFZ2c29Wbmt0c0EwNVA5Nzc1Vm1udmUtUVB3M2ZBd3lzTkRZVzR5OWViUHZPek9lVWZBLThUeS1JVGNXMXFFOEV4YjMzN1lieHRSaElaWkpjdUl5R0JQM1BaVTA2bXlvQTdkT1E2UFFB?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-23T18:27:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "더 똑똑해지고 더 밝아진 삼성 QD-OLED TV",
-     "office": "서울경제",
-     "publishedAt": "2026-12-23T18:09:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kN2ZsdndXQXZkNDdjRURaTTh3S3l5THNFa21aS3VXOC1TMnprLVRuZTM4OUpRZWRfZzY2d2JCdmN0eHJieUNUVDlCX0dHRlprNmfSAVNBVV95cUxNN09EcTgtQ2RDT1hJVkJuMUQtUXhGMkdiSXQxUWRTcnhyUXYtUFAyRHV5bkFlWmFfOUVTSnl3NFlZUEZvYUhPR3FOd1hTYmpES2FhWQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -219,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "실트론 매각 ‘숨은 조항’에 하이닉스 발주 36%↑",
+     "office": "뉴스톱",
+     "publishedAt": "2026-12-23T18:53:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzcHZHSElMM3M0UFNzZnkyZjdxd2kyZWxRVlVodEpPTnB3SG5UbTVteW4wd09rbkJ4ZTJfXzR5VHFHSHRWeGREZnlfTlVmbFZSTmp5YnhDOU1CbDRad3c?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "삼성 이어 SK도 미소금융 재원 800억 출연..SK하이닉스 720억",
      "office": "한국정경신문",
@@ -245,13 +252,6 @@
      "office": "컨슈머타임스",
      "publishedAt": "2026-12-23T17:29:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41dEh5RGZ3UDNUa3hxQjBpbDloY290QVNmSzhTb1VGUERfZF9xbEZpeFEyeU9XQk9oWGFQa3JaQjRBdU1JemFLeWVOdkNCYXk5TkNKTVFYa1licERsZTJTMlY3M0pITDFCR3c?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "최태원의 SK, SK하이닉스 등 7개사 미소금융 800억원 출연",
-     "office": "팍스경제TV",
-     "publishedAt": "2026-12-23T17:26:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxWXZTZkt5LTduOGlPQWo2N0w5LVNHTjI5bXpNZzBDMm1pODFhQmNQNGowSURpLWx4bHZhU0hIdGhQOEtMcHlaSkc5NUxra2VOb2FsVUdUclhvQks5SFhUNF9fNlNNZ00?oc=5",
      "lang": "ko"
     }
    ]
@@ -304,6 +304,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "엔키화이트햇, 시총 1조 돌파...PER 250배, 美 1등 보안업체도 제쳤다",
+     "office": "디일렉",
+     "publishedAt": "2026-12-23T20:02:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43MVZraEViamhHbjlRTThBbnhzYlhmdmI4anVkTGxhMGVfRDQxYlltX1Q5UjRTdDAzelpaSzU0MFRIZy1TWm05RnJJTnpZMlBPLTEwWndEUFJRM1MwSnpwcE94VktnUQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "23일, 외국인 코스닥에서 엔키화이트햇(+13.23%), 알테오젠(-0.11%) 등 순매수",
+     "office": "한국경제",
+     "publishedAt": "2026-12-23T18:35:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pOTgxdFZkVHZwc09nZ3hwbm5peXdJb2ZzVXJnb0lwQlEzcHV1Nm5nWjhXT29NcDZJS3dYV0NWY29WZjVhZDk5U0RHT1d5LVlaR1lHa2VPMnZpQQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[코스닥 기관] 엔키화이트햇·안랩 담았다…엠디에스코리아는 대거 매도",
      "office": "핀포인트뉴스",
      "publishedAt": "2026-12-23T15:55:55+09:00",
@@ -322,20 +336,6 @@
      "office": "잡포스트",
      "publishedAt": "2026-12-23T13:58:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11UDVYUUNkSjJBdFRMRUZwZU5LT2paUkVObkMzNjNIRzZVWmprZ01tNktfQkpKUzBKMGJJNHhJMFNlNzE3UXV2dmVwNy1FNHFxNnpoQVRteWZoeURLa2lIVUMtUWZTZWN3VnF4bm5B0gFyQVVfeXFMTzItYTZ6UW5SRXlhMzRQZHZobURSZzJNck40WjJnSUlfNGdUbW1SUlRHUWIwV3FMMXFJMW0wX0pLZzlSUGcwemNHVE1Nb2owNUNFTWhYQVhKY3Q0TnRFSzQ2bTd3ZS1iMS11S2JJWnFYcmtB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "코스닥 '하락'...펩트론·안랩·엔키화이트햇·AP위성은 '급등'",
-     "office": "초이스경제",
-     "publishedAt": "2026-12-22T16:27:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5M0hEMzhXSk5oU2pDLXFNS3owNXFodngxN0xlUll3WWhpcVB0cjdTOFJKVFp1eTZkSGpsT0laN0FWQ3AxSGNHWmN2Qm1SakpmU01iektNcVBVMElWMGhpaUtlYWRRaklJMGJLdEkza9IBc0FVX3lxTE5oaHFzQlhBTS1nTU1fV19qX1RncVJ0YTFzVGM3dlRKVHFZMlFHRmhVZGZNakZQZ0ozd3ZqbWo5c2hUQ3djMmFKU2ZabjlZQmQ1Tnd5bVUxVkFZcVdFY2dlWG4tbEE2eE5BOU9feGVCUkxqazA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔키화이트햇 주가 공모가 대비 426% 상승…SV펀드 635억 회수·보호예수 해제 임박",
-     "office": "톱스타뉴스",
-     "publishedAt": "2026-12-22T14:09:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tb1pRV3ZfV050RlZGTThjaTN5S09VQi10STBLcHk3eUlDeXpfelgyMnowMF9WY2psY1Q0VlFCckQ5eVg3SDd6Z01DQVgwNS1vTUpaMmp0WUdfTTIxdUtjajhzaTBFX1FZSWtaeWRpRUVrQQ?oc=5",
      "lang": "ko"
     }
    ]
