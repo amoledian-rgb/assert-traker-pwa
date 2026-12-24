@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T09:19:19+09:00",
- "count": 47,
+ "updatedAt": "2026-12-24T10:19:00+09:00",
+ "count": 46,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,38 +52,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "앤트로픽, 11% 뛰어 시총 2조달러 복귀…'AI 통제' 경고음도",
-     "office": "마켓인",
-     "publishedAt": "2026-12-24T09:00:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16ZG1ScTFzTTZIUWtqWEFBcnNnVWFSbmcwWU1PMHhtNWM0cFB4S19CRTNyZ1JYVTlRNjV1dkFNOGpxSm9hS09aNC0ySllnR2JodUVFazItdFJocDNSMnpRYnh1Q3pnRDhXdFRrSEVkb2pSV0U?oc=5",
+     "title": "\"말만 하면 컴퓨터가 움직인다\"…오픈AI·앤트로픽·메타 음성 AI 전쟁",
+     "office": "유스연합",
+     "publishedAt": "2026-12-24T10:07:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXajZ6Z2E1TFZhejQ5VlNJaTZvbnFTSmt6RnpUQ3Bsa2xtY0g2dzQtcWw4cEZUMjZiMjVHekxjXzVCRkVMcUN3Z25ibTAybHV3NmNV?oc=5",
      "lang": "ko"
     },
     {
-     "title": "수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다",
-     "office": "한국경제",
-     "publishedAt": "2026-12-24T08:57:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQmhiaHlzdzhVY3VDRWJON1VOZEFWWnRqdWwyY3BaYVVVeWlhRUJXc3RiZ3ZNbkNTUnAtVDRJZEhDTDZ1clBSQlJ2THJ0NEljVEk1OVZOQk5Mdw?oc=5",
+     "title": "클로드 오퍼스 5.6, 수학 질문 절반 거부…앤트로픽 “보수적 안전장치” 논란",
+     "office": "테크42",
+     "publishedAt": "2026-12-24T09:59:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVGNNeTRMWFN1Yk4xa0o3dGZza2tVV1B3Y3FjbUZkbjZ1Q0FaS015MldmRUhoVUVyWXR4TC11ZURmeUdnMXpKWV8zanQtNFk0emJEeFBHVm5ZdE8wTjZIQy04Q3RiMzQyMVRjQmJlMDlSRVBVUVE4aTg5WlNmRFJRS0wzYWtVU1dudlBIUWpqbjEwNVAyY3VySkxEczhJUGlQaUY0MXRsbw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "앤트로픽, 하루 새 11% 급반등…\"내년 최선호주 꼽힐 것\"",
-     "office": "한국경제",
-     "publishedAt": "2026-12-24T08:38:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41dVRNU0dWWm1HSlp2V0dmUlNyM2NFcUd4VkppV2hkYkd3R2VYTE1KVlUwZ3hOUDVPbHNEaDVvSDA0LTk0SWpUZlkzOXlDMXctY21RaWF2MkVJdw?oc=5",
+     "title": "앤트로픽, AI 에이전트가 회사를 움직인다",
+     "office": "kmjournal",
+     "publishedAt": "2026-12-24T09:48:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sVlNYZ1hMNld2MjRCdDNUbnhFLXZoSXRXQmdLSHZXZUR2WXZfU2l4OUVxaWpGM3o2NjZoZERobFM5c3Zobk9TdmROMVkwTUlCVFJ4d1JZSjR2YWN6RzRsTjljbzJjanQ2QnVj?oc=5",
      "lang": "ko"
     },
     {
-     "title": "블록스트림 임원 \"앤트로픽 비트코인 연구, 대부분은 이미 검토된 내용\"",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-24T08:31:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sWk4yOHhHNlNabFdLcFF1QXBxYjZUaDNQT0JubUVPSGpMaTU5RXoyQnpSOVViMWFXRXljUHpnUFByN09ueC1WWWRaWXVlaTBpRS1ZRkRnZm9BbWJ6ZThXTmpZSlNQaEpLU2hOelhmdVlWTmc?oc=5",
+     "title": "인공지능이 발견하고 인공지능이 고친다…사이버 보안의 새로운 패러다임",
+     "office": "인공지능신문",
+     "publishedAt": "2026-12-24T09:29:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fdU5WLXI4X3Fzc1JOamo0dGswa1BLdWhKU2NMemxqY1RZZGNvc190aXhVTzYwMmNJME1WUGNibHl6Z0xOZVlwdDdyUlVtME9TbVVGNG9UMmxwNW1na0ZOMnozbl9lZ00?oc=5",
      "lang": "ko"
     },
     {
-     "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-     "office": "미주중앙일보",
-     "publishedAt": "2026-12-24T08:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kWFdXWXFkdG4tcU9MODg2cHVMYnM0Z2dnUXR0NExTc2ZiandWR2hMZzR4R1g0Z3BKeGFNUmt4YWVjVEYwTXloTzFRRlN2blJsMk9uSWQxMUwxYkRxNEt0WkNB?oc=5",
+     "title": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\"",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-24T09:25:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1N1E1WU5ud0pOS3JhX1NYVnNGNWl6ZmY1dmZfS0VjajVMb0dxSnVyMGJBNnFBWnY4bmQ1U0daaEJpNDRlMWhnWGhqSjJVQXRtekpqdXFXeDR2X2k1N2lqcVdaaWtVVTVIbWRlNl9rZEXSAXRBVV95cUxNOW5HanctOHI5MV94M0ZWblBzRjB1M29aVS1XbW4tSjNqa1RTN2RFMVVCNHplNW9abUt2c1NSdmFFdmJMNEdxVTNWNzJFaEVRM28yWFA0c0hral9OcTlJSlJfWEdBbmpRbi1ySFYwV2taWGRMNg?oc=5",
      "lang": "ko"
     }
    ]
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "NYT \"스페이스X, 내년 엔비디아칩 2500억달러 구매”",
-     "office": "미주조선일보",
-     "publishedAt": "2026-12-24T09:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNnkzalN5U29qNzhiRElUOUxjb2ZURFh3RXFvemM1WnFhOFVybXJSSWd1RFgwbkZZblRzQWJuNW41Wk15NGRLZkE0ZlFaazUxRFJhbFpXbzJrX19MeHl0SHgwR3ZNYmlFbHhfNGt1bzVWMHAyMlE?oc=5",
+     "title": "美 청년의 우연한 발견… 中 알리바바, 수출 금지된 '엔비디아 칩' 이름 바꿔 쓰고 있었다",
+     "office": "전자신문",
+     "publishedAt": "2026-12-24T10:10:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1za01WaUE4VmdmWU9ROGpqNTJVRlVCR2RrS28wRnNITWRZMGVRTk1nX1RZaG1GMnpKMVV4SXAzRHJLLU1OSG1jdE1fY0Fhdw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "\"엔비디아·코어위브 주가, 무시하기엔 너무 싸…재매수\"",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-24T09:03:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZQUdQSGdNbGNCQ2VnMXpYaW56SGNXcUxuNHBna3A2dHJHOTF3NUdYR3RQYXlaTzN0YkV5dFJlZE5nX0ZuazdQOGhKY0lHR0pkd2xZbWZ6Rm91Vk40OFVjWGJpb2loY0xrZTdyOHhSZkE?oc=5",
+     "title": "머스크 'AI 인프라 임대' 확장…엔비디아 칩 대량 구매",
+     "office": "코리아리포트",
+     "publishedAt": "2026-12-24T10:07:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GSkpBNVl6eEllMEs4TnpLRVhwd21TVFlaOTJlZXc4Y0lfNEY0aGVWalMwWkNxcENaZy1fNnVudzNiLWdmTWpKZFFNZnRZaFZrYjZyUFcxWDVKLWpUV0NBc2xoYmZZVTkyRjY4Rlc3Tzc?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[월가 콜] 투자의견·목표가 하향...엔비디아·이베이·익스피디아(12/23)",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-24T09:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EeS1QUGVac3ZOWEgwWmMwcmNUWFhRTjc1WHhmWFVrOEtOLS02djh5YTFSclpqai1rRU02b1FrbW1MVXJUZzUzTWRmNURnTmh6RjBmY2tHVlZaN21f?oc=5",
+     "title": "'그렇게 美가 틀어막았는데'…술 팔던 중국 회사, 엔비디아 칩 71억치 대놓고 팔았다",
+     "office": "아시아경제",
+     "publishedAt": "2026-12-24T10:02:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQXY3UUZLTFZIcEFMc0xhYTRRd01zRjVOWjdvSlluYTY2b1NqY3E4Ynp4Y2pQMktWYjQ5QW9LcVJXTHptcEdpRWhhSjk5M1B0cF83YUFPSWg3VUdCb0VjSg?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[서학개미 레이더] 엔비디아 주가 4.36% 반등…다우 첫 5만 돌파",
-     "office": "코인리더스",
-     "publishedAt": "2026-12-24T08:46:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EdTlkZ0I5NHl3MFh5ZnNRU0tCa0g5MmM5NkVxX3FaX0xKMVZhNFBMVk1fYWc0Z3J4c3k0UnhrSkJDaENJRHVDLTZ3?oc=5",
+     "title": "\"머스크, 내년 엔비디아칩 334조원 구매\"…젠슨 황과 '밀착 동맹'",
+     "office": "뉴스1",
+     "publishedAt": "2026-12-24T10:01:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52U1FCNVlFLUVqaFE4dE1paHRYRWl1ZUN1R05YeVZUSjRIQTh1MFBuTVAxT0lCcDBzcW81TENJc0dWeTY3a1ZsQ0Z2blN3TVZLQ3NoWlZZdTQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "'알리바바서 엔비디아 최신칩 사용' 증거, 일반인이 찾아내",
-     "office": "SBS 뉴스",
-     "publishedAt": "2026-12-24T08:39:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xVkhOcFMtek5BX0JqcGNwV1JYVTM4NV9iMTFuT2FJdFRHYUFnRV9HNWR4MXlkSDI5N1lNQ0g5RVhlT3hGaDhYeVJjZ25qZTVPWHFoaWtlYm9sRUlkLW5keE44emc3cnRGSnc?oc=5",
+     "title": "스페이스X, 내년 엔비디아칩 334조원 구매…엔비디아 연매출의 30% 규모",
+     "office": "생생비즈플러스",
+     "publishedAt": "2026-12-24T09:47:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JVHdDZTlWUndjQmlnSE4zdW5Ud1ZEVWpnQnNsN1JYVFc3b3U2WVVYcGtvYm5PSTlaRFZRQUM2SjJvdzJmeS1Dc2hFMkpDN2lBMmI0M2JPYUdPUHR2dXRDVWhwVHNOYW9ER1J1NQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,31 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[속보] 코스피, 1.34% 오른 5,293.32 개장",
-     "office": "연합뉴스TV",
-     "publishedAt": "2026-12-24T09:14:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/422/0000939346",
+     "title": "비에이치 ”글로벌 휴머노이드 빅3 공급망 진입…삼성전자·보스턴다이내믹스 이어 북미 고객사 확보“",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2026-12-24T10:08:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lcXFnZjNhSzkwR3pCck4ycjBBS1k4dzgxdXlmQ0JoblRUaDJTRWt5UFl6NWdiamJuT3NFcy1JYjVwY2NsR045UEdLdVgtTXEtWVRnbWFLdHZ5cHBfc2xZNHBhMzhIbExLUVFaTzBObWFhUUxn?oc=5",
      "lang": "ko"
     },
     {
-     "title": "18만전자·119만닉스 출발…'미중 무역휴전' 연장 훈풍",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-24T09:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/008/0005459796",
+     "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 반등에 '강세'",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-24T10:02:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazE5UC05aGFkTnJXMkNmMnZXQlFKZFhlSndFcE9PMXFRYmJTcHBORHVmRlJteE5CUXNKclJKcVM5QXpHcXc4WG51aHJ0TERyUm5oUnk5cEU5ckN4VmQ4b2o3ZnJIYWtwd1k0LTk2dG96eEdBY0MzRzZjVUp5a055bnI0TQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "美 기술주 강세에 삼전닉스 동반 1%대 상승 출발[핫스탁]",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-24T09:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014404277",
+     "title": "삼성전자, 4분기 매출 218조·영업익 127조 넘본다…역대급 실적 전망",
+     "office": "nbn 시사경제",
+     "publishedAt": "2026-12-24T09:58:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LVzQyWXEzRWxoU3BjRWJnWUlzeTZmeWxNbEN6RC1yOE9vSHFXMWxqdmdMNGhYSkpiUDVYQ0VnZnlRR0ZRUDNHQ0ZBUzVidG9FYzhKWEM1RS1SV1phWFpJTGpNdnF1YV9xaEE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "코스피, 1%대 상승 출발…코스닥 0.81% 상승",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-24T09:04:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/374/0000551172",
+     "title": "삼성전자 주가 상승 중",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-24T09:39:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvcGhmellwcVNLdEhVd1RlbUlTVkhZelFPUDFzV3JUVGpKTG5TTVNwcnRCWDF2NkZOZDlveEhVLW5idC00R1ROZnVzZU5mVTkxdF82S1lRcG5idUxv?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자 엑시노스 2700 공개…비메모리 반등 승부수",
+     "office": "스페셜경제",
+     "publishedAt": "2026-12-24T09:36:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zNWFuQ0M0MEZYRXBGa0F1VXBSYmlLaVlOTnFhNEN3aHFkUHdiOWExNU9VRVI3Zk4wRFRFbTRRb29FYmJmQXMzd0RpOFFqWm5TZ2QxM2FWeVBvRl9zTVNnQWZPUDFZSV9HTnFFRg?oc=5",
      "lang": "ko"
     }
    ]
@@ -213,24 +220,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[속보] 코스피, 1.34% 오른 5,293.32 개장",
-     "office": "연합뉴스TV",
-     "publishedAt": "2026-12-24T09:14:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/422/0000939346",
-     "lang": "ko"
-    },
-    {
-     "title": "18만전자·119만닉스 출발…'미중 무역휴전' 연장 훈풍",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-24T09:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/008/0005459796",
-     "lang": "ko"
-    },
-    {
-     "title": "“AI투자 넓힌다” SK하이닉스 13조 베팅",
-     "office": "한경비즈니스",
-     "publishedAt": "2026-12-24T09:08:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/050/0000114877",
+     "title": "SK하이닉스, 13조4000억원 AI 펀드 출자…중장기 투자 확대",
+     "office": "더팩트",
+     "publishedAt": "2026-12-24T10:09:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/629/0000565036",
      "lang": "ko"
     }
    ]
@@ -283,6 +276,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "엔키화이트햇 급등 뒤 숨은 변수...암호체계 교체 수혜 옥석 가리기",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-24T09:52:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSX2M5UG16cU1seUtBaFYySFNvRzh5ZmFJMzNSTkQtZVJZcTkyNDl6N1pURjNuLS1DeU84TF9GQ0wwT1hyVFFDdEx6Mmp3c1BwTmRFX0ZOc2NldW5jRlcySENIbUh0MVAySF91N0Y1ZlVueUnSAXdBVV95cUxOX1RsVFlsV2VZcEc1ZDkyRDFrV3NMRWM2aWxiTy1haXI2dDRyM2k5Zlh2czA4SXhhLW4wZ2pEZi1yd3BtRDVyZVREWWN0LW5tX0ZLQ1JEOHhneVdwdDdLcWZSTHRKX1AxZmJoWXFtY3FadzdoMDFCMA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[마감영상] 12/24(목) 관심종목 6선 — 엔키화이트햇 10만원 안착 시 돌파매매",
      "office": "네이버 프리미엄콘텐츠",
      "publishedAt": "2026-12-23T22:08:00+09:00",
@@ -309,13 +309,6 @@
      "publishedAt": "2026-12-23T15:55:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OX2l0dGxRTTB1MWNJSE0tNW5QTUV2Ni1aRjlrLVJTeERQdjN3MkYySVVUQmhTczZ6bGN3dmM5Wm9CMHMwbUlFbndCZ0xySE4ya0xSakZJUDl3MHBSRlhTT3dZREtxVG41VXR2TFk4VzJzbk3SAXdBVV95cUxQQnRlS2RkNklvT0VqUHRwUTFvb2tiOGZnM3QwY1RFWU1EU3M0VUpjWjlKLWFITjZweUx3LU5XRktnaGIwTjdSUnAzbFVpSVF0aW80Y1g3MmpwUWpmRTVCZUNSNFhrVkZnbVpmQWRCTnVkNDVodXk1SQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔키화이트햇 (0091L0)",
-     "office": "ThinkPool",
-     "publishedAt": "2026-12-23T14:21:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IaGhITm1IaTZqZmxNQ0M0RG1lY01kOU5PTl9TeDlTSjA5dmt2T1E4RkZnN2pUNG4yeldTTDlsVEdPSTZWUnVtamFRTQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -325,10 +318,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "코스피, 1%대 상승 출발…코스닥 0.81% 상승",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-24T09:04:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/374/0000551172",
+     "title": "삼성전기 주가 상승 중",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-24T09:44:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcGpLdlRaWF9WOThNbjB3YkxWVXljSmtQcTJCdzZycXVEY1FoRkVEMk16YlljdFhyY08tZWQyUjRma25xaUJWMlVuVkM2WXQ0dHFicDA2RGNvWm5fNUpVQjJQVE1qa0lUZXpQamlIUUZfakVW?oc=5",
      "lang": "ko"
     },
     {
@@ -367,6 +360,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "셀트리온, 내년 매출 7조 넘봐…신제품 가파른 성장",
+     "office": "PRESS9",
+     "publishedAt": "2026-12-24T10:01:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRFg5UVJRWkpvazdOVVBQeTVkbngwYjhqUGl2Szh4NnJIYW80UkdKQUIwaV9lb3JfUmZmd1dzV3h3OF8zMDVoejUzME1YVUVadG96Y1FCaUJIM1RNRVpHVEJIOGs2Zw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온 주가 하락 중",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-24T09:30:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HT1BMb1VFSnM5cXk4bnR3R0t1YWRSZFlhNUZ5MjZhalpXTjN3UklxQ3FYLXBlTTEtNWp3YjVHVEstVVdNaVhfUEc2X2VIZkRjX1gzV0JwamJ5NEoy?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "셀트리온, 삼성바이오로직스 제치고 매출 1위 전망…해외 직판의 힘",
      "office": "뉴스핌",
      "publishedAt": "2026-12-24T08:08:00+09:00",
@@ -385,20 +392,6 @@
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-24T03:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVFyc1Ffa0U2dGZPc01Qd3pCeGdTbXpWalZJZV9UcjNjWk9adkx6SHBPZElVRzRpNFV0b1BldDJTUm12YUI4bGtmQVdidWZCLXd0b1dVTXpZbWo1elJQUlFRQ3pUNWg4cW1Ha0FyTktLa0RkZkxVUURLV1dkOG4yWkt3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온 항암제, 유럽 전역서 처방 성과 기록",
-     "office": "한국의약통신",
-     "publishedAt": "2026-12-23T22:51:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92UWZHS0xuUnFVbHlSb1Ztb0doSk5nOEN1a2xDdkp5eGxpdDR5TEQ3X29XMTAxY1M5UmZBZGlfd012ZVhqWUswSDcxUmZ1VHZELUt5dTdsRll1TkZrdmlGR1R4VE81cEFmWkFz?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온, 유럽 항암제 시장서 베그젤마 점유율 30% 유지",
-     "office": "로이슈",
-     "publishedAt": "2026-12-23T20:59:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tamxNX0haZ1RhWlN2cnpFN0JsSmdXRGRFRzZaMDNiM1NxRXN4Ny1wakx2VjJPc183VUNzZmJSc1FubXBJUlhCS1hxQzBqWDJOTF94VTRQaEtiUzRFWlEwRmRsSGNxQW9GZkg1MHB2Qi1vSnAxdnphZ1NR?oc=5",
      "lang": "ko"
     }
    ]
