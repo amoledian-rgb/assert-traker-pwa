@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T08:19:13+09:00",
- "count": 50,
+ "updatedAt": "2026-12-24T09:19:19+09:00",
+ "count": 47,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,38 +52,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "앤트로픽, 미공개 AI 모델 8 학습 마쳤다",
-     "office": "스타트업레시피",
-     "publishedAt": "2026-12-24T08:00:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxTUQxVk5jVWd2TF8tcTl5QXZpazhEUlQ5Q1cwcEZwMk9VZTMzdWRYZXAyOG5PVld5NnoxOEJCcVh5MzJFckdzcDdnODdwNEpUVzBHdE4yaHNuelJ3TlE?oc=5",
+     "title": "앤트로픽, 11% 뛰어 시총 2조달러 복귀…'AI 통제' 경고음도",
+     "office": "마켓인",
+     "publishedAt": "2026-12-24T09:00:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16ZG1ScTFzTTZIUWtqWEFBcnNnVWFSbmcwWU1PMHhtNWM0cFB4S19CRTNyZ1JYVTlRNjV1dkFNOGpxSm9hS09aNC0ySllnR2JodUVFazItdFJocDNSMnpRYnh1Q3pnRDhXdFRrSEVkb2pSV0U?oc=5",
      "lang": "ko"
     },
     {
-     "title": "제프리스, 앤트로픽 '최선호주' 재확인…주가 10%↑",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-24T07:52:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lYVFFWjJmbFF2cllVMDBFX3d4RGlhV0tiWU1fQVFqeWYtMmNEZTF2UElXLVdlUGp6UjJvUVppMHp0WENHSF9aYkZIYjRhc0JTOTVPNl9ZM0xwZXFaYzdySFF0T1NRR05Ea05LaVhBN1_SAXRBVV95cUxQZlV0MnptbFVBdUVWQmQ5WTFHVXRLc2F3aU91Uzl2OVZ3S1RKTzk5M3NMRUFUT3dfNllkNks4VS1vQi1LYWJ1bzFGUUZJcTlSeV8yTlRUcWk1cnFnTXFweU53X1ZqZ2V3eEljNjQzSHdfZ0labQ?oc=5",
+     "title": "수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다",
+     "office": "한국경제",
+     "publishedAt": "2026-12-24T08:57:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQmhiaHlzdzhVY3VDRWJON1VOZEFWWnRqdWwyY3BaYVVVeWlhRUJXc3RiZ3ZNbkNTUnAtVDRJZEhDTDZ1clBSQlJ2THJ0NEljVEk1OVZOQk5Mdw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, 하루 새 11% 급반등…\"내년 최선호주 꼽힐 것\"",
+     "office": "한국경제",
+     "publishedAt": "2026-12-24T08:38:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41dVRNU0dWWm1HSlp2V0dmUlNyM2NFcUd4VkppV2hkYkd3R2VYTE1KVlUwZ3hOUDVPbHNEaDVvSDA0LTk0SWpUZlkzOXlDMXctY21RaWF2MkVJdw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "블록스트림 임원 \"앤트로픽 비트코인 연구, 대부분은 이미 검토된 내용\"",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-24T08:31:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sWk4yOHhHNlNabFdLcFF1QXBxYjZUaDNQT0JubUVPSGpMaTU5RXoyQnpSOVViMWFXRXljUHpnUFByN09ueC1WWWRaWXVlaTBpRS1ZRkRnZm9BbWJ6ZThXTmpZSlNQaEpLU2hOelhmdVlWTmc?oc=5",
      "lang": "ko"
     },
     {
      "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-     "office": "news.sbs.co.kr",
-     "publishedAt": "2026-12-24T07:49:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUR5NGZPTHdSVVVxaUN3aHg4VUJTeXJwek5HV2Y2Y3hWQy1VSUhfLXJTWXBCVlZmeWNvLUVHamJRci1HVjZsbWlwTXZNd29zY1E4bktueEllQ1BueWo0TG9UVTR5ZnA0NDhXRUpOUjJBMjc2TndiVEptakttYlpROEZzSFdsdw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 11% 상승… 월가서 최선호주로 주목",
-     "office": "IT조선",
-     "publishedAt": "2026-12-24T07:18:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOclMxZHV0XzNiZzBNMUUtZG91SjdHZTNxZmtac3ROdmk2a05XWWlkTERUUDZ3ZklydDI5NkI5T2kwQ3FjYmVfN25XSUF5dm1uSHVnTm1fX3RuQkp6Ykg3ZjltVmZMWk96N2NkZ2tvblHSAXRBVV95cUxOTVJucHBNR3NuLUhicGplUTFQU3hyZmlqTmxwSlNOcldJd2FkR00tZl9hYXdZVnU5VmQ5akNsYXJWenJhcGQ5WHVPenZfREROUW9rXzJtbENWdGdXZzVRWUVyMVJ6RFpXNTFvX2NiN1pfa295bA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "시티, 앤트로픽 목표가 185달러 유지…\"기업용 AI 성장성 저평가\"",
-     "office": "블루밍비트",
-     "publishedAt": "2026-12-24T07:14:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tSVBkSEtscmVPMlloNWtrOGVWSk1ReWRZRWhNMmk2RjIxYXgyU1piWWpYaTBDVl9pTHphTjhxa3JsMGtmT2hQTzlTLXFOaGhZ?oc=5",
+     "office": "미주중앙일보",
+     "publishedAt": "2026-12-24T08:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kWFdXWXFkdG4tcU9MODg2cHVMYnM0Z2dnUXR0NExTc2ZiandWR2hMZzR4R1g0Z3BKeGFNUmt4YWVjVEYwTXloTzFRRlN2blJsMk9uSWQxMUwxYkRxNEt0WkNB?oc=5",
      "lang": "ko"
     }
    ]
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "엔비디아, 올해 AI 기업 등에 93조 원 투자…투자 유치 148건 참여",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-24T08:14:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IT1JjeG52RFNfR0VkQmw2R3lkZHZLUFl1QUZGQTJvZ0Q5VVNrSmlYQi1JeWRkSFVrUXZOdmxHTmo0QWFLMnZrN3Z4UjlRY3FDSVJJXw?oc=5",
+     "title": "NYT \"스페이스X, 내년 엔비디아칩 2500억달러 구매”",
+     "office": "미주조선일보",
+     "publishedAt": "2026-12-24T09:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNnkzalN5U29qNzhiRElUOUxjb2ZURFh3RXFvemM1WnFhOFVybXJSSWd1RFgwbkZZblRzQWJuNW41Wk15NGRLZkE0ZlFaazUxRFJhbFpXbzJrX19MeHl0SHgwR3ZNYmlFbHhfNGt1bzVWMHAyMlE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "젠슨 황, 비상시 엔비디아 이끌 임시 운영팀 구성…승계안도 작성",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-24T08:13:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12NC1oVjFVcm9EZWVNNzIzVlEtc3JlWXEyUkZYY1NsNGNKUm9STDBIRVlib2NEeUZmOWI1VXVPMjJzT3N0cVA2ak5ubWFWZFF6NFd6TQ?oc=5",
+     "title": "\"엔비디아·코어위브 주가, 무시하기엔 너무 싸…재매수\"",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-24T09:03:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZQUdQSGdNbGNCQ2VnMXpYaW56SGNXcUxuNHBna3A2dHJHOTF3NUdYR3RQYXlaTzN0YkV5dFJlZE5nX0ZuazdQOGhKY0lHR0pkd2xZbWZ6Rm91Vk40OFVjWGJpb2loY0xrZTdyOHhSZkE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "스페이스X, 내년 엔비디아칩 334조원 어치 구매\"",
-     "office": "오피니언뉴스",
-     "publishedAt": "2026-12-24T08:11:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CTDhrTlpMM2dxdkVYeTItNnZuWThOMnFyZmZ4MWVfOXJRcjNjTnBIenJEbGliOFRxS2xkQ2ZVc3lHc3U0TUhVWV9BT0FlaE12eDBHal8xWFpGdlYyQUROUzNBaU01Wm5JQkNnX2h1NlU?oc=5",
+     "title": "[월가 콜] 투자의견·목표가 하향...엔비디아·이베이·익스피디아(12/23)",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-24T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EeS1QUGVac3ZOWEgwWmMwcmNUWFhRTjc1WHhmWFVrOEtOLS02djh5YTFSclpqai1rRU02b1FrbW1MVXJUZzUzTWRmNURnTmh6RjBmY2tHVlZaN21f?oc=5",
      "lang": "ko"
     },
     {
-     "title": "스페이스X, 2027년 엔비디아 AI칩 334조원 구매 전망…NYT \"최대 고객\"",
-     "office": "제민일보",
-     "publishedAt": "2026-12-24T08:08:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RTmhDQTM5VlVyWFdWZ3BRV2cwTzY0VUtKeWZaRl9CZ1I4YUxxMy1YdV9nTnIxUDdIRWpPOXpmczE0cmltLVdGbzk5THlCTGtGcXBrLU9zVDllLVFTa05fYzRWa3dNbEE?oc=5",
+     "title": "[서학개미 레이더] 엔비디아 주가 4.36% 반등…다우 첫 5만 돌파",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-24T08:46:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EdTlkZ0I5NHl3MFh5ZnNRU0tCa0g5MmM5NkVxX3FaX0xKMVZhNFBMVk1fYWc0Z3J4c3k0UnhrSkJDaENJRHVDLTZ3?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아 4.36% 반등…美 물가 3.8%·국채금리 5%에도 반도체주 강세",
-     "office": "베타뉴스",
-     "publishedAt": "2026-12-24T07:59:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12eDVEWXk4MVNkelJYTU5IN2dXU1pkc2FKN29rcjJ4N2R1NkNSM3pQRlNkekFYYmF0MUdIS2JuTmZLYjlBbnVVN2ZtVnFnNHJOMloyMGZKeXpwWUM0TnEyVHFRZ0M?oc=5",
+     "title": "'알리바바서 엔비디아 최신칩 사용' 증거, 일반인이 찾아내",
+     "office": "SBS 뉴스",
+     "publishedAt": "2026-12-24T08:39:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xVkhOcFMtek5BX0JqcGNwV1JYVTM4NV9iMTFuT2FJdFRHYUFnRV9HNWR4MXlkSDI5N1lNQ0g5RVhlT3hGaDhYeVJjZ25qZTVPWHFoaWtlYm9sRUlkLW5keE44emc3cnRGSnc?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,38 +178,31 @@
    "market": "KR",
    "articles": [
     {
-     "title": "KB證 “삼성전자·SK하이닉스, 자사주 소각 재평가 기대…배당소득 분리과세 확대 수혜”",
-     "office": "이투데이",
-     "publishedAt": "2026-12-24T08:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McTRvdElvM2JWZmsxQldQMnBRN01aR0FGM1FUd1MwZ3djZHhRa3ZLckZ0WG9vaUZ0VUhwYUxTd19WVUFPbkg4Wm5CZ1FYZGtTLV9HNQ?oc=5",
+     "title": "[속보] 코스피, 1.34% 오른 5,293.32 개장",
+     "office": "연합뉴스TV",
+     "publishedAt": "2026-12-24T09:14:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/422/0000939346",
      "lang": "ko"
     },
     {
-     "title": "美 기술주 강세에 삼전닉스 프리마켓서 동반 2% 안팎 상승",
+     "title": "18만전자·119만닉스 출발…'미중 무역휴전' 연장 훈풍",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-24T09:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459796",
+     "lang": "ko"
+    },
+    {
+     "title": "美 기술주 강세에 삼전닉스 동반 1%대 상승 출발[핫스탁]",
      "office": "뉴시스",
-     "publishedAt": "2026-12-24T08:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014404176",
+     "publishedAt": "2026-12-24T09:07:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014404277",
      "lang": "ko"
     },
     {
-     "title": "삼성 TV 플러스, ‘호두까기 인형’·‘난타’로 전 세계 30개국에 K-퍼포먼스 선보인다 – 삼성전자 뉴스룸",
-     "office": "samsung.com",
-     "publishedAt": "2026-12-24T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsdkdEWExfYVpVRWR2Wk9fVGwxaU9CMlpaSTNJSUhvbjYxbGVMMVp4SFhOYW1ENUlIOWZEVjg3YjZRekhKamhQNzN1Mzg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[연말기획/반도체 성과급②] 삼성전자 불황 때 성과급 위태",
-     "office": "자본시장뉴스",
-     "publishedAt": "2026-12-24T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UG12ZVZEWkU3cTRCbzJqeWxUaC00b2RqamllajlWWk0tUmpSUHpndU0waE1Oci14Z2p3Um02cnhZV2laNUdVRnZfbDNWZEpBaktyUDl3ZzNZQ2RNTGp1Um5kZWlvVHFB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[전날 애프터마켓] 삼성전자 오름폭 확대ㆍSK하이닉스 상승 전환",
-     "office": "이투데이",
-     "publishedAt": "2026-12-24T07:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtU1g1VDFHMUJKS1hwdi12WkgtSGJtb0xqRXdvQWZxa2N5Ujc3eXJzbl91M1M1bnE3YnN1bEUwQXY1MUtPMndibDJvSjVBWW8ySEVLUg?oc=5",
+     "title": "코스피, 1%대 상승 출발…코스닥 0.81% 상승",
+     "office": "SBS Biz",
+     "publishedAt": "2026-12-24T09:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/374/0000551172",
      "lang": "ko"
     }
    ]
@@ -220,38 +213,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "SK하이닉스 “내년 AI·반도체 펀드에 13조4천억 출자”",
-     "office": "KBS",
-     "publishedAt": "2026-12-24T08:13:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/056/0012319498",
+     "title": "[속보] 코스피, 1.34% 오른 5,293.32 개장",
+     "office": "연합뉴스TV",
+     "publishedAt": "2026-12-24T09:14:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/422/0000939346",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 쏜다",
-     "office": "데일리메이커",
-     "publishedAt": "2026-12-24T08:09:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iR0ItcWFkSXVBMk41Xzhaa1I2WXVHT3JjcU1MSVZ6S1F2UG1fT1JhOWV5d3dJT2dNZGR2Qm5ySHp1SmYwam16dGdBYlBTeUI0Ri00cGNlbUdiVzVnQUo3QkRVVGNwQQ?oc=5",
+     "title": "18만전자·119만닉스 출발…'미중 무역휴전' 연장 훈풍",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-24T09:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459796",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자…투자 영역 확대",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-24T08:09:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oQ0pzZ05wRV95WGxtdTNmbmY1dVJpQUd5SEUxOGdkZlFTVFVHTjRCcl83VndqM2t5b2xURU1SM0RHNGp6bzRsc0ZiTDFaVkNwNWRuYkNndm9JMG05T0tZUU1ZQVlIY2pablhHRFp4T3ZfcnPSAXdBVV95cUxObUk0dlNJcC1jRkp3WEItQlpRY1RETVNmQk1DY1VKZ3RQbXZFZ1dydmhoY3Q5TVlXXzdpck1oZnozaHhRUkF2MUFCQlQwNHd3R2RCbmxWUVdGd1Nydnk5djdBd0VpcGNxLUE2YnFqeGZOeHh0cUhmOA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 내년 13조 4000억원 AI·반도체 펀드 출자",
-     "office": "서울신문",
-     "publishedAt": "2026-12-24T08:08:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVm0zc3RXQm5vQktKRHJDQnJpb2JKMWQ3WXQyQWNiekdmSkpCNGJKNmlsVVlRbHBnbWFJRTN1ZWFDRk9sallfdm55ajAxYU8yYnlWcUhFWnNtWlVyZlZrQXgtSkllaGNyR3R0RF9SQ3lEVXU3SDdNQ2RNSQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조원 출자",
-     "office": "뉴데일리 경제",
-     "publishedAt": "2026-12-24T08:07:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oTi1nWl9kUjVYQl9XandUbHB3RmZhaVhsVTEzV3ctakNmNWlIeVU0R1JrdkZ1OWdvS2RxQnhLMkVTTUFqQUwtNHNNY2NETTJEOGVaYThFT1A5QnNLRl9ZNWJfZlg5X0N2VGZtV09DaTMyeUFiXzc1N0cwONIBgAFBVV95cUxObHg1NE5KcjZjZGNIVHNVb0JIbnBFSTg5Y0ZvYkxBd285aElFSjBlZkpqV2ladmhrajgwLTJWTkNrSVR1M08tMEFrMk9ZSFVVenNUelMyNzlBc1NqMFpzbjlfUkJCaHNXOXhLUDVRLWZiODd3OXpJVTVOSldxa1lXOA?oc=5",
+     "title": "“AI투자 넓힌다” SK하이닉스 13조 베팅",
+     "office": "한경비즈니스",
+     "publishedAt": "2026-12-24T09:08:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/050/0000114877",
      "lang": "ko"
     }
    ]
@@ -346,6 +325,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "코스피, 1%대 상승 출발…코스닥 0.81% 상승",
+     "office": "SBS Biz",
+     "publishedAt": "2026-12-24T09:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/374/0000551172",
+     "lang": "ko"
+    },
+    {
+     "title": "[2026년 결산/산업] 삼성전기·LG이노텍, AI 부품으로 성장판 넓혔다···10조원 투자로 미래 준비",
+     "office": "스마트비즈",
+     "publishedAt": "2026-12-24T08:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbGVKVVFYTnNVTURoSGE0NXE4aThTMlFUVzd2VWJYNkRfVHV2V1dralBBdDQwS08xemtWYlFRMk4tYmxKZURRaWhjNjlCNm9SY0otUTgzSUlpdUx1SWdtOVFyc2FVVGV0TGRjYw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전기·LG이노텍, KPCA쇼 2026서 차세대 기판기술 공개",
      "office": "매일경제 마켓",
      "publishedAt": "2026-12-24T06:10:30+09:00",
@@ -364,20 +357,6 @@
      "office": "핀포인트뉴스",
      "publishedAt": "2026-12-23T16:35:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UZkJ0SHBnY1NXTmlSbkdzV1M5WUhDbm91TmdCVjZGQm1TR2FONkZFZGI2ZFdFc2dxY3p1YmdQZTF2NGRYZ1lCY3Z5bk1ZYXRPSnJQVGNxRi1ZQS00R2M5QXRnTFVmQzd3aWVCQzd6SHZYSWPSAXdBVV95cUxOYzRmTmVCQmFZb2Y3Z0RXOVN4bWczMk85bS14R2E3MXVTUXBrVjZTaFNKdDl3R1BqQm4wSHVFZVFkTEdUT0l0dDRZRVV4QUloaEdJbkdJRUJtS2ZSelhDZ2NYdlZEMEZMdkNCVEEtWjJFY1paLUtPQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "반도체 기판업계, 12조 증설에도 공급난…판가 상승 장기화 전망",
-     "office": "녹색경제신문",
-     "publishedAt": "2026-12-23T15:41:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PaXM4azlfVjVFTTVJTW1tMnlwTFpSOU5zT2RrUm5pN0ZsRUs2Ty1lVzY3Qng4eWtUaGZJc01OMU8zUTFWemIxbml3dVpGZk1RckZ6Mm5RamVzZkF6Nng0TW92WTMwbnhP?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "'남의 집 잔치'였던 성과급···삼성전기·SDI의 달라진 연말",
-     "office": "뉴스웨이",
-     "publishedAt": "2026-12-23T15:25:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ySlZEOEZSN2hzSV9jNzdudlVNVXgzeGpRQU9yWDZJQTIwRExCMldiMnZ1ZE1GVVcxX3g0SGpXVGptclQwcFNGMTdWSFBGcDhkNEpjVmVKQk9BTXl3YkVfMEMzNVFTMDJlVUE?oc=5",
      "lang": "ko"
     }
    ]
