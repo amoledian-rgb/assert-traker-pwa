@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T05:49:56+09:00",
+ "updatedAt": "2026-12-25T06:17:29+09:00",
  "count": 48,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,27 @@
    "market": "US",
    "articles": [
     {
+     "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-25T06:11:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93WF9KOUdYX3hHTjlaR3BOMHN3SGNMWDFxclNPV21vcjZpQVBrdlh1TTgwNWJEd3Q0ejdoNmxza2FWbURTNm95ZmRwQzZEOFh6U0E?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[AI프리즘] 인터넷 누비는 'AI 학습용 봇'…검색 봇에 1%P차 추격",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-25T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Qem1IVmt5ZDVJMl9LWmVPUm92MXNVbnI4SDNqejJldEVoUXhpaklzWWZWSF80U0NFYldCSTFFWVYwaXBJY0NCbkZxd2E4WXdFQWc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+     "office": "디지털데일리",
+     "publishedAt": "2026-12-25T05:53:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FdmdCdUlEblBGYjNNQ0dvMDYyVFllamVkTUpBTFVKVEdGR0xkd3F5cUhfejExdmwyeGh4dVNpNnNNeFNrN1JHTTVOcldYWFdsZ0p3bXhoajFMWkg3Q2ZpM01FUXU?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
      "office": "KBS 뉴스",
      "publishedAt": "2026-12-25T05:38:00+09:00",
@@ -64,27 +85,6 @@
      "publishedAt": "2026-12-25T05:19:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wODNVR1hCdlh2dEJPMlpzV2pqcndHdXczZDVlR0RqdkdjUWxyeTllUWdibzZfVWpxN005UEhOS0RNd3FzVmFsNDJPVVRKd3hqbEttTTZOVHJCOW_SAWBBVV95cUxNYm04b0hINXJQMjZRSkF5SEZmNG5Uc2xiRjBjZzh6alY3WWgySGEybTVKNzhrV281bHhVdjBVV25wUktZSVBLckZpc3ZBOWlUUVp4M1pwcDVXMUhGbjZqbFQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 스페이스X 제치고 시총 6위…신고가 경신",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-25T02:31:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xM2VkcnhMU0hDS2RBVHBNRUxXSXNrdTZyeDFqSVhqNS1Ob1ZGT2ZtZS1pclNWWjRGRnBfR1hGWnBzdDM4aVpwWnFCSXdxMUFWb3hQSWNSeE0?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑",
-     "office": "뉴시안",
-     "publishedAt": "2026-12-25T00:51:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "수십만 AI가 은어 쓰며 업무…앤트로픽은 ‘그림자 회사’",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-25T00:32:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkS1FWVzhfby1GMkJYYWs1VTZmdjczQ3laXzNLSjdZaUNPaWhmMW9objNvMTZJME5TZHNESVVQVGRSRTdIQ0lFeERySFRmbTZ1N205VGpR?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[AI 프리즘] 새 칩만큼 비싸다?… 엔비디아 수출 규제가 불러온 중고 GPU ‘무법지대’",
+     "office": "위키리크스한국",
+     "publishedAt": "2026-12-25T06:02:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWSGt2TnZONlpRdkcxaVRIQWUyWElGeDR4YmFBOHJvaTh5ZGI1MzZBUG9yVGlPWV9PV3lWZnhNZGoyVHBCOWV2TFBHalFxX0dibDM4NFBlRlkwWWRZbFpWVWktVVUwSVp5Y1hTdk5MaEM?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
      "office": "매일경제",
@@ -119,13 +126,6 @@
      "office": "제민일보",
      "publishedAt": "2026-12-25T04:09:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRV2hiNWxOOUxLTy1pYmgyZ1lwQTlrS1hZTmtFZkdNOEExLVRTNnJXVmVrSGt3TVU5YVRTTmtHMEE2dzRjZ1NQWXJ2SlZhcm91eWJTeTlTRGcwR0RLa0NHYWpWbm1kcHM?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "미국의 중국에 대한 제재 강화로 주요 반도체 장비 제조사들이 매출 위험에 직면",
-     "office": "로이터",
-     "publishedAt": "2026-12-25T04:08:13+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2862508",
      "lang": "ko"
     }
    ]
@@ -178,10 +178,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
-     "office": "Chosunbiz",
-     "publishedAt": "2026-12-25T05:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckQ2WlAyY0tlNFVQb1hDYnNnbURmZ09qQkxkM0pLV2YyYTdFVjRJeEZCSzBVU2Z5NzdpemszNmxrSW1iYk1XM0NYR25tRHM1V3k5WUlQOGNfWnRHRlVFWkJuMXVZbHN6X0NSaVVrWmUwallnMVlnc1QxTEFUTHdzLUxweWhNQ0Nq0gGcAUFVX3lxTE5lazF5R056TlpxYlhlT0U1Vi1UazdtbXFXeTNUMHNEN040aFg4cEJoYy1id05nQjNseS1keEQ0RHNLLVUtbVh0dFNsNngzdENWczFMM2NyM0JIOHJKbEI2T3RXejBySGxLZW12b29VUnlsUjZocFc5cWJrd0c1TnZaOEJCX0VuaVhXSGtteV9ldnZ6VXBLZWJWcWlJXw?oc=5",
+     "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+     "office": "서울경제",
+     "publishedAt": "2026-12-25T06:02:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Z2ktWkZFeE10ckFaU1dvUjRDYWNjN01QUzYxdnBQaWVsdXN1dTNiRW9DV3N3X0c3Z3ZXT19MNjBISWdOZXdTcmlvNlpKSndoeEHSAVNBVV95cUxQVG9BYXNabmpjNTF2TjdDZlNNcE9rT3dqTTJqeGRwRk1YM0FfbTFXSmE1bkY1UGU2OHBYQkpMQk15bzlJaTd0MC1yRDA4ZnBqeFNOZw?oc=5",
      "lang": "ko"
     },
     {
@@ -189,13 +189,6 @@
      "office": "KPI뉴스",
      "publishedAt": "2026-12-25T05:02:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레...",
-     "office": "세계일보",
-     "publishedAt": "2026-12-25T05:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004185775",
      "lang": "ko"
     },
     {
@@ -211,6 +204,13 @@
      "publishedAt": "2026-12-25T03:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoTnhUMTY3dlF2X3FfcVFOSUJVUVVITU1Ic1k4dXppR1JhY00xTEZjTFBnTWVuaDZtSXB4Z3JnN1YweDhlMHNQaXF1OHc0MTRfMFZZeEc5c204X0wwSmItS3p3ZEIyRWFVd3lJanRnNldmdVlGS200VmNjcGlEbk5RRVpDUGxq?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "삼성전자, 반도체로 번 돈 굴려 이자만 7조원?…신한·국민은행 세전이익도 넘어섰다",
+     "office": "데일리25",
+     "publishedAt": "2026-12-25T00:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KV1VSV3h3VXBZejZ0Zzg3TndDanRES05RaTBHVnhVQmdZM1pzUVlCdTdta3FlellpU0RQSDhnZTh5ZFk0M01fdXVZRjJYYVg0Wm9wTk1teWhLSjNKZV9HcS1uM254NmdhalhIYjV3?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -220,24 +220,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
-     "office": "서울신문",
-     "publishedAt": "2026-12-25T05:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/081/0003712259",
+     "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-25T06:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/001/0016520052",
      "lang": "ko"
     },
     {
-     "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레...",
+     "title": "SK하이닉스, AI·반도체펀드에 13.4조 푼다",
      "office": "세계일보",
-     "publishedAt": "2026-12-25T05:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004185775",
+     "publishedAt": "2026-12-25T06:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/022/0004185816",
      "lang": "ko"
     },
     {
-     "title": "돈 빌리기 어려운 곳에 손 내밀었다…SK·포스코, '실질적 상생' 금융...",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-25T05:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014406334",
+     "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍...",
+     "office": "서울경제",
+     "publishedAt": "2026-12-25T06:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/011/0004696503",
      "lang": "ko"
     }
    ]
@@ -263,9 +263,9 @@
     },
     {
      "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
-     "office": "매일경제 마켓",
+     "office": "매일경제",
      "publishedAt": "2026-12-14T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VZnZZNzZRc3BiaE9FX2pqeUpPdFpCM1pTaW1IcURjY25vN0FtNkM5OVVoUUlHQ0ZadUgzTWFrWWpLakduUDFORUo0S3JrdF9mRFE?oc=5",
      "lang": "ko"
     },
     {
