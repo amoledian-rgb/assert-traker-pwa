@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T13:18:54+09:00",
- "count": 48,
+ "updatedAt": "2026-12-24T14:19:03+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "“인공지능 말고 초지능 써라”…美 증권거래위, 앤트로픽 상장 과정서 압박",
+     "office": "경향신문",
+     "publishedAt": "2026-12-24T13:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaURwYnBSbXp2Wmo3TnV4TG0xMTJ4X1A3MkVNU0tPaGE0LUNqdUpNMDJiSDN5cE42NDVJUVBKeDZsd1hnVGdCazVURVlwbWhVYVVCWURRNWhWZ9IBX0FVX3lxTFB6cDlLby11UkM2WVdkRWpBR0M0VVdsS0ZQN0dSUHBJcWxvQm1uMFRnRTM3bzhwRklxaGQ2aTE2aHFCdUtWTVJIOEllY3NiWEpBR0JmQmx1LWdrcGRlc0FJ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
      "office": "머니투데이",
      "publishedAt": "2026-12-24T13:09:35+09:00",
@@ -76,14 +83,7 @@
      "title": "최태원·노소영 재산분할 확정과 앤트로픽 AI까지 이시각 주요뉴스",
      "office": "연합인포맥스",
      "publishedAt": "2026-12-24T11:40:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YLXdKUk9VQ2hsb1JqTmVDNWtaSjR0ZUZfX3hySzlwNjBPS3ZwRFMxbjBxal84RmJXNmFBbVlrOXhjTjBSWjJ5SnJnS2F4a294MWdJVWxpRndCaHR4d3NRNnJ3UVdQWWVJblpwSlRoUmQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 연구개발 51% AI가 주도…인간은 관리자 역할",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-24T11:28:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IVEg5WnU0NG5vWkZmV19pUWdEQWZUT1FSRDFIbnlQY193UWRRZjl6eXMzT0M0WTRoRUZDQVE3dzItMVBBUHRNbEdRbTFtWGdfdDdleDFOYnVtODdsdlV3d9IBeEFVX3lxTE1CUWVaa29abkxEd3dyeF9mYnRCRzdpOVBmeFMtVzQ4eW9VUW1lVVhMNW1GRGNQWUpaek5xVDdpemZGUGFCZ2tKbjZjb1BHUFlFZjJ6TGgzLWlJVDNQdjhTYk8wbU1nZ29Ndm1leHpNMG1XU3RDeUNUNw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YLXdKUk9VQ2hsb1JqTmVDNWtaSjR0ZUZfX3hySzlwNjBPS3ZwRFMxbjBxal84RmJXNmFBbVlrOXhjTjBSWjJ5SnJnS2F4a294MWdJVWxpRndCaHR4d3NRNnJ3UVdQWWVJblpwSlRoUmTSAXRBVV95cUxPNTdFUk1pLUJvTnNkQWhwV0JiN3pQWkRISnBOUXo4SW9ZQWVzV1EtY05aelppaEJlVGlzVloxTndWdUJYbGIxNTVVY2t0MlE0S3h4OUdRYjM0Z29xaXNtZW5pTFRQRmlxRHpWZmFkMjQ1cnM1VA?oc=5",
      "lang": "ko"
     }
    ]
@@ -94,17 +94,17 @@
    "market": "US",
    "articles": [
     {
+     "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원어치 구매할 듯”",
+     "office": "Chosunbiz",
+     "publishedAt": "2026-12-24T13:33:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWU9lZ1NtM1lUX19aVkxtcW9XY09zU2JpRTRjZWI0MWpuVFNMdVRmYlU5TXg4UGk3M3BpcjlmTUlVcXE0UEd1Yi1IeExISkx2bWFWSmhwY3c2cjFjd19lOWRYSWt3bW5mZVdVM1hTaGxqLWpnaC1KM09EM0N4ZWU4UUc3WGlCZmpPUVBuZtIBoAFBVV95cUxQeVRaTWlmUFRwMW1ka2Q0LTEwY2hkZVRELTdoNTRodENja3FXblBwRGE1SXhVanVPYmxMT0JUOGFEVFc5TGh6Qk9TMUw5VXBVZFdHVC1OM1RHQy1zVjV5MnJPR1VyUG02R0ZNOEhGUkt1UFNCX1preVpjeWpRakNSNzJrRHpEOHJzMzF3R202WlVEWExNMndaNklybWpnX1lJ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목",
      "office": "AI타임스",
      "publishedAt": "2026-12-24T12:59:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXVkNvSkE1TFFzNEwyTmtwTzNTRmdweWYxUlBSVHF5dEEyZEVpbjl6NHBONDRZaURVVXV1NU5KcGNuYnRJTjQ5eGEySjd3N0VZMTVWSTBsZnRNVjdsTHF0bjU0UXFzSV9TV0E?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-24T12:46:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HUXJ4elhWZXhfWFhWclBlaU9MY25tZFowVVRyN0IwNF9NbldGNW55QXN1R0E2YUg3NHd0dW9VYmF6NTZBdVZCOGtWeWZkRGRVeUdXR1ViWHhRNEo5ckZIVVl4bUhIOUdUUnc?oc=5",
      "lang": "ko"
     },
     {
@@ -136,24 +136,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "미국 FDA, 머크와 모더나의 맞춤형 암 백신에 우선 심사 승인",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T22:06:38+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2859098",
+     "title": "글로벌 mRNA 암백신 개발 순항…삼양바이오팜 주가도 순항",
+     "office": "히트뉴스",
+     "publishedAt": "2026-12-24T06:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jREItbGtLSnZ5cWtnal9xN0tTM19kVnM1MzhXSE0ybHdzS3BEX3FpUmU2LVRpR1RWcUNKbTZjVnhhNHRvcll2cFZhQUJvR3ZwQVY2T0dHelhza1FEZExBVHR1S0FtblJyUGM4?oc=5",
      "lang": "ko"
     },
     {
-     "title": "미국 FDA, 머크와 모더나의 맞춤형 암 백신에 우선 심사 지정",
-     "office": "로이터",
-     "publishedAt": "2026-12-22T20:45:00+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2858951",
+     "title": "모더나 주가, 오늘 하락하는 이유는?",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-24T01:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oLTZaY3cxVU5mZHpfZDQtS2wzZUpWZlNsYXBzaGdfZ2hjcDNUb3UxRVhDVEhySTAzejNKdTFoSUZEenFGS0o5anEwRGlnZUpTbzJrbW9RMzB0RHRORG1jRjRFT1Y1U216dWhXWVpIUWx5MXZNWlRN?oc=5",
      "lang": "ko"
     },
     {
-     "title": "미국 동부 표준시 기준 오후 3시 30분경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
-     "office": "로이터",
-     "publishedAt": "2026-12-18T05:30:09+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2853538",
+     "title": "모더나·머크, 흑색종 치료제 FDA 우선심사",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-24T00:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQXdqdmJSZF9uRUhNSEphd3BTdFJQYTFYdlU5a0NuSDdYMC1YVmRTRkFuYjBScmNfWEk2eU5iSmNubnVpSURNQUZiR002N2VFdmdzdTJB0gFbQVVfeXFMT3VZNFc2cFBDVkxfeDNRdi1Xa2FkUmFzWkpoLXBYM0kwQ1dPMGZBMjNKeE5HbHUydjNPVXFWb1dmcmJPRlhDT1V6dzBDWXJqQnFyYmY4cUFZbDdCZw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "FDA, 모더나·머크 'mRNA 암 백신' 심사 착수…컬리넌 주가 급락",
+     "office": "바이오북미디어",
+     "publishedAt": "2026-12-23T23:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wdFpkeDkwWVY0VFBrTWZNVUgta1ZRRDBjOTFoNWtPN3RDMWNiTmxtZWZsQ1U2aVc3V0kxSUJRYkNjU1U4ZlVHWUN1aVVMRThVcVYyUW5B?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "MSD-모더나 암 백신, 미국 허가 여부 내년 6월 결정",
+     "office": "의약뉴스",
+     "publishedAt": "2026-12-23T17:43:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sSmloOG13M09yUkpCYXFqU1g2OHVNSi1VN2VtcERERVEyUWt5SWI0OFFiWnp0YXNMMWlBM1BQYVRqSUZWQkt0YS1nQ2Z0dnJDb21PN3BYRlRQYU9EaHJEOGdmc0d5MFk?oc=5",
      "lang": "ko"
     }
    ]
@@ -164,38 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성, 차세대 CXL 메모리 국내 출하 착수…SK와 상용화 경쟁",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-24T13:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11QUUwWFluQjdVMGhMMElhME5tRVdCaFdQNDhPOWNsS0RmYXdFYTZLSzVBSGx0TV9OVnFqREhaTy1fYUVxY0Zia2hKWmFEbFRZWFlpY09wdUx2aTlC?oc=5",
+     "title": "'삼전닉스' 언제 담을까…한국투자증권, 2027년 투자전략 푼다",
+     "office": "더팩트",
+     "publishedAt": "2026-12-24T14:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/629/0000565174",
      "lang": "ko"
     },
     {
-     "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
-     "office": "디일렉",
-     "publishedAt": "2026-12-24T12:50:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQlRlbzVCZnFrRkI5WWQzaGhVSi1kd0thNEJOeFlqV2M2VkdTNEZsd1gycmdXU19zN1lBamsxZEEtdmFKV05fLVVKUGx4dFFjN1l3TzdEcjY4cmN4VmVLOXFGekx5dw?oc=5",
+     "title": "삼성전자·SK하이닉스에 돈 몰리더니…27조 ‘잭팟’ 터진 월가 은행들",
+     "office": "한국경제",
+     "publishedAt": "2026-12-24T14:04:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92M1ZHVFk2eGE2VjNFWHdlNWRxbUlkRWEwS3ZKTzVhcm1sX056QThFeTYwMmRfUG5xYXlBOXQ4WExwLUFkeHgwZXNWRlFaNTJBcmVTV3BoZ3Z6UQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "김용국 삼성전자 사업지원실 부사장, 에피스넥스랩 대표 선임",
-     "office": "CEO저널",
-     "publishedAt": "2026-12-24T12:12:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SRGtVSV9RWnhuZWpwZ1NydGFpblFGbXhkQ28tS2U4c1lEdmhEQVlNbm9RY2oyV3dLQUdCdmgtUG5FYUNZSGdvS2ozeDdtZlozMkVGSlQ4UThJaWJqTENmVk1tblp5SWfSAWtBVV95cUxOQUEtSEdyakVQYmVnZ1p4Rkh5MElYN0hFbjJ4WlgyUnhQWVVUYy1ERmlJZ0RHbVNsdlQ5UUZPaTZuellHeGp1Vm5VeHhjOWlNcUl3d2gtek91OWg3ZTZXY1ZRTVhXWDFwUXdyOA?oc=5",
+     "title": "실적 호황에 배당까지…삼성전자·SK하이닉스의 연말 선물",
+     "office": "뉴스토마토",
+     "publishedAt": "2026-12-24T13:49:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2blBHNzU0c2FZeEpLdFJVSl9fb3EtTGVQblRkUjRDdnEzQjNWZUxzNjMzQlM2OGlBamhOZVlNdHJFLWRHQUljaWl2M3RNcUdZdDNrWTlwMGQ1SThYeGd1VA?oc=5",
      "lang": "ko"
     },
     {
-     "title": "첫 국가과학기술자 17명 선정…산업계 3명 모두 삼성",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-24T12:00:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15aHNWb1dKYW5wMmlIT3VxQWR6SWVsMWc5TmpJZ0lFbmxqbm1tV1pNZ0RWV2dmUlhUU0ExNzl4VGN1aHYwR0xqcjNuaTJXYzBnamJWWWU0aW5oaWdra2pOVzZhbEdzU1lBTFpnelVMQzg?oc=5",
+     "title": "접는 폰 기대감이 깨운 FPCB·소재주…삼성전자·삼성전기 뒤에 숨은 탄력주",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-24T13:20:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NnR0S01Sd2loZXp3eWZjbUYxQ19tbmI1eGFEVVRXOTlwdWhqV0g0bzhtZ095THVTZkVxSkdOYUhWTENNa3RORTB3dkVyRXhmRHF3RjllV3pEcWxuVmNldDh4N1V5bTBsLUppckk4M2kwMVnSAXdBVV95cUxPbWkxRDF2cmVrVTVyc2tZYXN3aHRXTHlWak92YzJZa3RYbWcwdVFFVzRkVEREdWFkeXhXVHB0cmtVQmhlM000QjNFVFYzWGpQSTY3UExNQ2xuOE5WdHY5d2RZMFdPSWg4eGI1bmJVeHI1ZWJjbzJwNA?oc=5",
      "lang": "ko"
     },
     {
-     "title": "삼성전자·전기·디스플레이 3인방 포함…‘국가과학기술자’ 17명 첫 선정",
-     "office": "이데일리",
-     "publishedAt": "2026-12-24T12:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd1llbldUdmpJX0ZUMjd0UmJGTzJJd2Ffbi1sa1ZGdHI0a3lhdzRLXzJrZFRtS3lwUlhTREZLMHE4bk1mUGx1aVZsX3B0TFhTX0FkdlVXbEZ2U1NYREZwczBoT3ZXNmN0RkpUbldENlhTQzF2TTVsbHlha1YzZ0xzZg?oc=5",
+     "title": "비에이치 주가 22% 급등…삼성전자·북미 로봇 고객사 확대 기대",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-24T13:11:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ibld4MlZVMEU3dEpxUEM2c1NwWm0yTm5oRzA2ekNWU3VUQ0JzQ1hrODNUVHppRl9ubUtRQXFWT0dsRzM0eTl2WGpKTjJTXzhfODlTLVVUcEVSMUJsUkwtbmJaVkpXV01IOG5veVRlUE1RZw?oc=5",
      "lang": "ko"
     }
    ]
@@ -206,38 +220,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성, 차세대 CXL 메모리 국내 출하 착수…SK와 상용화 경쟁",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-24T13:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11QUUwWFluQjdVMGhMMElhME5tRVdCaFdQNDhPOWNsS0RmYXdFYTZLSzVBSGx0TV9OVnFqREhaTy1fYUVxY0Zia2hKWmFEbFRZWFlpY09wdUx2aTlC?oc=5",
+     "title": "SK하이닉스, 강남 신사옥 추진…옛 르메르디앙호텔 부지 매입",
+     "office": "한국경제",
+     "publishedAt": "2026-12-24T14:14:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GYzhfMVR4NlpWS0s4U0MyYjA5MzllNkJiMU5mbjdUMVZQRTkteVpscWFabmx0ZjFFOUtrdG9Eal9yVUszMzZzaUVnc3pIMFNxanVWV3h0WFVNQQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자",
-     "office": "부산일보",
-     "publishedAt": "2026-12-24T12:59:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/082/0001413338",
+     "title": "'삼전닉스' 언제 담을까…한국투자증권, 2027년 투자전략 푼다",
+     "office": "더팩트",
+     "publishedAt": "2026-12-24T14:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/629/0000565174",
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스 “AI·반도체 펀드 13조 4천억 출자”",
-     "office": "KBS",
-     "publishedAt": "2026-12-24T12:24:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/056/0012319698",
+     "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남 신사옥 추진",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-24T14:04:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxamgzdzk4TEE5SGQyY1lPZUdDdURqeF8zdHFlSTctaVVsUlRVd05aek9DM1VxaDZyMWpQbWR6Mm9yc3dLVkVndDFZUGl5V2x4d0Y5T01zZ2NkLTTSAWBBVV95cUxPTzNYWWZJTkdCME9KVXdtX3VuanpYQ3JBUEhYbDBWR21pWm4zOHdITWJBOHlrd1lCcnhTVE1jS1MxUG0ycHlETTJVRWxjd19OdVFueU1EUENxLVZwRF8zR3I?oc=5",
      "lang": "ko"
     },
     {
-     "title": "올해 D램·내년 HBM…삼성, SK하이닉스 제치고 ‘메모리 왕좌’ 노린다",
-     "office": "인사이트코리아",
-     "publishedAt": "2026-12-24T11:43:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GZEpBd01HeHV0Ni04VXNfQUszUjYxV0NxcnM4cmlYWjB4cW4wWHB1c3ZzSzJXbU1sckhkZ3BTR0xjaDA5dFFycHJpNl9IMTBJeUpxVDRhVWh3SEFXODljVHp0VnE3NUdQdWxJdFNUNGVSVEnSAXdBVV95cUxPZm93RzRJeC02RHVQQlVYakl1ZnBfRUdYYjl2aENhVmZvenlaMmJuZ2cwYkQ0UVg5eXFrZmtyT1NpV1c3dm9GWDVPRUt0NzdRU0lkRHVYUUdPNEkza2tGOHZyNjkxdG05TEF3d1BPb2d4bm5GdG53SQ?oc=5",
+     "title": "삼성전자·SK하이닉스에 돈 몰리더니…27조 ‘잭팟’ 터진 월가 은행들",
+     "office": "한국경제",
+     "publishedAt": "2026-12-24T14:04:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92M1ZHVFk2eGE2VjNFWHdlNWRxbUlkRWEwS3ZKTzVhcm1sX056QThFeTYwMmRfUG5xYXlBOXQ4WExwLUFkeHgwZXNWRlFaNTJBcmVTV3BoZ3Z6UQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "114조 현금 쌓은 SK하이닉스, 13.4조 AI 간접투자 나선다",
-     "office": "마켓잉크",
-     "publishedAt": "2026-12-24T11:41:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oTFR2UExRZHc3SmhKa1hwdS1sU1ZfQW9VbldacjBtNV9RMUhwLUxySDgySFAtLW00VHdIWlpWcUlHWTlpTHVsY3NSazc5NGZueF8xSF9RRnhHZ1F0ekQxYnBJX3RHRUJoZVRnZ0x5SQ?oc=5",
+     "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자… 자금 운용 다각화",
+     "office": "천지일보",
+     "publishedAt": "2026-12-24T14:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbDNSNFRseHRyNnNmRjVkSlRjeEU3ZkFGamlPbW1memxZdy0tX09jN1VzTjNkZ0RYUUpUYU42TDlrd1NQQ1BoQnI0YTFFbjlzaW1lc1VFbS00bDN3eng5Z0hTcXhzR2tUNWc?oc=5",
      "lang": "ko"
     }
    ]
@@ -332,17 +346,24 @@
    "market": "KR",
    "articles": [
     {
+     "title": "'글로벌 투 톱' 삼성전기, 中日 갈등에 MLCC '어부지리'",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2026-12-24T13:53:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUb09aVmRDdVRQNlJKdDVPdTRTSm1PVXVRQk94YXZEZnhFdjZtTjgwMHJtZU1xMW1JN2xnNFV2aW5PMEgyMnAydWRiZDc2RzE1TW5uSDBkTG8yUkFRa3k5RlNxSm8yWEJhZlB5U3p4dUdXMG1B?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "접는 폰 기대감이 깨운 FPCB·소재주…삼성전자·삼성전기 뒤에 숨은 탄력주",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-24T13:20:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NnR0S01Sd2loZXp3eWZjbUYxQ19tbmI1eGFEVVRXOTlwdWhqV0g0bzhtZ095THVTZkVxSkdOYUhWTENNa3RORTB3dkVyRXhmRHF3RjllV3pEcWxuVmNldDh4N1V5bTBsLUppckk4M2kwMVnSAXdBVV95cUxPbWkxRDF2cmVrVTVyc2tZYXN3aHRXTHlWak92YzJZa3RYbWcwdVFFVzRkVEREdWFkeXhXVHB0cmtVQmhlM000QjNFVFYzWGpQSTY3UExNQ2xuOE5WdHY5d2RZMFdPSWg4eGI1bmJVeHI1ZWJjbzJwNA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
      "office": "디일렉",
      "publishedAt": "2026-12-24T12:50:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQlRlbzVCZnFrRkI5WWQzaGhVSi1kd0thNEJOeFlqV2M2VkdTNEZsd1gycmdXU19zN1lBamsxZEEtdmFKV05fLVVKUGx4dFFjN1l3TzdEcjY4cmN4VmVLOXFGekx5dw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·전기·디스플레이 3인방 포함…‘국가과학기술자’ 17명 첫...",
-     "office": "이데일리",
-     "publishedAt": "2026-12-24T12:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006430581",
      "lang": "ko"
     },
     {
@@ -357,13 +378,6 @@
      "office": "아시아뉴스통신",
      "publishedAt": "2026-12-24T09:44:11+09:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcGpLdlRaWF9WOThNbjB3YkxWVXljSmtQcTJCdzZycXVEY1FoRkVEMk16YlljdFhyY08tZWQyUjRma25xaUJWMlVuVkM2WXQ0dHFicDA2RGNvWm5fNUpVQjJQVE1qa0lUZXpQamlIUUZfakVW?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[2026년 결산/산업] 삼성전기·LG이노텍, AI 부품으로 성장판 넓혔다···10조원 투자로 미래 준비",
-     "office": "스마트비즈",
-     "publishedAt": "2026-12-24T08:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbGVKVVFYTnNVTURoSGE0NXE4aThTMlFUVzd2VWJYNkRfVHV2V1dralBBdDQwS08xemtWYlFRMk4tYmxKZURRaWhjNjlCNm9SY0otUTgzSUlpdUx1SWdtOVFyc2FVVGV0TGRjYw?oc=5",
      "lang": "ko"
     }
    ]
