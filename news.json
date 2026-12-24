@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T05:19:17+09:00",
+ "updatedAt": "2026-12-25T05:49:56+09:00",
  "count": 48,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
+     "office": "KBS 뉴스",
+     "publishedAt": "2026-12-25T05:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zV3dWellhVWdmQk03NUp3R2RsajJvS1NCeEwwRjZkYzVMbThBZzJqWlo2MEdlWkFEUGg1dzJGbnB6TEhYQjMzX0VtU05HQW1PbkZVVmR6RVFnYXM?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-25T05:19:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wODNVR1hCdlh2dEJPMlpzV2pqcndHdXczZDVlR0RqdkdjUWxyeTllUWdibzZfVWpxN005UEhOS0RNd3FzVmFsNDJPVVRKd3hqbEttTTZOVHJCOW_SAWBBVV95cUxNYm04b0hINXJQMjZRSkF5SEZmNG5Uc2xiRjBjZzh6alY3WWgySGEybTVKNzhrV281bHhVdjBVV25wUktZSVBLckZpc3ZBOWlUUVp4M1pwcDVXMUhGbjZqbFQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 스페이스X 제치고 시총 6위…신고가 경신",
      "office": "블록미디어",
      "publishedAt": "2026-12-25T02:31:01+09:00",
@@ -70,20 +84,6 @@
      "office": "중앙일보",
      "publishedAt": "2026-12-25T00:32:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkS1FWVzhfby1GMkJYYWs1VTZmdjczQ3laXzNLSjdZaUNPaWhmMW9objNvMTZJME5TZHNESVVQVGRSRTdIQ0lFeERySFRmbTZ1N205VGpR?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[속보]뉴욕증시, 엔비디아·앤트로픽 상승세…샌디스크 4%대 강세",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-25T00:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YcFJEX0VYUDJSSlBYZ3NEWDg5SmhnVElxU3FRSTgyMU1lbUtsQ2M2b0Y0aXU4Yld4eDN6ZzdJSC1kZzRnRkxMVWJSRzJFNEQwZ1ZUdDlIamV6c2g0N3BTSnZGelVoX1Jl?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 신형 AI에 월가 환호…도입률은 정체",
-     "office": "OBC 뉴스",
-     "publishedAt": "2026-12-24T23:49:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YcnFOekFaYWs5NWhfdHQyaHdBZWJBNUU4TVhVd01LeFE2TGNva01TeEFwRlN6TXV4aXIyTnBpaGkzeWV3dGpXSDBzTjB2R3VDa2p4QnJXY3c4V1FxZWlfRl9iem9GU01sU3c?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+     "office": "Chosunbiz",
+     "publishedAt": "2026-12-25T05:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckQ2WlAyY0tlNFVQb1hDYnNnbURmZ09qQkxkM0pLV2YyYTdFVjRJeEZCSzBVU2Z5NzdpemszNmxrSW1iYk1XM0NYR25tRHM1V3k5WUlQOGNfWnRHRlVFWkJuMXVZbHN6X0NSaVVrWmUwallnMVlnc1QxTEFUTHdzLUxweWhNQ0Nq0gGcAUFVX3lxTE5lazF5R056TlpxYlhlT0U1Vi1UazdtbXFXeTNUMHNEN040aFg4cEJoYy1id05nQjNseS1keEQ0RHNLLVUtbVh0dFNsNngzdENWczFMM2NyM0JIOHJKbEI2T3RXejBySGxLZW12b29VUnlsUjZocFc5cWJrd0c1TnZaOEJCX0VuaVhXSGtteV9ldnZ6VXBLZWJWcWlJXw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "인도, OLED TV 관세 분쟁에 삼성전자 고위 임원 소환…5%냐 15%냐",
      "office": "KPI뉴스",
      "publishedAt": "2026-12-25T05:02:13+09:00",
@@ -203,13 +210,6 @@
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-25T03:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoTnhUMTY3dlF2X3FfcVFOSUJVUVVITU1Ic1k4dXppR1JhY00xTEZjTFBnTWVuaDZtSXB4Z3JnN1YweDhlMHNQaXF1OHc0MTRfMFZZeEc5c204X0wwSmItS3p3ZEIyRWFVd3lJanRnNldmdVlGS200VmNjcGlEbk5RRVpDUGxq?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자, 반도체로 번 돈 굴려 이자만 7조원?…신한·국민은행 세전이익도 넘어섰다",
-     "office": "데일리25",
-     "publishedAt": "2026-12-25T00:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KV1VSV3h3VXBZejZ0Zzg3TndDanRES05RaTBHVnhVQmdZM1pzUVlCdTdta3FlellpU0RQSDhnZTh5ZFk0M01fdXVZRjJYYVg0Wm9wTk1teWhLSjNKZV9HcS1uM254NmdhalhIYjV3?oc=5",
      "lang": "ko"
     }
    ]
@@ -314,7 +314,7 @@
      "title": "엔키화이트햇 주가, 급등세... 이유는?",
      "office": "금강일보",
      "publishedAt": "2026-12-24T10:11:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MMzRkQ0F2TXFlTHNvaTFYQ2RjcHlSajBRbjZyVEFEV0hUU1pnZGlVbVhxWEdwV1p1UWVkU3dWc0JIZVIxRzhrZ3VoS0FjZks4N3FXUmpCNXJSQmNXOHE5bjd4eXNWZ2F4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nZzRpVklRSjJKTjV3c0RlMENvNzBWRjdFQUhWSlJ0bGFRdU9ncE9XMkJmUk5aMnJ2Qmd6YTMwYjJNaEtHTzBWVVhiU0trZWdmZE5ycXVYb2VLQWI0d3F4bFdzMl9wdlBEUVE?oc=5",
      "lang": "ko"
     },
     {
