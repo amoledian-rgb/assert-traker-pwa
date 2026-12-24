@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T00:19:01+09:00",
+ "updatedAt": "2026-12-25T01:19:09+09:00",
  "count": 48,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "수십만 AI가 은어 쓰며 업무…앤트로픽은 ‘그림자 회사’",
+     "office": "중앙일보",
+     "publishedAt": "2026-12-25T00:32:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkS1FWVzhfby1GMkJYYWs1VTZmdjczQ3laXzNLSjdZaUNPaWhmMW9objNvMTZJME5TZHNESVVQVGRSRTdIQ0lFeERySFRmbTZ1N205VGpR?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[속보]뉴욕증시, 엔비디아·앤트로픽 상승세…샌디스크 4%대 강세",
      "office": "CBC뉴스",
      "publishedAt": "2026-12-25T00:02:00+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-24T17:07:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1U2lMVlJ5THdYQ0lROVBHaWltalJnTXZ5ZERKV203UjdHaDBMamVadkVET1BSSjNrTmxKZndQY01nLV9qRUhBQ2VaY3RDZFZSRnZ0QTNR?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "클로드 코드팀, 장기 로드맵 포기...\"무엇을 만들지가 중요\"",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-24T17:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSmZwMmdSak1raWNyQlBwckZvVXZsQzhxcWU2a29ZbndEZjVjekdpQzh6TXVuTUJoQ0dXZjVWRFJCSWpXb0o4TGV4R0d0ZlE3cDVWWDZxbjdJTG43dTY5di1UdFlWYzZGOXc?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,27 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
+     "office": "한국경제",
+     "publishedAt": "2026-12-25T01:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUlRpNmhobG5sVk5zcTE4dzB5Snl1Y1FoS1ZTZjdWdS1RMy1PT2taWW82OThyY2ZYdV9jZUFiRFg1VDY5MVI4NmgtXzV3Uy1fTnk4WmxGUVVqQQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "뉴욕｜3년째 안 온 산타…엔비디아·SK하이닉스에 쏠린 눈",
+     "office": "OBC 뉴스",
+     "publishedAt": "2026-12-25T00:53:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "\"엔비디아·마이크론 팔고 '이 종목' 사라\"…짐 크레이머가 주목한 기업",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-25T00:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90bFdmN0tRLXpxLVpHYTVjTXJ1bVJPekltdERGcWhkMDZUb2tSRGhtYXpwRzVzcGV1YndnR0ZLNmswc1J6MGF5UWpsQmRXVFcxNWhQcGxvRmp5VVFGeDdPNNIBeEFVX3lxTFBEQjdUemlYTmFQNnlFQ3ZobVRram4wb2E2RE5zemxLdl83N0lpWFVybVBiU0FjaTdUbVhaTG1ZeWdLNzNOUGt1UEtjNHBORm0wU0FMWXMzdHZrRUtvWGF4T3BPTENJZGMwZERXQWZCX3V2WGlnU3ZuSQ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "‘빅쇼트’ 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
      "office": "한국경제",
@@ -105,27 +126,6 @@
      "office": "Investing.com 한국어",
      "publishedAt": "2026-12-25T00:09:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNS1h1dUg1Yk1QMGV5Q3plNjJnSnBObGpveGlObWUycW1nRk5ldFQ0LWVhdkJKUzAwSUR5RGg2cHVuSEg1QVdFMkJkYmFhZEhuTV81bjQxdFQyWTdDNnFwS3VvWW5PQ1ZkZW5nYVlRMjV4aHJoNEdB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
-     "office": "블루밍비트",
-     "publishedAt": "2026-12-25T00:06:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51cldHZlZDTGNvV2Z3WFFWczktU1NWbzdrOGVwaW5HVUhPVnZhUHNfcXJCeHdDbTBfTjd1S2NNRjE2NWc1TzdqYXZlZDluSzdm?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "마이클 버리 \"엔비디아 시장 지배력 잃어…브로드컴이 대체\"",
-     "office": "마켓인",
-     "publishedAt": "2026-12-24T23:55:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVkNsYUg0Z1FGNDQxVU04RmVSMnN1N2dhUlF0alNJYlhmV2FwaEVEWkt0LXQ1X2tQUE5KUWlGeHA0UVBOeTRoUVlDcVNUbHlMaEVuM0dLUXRiMjVmYm1QNW1tUzBwLVhORkg2VGJqeG44Sms?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 큰손 메가스피드 28일 법정행…싱가포르 칼끝은 '돈'",
-     "office": "OBC 뉴스",
-     "publishedAt": "2026-12-24T23:42:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0talQyQ3BMRjJMZElmTDZDZUlGUWllQ3RDZktlQ2lIdkJ0eGFmRnlFUTZUM2d1ODk5WkZ3ZDRsWFJEcUFEZjhfalAwRTMyVDNabk1HMjZXS1BMYUVZem5RUF9UX1ZiQWVMV3c?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,10 +178,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "\"잘나가는 삼전닉스, 메모리 가격 꺾이면 신기루\"…이주완 박사의 암...",
+     "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+     "office": "한국경제",
+     "publishedAt": "2026-12-25T01:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqZVNQV0VzdjJKX1pSVkFRZXU2STJVVFpiRVBQY1VQY0VrdVdVNTQ1ZlhWNnctdGgtVkhfZFY4dTVkaGtvQkZKZkw0UlhnM0JXNGhubm9SM3Rmdw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자, 반도체로 번 돈 굴려 이자만 7조원?…신한·국민은행 세전이익도 넘어섰다",
+     "office": "데일리25",
+     "publishedAt": "2026-12-25T00:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KV1VSV3h3VXBZejZ0Zzg3TndDanRES05RaTBHVnhVQmdZM1pzUVlCdTdta3FlellpU0RQSDhnZTh5ZFk0M01fdXVZRjJYYVg0Wm9wTk1teWhLSjNKZV9HcS1uM254NmdhalhIYjV3?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "\"잘나가는 삼전닉스, 메모리 가격 꺾이면 신기루\"…이주완 박사의 암울한 경고",
      "office": "뉴시스",
      "publishedAt": "2026-12-25T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014406301",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1ZlYzMzZlZFVjekJIVmVVdXJjSDRZY3liNGlFMjE1QjlobXl2cVVJNDNaNWpodFQzeW5oSV9lTnJmY21MeGhkZmdSY2lmMnJWeWg0cm9ZdWY5ZWlMeW5ZedIBeEFVX3lxTE1DcGJnUEJaMDVZZlE2VDVDc084ZHQ4REgwQkp2RnJsYzhLQ211aGFCNnY3eGMwVE9oeEdmR1RIZjRsUnVyTENVMDVxYkZiTkc2RHoyTjZUV1JqaTJrZU1FMTM0VmhyNF9rRVJ0OW9yNEdmckNLUVpYYQ?oc=5",
      "lang": "ko"
     },
     {
@@ -197,20 +211,6 @@
      "publishedAt": "2026-12-24T21:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQ0YxMUJwZXRndW5IYmhWR0pJMmZHNDB6RmhNOGhiR3lGZmxCYm40RkUzOXBOZ0d0XzMtbXQtOTJtT2VFUTNXUFZISDlsX09QY3dvRERKa1ZHYzVxcVVvNUw0MWVVLW9VcTFF?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-24T19:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 배당 100주 있으면 58만~63만원…이재용 회장은 최대 7200억원",
-     "office": "경북매일",
-     "publishedAt": "2026-12-24T19:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nM2xSX2M5cF9fazBmam8ycTlERWMwRTgxY1VOMHhJSzdEMlltbl92TXBfV29HZGY2S2ZMTHl0cU5hY2YwZWFOa1F4ZXhYMzVfaW1RT0oweThKUQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -220,17 +220,17 @@
    "market": "KR",
    "articles": [
     {
-     "title": "SK그룹, 이웃사랑 성금 400억 전달",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-25T00:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/025/0003575123",
+     "title": "반도체로 번 돈 AI에 푼다… SK하이닉스, 내년 13.4조 펀드 출자",
+     "office": "국민일보",
+     "publishedAt": "2026-12-25T00:43:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893368",
      "lang": "ko"
     },
     {
-     "title": "칩머니로 AI 베팅…SK하이닉스 ‘13.4조 펀드’",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-25T00:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/025/0003575118",
+     "title": "SK, 연말 성금 400억원 기부",
+     "office": "조선일보",
+     "publishedAt": "2026-12-25T00:32:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/023/0004017435",
      "lang": "ko"
     },
     {
@@ -290,6 +290,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[마감영상] 12/28(월) 관심종목 10선 — 엔키화이트햇 10만원 횡보 후 돌파 확인",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-24T19:13:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWZRMDZfRjZKSlZndm56QjVfdFJ3bk8ybERLRFVlVjdSOVluZ2N5OEMwejhxbDhmMGFWaWdpYWlYUlJTS0pVWlFXekJPYXFnNjRZaFEyLWlDMjNoZ2NvZlB6SUpsVGJBYmlyS3oyZGFnRkFfRDAyckJMS2JRMzJxY2txTG12M0NGNHZqb2dNbEM?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "끝없는 보안주 열풍…코스닥 새내기 엔키화이트햇 시총 1조 돌파",
      "office": "한국경제",
      "publishedAt": "2026-12-24T16:12:55+09:00",
@@ -307,7 +314,7 @@
      "title": "엔키화이트햇 주가, 급등세... 이유는?",
      "office": "금강일보",
      "publishedAt": "2026-12-24T10:11:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nZzRpVklRSjJKTjV3c0RlMENvNzBWRjdFQUhWSlJ0bGFRdU9ncE9XMkJmUk5aMnJ2Qmd6YTMwYjJNaEtHTzBWVVhiU0trZWdmZE5ycXVYb2VLQWI0d3F4bFdzMl9wdlBEUVE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MMzRkQ0F2TXFlTHNvaTFYQ2RjcHlSajBRbjZyVEFEV0hUU1pnZGlVbVhxWEdwV1p1UWVkU3dWc0JIZVIxRzhrZ3VoS0FjZks4N3FXUmpCNXJSQmNXOHE5bjd4eXNWZ2F4?oc=5",
      "lang": "ko"
     },
     {
@@ -315,13 +322,6 @@
      "office": "핀포인트뉴스",
      "publishedAt": "2026-12-24T09:52:37+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSX2M5UG16cU1seUtBaFYySFNvRzh5ZmFJMzNSTkQtZVJZcTkyNDl6N1pURjNuLS1DeU84TF9GQ0wwT1hyVFFDdEx6Mmp3c1BwTmRFX0ZOc2NldW5jRlcySENIbUh0MVAySF91N0Y1ZlVueUnSAXdBVV95cUxOX1RsVFlsV2VZcEc1ZDkyRDFrV3NMRWM2aWxiTy1haXI2dDRyM2k5Zlh2czA4SXhhLW4wZ2pEZi1yd3BtRDVyZVREWWN0LW5tX0ZLQ1JEOHhneVdwdDdLcWZSTHRKX1AxZmJoWXFtY3FadzdoMDFCMA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[마감영상] 12/24(목) 관심종목 6선 — 엔키화이트햇 10만원 안착 시 돌파매매",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-23T22:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk4zd3JMRW9CWGFfWXJDNFoxSnFnYzNoUERsbENCc3F5WXV3blJtckthbFE3R0N3bERScTUxWlRJajZWc08ybTdVM19majJYd1EwTHlBcTFXb0VVQmlWZ1ZZMVhJd0taZGstT3RSZUQ5cFRqUG00TGNKb21CSkh6aFBMTnN6NUhGQXpXNjUyZjI?oc=5",
      "lang": "ko"
     }
    ]
