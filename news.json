@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T03:19:34+09:00",
+ "updatedAt": "2026-12-25T04:19:33+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -94,6 +94,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "싱가포르, 엔비디아 전 협력사 메가스피드 형사 기소…칩 밀수 의혹",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-25T04:12:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjd3lhLWlKUFRpa2lTRERYZ0trRE5nZzc1X2pRTGhmUlZZc1V6dDUwV2szSjMwTlVQQkV6dDdRaDZZcnhPdTFfYkZwVEtzWm55R216V1JCY3I?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다",
+     "office": "위키트리",
+     "publishedAt": "2026-12-25T03:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5naVVVU0Mxb291NVFhQi1uRHlNdEFDM3J2MmdWRHJMSkRvX2xDLW1iR05WM1VDNFpjM0pnVzFiRC0xWXBoSS02NnZ5S2p0aXIyOG9HWjN3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[속보 1] NBC 뉴스, 트럼프 대통령이 “조만간” 반도체 수출 규제 법안에 서명할 예정이라고 보도",
      "office": "로이터",
      "publishedAt": "2026-12-25T02:53:40+09:00",
@@ -112,20 +126,6 @@
      "office": "OBC 뉴스",
      "publishedAt": "2026-12-25T00:53:42+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"엔비디아·마이크론 팔고 '이 종목' 사라\"…짐 크레이머가 주목한 기업",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-25T00:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90bFdmN0tRLXpxLVpHYTVjTXJ1bVJPekltdERGcWhkMDZUb2tSRGhtYXpwRzVzcGV1YndnR0ZLNmswc1J6MGF5UWpsQmRXVFcxNWhQcGxvRmp5VVFGeDdPNNIBeEFVX3lxTFBEQjdUemlYTmFQNnlFQ3ZobVRram4wb2E2RE5zemxLdl83N0lpWFVybVBiU0FjaTdUbVhaTG1ZeWdLNzNOUGt1UEtjNHBORm0wU0FMWXMzdHZrRUtvWGF4T3BPTENJZGMwZERXQWZCX3V2WGlnU3ZuSQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "‘빅쇼트’ 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T00:09:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNm81MEZyTlBHeDBEWWVNWmI5RVFadHJRMEYwUHEtVS1ubmxfT3QyQzhDazdzTXNyWC1aNnlZWWxka0llME1jQUNZaWlQbzQ1dVd6VGNrZUVxQQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,17 +178,17 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자, 인도산 가전 수출 확대 검토…관건은 운송비",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-25T04:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2hXUHVtQVdBekhkRnNha18xS1VLUTdZalZVTVRySEZlcXFKRld4VWFOdXo4aHpOeFllQzRXVmJ0MWFVaTJJaUl0ZExIMmdfXzdGMVJtTU5mZEhHbzJjUmJidDBWVjNyZWFWWDZyVlNINGQzTi16MGQ2eVNoNWk0c1J3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[메모리 시장 변동] 삼성 중국 매출 22.9%, 빅테크 메모리 감축에 노출 커져",
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-25T03:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoTnhUMTY3dlF2X3FfcVFOSUJVUVVITU1Ic1k4dXppR1JhY00xTEZjTFBnTWVuaDZtSXB4Z3JnN1YweDhlMHNQaXF1OHc0MTRfMFZZeEc5c204X0wwSmItS3p3ZEIyRWFVd3lJanRnNldmdVlGS200VmNjcGlEbk5RRVpDUGxq?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T02:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbzZXUGpxTHpGRzg5T2VkcVg5RVNfd3NBSFN0WDIxcEhYN1UxWFZWTkNlT2ljbnhDenFNSU1EWUI5S0F2YXd0OU9GX3JzR0lqRlZsWXNIT0VIdw?oc=5",
      "lang": "ko"
     },
     {
@@ -220,6 +220,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다",
+     "office": "위키트리",
+     "publishedAt": "2026-12-25T03:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5naVVVU0Mxb291NVFhQi1uRHlNdEFDM3J2MmdWRHJMSkRvX2xDLW1iR05WM1VDNFpjM0pnVzFiRC0xWXBoSS02NnZ5S2p0aXIyOG9HWjN3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조...",
      "office": "동아일보",
      "publishedAt": "2026-12-25T01:41:00+09:00",
@@ -245,13 +252,6 @@
      "office": "이데일리",
      "publishedAt": "2026-12-25T00:00:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNPeHhQWHVwQmtOSzhsREtoYkhvRmFybUV3dm9yelZMOFRHRFppSzI2TGFRNlFCUDNrQ005bFpkN3p4UU1DeTBsTnNqWXA1dUloLThId2swN2x0UXVwbk1teTRpSUJpWFdDZS1EUHpKWU4tSUlhYTN5ZnljaG1CcA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"잘나가는 삼전닉스, 메모리 가격 꺾이면 신기루\"…이주완 박사의 암...",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-25T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014406301",
      "lang": "ko"
     }
    ]
