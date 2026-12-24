@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T16:19:24+09:00",
+ "updatedAt": "2026-12-24T17:19:13+09:00",
  "count": 76,
  "stockCount": 10,
  "items": {
@@ -692,6 +692,14 @@
    "disclosures": [
     {
      "kind": "KR",
+     "id": 246170996,
+     "title": "삼성전기(주) 변경상장(주식소각)",
+     "datetime": "2026-12-24T16:57:59+09:00",
+     "author": "KOSCOM",
+     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/246170996"
+    },
+    {
+     "kind": "KR",
      "id": 229564273,
      "title": "삼성전기(주) 주주명부폐쇄기간 또는 기준일 설정",
      "datetime": "2026-12-16T11:49:16+09:00",
@@ -745,14 +753,6 @@
      "datetime": "2026-11-20T09:48:10+09:00",
      "author": "KOSCOM",
      "url": "https://m.stock.naver.com/domestic/stock/009150/notice/197198334"
-    },
-    {
-     "kind": "KR",
-     "id": 195820413,
-     "title": "삼성전기(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-     "datetime": "2026-11-19T16:22:36+09:00",
-     "author": "KOSCOM",
-     "url": "https://m.stock.naver.com/domestic/stock/009150/notice/195820413"
     }
    ]
   },
