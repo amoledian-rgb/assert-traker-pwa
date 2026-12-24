@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T01:19:09+09:00",
- "count": 48,
+ "updatedAt": "2026-12-25T02:19:10+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑",
+     "office": "뉴시안",
+     "publishedAt": "2026-12-25T00:51:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "수십만 AI가 은어 쓰며 업무…앤트로픽은 ‘그림자 회사’",
      "office": "중앙일보",
      "publishedAt": "2026-12-25T00:32:41+09:00",
@@ -73,17 +80,10 @@
      "lang": "ko"
     },
     {
-     "title": "AI 연구 막은 앤트로픽, 안전제일일까 사다리 걷어차기일까?",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-24T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTkhiRWdUck1vYWFGSFZzYTZJZjF5Vm1jeFFjWEJrUDdUZVlvcUJvN0JzaGhDd3hWaFBMVUhzbHhmc2pqWU5VSXpCcWV0TXpQREVVd3oxaFM4NWJIZnFGREh5aV9QaEcwWXZaN2NiNEpFQ0dfeGlDMm1sa2tTamVJWA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "“초인종 364라운드”…자기들끼리 은어 쓰는 AI, 통제불능 될 수도 [팩플]",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-24T17:07:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1U2lMVlJ5THdYQ0lROVBHaWltalJnTXZ5ZERKV203UjdHaDBMamVadkVET1BSSjNrTmxKZndQY01nLV9qRUhBQ2VaY3RDZFZSRnZ0QTNR?oc=5",
+     "title": "‘연구 제한’ 앤트로픽에 오픈소스팀 ‘분노의 연대’",
+     "office": "경향신문",
+     "publishedAt": "2026-12-24T20:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUi1BTVNKNTNJeWtDelJoTkIxdWJoQnRlQkZlLTl3RGFGc3lQX0llS3g1M0VTME1DTlBTSktrNDBMY3F0SkdoRm9sOEI2NlZpRlo2TGo1a2N5QdIBX0FVX3lxTE5CeGJ5WlJQeFJvYUQ0Q0VFNGdvQkhUV3EyaEFNUEdidktReDdaVGxqMV8tc25seU5ZU05sSkEyODRQZy1KemRUTEgzc0dSTVBSVzJYVXdnVl9icnR4Q1JF?oc=5",
      "lang": "ko"
     }
    ]
@@ -93,6 +93,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
+     "office": "이데일리",
+     "publishedAt": "2026-12-25T01:47:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
      "office": "한국경제",
@@ -120,13 +127,6 @@
      "publishedAt": "2026-12-25T00:09:50+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNm81MEZyTlBHeDBEWWVNWmI5RVFadHJRMEYwUHEtVS1ubmxfT3QyQzhDazdzTXNyWC1aNnlZWWxka0llME1jQUNZaWlQbzQ1dVd6VGNrZUVxQQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔비디아 주가, 오늘 상승하는 이유는?",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-25T00:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNS1h1dUg1Yk1QMGV5Q3plNjJnSnBObGpveGlObWUycW1nRk5ldFQ0LWVhdkJKUzAwSUR5RGg2cHVuSEg1QVdFMkJkYmFhZEhuTV81bjQxdFQyWTdDNnFwS3VvWW5PQ1ZkZW5nYVlRMjV4aHJoNEdB?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -135,6 +135,20 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "올해 美 증시서 700% 상승, 압도적 수익률 기록한 종목은?",
+     "office": "www.edaily.co.kr",
+     "publishedAt": "2026-12-25T01:38:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVNJS0ZXazBzckhSb2RJbUt1RGhKOF9UV0pLWkh6T193OEZ1M1NRT1AxeXlpY1ZIRXd5akM5QnQ1RHRDVmtZYjBQUVE3dWpYRjJXZmU4c25tY1UwTkNodnlxMFMxYVNscDVvT3p4aUJsdERKbW85bWFOSTBfLXRoVA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "3927 프로피온산혈증 임상 3상 연구에서 긍정적인 결과 발표",
+     "office": "로이터",
+     "publishedAt": "2026-12-25T01:16:07+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2862437",
+     "lang": "ko"
+    },
     {
      "title": "글로벌 mRNA 암백신 개발 순항…삼양바이오팜 주가도 순항",
      "office": "히트뉴스",
@@ -154,20 +168,6 @@
      "office": "Investing.com 한국어",
      "publishedAt": "2026-12-24T01:07:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oLTZaY3cxVU5mZHpfZDQtS2wzZUpWZlNsYXBzaGdfZ2hjcDNUb3UxRVhDVEhySTAzejNKdTFoSUZEenFGS0o5anEwRGlnZUpTbzJrbW9RMzB0RHRORG1jRjRFT1Y1U216dWhXWVpIUWx5MXZNWlRN?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "모더나·머크, 흑색종 치료제 FDA 우선심사",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-24T00:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQXdqdmJSZF9uRUhNSEphd3BTdFJQYTFYdlU5a0NuSDdYMC1YVmRTRkFuYjBScmNfWEk2eU5iSmNubnVpSURNQUZiR002N2VFdmdzdTJB0gFbQVVfeXFMT3VZNFc2cFBDVkxfeDNRdi1Xa2FkUmFzWkpoLXBYM0kwQ1dPMGZBMjNKeE5HbHUydjNPVXFWb1dmcmJPRlhDT1V6dzBDWXJqQnFyYmY4cUFZbDdCZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "FDA, 모더나·머크 'mRNA 암 백신' 심사 착수…컬리넌 주가 급락",
-     "office": "바이오북미디어",
-     "publishedAt": "2026-12-23T23:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wdFpkeDkwWVY0VFBrTWZNVUgta1ZRRDBjOTFoNWtPN3RDMWNiTmxtZWZsQ1U2aVc3V0kxSUJRYkNjU1U4ZlVHWUN1aVVMRThVcVYyUW5B?oc=5",
      "lang": "ko"
     }
    ]
@@ -192,13 +192,6 @@
      "lang": "ko"
     },
     {
-     "title": "\"잘나가는 삼전닉스, 메모리 가격 꺾이면 신기루\"…이주완 박사의 암울한 경고",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-25T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1ZlYzMzZlZFVjekJIVmVVdXJjSDRZY3liNGlFMjE1QjlobXl2cVVJNDNaNWpodFQzeW5oSV9lTnJmY21MeGhkZmdSY2lmMnJWeWg0cm9ZdWY5ZWlMeW5ZedIBeEFVX3lxTE1DcGJnUEJaMDVZZlE2VDVDc084ZHQ4REgwQkp2RnJsYzhLQ211aGFCNnY3eGMwVE9oeEdmR1RIZjRsUnVyTENVMDVxYkZiTkc2RHoyTjZUV1JqaTJrZU1FMTM0VmhyNF9rRVJ0OW9yNEdmckNLUVpYYQ?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "인도 'OLED 관세 15%' 들이밀며 삼성전자 총괄 소환",
      "office": "한국신용신문",
      "publishedAt": "2026-12-24T23:56:00+09:00",
@@ -211,6 +204,13 @@
      "publishedAt": "2026-12-24T21:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQ0YxMUJwZXRndW5IYmhWR0pJMmZHNDB6RmhNOGhiR3lGZmxCYm40RkUzOXBOZ0d0XzMtbXQtOTJtT2VFUTNXUFZISDlsX09QY3dvRERKa1ZHYzVxcVVvNUw0MWVVLW9VcTFF?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-24T19:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -220,17 +220,31 @@
    "market": "KR",
    "articles": [
     {
-     "title": "반도체로 번 돈 AI에 푼다… SK하이닉스, 내년 13.4조 펀드 출자",
-     "office": "국민일보",
-     "publishedAt": "2026-12-25T00:43:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/005/0001893368",
+     "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조...",
+     "office": "동아일보",
+     "publishedAt": "2026-12-25T01:41:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/020/0003772441",
      "lang": "ko"
     },
     {
-     "title": "SK, 연말 성금 400억원 기부",
-     "office": "조선일보",
-     "publishedAt": "2026-12-25T00:32:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/023/0004017435",
+     "title": "뉴욕｜3년째 안 온 산타…엔비디아·SK하이닉스에 쏠린 눈",
+     "office": "OBC 뉴스",
+     "publishedAt": "2026-12-25T00:53:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스 배당금 14조원 풀린다…코스닥에 먼저 들어온 뭉칫돈",
+     "office": "데일리25",
+     "publishedAt": "2026-12-25T00:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNnI4ZFp6SjhSejdLMlZGeTlSOVpPN0twS0tKYnI2VFlKbVFSTXZGRUJySXJCYW9ZazJKY2NFald0RnlYTFhEVTZIN3I3TlJrOUxCUl9oSkNwS2ZEeUN4MWR5YjBsYU1CT1FNc3Jn?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[美특징주]SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합",
+     "office": "이데일리",
+     "publishedAt": "2026-12-25T00:00:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNPeHhQWHVwQmtOSzhsREtoYkhvRmFybUV3dm9yelZMOFRHRFppSzI2TGFRNlFCUDNrQ005bFpkN3p4UU1DeTBsTnNqWXA1dUloLThId2swN2x0UXVwbk1teTRpSUJpWFdDZS1EUHpKWU4tSUlhYTN5ZnljaG1CcA?oc=5",
      "lang": "ko"
     },
     {
