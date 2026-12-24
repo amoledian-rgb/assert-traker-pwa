@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:48:13+09:00",
+ "updatedAt": "2026-12-24T21:19:23+09:00",
  "count": 118,
  "dates": {
   "2026-07-14": {
@@ -42394,7 +42394,7 @@
    }
   },
   "2026-12-24": {
-   "fx": 1334.3,
+   "fx": 1335.1,
    "prices": {
     "삼성전자": {
      "code": "005930",
@@ -42464,17 +42464,17 @@
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 140.71
+     "price": 140.49
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 343.03
+     "price": 343.7
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 40.2
+     "price": 39.91
     },
     "SGOV": {
      "code": "SGOV.K",

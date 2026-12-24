@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T20:19:02+09:00",
+ "updatedAt": "2026-12-24T21:19:33+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -54,7 +54,7 @@
     {
      "title": "앤트로픽, 양자내성암호 연구 공개...비트코인 8%·지캐시 31%↑",
      "office": "디지털애셋",
-     "publishedAt": "2026-12-24T18:10:17+09:00",
+     "publishedAt": "2026-12-24T21:11:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MOU1XSnY2YkdRTnFiTWo1bFJXTDVWUW90cGtESWFuUDhRN29qbl9HMFBURUlIV1FQTG1SOU9lXzRYMXh0cXdsb0dZT2ttWFByOExUWEZiakZzcWV0VWZNbncwaWltbi12cXk1Z204bm5zdw?oc=5",
      "lang": "ko"
     },
@@ -73,17 +73,17 @@
      "lang": "ko"
     },
     {
-     "title": "클로드 코드팀, 장기 로드맵 포기...\"코딩보다 무엇을 만들지가 중요\"",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-24T17:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSmZwMmdSak1raWNyQlBwckZvVXZsQzhxcWU2a29ZbndEZjVjekdpQzh6TXVuTUJoQ0dXZjVWRFJCSWpXb0o4TGV4R0d0ZlE3cDVWWDZxbjdJTG43dTY5di1UdFlWYzZGOXc?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "매일 레딧만큼 메시지… 앤트로픽 사내 AI 에이전트 수십만 개",
      "office": "천지일보",
      "publishedAt": "2026-12-24T16:49:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkN0Z6c21mQjhVRkhFNm51OUpseURnRHk1cWJ0UDl2ZXRJYnVMUUpTSTQtT3Q2MHQ2Vl9uWFFtVW5ITmhQTWlueWlMZmc5MS1sREFILXF4ZTQzZW1EMEUySW1aaGx3czlTSkE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "오픈AI·앤트로픽 ‘최신 AI’ 돈 낸 기업에 먼저 공개 논의",
+     "office": "천지일보",
+     "publishedAt": "2026-12-24T16:44:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qRlJKREI4eVhNRG5nNVNOQllxQkpZZDJuZ0lKTkNEZ2dOdUR3Q3FTWmx1alBmODB2OE9XNHoyaXMzU3BwYVRSVlNqVUp5RkN5LUNiMU5jR2xJejZVN2YtNjM4cE9ZYU0xZFE?oc=5",
      "lang": "ko"
     }
    ]
@@ -93,6 +93,27 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능",
+     "office": "한국경제",
+     "publishedAt": "2026-12-24T20:55:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xMFpadnRhRnVxbGZVTzROaUtGWGJGVnA4aTVURHMtTkN3NnA0ZU9JZ0ZxNVVTWDZaQXMzODVjWUhWR3JPNWgyeGkxczBRMEQ2UWswc2dfRlpWUQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[TODAY엔비디아] 개장전 '약보합'…미·중 무역 휴전 연장에도 수출 통제 불확실성 여전",
+     "office": "이데일리",
+     "publishedAt": "2026-12-24T20:35:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3JGZVYxX3JEbEpNZGtRVHBUcVgzRUx2WkNMcHJpek05M3ExbVJvMUk3SXNhRGJHZGtfQ3JjUTNmejF1YWV1dGxPS0RiZUVJdmZ0TUdUbTRQemVUNGJZS2drUHFWZ3pORVJGSUxZUzNhVkkwaFJ4YlhwZG1tYWpyeA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "월가, 2027년 다우 유망주 주목…엔비디아·MS·세일즈포스 부각",
+     "office": "더페어",
+     "publishedAt": "2026-12-24T20:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcVVLTUgzbVc5UW5tcWhpN3B5T0MxcklsTkFvUjFTTmJldnhiTXFWU1hlMzlqTkVOYk5lWkNzeEdsZ2VvODlyVkMzM09mTGZIVzJfT0xTVWpJX3YwaHgyOERzd1BNYzZldWlTMzQ4bm_SAXRBVV95cUxNWEZabEhJWnZGRVNmZEZfODJfbkR5NjI3cVlBYS1PMVBmaDhLNF9CclhtOG51Ujk2UnkyeTE2M2xkZDlYaGZZYTQtNDBCT0FSLVJhZlZlaFk2NXduTC1hdjFndGhqMUxvR1NWZTl2N0I5bkpMXw?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아도 추적 어렵다던 中 밀반입 칩…20대 사장이 찾았다",
      "office": "아시아경제",
@@ -105,27 +126,6 @@
      "office": "MBC 뉴스",
      "publishedAt": "2026-12-24T18:44:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wTkVrSU1YRndKZE4xeVF4Qi0tYlpiREo2enhuOGRrU1RNQUhFckZ1QVNMUlBJMWdkRm1EYS1IdmYyTVFvZGsyQU1tcTFZeTZUaEYzbGZxMDNjU3l5MEstLWZKZzRJb0VHZldRM25WVEltRVpuRnfSAXZBVV95cUxQM05MRjNKS3NBTVlmUzRhbEFtRV9EUHFRZnpLMER0RkFDTFF2aHZuWkZ2VHJGVFMtZmY3aWZUWlFaRTYwR09MUS1ZckFabDhCLUpkU2pQUjg1M2xBU19LUVRtR1NwX1Q3X1M0Smlhc1FlM28wQmZn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"엔비디아는 이제 안녕\"…'빅쇼트' 주인공이 작정하고 사들이는 종목",
-     "office": "아시아경제",
-     "publishedAt": "2026-12-24T18:35:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9adjlPQ2diZDVPYW1abmRkejBqYkRVTXh1bWVDMllLZ18wQTNxRXR3RTVGS3Jiall5U1BLTEM2WU11bHRMMXY2OW44dTZ0TldYc1RfN01nY1BxTWhHUFVRWA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "TSMC, AI 칩 위에 메모리 쌓나…엔비디아 등이 생산 요청",
-     "office": "재경일보",
-     "publishedAt": "2026-12-24T18:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fREdsMHpPb3pLQlBrNy1ObEMtM1FHOFJzZW5MMjFVTlVhalBYV3FiVjBvVERmSkhUajZBa0I2UmhjTnpTNXNzZEh5Yw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 법무 부사장 기본급 최대 9억원…엔지니어도 6억원 수준",
-     "office": "아주경제",
-     "publishedAt": "2026-12-24T17:53:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qdlRIc0Z3NzV4VGxBcGJYYS1NMDc5a09mdGpxUXVqSlc4VUI3d3oyVldvZUlDLXhKRVZFZ1RuckVZM3BDNWJOQURELU81M3RKdnFTenZDTFlwZw?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,17 +178,17 @@
    "market": "KR",
    "articles": [
     {
+     "title": "연말 배당 종목 줄었지만…삼성전자로 코스피 배당락 부담 커질까",
+     "office": "한겨레",
+     "publishedAt": "2026-12-24T20:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MbVVIenJGU1JKVFVoakVqeGNxTWFnZUlzandUX1pkel9Fd0FScFFDS3A1bTZpZ2FWSjA4amQ5YWNkZHluazE1NGtBUmNmbXpGYkIxbzBqVVN0XzJKdzBTQ01aTXFRblk?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
      "office": "네이버 프리미엄콘텐츠",
      "publishedAt": "2026-12-24T19:36:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성 로봇 美 안보장벽 넘었다…레인보우 'RB-Y1' 수출 재개 청신호",
-     "office": "조세일보",
-     "publishedAt": "2026-12-24T19:25:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/123/0002396925",
      "lang": "ko"
     },
     {
@@ -206,10 +206,10 @@
      "lang": "ko"
     },
     {
-     "title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
-     "office": "한국경제",
-     "publishedAt": "2026-12-24T19:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbzZXUGpxTHpGRzg5T2VkcVg5RVNfd3NBSFN0WDIxcEhYN1UxWFZWTkNlT2ljbnhDenFNSU1EWUI5S0F2YXd0OU9GX3JzR0lqRlZsWXNIT0VIdw?oc=5",
+     "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄줄이 매도",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-24T18:48:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IaldzTXpYQ2dRMlBCSEI4MjZJYVhIenZtUE4wejNfaVh2cEstc09UN0U0cjhSM2lmY1cxQkxSWVFGa1IxTnBiNGpkaUo2ZjZNOFlxdEphSk9SYlBEUWVELWgxMGxhSjAwNHhPc0RYaGZkTkHSAXdBVV95cUxPZ1Q2Zm1HdThHcWpqQkhTNVQyNXVSRUdpa3hlR1hJdmlOZkNlMWMtTmo1YWQ4bEg1Z0ZGS2NLcDNFN0FhcHBhbHdKMkhVaWUyN2VXd3kwU2lDSUQ4WnZnZ1ZxSlZUQnNDSXlYenNia0s1ckVtckoxTQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -219,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "AI 펀드에 100억달러 SK하닉 ‘통 큰 베팅’",
+     "office": "경향신문",
+     "publishedAt": "2026-12-24T20:33:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/032/0003491171",
+     "lang": "ko"
+    },
     {
      "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
      "office": "한겨레",
@@ -244,14 +251,7 @@
      "title": "[기업] SK하이닉스 서울 강남 부지 매입...\"신사옥 추진\"",
      "office": "YTN",
      "publishedAt": "2026-12-24T18:21:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/052/0002451588",
-     "lang": "ko"
-    },
-    {
-     "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 학과 지원 타진",
-     "office": "한양경제",
-     "publishedAt": "2026-12-24T18:08:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb0F5UGVqYXNLeGotNU81bHdyZG5wcTNrMTQ2akg5RUlLQ1NXYUJfdXVrMDA2aDVoZk1MSnpRQW9ZZHlYSEEza3ptUDctb2lBNllISDJxTUU5eE1pUTIzM1BvV1JwMHpDYjhQSU9ZSjVqdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISkZuRnJFelJrdlY3Wm5Wd1RENXZIZkkxWU0tS2Vka3RiM2JhZVZ2RGpEQ1otRmExX2hSaGdQSDBoVUdYd29Dd1pJc0JoSzZ2QmRyMzJyOWM4QWxWM2c?oc=5",
      "lang": "ko"
     }
    ]
@@ -261,6 +261,13 @@
    "code": "466100",
    "market": "KR",
    "articles": [
+    {
+     "title": "클로봇 NXT 애프터마켓 2만6850원…KRX보다 450원 높아",
+     "office": "비건뉴스",
+     "publishedAt": "2026-12-16T03:17:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STWIwbVdvQlJWWjRnZGRDSjFqaC1xcHBVY1I2RXNiRHJfb1NveHVmR0NGSmg3ejRTQkJJRkw1eTFpZDlXeDBJaDFLaUZXbk83dkdkaHpLRjM5STZTZ3RGLTFGZGs3UQ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”",
      "office": "로봇신문",
@@ -287,13 +294,6 @@
      "office": "CBC뉴스",
      "publishedAt": "2026-12-14T09:47:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dHJFV09Wb3Y2NElqMWpzSnN1aFpIM0FUc200ektXOW0xT3V6d1MzdXZSemNJXzcyYzZOYms4cXNqUExRWkR6ZHR3YlY0LWZOcG1Tc19rXzJPZXVseW92MVdBSQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "'적자 전환’ 클로봇, 'DLS' 인수 완료...로봇 솔루션 기업 전환",
-     "office": "금융소비자뉴스",
-     "publishedAt": "2026-12-11T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLbG1xejcxYWR5ajBQd1VIZkhscF96TG9kVVBKQ2JHcUFFRzVOeEZDaGhvUVdnSVpZWk02ZDFhZ2NUN2R4akV5VE1iUElyWFZYMjFCbTVVbXBVZGp1TGRKVzd6Ti1XcXA5OGc?oc=5",
      "lang": "ko"
     }
    ]
@@ -388,13 +388,6 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[팜리쿠르트] 알보젠·부광약품·셀트리온제약 등 다직종 채용",
-     "office": "데일리팜",
-     "publishedAt": "2026-12-24T12:00:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XQjB3amtBY05qUlpFbmF2S2RfczBuTHdPYVZ4MnNVVnVyRXQ0R0FadmhLMVJhSHZkSnlSLU5NYlp6TEdrOGhYYWJscWhhdW5Gby12VDhR?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "셀트리온, 내년 매출 7조 넘봐…신제품 가파른 성장",
      "office": "PRESS9",
      "publishedAt": "2026-12-24T10:01:22+09:00",
@@ -420,6 +413,13 @@
      "office": "헬스코리아뉴스",
      "publishedAt": "2026-12-24T07:26:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44dG9mbHVWMG5scEJ5b1NicEp6aDlxcjdvQ3paYWI0N3ZPNVZGTUJvT29jaXYwb2JkTXBWNTRsaWlyVWl4LWNYZHp5Q2xSMmkta1Vra3JRbktwckJMNlhNejVHaGs2RlU?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[초점] 셀트리온, 해마다 매출 앞자리 바꿔…원천은 신제품",
+     "office": "메디파나뉴스",
+     "publishedAt": "2026-12-24T06:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42SlpXWW1yamJ5MmpEQURSQWJuSExRY0JQNDY1cjhFODA5cGJiRFVMdjRKTzBpODhOaW1iWlJPTmhUbzFiQk1udU1IcW4zd0hsOTJzLWtPb1VoMDAwOVJDWmt0cFdpVWg0MnQw?oc=5",
      "lang": "ko"
     }
    ]
