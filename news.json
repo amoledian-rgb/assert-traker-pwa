@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T02:19:10+09:00",
+ "updatedAt": "2026-12-25T03:19:34+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 스페이스X 제치고 시총 6위…신고가 경신",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-25T02:31:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xM2VkcnhMU0hDS2RBVHBNRUxXSXNrdTZyeDFqSVhqNS1Ob1ZGT2ZtZS1pclNWWjRGRnBfR1hGWnBzdDM4aVpwWnFCSXdxMUFWb3hQSWNSeE0?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑",
      "office": "뉴시안",
      "publishedAt": "2026-12-25T00:51:30+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-24T23:49:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YcnFOekFaYWs5NWhfdHQyaHdBZWJBNUU4TVhVd01LeFE2TGNva01TeEFwRlN6TXV4aXIyTnBpaGkzeWV3dGpXSDBzTjB2R3VDa2p4QnJXY3c4V1FxZWlfRl9iem9GU01sU3c?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "‘연구 제한’ 앤트로픽에 오픈소스팀 ‘분노의 연대’",
-     "office": "경향신문",
-     "publishedAt": "2026-12-24T20:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUi1BTVNKNTNJeWtDelJoTkIxdWJoQnRlQkZlLTl3RGFGc3lQX0llS3g1M0VTME1DTlBTSktrNDBMY3F0SkdoRm9sOEI2NlZpRlo2TGo1a2N5QdIBX0FVX3lxTE5CeGJ5WlJQeFJvYUQ0Q0VFNGdvQkhUV3EyaEFNUEdidktReDdaVGxqMV8tc25seU5ZU05sSkEyODRQZy1KemRUTEgzc0dSTVBSVzJYVXdnVl9icnR4Q1JF?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,17 +94,17 @@
    "market": "US",
    "articles": [
     {
+     "title": "[속보 1] NBC 뉴스, 트럼프 대통령이 “조만간” 반도체 수출 규제 법안에 서명할 예정이라고 보도",
+     "office": "로이터",
+     "publishedAt": "2026-12-25T02:53:40+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2862470",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
      "office": "이데일리",
      "publishedAt": "2026-12-25T01:47:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T01:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUlRpNmhobG5sVk5zcTE4dzB5Snl1Y1FoS1ZTZjdWdS1RMy1PT2taWW82OThyY2ZYdV9jZUFiRFg1VDY5MVI4NmgtXzV3Uy1fTnk4WmxGUVVqQQ?oc=5",
      "lang": "ko"
     },
     {
@@ -178,10 +178,17 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+     "title": "[메모리 시장 변동] 삼성 중국 매출 22.9%, 빅테크 메모리 감축에 노출 커져",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-25T03:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnNoTnhUMTY3dlF2X3FfcVFOSUJVUVVITU1Ic1k4dXppR1JhY00xTEZjTFBnTWVuaDZtSXB4Z3JnN1YweDhlMHNQaXF1OHc0MTRfMFZZeEc5c204X0wwSmItS3p3ZEIyRWFVd3lJanRnNldmdVlGS200VmNjcGlEbk5RRVpDUGxq?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
      "office": "한국경제",
-     "publishedAt": "2026-12-25T01:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqZVNQV0VzdjJKX1pSVkFRZXU2STJVVFpiRVBQY1VQY0VrdVdVNTQ1ZlhWNnctdGgtVkhfZFY4dTVkaGtvQkZKZkw0UlhnM0JXNGhubm9SM3Rmdw?oc=5",
+     "publishedAt": "2026-12-25T02:28:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbzZXUGpxTHpGRzg5T2VkcVg5RVNfd3NBSFN0WDIxcEhYN1UxWFZWTkNlT2ljbnhDenFNSU1EWUI5S0F2YXd0OU9GX3JzR0lqRlZsWXNIT0VIdw?oc=5",
      "lang": "ko"
     },
     {
@@ -203,13 +210,6 @@
      "office": "한국신용신문",
      "publishedAt": "2026-12-24T21:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQ0YxMUJwZXRndW5IYmhWR0pJMmZHNDB6RmhNOGhiR3lGZmxCYm40RkUzOXBOZ0d0XzMtbXQtOTJtT2VFUTNXUFZISDlsX09QY3dvRERKa1ZHYzVxcVVvNUw0MWVVLW9VcTFF?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-24T19:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5",
      "lang": "ko"
     }
    ]
