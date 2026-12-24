@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T04:19:33+09:00",
- "count": 50,
+ "updatedAt": "2026-12-25T05:19:17+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -94,6 +94,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+     "office": "매일경제",
+     "publishedAt": "2026-12-25T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "싱가포르, 엔비디아 전 협력사 메가스피드 형사 기소…칩 밀수 의혹",
      "office": "블록미디어",
      "publishedAt": "2026-12-25T04:12:43+09:00",
@@ -101,31 +108,24 @@
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다",
-     "office": "위키트리",
-     "publishedAt": "2026-12-25T03:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5naVVVU0Mxb291NVFhQi1uRHlNdEFDM3J2MmdWRHJMSkRvX2xDLW1iR05WM1VDNFpjM0pnVzFiRC0xWXBoSS02NnZ5S2p0aXIyOG9HWjN3?oc=5",
+     "title": "AMD, 차세대 AI 반도체로 엔비디아 추격…2027년 데이터센터 경쟁 본격화",
+     "office": "제민일보",
+     "publishedAt": "2026-12-25T04:12:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM081UUJHaFpLbjRTekhXQ1B1bFR4eEZyRXFlUU03RWFLY3dMZmk3NEM4eFlBZVNmZ2ZaeXBxYzBRTkNBZHBwSmVBaldWc0paN1JnQU85NnhrbTFaVGZDcGFCUkNhaHM?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[속보 1] NBC 뉴스, 트럼프 대통령이 “조만간” 반도체 수출 규제 법안에 서명할 예정이라고 보도",
+     "title": "엔비디아, 성탄절 앞두고 이틀 연속 반등…AI 반도체 투자심리 회복 주목",
+     "office": "제민일보",
+     "publishedAt": "2026-12-25T04:09:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRV2hiNWxOOUxLTy1pYmgyZ1lwQTlrS1hZTmtFZkdNOEExLVRTNnJXVmVrSGt3TVU5YVRTTmtHMEE2dzRjZ1NQWXJ2SlZhcm91eWJTeTlTRGcwR0RLa0NHYWpWbm1kcHM?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "미국의 중국에 대한 제재 강화로 주요 반도체 장비 제조사들이 매출 위험에 직면",
      "office": "로이터",
-     "publishedAt": "2026-12-25T02:53:40+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2862470",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
-     "office": "이데일리",
-     "publishedAt": "2026-12-25T01:47:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "뉴욕｜3년째 안 온 산타…엔비디아·SK하이닉스에 쏠린 눈",
-     "office": "OBC 뉴스",
-     "publishedAt": "2026-12-25T00:53:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
+     "publishedAt": "2026-12-25T04:08:13+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2862508",
      "lang": "ko"
     }
    ]
@@ -137,9 +137,9 @@
    "articles": [
     {
      "title": "올해 美 증시서 700% 상승, 압도적 수익률 기록한 종목은?",
-     "office": "www.edaily.co.kr",
+     "office": "이데일리",
      "publishedAt": "2026-12-25T01:38:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVNJS0ZXazBzckhSb2RJbUt1RGhKOF9UV0pLWkh6T193OEZ1M1NRT1AxeXlpY1ZIRXd5akM5QnQ1RHRDVmtZYjBQUVE3dWpYRjJXZmU4c25tY1UwTkNodnlxMFMxYVNscDVvT3p4aUJsdERKbW85bWFOSTBfLXRoVA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXlsWTlOc3hiNUwtN0pHUmxJUzI1OWw3dUhFQ3l0ZVFIT0R6c1dxeWl5bF95ZUlwa1F0bVBwRnBtc3g1Z1hxZUJ1em5oQ3MyYzh6eEo4TE1QekJIUGx4cjJya19MRnRuLWV6MnlyNm9WU2pPdHNrZWRCYnlRRlNYMQ?oc=5",
      "lang": "ko"
     },
     {
@@ -178,6 +178,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "인도, OLED TV 관세 분쟁에 삼성전자 고위 임원 소환…5%냐 15%냐",
+     "office": "KPI뉴스",
+     "publishedAt": "2026-12-25T05:02:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레...",
+     "office": "세계일보",
+     "publishedAt": "2026-12-25T05:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/022/0004185775",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자, 인도산 가전 수출 확대 검토…관건은 운송비",
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-25T04:00:00+09:00",
@@ -197,20 +211,6 @@
      "publishedAt": "2026-12-25T00:10:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KV1VSV3h3VXBZejZ0Zzg3TndDanRES05RaTBHVnhVQmdZM1pzUVlCdTdta3FlellpU0RQSDhnZTh5ZFk0M01fdXVZRjJYYVg0Wm9wTk1teWhLSjNKZV9HcS1uM254NmdhalhIYjV3?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "인도 'OLED 관세 15%' 들이밀며 삼성전자 총괄 소환",
-     "office": "한국신용신문",
-     "publishedAt": "2026-12-24T23:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jVkRPU0k3NG1xQTBfNDJMNXlwNWVOTi1xR3U4ZU9ILXAtVXVoMDJ3bzN4dHpraWJyaHBvY0t6MWdNSTRuTVlhYW5YVmFpYXcyUHlDZXhlNW5SMkJEaGQ0eVByb2hDRjk0MWNZ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자, '1.4나노 원팀' 꾸렸다…내년 화성 S3 시험라인 승부수",
-     "office": "한국신용신문",
-     "publishedAt": "2026-12-24T21:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQ0YxMUJwZXRndW5IYmhWR0pJMmZHNDB6RmhNOGhiR3lGZmxCYm40RkUzOXBOZ0d0XzMtbXQtOTJtT2VFUTNXUFZISDlsX09QY3dvRERKa1ZHYzVxcVVvNUw0MWVVLW9VcTFF?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -220,38 +220,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다",
-     "office": "위키트리",
-     "publishedAt": "2026-12-25T03:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5naVVVU0Mxb291NVFhQi1uRHlNdEFDM3J2MmdWRHJMSkRvX2xDLW1iR05WM1VDNFpjM0pnVzFiRC0xWXBoSS02NnZ5S2p0aXIyOG9HWjN3?oc=5",
+     "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
+     "office": "서울신문",
+     "publishedAt": "2026-12-25T05:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/081/0003712259",
      "lang": "ko"
     },
     {
-     "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조...",
-     "office": "동아일보",
-     "publishedAt": "2026-12-25T01:41:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/020/0003772441",
+     "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레...",
+     "office": "세계일보",
+     "publishedAt": "2026-12-25T05:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/022/0004185775",
      "lang": "ko"
     },
     {
-     "title": "뉴욕｜3년째 안 온 산타…엔비디아·SK하이닉스에 쏠린 눈",
-     "office": "OBC 뉴스",
-     "publishedAt": "2026-12-25T00:53:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스 배당금 14조원 풀린다…코스닥에 먼저 들어온 뭉칫돈",
-     "office": "데일리25",
-     "publishedAt": "2026-12-25T00:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNnI4ZFp6SjhSejdLMlZGeTlSOVpPN0twS0tKYnI2VFlKbVFSTXZGRUJySXJCYW9ZazJKY2NFald0RnlYTFhEVTZIN3I3TlJrOUxCUl9oSkNwS2ZEeUN4MWR5YjBsYU1CT1FNc3Jn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[美특징주]SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합",
-     "office": "이데일리",
-     "publishedAt": "2026-12-25T00:00:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNPeHhQWHVwQmtOSzhsREtoYkhvRmFybUV3dm9yelZMOFRHRFppSzI2TGFRNlFCUDNrQ005bFpkN3p4UU1DeTBsTnNqWXA1dUloLThId2swN2x0UXVwbk1teTRpSUJpWFdDZS1EUHpKWU4tSUlhYTN5ZnljaG1CcA?oc=5",
+     "title": "돈 빌리기 어려운 곳에 손 내밀었다…SK·포스코, '실질적 상생' 금융...",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-25T05:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014406334",
      "lang": "ko"
     }
    ]
