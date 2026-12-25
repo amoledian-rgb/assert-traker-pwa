@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T13:16:53+09:00",
- "count": 48,
+ "updatedAt": "2026-12-25T14:16:54+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-25T13:32:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[이슈] 최신 AI 모델은 '사내용'…AI 연구소, 모델 판매 넘어 '발견 수익' 겨눈다",
      "office": "위런치",
      "publishedAt": "2026-12-25T13:01:55+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-25T11:52:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVVWRzhoaWpWY09aZXNIcFpXWldFQl9sUlRTUTFkeWVPdlBqNWF0MVNFN0EwdkhjUXFvR08zOWZReHN2cjBFakpNZmdERUIycUUyLUFNdWdJWXFFUzd4cHdEZXBGZVVYWnBIaW1hT0c1VnU3Nm9DYm84TmV6YndqU1Y4cWpzM09yQUt4ZHhIUQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "AI가 암호 수학 문제 파고들자... 오픈AI·앤트로픽, 연구 막고 표준 전환 2027년 상반기로",
-     "office": "보안뉴스",
-     "publishedAt": "2026-12-25T11:45:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3RGxKVmdwWFZQUFpIYUlLblptTHcyVXdIWFRtWlc3YmZ5YXZMVWpWb2VINGozUkZVTWtWelBlMHpGMGVqOXl2ZXZBaTlpb2RSU29nRWVLdURuX0lXUFpxRXVOOHYyNVFpZjh3?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,10 +94,24 @@
    "market": "US",
    "articles": [
     {
-     "title": "엔비디아 동료 기업...AI칩 대중 밀수출에 핵심 역할 했다",
-     "office": "매일경제",
-     "publishedAt": "2026-12-25T13:03:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTmYwSTlWc1Y4aHJUR2ktaTl6SG5LSnU0dndLNzVhS1BZeGxqTWpZS244bkFONF9fV0J2U2JlaXdiUTdtM2hyeWFqbDZxQW9YWVE?oc=5",
+     "title": "엔비디아, 올해 AI 투자에 93조원 투입…내년 속도 조절 전망",
+     "office": "www.ebn.co.kr",
+     "publishedAt": "2026-12-25T13:36:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iTFB0SlREY01fcHBBNjFtdjFUUkxXUV9USm1DZy05dW5DanFlVERqcHktdzQyVEFzTGhKNDk5N2hSb1Blc2JTRlo1ZWNwLVMxUUZyWEdOTTYxNWFtWnh3OUJTVTk0dERv?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아 신용등급 강등 후폭풍…노텔 뒤 밟나",
+     "office": "포춘코리아",
+     "publishedAt": "2026-12-25T13:28:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2eUZvdmEtTHBrQmppeXhsMGJzTDVkZHNHRkI2dlJmejNiWTJadTZFM1FISVF5V1FuVW5BX2NLQTNoR082Y0NXSFdWc3J1ci14dDhiRGc1WFNfUm1JX0R2Rzh3VzZERG9PMVJuLUNodTZEUdIBdkFVX3lxTE8xR0NjZkpPeENnWGw1OGlQNFR1QVY3ek80SmxhbnhubVZxdnpJTHpfYW0tZFp0TkMtMHZPcG1DSmNKSWdIVkFmXzdiN0tmVkJ4TGtOenJQbzlpczFPSTZTcDZfMkdLd3JHQnpaNjIwekd4RWFlVXc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "AMD, 헬리오스 앞세워 엔비디아 추격…AI 데이터센터 매출 97% 급증",
+     "office": "제민일보",
+     "publishedAt": "2026-12-25T13:01:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RaV9MNXdNUURCdEJjcFQ3cnJQSE1UOTNiTVpVMFc3Qk1jbUFRS3dWVjFUQy02bXBJTE05d3Q4S1lhVnpUdEdCb1hJWFVJc0JLaXNWVldOMXFsc0RGRXNrYjA1NjJHdWM?oc=5",
      "lang": "ko"
     },
     {
@@ -113,20 +127,6 @@
      "publishedAt": "2026-12-25T12:28:20+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBM0p3UTVrb3RGUncxQi1KcU0zN0RicF96dnNneWcwX0FQSVJSS18xN3cwSEM2eDRUdzc0WUNwUDFHbDJyY2lXRmxPR1hqNDlJdHRTTmU4VVU1NFY4cmVuYlJmX2hZNVk?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-25T12:21:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaXgxcjVvU2xKZGVlaUV5VjlFWVJzVTFCZmE5SGNpNURpWjUxN29iUXVoeE9oZTBLYVRUZnVBOEprUXVrN3A5N0tZb1laYl92clhWQ1pn?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
-     "office": "한국AI부동산신문",
-     "publishedAt": "2026-12-25T12:12:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uZzBtcnJ1dEZqVFRCdjd5S205N0dHQXp0cVh6UjFWbkNtU0tUTk9PdkdUNGFKR1kwcXFmUy1YeXFqZjUwVnoyZ0JUNXI?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -137,9 +137,9 @@
    "articles": [
     {
      "title": "올해 美 증시서 700% 상승, 압도적 수익률 기록한 종목은?",
-     "office": "www.edaily.co.kr",
+     "office": "이데일리",
      "publishedAt": "2026-12-25T01:38:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVNJS0ZXazBzckhSb2RJbUt1RGhKOF9UV0pLWkh6T193OEZ1M1NRT1AxeXlpY1ZIRXd5akM5QnQ1RHRDVmtZYjBQUVE3dWpYRjJXZmU4c25tY1UwTkNodnlxMFMxYVNscDVvT3p4aUJsdERKbW85bWFOSTBfLXRoVA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXlsWTlOc3hiNUwtN0pHUmxJUzI1OWw3dUhFQ3l0ZVFIT0R6c1dxeWl5bF95ZUlwa1F0bVBwRnBtc3g1Z1hxZUJ1em5oQ3MyYzh6eEo4TE1QekJIUGx4cjJya19MRnRuLWV6MnlyNm9WU2pPdHNrZWRCYnlRRlNYMQ?oc=5",
      "lang": "ko"
     },
     {
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
+     "office": "월요신문",
+     "publishedAt": "2026-12-25T14:07:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waENpeUk3emRoQWs0QjNVa1BVSENseldCbU1GeWpiNTIwV2ZOOFlHU1NSZDBhbTRuQnVLTlRiM0xhTnI0NE5TTk1meURWOGtSUXk3WWFMb0xiQXN2bHNkVjIwcmRHT1lfcFE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "“삼전 배당 받으려면 월요일이 마지막”…연말 배당주 투자법[이런국...",
      "office": "서울경제",
      "publishedAt": "2026-12-25T13:01:00+09:00",
@@ -199,17 +206,10 @@
      "lang": "ko"
     },
     {
-     "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾...",
-     "office": "이데일리",
-     "publishedAt": "2026-12-25T11:53:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006430895",
-     "lang": "ko"
-    },
-    {
-     "title": "오산시의회·삼성전자, 하수처리수 재이용 점검…오산천 수질·수온 영향 집중 논의",
-     "office": "경기신문",
-     "publishedAt": "2026-12-25T11:34:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV0lJbjdNblY3OGtjWDBhTTl3SFo2NmNDNlNiVk90TGpaTUY0WXJEaGdKLWdrbV95dWxPdkhQbzR2SU5SN1NHTGNCSkhPR0RSX3puWDhQV2Qwa1E3SEVCTnVn?oc=5",
+     "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾일 수도\"",
+     "office": "마켓인",
+     "publishedAt": "2026-12-25T11:52:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QcFNVSGdoX2VzNlZOUDQzNGhBTWM1RkRXNXlEejlPTkZ3VmVzWjQwQzJoeUd0TUZDdHBTc3QwN19BNXQ5Nm9tTXRvdUJJb0p0RUlNYWstZndRR1VhQ3dBVnppQjBaSlNsQTJEU191Mk1Qazg?oc=5",
      "lang": "ko"
     }
    ]
@@ -234,10 +234,24 @@
      "lang": "ko"
     },
     {
-     "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾...",
-     "office": "이데일리",
-     "publishedAt": "2026-12-25T11:53:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006430895",
+     "title": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
+     "office": "뉴스웨이",
+     "publishedAt": "2026-12-25T12:17:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55b0NDb1VjOE1qY0EzVktxcnZ4LUxMcV9ZWWFuTTl4VWFQX2ZQTE1aRGVXZkZsVThNRXpEaktncGx6aV9TWHZqbDctaWxRNGhHLVJPbXZ3eExSbXJtRldWQTBLOWl1bWlV?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽·스페이스X·SK하이닉스, IPO 조달액 80% 독식",
+     "office": "국민일보",
+     "publishedAt": "2026-12-25T11:39:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rYmpmTXJZd09qVHhJZ19zQkhTQlQwaENqaEtpUVNoQ2hISVZoMlBLLVI2SkhxVllvSml1dEo5a0l1T1dWaW9zc3Yta3BIUk1kQzJPdU4yVnc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매입",
+     "office": "문화일보",
+     "publishedAt": "2026-12-25T11:12:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIem1VckpPdFllY29HRy1yQktISGVnZXdaMDlQVHNqU2VSU0RhcHBTUGpSdFJNUFpwVklNSmFWa2NFcGZjY1VpeGFsZDZzamUz?oc=5",
      "lang": "ko"
     }
    ]
@@ -353,10 +367,10 @@
      "lang": "ko"
     },
     {
-     "title": "빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반...",
+     "title": "빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반도체플러스]",
      "office": "매일경제",
-     "publishedAt": "2026-12-24T17:49:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/009/0005782557",
+     "publishedAt": "2026-12-24T17:48:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NOVNsakVOeU4tU29OeFJ4eUtLcnpKeFpQbk4yd1hQSWp4aDdENno0cVFtaUhPaFlGMzBWbTc4M1o0LTRaYXFsclpwb25YQjNYT3VtSE5n?oc=5",
      "lang": "ko"
     },
     {
