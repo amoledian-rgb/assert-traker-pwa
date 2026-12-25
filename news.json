@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T09:17:32+09:00",
+ "updatedAt": "2026-12-25T10:17:03+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "규정 어기고, 거짓말까지 하는 AI… 앤트로픽 감시망 곳곳에 '구멍'",
+     "office": "더퍼블릭",
+     "publishedAt": "2026-12-25T09:18:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0RkY1NThzb3ZNc3pfTVNpejlOS1ZCeHNWTk5KTGdqcFNlU0hGa0xPWXg0OUk3UEFpTHJkcWsxRlNkVWNycE9UZGdZMnpMQlFWRGdlX2tNcjB1LXIxXzgxVXFsWDZHVmI5Y0Jz0gFvQVVfeXFMTzdwUlVRUkp6R0xGanhGRkhUVjMtUUhuYm9JV2VaT1BIazNWR2VndzBUQm9zbDBneC0wa0ZDSWRHclliQzlCN1FzTHNmcEZXQmFMSGdVdlJ0Nl80b21RSU9IT3ZDVmgyalp5dWJTcTVV?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 상장 후 최고가...스페이스X 바짝 추격",
      "office": "오피니언뉴스",
      "publishedAt": "2026-12-25T08:55:00+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-25T08:02:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YlFWZ0pWSWlQeER6cFNfTnVlUDZwQTJMTm9PVWNGOHA2MlpxMjVjdVNiREFPdkNjT0gyczdyTDhBQVh4Y0ZZbDRFa0dPZm1FY2J2dUdNT0V3cTI4N0VUZHFtcy1XcXRHLTh3eG93?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-25T07:28:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 위기 부른 ‘33년 동맹’…슈퍼마이크로, 中 AI칩 밀반출 핵심 통로로",
+     "office": "중앙이코노미뉴스",
+     "publishedAt": "2026-12-25T09:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10aGphLXpPX3BFOXdqU01zT3BxWVlqYmR3SGdjMzJmQkdsYkxrUHBaNlpvRFBheXhNRkd6ZkI2b01tVVN1d3ZVeG9WMmRvSXZtTWg0UFlrRFBvODBUYzlYTy1PSURqd0hjX2Q4MEJjVEJOdw?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[경제 PICK] 젠슨 황의 최대 고객 된 머스크…내년 엔비디아 반도체만 334조원어치 산다?",
      "office": "데일리25",
@@ -119,13 +126,6 @@
      "office": "마켓인",
      "publishedAt": "2026-12-25T07:31:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2MnFrc2huMnlLbnRid2ZqVTFwSUtRQUJ0YVZHRGd0dFhSN1ozRDZKbGVxNlY4VnlieFAtLTRmaGVEQjRJbTI0bWM0MGZ5ZWktNDBjVTQ4WEM1TzBvN005M3UzOVlKMlVVOExVYzFUNXBnZzg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아·브로드컴 경쟁 속 진짜 승자는 TSMC…AI 칩 전쟁 핵심 수혜주",
-     "office": "글로벌이코노믹",
-     "publishedAt": "2026-12-25T07:20:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeXlqSVdmQ1czeWR6aTRveTlma3BfX0c4LURFbUg3SFJiQlY0aVEzb2ZVQ0w2ck14aVcwRXpDdWZvQUdyNG84ZnAwU2xGQTJqOTdTenI3RzRqd2lqT2ZyS082ZXRYR1EzX1YyMmFIQW1BcmttcWRDM2RHbl9wWXpIYm1R?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,27 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자, 印 정부와 잇단 세금 마찰⋯인도 당국, 현지 고위 임원 소환 조사",
+     "office": "엠투데이",
+     "publishedAt": "2026-12-25T09:49:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JTERDaGJwWGRXWmJFRWpsdEFuWlhtUDRPWS12TlNTbkIwemdGZUM2SVZnWjN3ZmkyWUdwQVJIQVUwZkpWYlZrNUJoOFFROF8tNTdGTjZTNW9nU0lBY0dXMmI1dVVpY1c2eUdGa2Z0NA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+     "office": "이데일리",
+     "publishedAt": "2026-12-25T09:47:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006430866",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성·SK하이닉스 성과급 60조…환율 움직일 진짜 달러는 얼마",
+     "office": "OBC 뉴스",
+     "publishedAt": "2026-12-25T09:38:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMng4QWstclBrZ1RfdFhPVVA5bDVKazdxUDhOUFRQYkhIRVRTY1BuYjFqbkZCZVl1djZSN014LXBzd1pvLXZIZTVuQXpBZEdHdl9zTlZjR2FqVzk2NURhUDJYdG1HaDhaaUE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
      "office": "한국경제",
      "publishedAt": "2026-12-25T09:04:02+09:00",
@@ -185,31 +206,10 @@
      "lang": "ko"
     },
     {
-     "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
-     "office": "디지털데일리",
-     "publishedAt": "2026-12-25T09:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/138/0002253348",
-     "lang": "ko"
-    },
-    {
      "title": "삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수 [강경주의 테크X]",
      "office": "한국경제",
      "publishedAt": "2026-12-25T09:00:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VE5vZjIya1ozQzB0RUNOMGFhemtZb25WZG01OGx2YTZJN0ZqUlJHTGRra3B5U0pvMVl0S1NzQ2tKY0Jub19Lbm5MREVXWUJvTnBPRHNJREVLUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성·LG, CES서 차세대 AI 가전·TV 신제품 공개",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-25T09:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91SllFWEV6Q096M1p6VGlZR2J3ZDBhVXh5SU93Ny1SSzFiOGd2UkZjMUx6azlIS25WRGlyZW12d1FlTWxxTGIwdHA1RU80RkhoQWxRNWZ3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "마이크론 추격에 삼성·SK 증설 속도전…AI 메모리 주도권 주목",
-     "office": "PRESS9",
-     "publishedAt": "2026-12-25T09:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15VV8zcS1VQjM5dERpNHJPd0FpT3pHVWZWZUJLekVoakh2MjVRWUk0WWZhakRDUkY0TlJydlVQLVlCSGMxM1J1VEtULVFkN1pGVFM2WW9qQWpMbzNuYW5tTDBCSG9wQQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,38 +220,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[청년발언대] SK하이닉스 일본 거점 검토 둘러싼 시선…산업공학으로 읽는 반도체 공급망 전략",
+     "office": "청년일보",
+     "publishedAt": "2026-12-25T10:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSGdGQnhiZUcxZFQyVFlKcDEwTmlvSlhFa0hwLW8tNVpEWm5uTGJSRWpCSkNxTk9OQ2tHTVRCR2xzRV9hLTBhTEJoRmI4MUIwLURjT2x6UEhfV1Y1UXBFWk45X1RVR0U?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "84조 산 개미들의 다음 선택…‘매달 따박따박’ 월배당·연 5.9% 특판...",
+     "office": "한경비즈니스",
+     "publishedAt": "2026-12-25T09:57:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/050/0000114923",
+     "lang": "ko"
+    },
+    {
+     "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+     "office": "이데일리",
+     "publishedAt": "2026-12-25T09:47:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006430866",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성·SK하이닉스 성과급 60조…환율 움직일 진짜 달러는 얼마",
+     "office": "OBC 뉴스",
+     "publishedAt": "2026-12-25T09:38:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMng4QWstclBrZ1RfdFhPVVA5bDVKazdxUDhOUFRQYkhIRVRTY1BuYjFqbkZCZVl1djZSN014LXBzd1pvLXZIZTVuQXpBZEdHdl9zTlZjR2FqVzk2NURhUDJYdG1HaDhaaUE?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
      "office": "한국경제",
      "publishedAt": "2026-12-25T09:04:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
-     "office": "디지털데일리",
-     "publishedAt": "2026-12-25T09:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/138/0002253348",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락",
-     "office": "제민일보",
-     "publishedAt": "2026-12-25T08:39:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "‘SK하이닉스만 잘나가는 줄 알았더니’…소재 계열사도 ‘훈풍’, 내...",
-     "office": "헤럴드경제",
-     "publishedAt": "2026-12-25T08:31:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/016/0002741619",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
-     "office": "더구루",
-     "publishedAt": "2026-12-25T08:01:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
      "lang": "ko"
     }
    ]
@@ -332,10 +332,10 @@
      "lang": "ko"
     },
     {
-     "title": "엔키화이트햇 급등 뒤 숨은 변수...암호체계 교체 수혜 옥석 가리기",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-24T09:52:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSX2M5UG16cU1seUtBaFYySFNvRzh5ZmFJMzNSTkQtZVJZcTkyNDl6N1pURjNuLS1DeU84TF9GQ0wwT1hyVFFDdEx6Mmp3c1BwTmRFX0ZOc2NldW5jRlcySENIbUh0MVAySF91N0Y1ZlVueUnSAXdBVV95cUxOX1RsVFlsV2VZcEc1ZDkyRDFrV3NMRWM2aWxiTy1haXI2dDRyM2k5Zlh2czA4SXhhLW4wZ2pEZi1yd3BtRDVyZVREWWN0LW5tX0ZLQ1JEOHhneVdwdDdLcWZSTHRKX1AxZmJoWXFtY3FadzdoMDFCMA?oc=5",
+     "title": "[마감영상] 12/24(목) 관심종목 6선 — 엔키화이트햇 10만원 안착 시 돌파매매",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-23T22:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk4zd3JMRW9CWGFfWXJDNFoxSnFnYzNoUERsbENCc3F5WXV3blJtckthbFE3R0N3bERScTUxWlRJajZWc08ybTdVM19majJYd1EwTHlBcTFXb0VVQmlWZ1ZZMVhJd0taZGstT3RSZUQ5cFRqUG00TGNKb21CSkh6aFBMTnN6NUhGQXpXNjUyZjI?oc=5",
      "lang": "ko"
     }
    ]
@@ -388,6 +388,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[미리 보는 2027]바이오 투자 나침반…삼성·셀트 대형사가 채운다",
+     "office": "비즈워치",
+     "publishedAt": "2026-12-25T10:00:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91M29SZk9kR0QzdEVySm5TU3RlRWtJWDZ0aHN1cTNFcjJKSlRfMHgxUmJUTHdXMnRMd08yVlZnenRyYS16cmRubmYyTWRoWnllS0pRVGlaaUNWbWlBSi1SZ3ZHUVphUGhrdFVIZEpySQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "셀트리온·삼성바이오에피스, 美 보험사 우선처방 확대…오리지널·후속 신약에 앞서",
      "office": "메디코파마",
      "publishedAt": "2026-12-25T08:00:00+09:00",
@@ -413,13 +420,6 @@
      "office": "PRESS9",
      "publishedAt": "2026-12-24T10:01:22+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRFg5UVJRWkpvazdOVVBQeTVkbngwYjhqUGl2Szh4NnJIYW80UkdKQUIwaV9lb3JfUmZmd1dzV3h3OF8zMDVoejUzME1YVUVadG96Y1FCaUJIM1RNRVpHVEJIOGs2Zw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "셀트리온 주가 하락 중",
-     "office": "아시아뉴스통신",
-     "publishedAt": "2026-12-24T09:30:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IMDBQQ1dzRHRLdjhhQV9oUW9KaDZJM0VDYXQ0ZEdfMWJaR3R5dmhzVUFVZkJQclJjYVhUM0REYmkwSkRGLWhKZGVnQTdwVjA0elZhZU9DZUl0VEItQmlNenM4RTBVZHpSWkUyWjdWbjUyaEQx?oc=5",
      "lang": "ko"
     }
    ]
