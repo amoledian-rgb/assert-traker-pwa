@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T21:16:56+09:00",
- "count": 50,
+ "updatedAt": "2026-12-25T22:16:55+09:00",
+ "count": 43,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -66,6 +66,13 @@
      "lang": "ko"
     },
     {
+     "title": "앤트로픽 상장 후 최고가 랠리…시총 2조990억달러 돌파 By EBN",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-25T17:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbms1ZWptUzdkVjFVVW53N0thOWVxa0hvLVY1aTQzU1QxWENBTThLVXBSUjB2NWdHbTNIbE9ueVNuUVRvVHNWX1Bpc0JkWlZueGpNVklrT2RuVUkzMFh6Y1pwcW9sQ25kS1Y4b0d1MTA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "시가총액 2800조 돌파…앤트로픽, 스페이스X 턱밑까지 추격",
      "office": "뉴시스",
      "publishedAt": "2026-12-25T16:04:17+09:00",
@@ -78,13 +85,6 @@
      "publishedAt": "2026-12-25T14:58:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZHU1dEhTQVY4cV9EUFRZd19mZVRmOWVfMFBmeW93TVlUMFoyUmVsYWRKd2EyUjZmOFBHN3djc1JjZ1Qtb0VuQUhfaHc1Um5adXEtSF9MSTBZa290ZWRObDZTZDVrZDg?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "기업용 AI 앞세운 앤트로픽, 글로벌 LLM 시장 1위",
-     "office": "IT조선",
-     "publishedAt": "2026-12-25T14:25:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SRzNybGRDWmw1MVRfQTBJYmVTcFp1U3pnOXpxZzVmSEV1M092MExSSVV1aEhMQUhwR3pVNGkyeDZFWkxGblFsZVpSMDdqejlVV0ZaNE92bmVQd3hCZmpYbGVibEFjYWdWc2JmT0JTTEPSAXRBVV95cUxObE5uT2J1dGFqeFEyQXZPaEhQTWdNUGxOLWRUSG1lYWdrOFVzR2hwcV9UaXZfeGlDX1FJNjJVRTJDNUgycG0xZWNsMVdmLWlHb2hUWHhhQzltVWY5UVVvUzhxaDJmU082Yk1KdXMzNGY5M0V0Uw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "로켓보다 AI로 더 번다…스페이스X, 엔비디아 최대 고객 부상 : 네이버 블로그",
+     "office": "Naver Blog",
+     "publishedAt": "2026-12-25T21:40:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVlZPX3NhOHlKd2Q1ekVrYnZWaldFeEItTVlBdkMzTFl6bFZwNWNQalRJc0ZCZlFyUVZwVFU1S21raWJ4RjBwTjNHVnFxOG5XSFRNNGd0bkxsRldEWTVlM18tcnZ2eFVxanJoNTU5VUpwN1ozaXhWaUpSd0JveWRQblF2NmUxUlAtMldqX3E2WQ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다",
      "office": "조선일보",
@@ -119,13 +126,6 @@
      "office": "핀포인트뉴스",
      "publishedAt": "2026-12-25T17:32:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdsUnB6bVJrSHltRVNOdGZZa1R3NlFKR0NXUnBjQklhekN4TmpKSlJxRFdfTGhaMmxLODhlLUpfV2xJQi1FcDZlYjlMd0ZQNG5hYzJlbmlaaWlyMzMtZHF3MjNjX04tRWU0OVZNLTRkbnfSAXdBVV95cUxPaTZtbkNDTjdVekltQkVaa0FUMnlJMXNPQlJZX1gtc3Z4UC03VVpic2ZnWFdwdFNpSE8tQnFJc3NaY0VSZXJjYWVFTTZJblFFS05zT296ZElwZDJZRTRGeWlPSkZDUUlVS2tyclRscldRbFd5RERsYw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아, 올해 AI 생태계에 93조원 투자… 내년엔 속도 조절하나",
-     "office": "천지일보",
-     "publishedAt": "2026-12-25T16:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdE9ZYXRLZF9WakdUbG5MeUUzd01fTTB5c1I3bFdtaUd1S1NqejMxUHM5TFdpdkV6Y1d2WTExcC0wSGxtMFp3djFHNVJUWDdjSXZ4R294Z0tmX3VScmtjTUxvYlM2ekRpcHc?oc=5",
      "lang": "ko"
     }
    ]
@@ -180,8 +180,22 @@
     {
      "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
      "office": "머니투데이",
-     "publishedAt": "2026-12-25T18:56:45+09:00",
+     "publishedAt": "2026-12-25T21:58:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+     "office": "한국경제",
+     "publishedAt": "2026-12-25T21:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까",
+     "office": "경북매일",
+     "publishedAt": "2026-12-25T21:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50LXlwa3N4dFp2d3RkY1MxeU1BNkJ2Wk9Ha2ZOQUt4YnRBd3d5XzhHNGw0Y1lIb1YtMmduOUJfM2hyMWlJYy1kTUVvYlQ5a3kzSkthNWhwY2U2UQ?oc=5",
      "lang": "ko"
     },
     {
@@ -197,20 +211,6 @@
      "publishedAt": "2026-12-25T18:16:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/092/0002450953",
      "lang": "ko"
-    },
-    {
-     "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T18:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005369834",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 100주 있으면 58만원…“기말배당 작년의 10배 전망”",
-     "office": "쿠키뉴스",
-     "publishedAt": "2026-12-25T17:56:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85aS1PZHkwd3B5cWhTMWpsdEM0QVNiR0pBc3FJZHJkQi1RVGM3Zmgtb0pYMGQ3Q2d1cE5CeFlUZXc0S3F4N0dXa05TT1U4cUpGODRwZUQ5MU4wekdpRWZwYUozQQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -219,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
+     "office": "인더스트리뉴스",
+     "publishedAt": "2026-12-25T21:35:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PR1BwVk94ZV9zdGdXclR6d0pJQk5NNVhWVE52dHllZHh1b2duVUlMUUZHRk96bzh4ZTZKOVFHZ0R3eldoMl9nQ2Z4SVJfV2pHU1FwN0Z4c0JBdFBsMHVQNGlmNVhsYVFCbVF1dkNacHJaUQ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "\"하닉 1년차 성과급 4억이라는데\"… 공채 10명중 3명이 중고신입",
      "office": "매일경제",
@@ -241,13 +248,6 @@
      "lang": "ko"
     },
     {
-     "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-25T17:46:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lVEdHbm4tX0tia2lKQmJZQkhqVHZSVF9JQlVOTU1OdzFhakpQY0prZGhMS3FEcVNMS055RHFFVXFfMktNSC0wc3M4eFBDN2xpRXc?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "[단독] 車 5년경력 버리고 하이닉스 신입으로",
      "office": "매일경제",
      "publishedAt": "2026-12-25T17:35:00+09:00",
@@ -262,38 +262,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”",
-     "office": "로봇신문",
-     "publishedAt": "2026-12-15T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rVER5ekhKb3lOaktRRXpDcEtmRVAzZU5IRkpUSDhNQk1tYUEyMWhRR1E5enV0TlU5VjN5NU0yU1lZeHhMdHlwUHBHQjFKRzAwWURMRi1uX3VTUng3T2FEOE1rOUo2NV83My1zUw?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업 전환…DLS 실적 반영 본...",
      "office": "이데일리",
      "publishedAt": "2026-12-14T17:00:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/018/0006425137",
-     "lang": "ko"
-    },
-    {
-     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-14T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-14T09:47:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dHJFV09Wb3Y2NElqMWpzSnN1aFpIM0FUc200ektXOW0xT3V6d1MzdXZSemNJXzcyYzZOYms4cXNqUExRWkR6ZHR3YlY0LWZOcG1Tc19rXzJPZXVseW92MVdBSQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "'적자 전환’ 클로봇, 'DLS' 인수 완료...로봇 솔루션 기업 전환",
-     "office": "금융소비자뉴스",
-     "publishedAt": "2026-12-11T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLbG1xejcxYWR5ajBQd1VIZkhscF96TG9kVVBKQ2JHcUFFRzVOeEZDaGhvUVdnSVpZWk02ZDFhZ2NUN2R4akV5VE1iUElyWFZYMjFCbTVVbXBVZGp1TGRKVzd6Ti1XcXA5OGc?oc=5",
      "lang": "ko"
     }
    ]
@@ -357,27 +329,6 @@
      "office": "세계일보",
      "publishedAt": "2026-12-25T17:37:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/022/0004185899",
-     "lang": "ko"
-    },
-    {
-     "title": "영업익 149% 뛰는 삼성전기···AI 타고 이익 체급 달라졌다",
-     "office": "스마트비즈",
-     "publishedAt": "2026-12-25T17:20:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ak5WVHA0TzU5VUFIR2ZRanNzWDdUWElZSnNMV1BrMmMxeGxSVUlpeDRDaWlqbFBIbV9odFFBNDllcXJCbDJuMDNSTmNCOU9uOG0tRG9LdnlReE9JYjREZ0NSRkVUVDM3Q19MQg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"전기레인지 오작동 화재\"… 삼성전자 상대 손배 소송",
-     "office": "미주조선일보",
-     "publishedAt": "2026-12-25T16:30:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jX1BSczJ5S3dJTW9fRktOYWRtM2xqSkZNVkJrc2NxdlFSbHZXeGc0OUdoRndPcmZubExFb05oU0dEaXlrSEQ0QklEa1NESnpPamxhX2Zta1o3bVZBRVo1eE5lWUVCT2tTWms1Sy1xbEFaTWRDd0E?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T14:59:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TcmNtOHAtY3ZaTVZtcmlwT3A1TU9CZ3FKNjlGckFwejQyUFRZOG9xX25RMTFucjV6NXg2eUI1Qk1HcjRuckNLOEpoSElFb1FqRmpSUXAtV3pUdw?oc=5",
      "lang": "ko"
     }
    ]
