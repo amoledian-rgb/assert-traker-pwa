@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T12:16:55+09:00",
+ "updatedAt": "2026-12-25T13:16:53+09:00",
  "count": 48,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "[이슈] 최신 AI 모델은 '사내용'…AI 연구소, 모델 판매 넘어 '발견 수익' 겨눈다",
+     "office": "위런치",
+     "publishedAt": "2026-12-25T13:01:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yWEx4d281X3JnUGt2WDFQc29fY1dQYjBwM0tRZGZCUHJBNTN2LUt0ZnVJckdwUlZLSTBDeGdjUWtjdTEtMXd1OUd0WlRDNEY0S3Zab1A4anJYTFU1dXJPbjVJd2o?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽 사상 최고 종가…스페이스X와 시총 80억달러 차이",
+     "office": "자본시장뉴스",
+     "publishedAt": "2026-12-25T12:24:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LQzFzOWhmaTNnTkw4WE1VWHlIZ2ZiRUJQMURiQnhnRjFrZVNhbk5fYlVBVnlTQWpZWUhBNmdudi1RZGtLT2NydkluWlRYdWszSWR3c25TR2d0TEh5LWU4ME1XMm9xaWQ0?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "머스크 턱밑까지 쫓아왔다…시총 2800조원 찍은 앤트로픽",
      "office": "이코노미스트",
      "publishedAt": "2026-12-25T11:54:00+09:00",
@@ -71,20 +85,6 @@
      "publishedAt": "2026-12-25T11:45:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3RGxKVmdwWFZQUFpIYUlLblptTHcyVXdIWFRtWlc3YmZ5YXZMVWpWb2VINGozUkZVTWtWelBlMHpGMGVqOXl2ZXZBaTlpb2RSU29nRWVLdURuX0lXUFpxRXVOOHYyNVFpZjh3?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "직원 1시간 일할 때 AI는 12시간 넘게 작업?… 앤트로픽의 역설",
-     "office": "조세일보",
-     "publishedAt": "2026-12-25T11:40:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wYXBERE90STJqNVFQVTVwSEhEa3NXcE1EVnl6aFZEWGJVamxzZHdQRzhTNHJKVGZTZnJNRG5wNl9qS0VENF9LVVU3TjJDUG5PVV9uQUg3d2FUSkJVaGJseFg5T3RLbWpYUlNYRHhjU1hZQ3Y3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "지수 편입 충격 딛고 신고가..앤트로픽, 스페이스X 시총 턱밑 추격",
-     "office": "한국정경신문",
-     "publishedAt": "2026-12-25T10:19:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EbTdLZldQXzM4TjdDdHVVN2NQZVB6OGlDMEJ1Ylh2UDk4bWJJUUpnNXhRalJTVkJ2NnNralpMdlNENGVkM3BTTEE4azBudlpwVVE?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "칩 팔려 돈 푸는 ‘AI 중앙은행’..엔비디아, 올해 93조 투자",
-     "office": "한국정경신문",
-     "publishedAt": "2026-12-25T11:58:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93UHRpRjJDeTNvSkppdmVTSGlKLWxmcmVWNnNzeWpubmIxaFozc1VYV3E3NWMwTzVDeVgyQVJuQkZhdTVUQUtpQ3JUeEtVR0ZaY2c?oc=5",
+     "title": "엔비디아 동료 기업...AI칩 대중 밀수출에 핵심 역할 했다",
+     "office": "매일경제",
+     "publishedAt": "2026-12-25T13:03:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTmYwSTlWc1Y4aHJUR2ktaTl6SG5LSnU0dndLNzVhS1BZeGxqTWpZS244bkFONF9fV0J2U2JlaXdiUTdtM2hyeWFqbDZxQW9YWVE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "‘AI 중앙은행’ 엔비디아, 올해 최소 93兆 투자",
-     "office": "아시아경제",
-     "publishedAt": "2026-12-25T11:58:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNFFxdk9pbDUwRzVuX0d4QWR6YXh4am1FUnFTcTVKRmFLRzJXaU15bjIxRnlNbklfSDlSVlNteXBkZDZrTnZGNGhZaThxLV9DbGthS2p4WWo5TFR1ZWNXdw?oc=5",
+     "title": "트럼프, 중국 AI 칩 통제 강화 예고…엔비디아 수출 전략 시험대",
+     "office": "제민일보",
+     "publishedAt": "2026-12-25T12:37:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xWkRpUHNZbnF1aUMxV1NxWDd6Ykh5WVdjd1JXXzZTVlpaaEJiaElSenVPdTMtbzQ0MllFeUFGSHc5bXhjLUhVd2ltdVdSci1SWDkyNFAzWm8xcl9hdjNzQzYwSjRhRjg?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아, 올해 AI 개발사·네오클라우드 등에 93조원 투자",
-     "office": "브릿지경제",
-     "publishedAt": "2026-12-25T11:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zRHdIelZ3NDRQdnJTSmtiRFFTQTFoZ2FUU2VhazlCT3hZQkFZcGk5b05LaWVwbklIbzVUTnhuLWk5aGd5VTFaNjJJMEFwMXc1a1VhUzdnTHZ4Zw?oc=5",
+     "title": "‘AI 중앙은행’의 엔비디아, 올해 93조원 투자...내년에는 속도 조절 전망",
+     "office": "M이코노미뉴스",
+     "publishedAt": "2026-12-25T12:28:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBM0p3UTVrb3RGUncxQi1KcU0zN0RicF96dnNneWcwX0FQSVJSS18xN3cwSEM2eDRUdzc0WUNwUDFHbDJyY2lXRmxPR1hqNDlJdHRTTmU4VVU1NFY4cmVuYlJmX2hZNVk?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아 올해 93조원 투자…투자 유치 148건 참여",
-     "office": "재경일보",
-     "publishedAt": "2026-12-25T11:14:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVjZSQU1hRW1ObTBBRmRHbnQ2ZUtScTNnaUpXQlJ1QU9xMVRub1RnRHMtR0Ntb1FQUjJ5aEdmTGdrem9Jd3QxbmRwSQ?oc=5",
+     "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+     "office": "지디넷코리아",
+     "publishedAt": "2026-12-25T12:21:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaXgxcjVvU2xKZGVlaUV5VjlFWVJzVTFCZmE5SGNpNURpWjUxN29iUXVoeE9oZTBLYVRUZnVBOEprUXVrN3A5N0tZb1laYl92clhWQ1pn?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아 올해 93조원 투자…내년엔 줄어들까",
-     "office": "재경일보",
-     "publishedAt": "2026-12-25T11:10:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DSmw2bmVjd1pzcndLTHJwekllbnNlRXJoaEJMNkdwZWVyOE81dEJSZDZGSFptSkpZX25aVXlrZGFCMmJQR1AwUkNRNA?oc=5",
+     "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+     "office": "한국AI부동산신문",
+     "publishedAt": "2026-12-25T12:12:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uZzBtcnJ1dEZqVFRCdjd5S205N0dHQXp0cVh6UjFWbkNtU0tUTk9PdkdUNGFKR1kwcXFmUy1YeXFqZjUwVnoyZ0JUNXI?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,27 @@
    "market": "KR",
    "articles": [
     {
+     "title": "“삼전 배당 받으려면 월요일이 마지막”…연말 배당주 투자법[이런국...",
+     "office": "서울경제",
+     "publishedAt": "2026-12-25T13:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/011/0004696561",
+     "lang": "ko"
+    },
+    {
+     "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-25T12:54:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
+     "office": "뉴스웨이",
+     "publishedAt": "2026-12-25T12:17:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55b0NDb1VjOE1qY0EzVktxcnZ4LUxMcV9ZWWFuTTl4VWFQX2ZQTE1aRGVXZkZsVThNRXpEaktncGx6aV9TWHZqbDctaWxRNGhHLVJPbXZ3eExSbXJtRldWQTBLOWl1bWlV?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾...",
      "office": "이데일리",
      "publishedAt": "2026-12-25T11:53:00+09:00",
@@ -190,27 +211,6 @@
      "publishedAt": "2026-12-25T11:34:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV0lJbjdNblY3OGtjWDBhTTl3SFo2NmNDNlNiVk90TGpaTUY0WXJEaGdKLWdrbV95dWxPdkhQbzR2SU5SN1NHTGNCSkhPR0RSX3puWDhQV2Qwa1E3SEVCTnVn?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전자 서남아총괄 박종범 인도 당국에 소환, OLED TV 부품 '관세 탈루' 의혹 관련",
-     "office": "비즈니스포스트",
-     "publishedAt": "2026-12-25T10:53:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4eHVZOGJVUXVGM2p1eEFXNDk1U0swY3VZQ2dnSmtoeXZiZGtGNU5pSEVQVll5UEhBUzJzdG5OX1RyVmptUjhqV3k0UnhGZzhjS0tLTmZ1d1NfXzh5MWl0d3l6Zk1NMm5sSjR2REpILUVDeGc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 지금 1000만원씩 사면…내년에 받을 배당금 얼마나 될까",
-     "office": "데일리25",
-     "publishedAt": "2026-12-25T10:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SZlEtQU9JdWg5bDVnQmxlakozUW1DeG05SmN3czJSaFZWdnF1UVMwUXItMXBya0V3QkNGMmxhV1dSUFVaNjkwUXh3QUZ3T2d0YnZxaWs2Qk81MTROV2t4MFJOdk1BM09sbkpYNUZ3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-25T10:16:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTFppUHBnelBVZGlDTVRLYzRxTVZmLVVweXR2b0oteWlnU01YZ2JKVVdiZ19FbEtFYXFtZExQeVdRNHBaNDVNaUVVWTlfTllSLVhIcjNmYUhMUkkyY0MyYVg3OHdxY0hOYTh2UWhvOUhPQzjSAXdBVV95cUxOV3JfOTZNWkhBVGFyS1R4eUpZQ0VOc19iVV9BdWp5bG9mSEM3SGNxQnMxTURUSGk2WDg5YVRPeWcxTHE0ZnA1UW5rRV94VzZ3OTEtYmhXWllnT1otMXRfX2tYdlUzUDV6RldaOEFTRGpHV1ZSNC1rYw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -220,24 +220,24 @@
    "market": "KR",
    "articles": [
     {
+     "title": "내년 AI 투자 “꺾인다” vs “늘어난다”…엇갈린 월가 전망에 메모...",
+     "office": "조선비즈",
+     "publishedAt": "2026-12-25T13:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/366/0001214024",
+     "lang": "ko"
+    },
+    {
+     "title": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다...",
+     "office": "서울경제",
+     "publishedAt": "2026-12-25T13:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/011/0004696566",
+     "lang": "ko"
+    },
+    {
      "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾...",
      "office": "이데일리",
      "publishedAt": "2026-12-25T11:53:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/018/0006430895",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽·스페이스X·SK하이닉스, IPO 조달액 80% 독식",
-     "office": "국민일보",
-     "publishedAt": "2026-12-25T11:40:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/005/0001893453",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 ...",
-     "office": "문화일보",
-     "publishedAt": "2026-12-25T11:13:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/021/0002842525",
      "lang": "ko"
     }
    ]
@@ -297,6 +297,13 @@
      "lang": "ko"
     },
     {
+     "title": "잇단 해킹에 뜨는 보안주…SI 기업까지 수혜 확산",
+     "office": "이데일리",
+     "publishedAt": "2026-12-24T17:24:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjZ2SVhKS3Z0bFRqRlNjUjcxTzBRUmVtN0FwRmFFRmJWc2N6RWt5SW82VnpibjlFNVdGa0ozT2VRa3hCUTdOTzB3dFN6ZEg3NUtsWE45YTNva19fMThWR2VhUERWWHlJdDlHUVotdjVvZm5aR3VCTlFsbjN1cTZBNg?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "끝없는 보안주 열풍…코스닥 새내기 엔키화이트햇 시총 1조 돌파",
      "office": "한국경제",
      "publishedAt": "2026-12-24T16:12:55+09:00",
@@ -315,13 +322,6 @@
      "office": "금강일보",
      "publishedAt": "2026-12-24T10:11:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nZzRpVklRSjJKTjV3c0RlMENvNzBWRjdFQUhWSlJ0bGFRdU9ncE9XMkJmUk5aMnJ2Qmd6YTMwYjJNaEtHTzBWVVhiU0trZWdmZE5ycXVYb2VLQWI0d3F4bFdzMl9wdlBEUVE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[마감영상] 12/24(목) 관심종목 6선 — 엔키화이트햇 10만원 안착 시 돌파매매",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-23T22:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk4zd3JMRW9CWGFfWXJDNFoxSnFnYzNoUERsbENCc3F5WXV3blJtckthbFE3R0N3bERScTUxWlRJajZWc08ybTdVM19majJYd1EwTHlBcTFXb0VVQmlWZ1ZZMVhJd0taZGstT3RSZUQ5cFRqUG00TGNKb21CSkh6aFBMTnN6NUhGQXpXNjUyZjI?oc=5",
      "lang": "ko"
     }
    ]
