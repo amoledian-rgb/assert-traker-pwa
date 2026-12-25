@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T01:17:06+09:00",
+ "updatedAt": "2026-12-26T02:17:04+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,17 +52,17 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽 주가 11.1% 급락 딛고 상장 후 최고가…스페이스X와 시총 격차 80억 달러",
+     "office": "위키트리",
+     "publishedAt": "2026-12-26T01:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ocFMyTEpuQzFHS21FQWU1bVpTR3czb250UHM5SFQ3RGp6WlJuczZwU2FrYjlZRUMzQk5CLXNEZWhaRTRPemtwaFo2LS14cDV0S2gwMjF3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러",
      "office": "천지일보",
      "publishedAt": "2026-12-25T23:21:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWlNuaXlpek9uMFR3ZXUzU2F5ZnRybFJRVnd6WjM1R0tRdkgtblBpZF9UYnFwMHMzbDRXRnUzTXVzU2s3bENTWXROUmt4bEdFYUpPbjNpNGxXZjJqckFGWFEwajFXN3hQV3c?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 도서 조달망, 동아시아서 종이책 850톤 넘게 매입",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-25T22:38:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFOGJsRUNrREN3cG1CRDhZR2VoNlUzYi1YSS1KQUpYZ0dNVzFQb1E2SW9DOWhnTHBZTHdUbTJKTEcxMnd2YjFSYjJEN2ZnOUZ40gFWQVVfeXFMTTdKckxaMWMtd3RYc1hvbEZ4WEw1dWRtaGtfYmFPREZLNnByWXZCUEJKWUNCUXlLdGRhVm53ZTdUVVR1UEJWRU1ZOEl6cU5UUFg0ZlQwMHc?oc=5",
      "lang": "ko"
     },
     {
@@ -94,6 +94,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목",
+     "office": "위키트리",
+     "publishedAt": "2026-12-26T02:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWXRlbkdlOXJmenBOWjNQVlpVb0VPakN5bWgxRktILTdPTjdiOVBtNENRQmYya3kyMlVVR0pJNFRrekxybEg2VnJJUnVVLXhPM0NyRVl3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "스페이스X 주가 155달러: 엔비디아 보고서 상승 크리스마스까지 유지",
      "office": "FinanceFeeds",
      "publishedAt": "2026-12-25T23:30:15+09:00",
@@ -119,13 +126,6 @@
      "office": "Naver Blog",
      "publishedAt": "2026-12-25T21:40:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVlZPX3NhOHlKd2Q1ekVrYnZWaldFeEItTVlBdkMzTFl6bFZwNWNQalRJc0ZCZlFyUVZwVFU1S21raWJ4RjBwTjNHVnFxOG5XSFRNNGd0bkxsRldEWTVlM18tcnZ2eFVxanJoNTU5VUpwN1ozaXhWaUpSd0JveWRQblF2NmUxUlAtMldqX3E2WQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다",
-     "office": "조선일보",
-     "publishedAt": "2026-12-25T19:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZGhNS2dWTkhpWW1CeFVzOTQ1WFNRUHoyYW9LRThQQ181RHBIREM0QkpkODAtZGhERFM5MFU1Wlpidk9HSWlEN1MwWnI0MGtaT2xrY1NWM2syeGVCMXFGTkJaUjVYNFdnck56RklDeVd2QVJDMEoxa0R1SDFFUWtoUG9odw?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,27 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목",
+     "office": "위키트리",
+     "publishedAt": "2026-12-26T02:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWXRlbkdlOXJmenBOWjNQVlpVb0VPakN5bWgxRktILTdPTjdiOVBtNENRQmYya3kyMlVVR0pJNFRrekxybEg2VnJJUnVVLXhPM0NyRVl3?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "美오라클, 中과 70억달러 수출계약 이미 취소… “ASML, 매출 10% 타격...",
+     "office": "동아일보",
+     "publishedAt": "2026-12-26T01:43:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/020/0003772597",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
+     "office": "데일리25",
+     "publishedAt": "2026-12-26T01:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "귀에 가볍게 걸치고, 주변 소리까지 함께 듣는다… '갤럭시 버즈 온'과 함께하는 새로운 청취 경험",
      "office": "조선일보",
      "publishedAt": "2026-12-26T00:49:07+09:00",
@@ -185,31 +206,10 @@
      "lang": "ko"
     },
     {
-     "title": "삼성전자 고점에 산 주주들 어쩌나…본전 찾으려면 2029년까지 걸릴 수도",
+     "title": "삼성전자·SK하이닉스 주춤할 때 79% 뛰었다…현대차그룹주 더 오를까",
      "office": "데일리25",
-     "publishedAt": "2026-12-26T00:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[김대호 진단] 공짜 점심의 경제학 \"삼성전자 12월28일\"",
-     "office": "글로벌이코노믹",
-     "publishedAt": "2026-12-26T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGxjajVFeGN5OFo4cVZiNW1RMlVFaWhJejBXLUF6aFdtcFB0QWJZLTFzeVdoMWVWTU1jZk1iSEZ0U21KQzIxbGdteXRIMUhSbEktZFVDWnI3MTBNbXNJM2NGOTI5VzNBMy00UXAxSzJFZ2RGTHAwck1mSi1BdDU0X0h5MFE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 100주 있으면 58만원…“기말배당 작년의 10배 전망”",
-     "office": "쿠키뉴스",
-     "publishedAt": "2026-12-25T23:55:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85aS1PZHkwd3B5cWhTMWpsdEM0QVNiR0pBc3FJZHJkQi1RVGM3Zmgtb0pYMGQ3Q2d1cE5CeFlUZXc0S3F4N0dXa05TT1U4cUpGODRwZUQ5MU4wekdpRWZwYUozQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "현대차 GV90 타는 '깐부' 이재용...동맹 시너지도?",
-     "office": "YTN",
-     "publishedAt": "2026-12-25T23:34:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/052/0002451963",
+     "publishedAt": "2026-12-26T00:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nN0FJZ0QwNWRwbE1BMHVIWlBVRDc2X2d2VnlXQUhuNE12ckxtcjVjUXZzVUNhdFJWaTUycVRkMWh6OWdFZ1RwN2lZZ1J3Q2txUUdQTzF4NUhGVlpkVDBySkJNLVpJOVlOVDdzN2NB?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,38 +220,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목",
+     "office": "위키트리",
+     "publishedAt": "2026-12-26T02:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWXRlbkdlOXJmenBOWjNQVlpVb0VPakN5bWgxRktILTdPTjdiOVBtNENRQmYya3kyMlVVR0pJNFRrekxybEg2VnJJUnVVLXhPM0NyRVl3?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스가 산 미국 AI 기업 지분, 대금은 SK텔레콤 측에...미 증권거래위 위임장 분석",
+     "office": "아시아투데이",
+     "publishedAt": "2026-12-26T01:26:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42WU5vZWNqV3JRVFRQVHQ4a25rZjJNblZMQnBtVFJ1dVJEZlhUeEdFbFNFRFpkcC03VVFVU3RtNnFtai1xelpKS3ZsOEkxOVZPaDc0S2J1Q3lvSXRxckllT3JGQ1ZQa01vcFRLRFFR?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
+     "office": "데일리25",
+     "publishedAt": "2026-12-26T01:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 주춤할 때 79% 뛰었다…현대차그룹주 더 오를까",
+     "office": "데일리25",
+     "publishedAt": "2026-12-26T00:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nN0FJZ0QwNWRwbE1BMHVIWlBVRDc2X2d2VnlXQUhuNE12ckxtcjVjUXZzVUNhdFJWaTUycVRkMWh6OWdFZ1RwN2lZZ1J3Q2txUUdQTzF4NUhGVlpkVDBySkJNLVpJOVlOVDdzN2NB?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자 고점에 산 주주들 어쩌나…본전 찾으려면 2029년까지 걸릴 수도",
      "office": "데일리25",
      "publishedAt": "2026-12-26T00:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "반도체 소부장, 中 규제 우려↑…용인 클러스터가 새 모멘텀 될까",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-26T00:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014407055",
-     "lang": "ko"
-    },
-    {
-     "title": "[증시 프리즘] SK하이닉스 자사주 매입 종료와 수급 공백…삼성전자 주주환원 시나리오가 리레이팅 열쇠",
-     "office": "더페어",
-     "publishedAt": "2026-12-26T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcVVsdzJKYmxOVlFPX3U3YjR0S2xnRTBucEtQb1o0NzhEMGNkVmxJM04xZGlNVTZzd2hBZXZ4MDZrOXlhdjZVQ3J1T2U4Z3UxaTdfazkyWVQ0WGtRUHEwYXNNXzNpN1FGZzRQcjB2LVDSAXRBVV95cUxQSTlxdFFhMXd3VXJxZFFFbGVndHc0SUNLYkpQZXF4VTE2NU5XRmhRdnJ3Wm5BdGZtRFF5eUc5aHM3WUdqV1ZPUHUwdUpXNXR2S2t2ZTJxemZ3VmI5RDJkdkFFdExaank1a3VMN3hMeGNpaHlCWA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
-     "office": "인더스트리뉴스",
-     "publishedAt": "2026-12-25T21:35:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PR1BwVk94ZV9zdGdXclR6d0pJQk5NNVhWVE52dHllZHh1b2duVUlMUUZHRk96bzh4ZTZKOVFHZ0R3eldoMl9nQ2Z4SVJfV2pHU1FwN0Z4c0JBdFBsMHVQNGlmNVhsYVFCbVF1dkNacHJaUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"삼성전자, 새해 HBM 매출 1위\"",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-25T18:16:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/092/0002450953",
      "lang": "ko"
     }
    ]
@@ -304,6 +304,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "#엔키화이트햇 : 모멘탈 시그널(MOMENTAL) : 네이버 프리미엄 콘텐츠",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-25T19:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1l0YmhRR3NkMk96alJwa19faktRNU1YcHNieHllNHI4NjJlWnR6a280UGhGaWZwM0xidHZLck5Ha21xQmkyaHBjR010VW5CRldhREhUb0R2M2lSUXpEbkZCNjJGYTBVTEMxMlpRb2VfMzdZS3JHNllxdzlaX19LbUUxcjVjcW82amZXZUgzTlJyU2tseTVfMThESjNVMzZuSjFDWmNWY2M3SHByX1lYNTRrN21LNDFUMHhSOHVaTXQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "12월 신규 상장 공모주들, 상장일 대비 주가는…엔키화이트햇부터 제논까지",
      "office": "CBC뉴스",
      "publishedAt": "2026-12-25T15:00:00+09:00",
@@ -329,13 +336,6 @@
      "office": "한국경제",
      "publishedAt": "2026-12-24T16:12:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udHNhX3BsY2lOdElQRTVCb3FsdUNKTnU5MWhhd2l2NUVuQktMN2hvQkJNX1c5MzBKMkRhQ0N3aWRGZm5YYndPVXFwZzRONWE5OGwyMXp0MlpSUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔키화이트햇 주가, 급등세... 이유는?",
-     "office": "금강일보",
-     "publishedAt": "2026-12-24T10:11:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nZzRpVklRSjJKTjV3c0RlMENvNzBWRjdFQUhWSlJ0bGFRdU9ncE9XMkJmUk5aMnJ2Qmd6YTMwYjJNaEtHTzBWVVhiU0trZWdmZE5ycXVYb2VLQWI0d3F4bFdzMl9wdlBEUVE?oc=5",
      "lang": "ko"
     }
    ]
