@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T05:47:59+09:00",
+ "updatedAt": "2026-12-26T06:16:18+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "인간보다 똑똑해진 AI, 누가 통제하나…美 SEC도 올트먼도 나섰다",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-26T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nT2ExcGFnOGN4R04xYV83M20xdzRCVWtiZ3VPZVJZcDREVnBiLVZreXNtRmFkdk5OSGVqc1RGQzREeS1rQlg0X0dDa2RjWDFLS3ZJNnFnT2pZSnRDeDZIVNIBeEFVX3lxTE1jMHNta0pPaDZGaFJLanQzMjV2TnNCbWczNVNPdkJwcVhPSUhFQ1JaSWo5Wk1KUEtXMC10ajlULXduTnBWb2tuVVA1WDlpWFlyWFo5VTJTdzNlX3k3dEpQOVhpOVdUT0ZpRHVUTjNrYWpBeHdoRnJhTg?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽 주가 11.1% 급락 딛고 상장 후 최고가…스페이스X와 시총 격차 80억 달러",
      "office": "위키트리",
      "publishedAt": "2026-12-26T01:35:00+09:00",
@@ -77,13 +84,6 @@
      "office": "중앙일보",
      "publishedAt": "2026-12-25T18:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMjRiRW42NUxualFYOUxwdE1qS282ZlJFb3dGdk43SXl0akYzZW01alQ1Ny1vLU96QnpQQUliMDFFV1luRnpkRDRCWmtIQ3hFZlRlU1JfWDF2Mjg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 주가 상장 후 최고… 공모가보다 89% 올라",
-     "office": "한국일보",
-     "publishedAt": "2026-12-25T17:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91QWEyWVVON0J2YmI5M2ZJcTNmdzZQUFk5NWNpYnNLdWR4REdpY1J6U09aRzVRSUV4ZmdkRXpfd3RFci1RYVZqZE85Qkw5djdBRnl5V291VmNGQW84VW05LWpRQURzd0VMMFpsVHh30gFzQVVfeXFMUDBhWVo0S29nY2o0dU5rQXhIdEt5R21NTy1UMHE3LTlrdFFROE1mNTM1VXFTcjVHVEFLSk53NXg4OGFvVVBnOXlZcUdGUHlneFNRS0xKN0t4WU1MYzBVenlYWUx5dFMtcnNLbDVKM1lVWkFzTQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,6 +178,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[더차트]\"역시 이재용\"…직장인이 선택한 '존경하는 리더' 1위",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-26T06:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005460322",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자 100주 있으면 58만원…“기말배당 작년의 10배 전망”",
+     "office": "쿠키뉴스",
+     "publishedAt": "2026-12-26T05:55:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85aS1PZHkwd3B5cWhTMWpsdEM0QVNiR0pBc3FJZHJkQi1RVGM3Zmgtb0pYMGQ3Q2d1cE5CeFlUZXc0S3F4N0dXa05TT1U4cUpGODRwZUQ5MU4wekdpRWZwYUozQQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자 갤럭시, 7년 보안·저장장치 연동으로 승부…보급형까지 장기 지원 확대",
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-26T04:25:00+09:00",
@@ -196,20 +210,6 @@
      "office": "위키트리",
      "publishedAt": "2026-12-26T02:03:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWXRlbkdlOXJmenBOWjNQVlpVb0VPakN5bWgxRktILTdPTjdiOVBtNENRQmYya3kyMlVVR0pJNFRrekxybEg2VnJJUnVVLXhPM0NyRVl3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "美오라클, 中과 70억달러 수출계약 이미 취소… “ASML, 매출 10% 타격...",
-     "office": "동아일보",
-     "publishedAt": "2026-12-26T01:43:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/020/0003772597",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
-     "office": "데일리25",
-     "publishedAt": "2026-12-26T01:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5",
      "lang": "ko"
     }
    ]

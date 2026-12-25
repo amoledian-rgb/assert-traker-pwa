@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:47:57+09:00",
+ "updatedAt": "2026-12-26T06:16:17+09:00",
  "bizdate": "20261224",
  "sections": {
   "index": {
@@ -55,7 +55,7 @@
      "asOf": "2026-12-25T06:09:44.084189+09:00",
      "marketStatus": "CLOSE",
      "status": "CLOSE",
-     "statusText": "야간장 지연",
+     "statusText": "야간장 마감",
      "dec": 2,
      "src": "앤트위키 (KOSCOM 야간 분봉)",
      "month": "2703"
@@ -183,8 +183,8 @@
      "change": 12.617,
      "pct": 0.469,
      "asOf": "2026-12-24",
-     "status": "OPEN",
-     "statusText": "장중",
+     "status": "CLOSE",
+     "statusText": "장마감",
      "dec": 2,
      "src": "CNBC"
     }
@@ -425,7 +425,7 @@
      "value": 88.22,
      "change": 0,
      "pct": 0,
-     "asOf": "2026-12-25T20:37:49Z",
+     "asOf": "2026-12-25T21:06:06Z",
      "unit": "USD/Bbl"
     },
     {
@@ -518,33 +518,33 @@
   }
  },
  "coins": {
-  "asOf": "2026-12-26T05:47:50+09:00",
+  "asOf": "2026-12-26T06:16:10+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1340,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 66702000.0,
-    "usdt": 49397.75,
-    "pct24": 2.049,
-    "kimp": 0.77
+    "krw": 66776000.0,
+    "usdt": 49487.11,
+    "pct24": 2,
+    "kimp": 0.7
    },
    {
     "sym": "ETH",
     "name": "이더리움",
     "krw": 2127000.0,
-    "usdt": 1574.92,
-    "pct24": 2.093,
-    "kimp": 0.79
+    "usdt": 1575.41,
+    "pct24": 1.858,
+    "kimp": 0.76
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 82300.0,
-    "usdt": 60.89,
-    "pct24": 1.298,
-    "kimp": 0.87
+    "krw": 82250.0,
+    "usdt": 60.98,
+    "pct24": 1.279,
+    "kimp": 0.66
    }
   ],
   "ready": true,
