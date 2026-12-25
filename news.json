@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T02:17:04+09:00",
+ "updatedAt": "2026-12-26T03:16:59+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -103,7 +103,7 @@
     {
      "title": "스페이스X 주가 155달러: 엔비디아 보고서 상승 크리스마스까지 유지",
      "office": "FinanceFeeds",
-     "publishedAt": "2026-12-25T23:30:15+09:00",
+     "publishedAt": "2026-12-25T23:45:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cnhqdUswOVVxYkFHNld6R3hCZWZqNmNzLWcwbnAycVBlTXR6Qnd3UG1rZFJDb2NXQ0RlLWhMYWlvZW9oN1ZnRFJJSjBZd0d6UlB4ZmtRS041VVJZbVhJa040ZnBlZGhMc1RCWXc3RzYxSGRISkhxcA?oc=5",
      "lang": "ko"
     },
@@ -136,7 +136,7 @@
    "market": "US",
    "articles": [
     {
-     "title": "\"S&P 8% 오를 때 750% 폭등\"…'괴물 종목' 정체가 뭐길래",
+     "title": "올해 美 증시서 700% 상승, 압도적 수익률 기록한 종목은?",
      "office": "이데일리",
      "publishedAt": "2026-12-25T01:38:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXlsWTlOc3hiNUwtN0pHUmxJUzI1OWw3dUhFQ3l0ZVFIT0R6c1dxeWl5bF95ZUlwa1F0bVBwRnBtc3g1Z1hxZUJ1em5oQ3MyYzh6eEo4TE1QekJIUGx4cjJya19MRnRuLWV6MnlyNm9WU2pPdHNrZWRCYnlRRlNYMQ?oc=5",
@@ -178,6 +178,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+     "office": "한국경제",
+     "publishedAt": "2026-12-26T02:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목",
      "office": "위키트리",
      "publishedAt": "2026-12-26T02:03:00+09:00",
@@ -203,13 +210,6 @@
      "office": "조선일보",
      "publishedAt": "2026-12-26T00:49:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY1V2NUlFejlGYTFvejJNcEhpMU9lOHp4aFFKWFZ4QjZpbk5oMFJpRkVhbzdsYUVUY08yMXAxWlBCOUNjMGFtS1d0d2xSZWpBQUcwdjhrdDlfQnlnWTF0N2JRT1FhanhOOEZlc0xBN1BNczV2UVRqUzZWSHVOb2I1Szh6ckU?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 주춤할 때 79% 뛰었다…현대차그룹주 더 오를까",
-     "office": "데일리25",
-     "publishedAt": "2026-12-26T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nN0FJZ0QwNWRwbE1BMHVIWlBVRDc2X2d2VnlXQUhuNE12ckxtcjVjUXZzVUNhdFJWaTUycVRkMWh6OWdFZ1RwN2lZZ1J3Q2txUUdQTzF4NUhGVlpkVDBySkJNLVpJOVlOVDdzN2NB?oc=5",
      "lang": "ko"
     }
    ]
@@ -346,10 +346,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
+     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
      "office": "한국경제",
-     "publishedAt": "2026-12-26T01:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JS09GeWV2enNybHhqQ0Z3dWVJS1h2dVNXQlcySDJabWJneDhSTjN4cTZnRWg3SVRKMHJBc1ZOQTItUWxBTlRUUGZqN3d3RGZTOUYycEZIT3V1UQ?oc=5",
+     "publishedAt": "2026-12-26T02:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
      "lang": "ko"
     },
     {
@@ -360,17 +360,17 @@
      "lang": "ko"
     },
     {
+     "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
+     "office": "한국경제",
+     "publishedAt": "2026-12-25T18:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005369821",
+     "lang": "ko"
+    },
+    {
      "title": "기판 못 구해 발동동 거리는 빅테크들 …삼성전기·LG이노텍 ‘AI 기판...",
      "office": "세계일보",
      "publishedAt": "2026-12-25T17:37:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/022/0004185899",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T17:33:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
      "lang": "ko"
     },
     {
