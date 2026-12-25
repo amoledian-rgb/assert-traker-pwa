@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T23:16:54+09:00",
- "count": 49,
+ "updatedAt": "2026-12-26T00:16:54+09:00",
+ "count": 47,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -10,31 +10,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "실스크, 약 천만 달러의 연구 개발 투자로 포스트-퀀텀 반도체 개발 완료",
-     "office": "로이터",
-     "publishedAt": "2025-01-29T01:06:53+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2006348",
+     "title": "실스큐 주가 25% 폭락…1억 5,000만 달러 자금 조달에 투심 악화",
+     "office": "제민일보",
+     "publishedAt": "2026-12-17T11:34:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mTS1ySThyVlVXTHdhYXVNd2RJTURoM1JjMTdXUEtuUDNOakVTS3gtWWxmaEpwSTFZT01CRHYtUVlVMUdQYzg3a0ItLTVvYkl6NTd6bFJCeUZRMU5WXzNTQTlPU08yU3M?oc=5",
      "lang": "ko"
     },
     {
-     "title": "실스크, 영국에서 수백만 대의 스마트 계량기에 볼틱 408 보안 마이크로컨트롤러를 장착하도록 선정됨",
-     "office": "로이터",
-     "publishedAt": "2025-01-06T23:52:32+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1980918",
+     "title": "실스크 주가 22% 급락…1억5000만 달러 유상증자, 더 큰 문제는?",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-16T20:25:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BNGpnTkxrOW9xU0ZHbXJRVG9peXZLeHd2cWRWQ2x4TGtQc0pZNk1fSjJWQmxGMG1TWldpUFhYZlBzZlVlOEZkaHRHTFNFRWU5VHdxOWFYQVhZQTRYcDRJOWdOajhhRGwybjI4QmxYU00tZw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "나스닥의 최저 입찰 가격 요건을 다시 준수하는 BRIFT-SEALSQ",
-     "office": "로이터",
-     "publishedAt": "2024-12-27T06:47:16+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1975223",
+     "title": "실스크, 텍사스인스트루먼트에 양자보안칩 원가 공급…로열티로 번다",
+     "office": "데이터투자",
+     "publishedAt": "2026-12-11T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VeTVPN0tPQjNPWXg4RVNtWU5yNmtDV0NQdUt4dUhzN3lvcEpnY0FlcDdTYXV1empqc0RucjY3OXlZZFJ4aVpoZGw1WVNSR2pnQ3pLMkRIRU5OYWJuYTlveVhZaU5RTm1ZNUxSdlJQZ2pXQ2c?oc=5",
      "lang": "ko"
     },
     {
-     "title": "Sealsq, 나스닥 규정에 따라 시장보다 높은 가격의 1,000만 달러 등록 직접 공모 가격 발표",
-     "office": "로이터",
-     "publishedAt": "2024-12-13T10:05:03+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1962709",
+     "title": "실스크, 텍사스인스트루먼트와 양자내성 반도체 계약",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-10T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZcDVLRG1VekRnQjBDMlpWUV92bldYT2VJa1RjRENmM19uYTBHYi1KeFo1ZzhRQmtiSjdsUUhQem84VlZ4Ym9RVTZhRVo2Um50TWJR0gFYQVVfeXFMTjJVaFp6U0Nab3U4NkZSMXYzT3hZRFhtUzJsOFZuemFSZzVENGVPUXhKdmo2ejJzd20xaks2SEUxa2pPUnVIY2l0aU5SSE9MQUJVbGJWa0N3bg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[특파원] 오픈AI·앤스로픽 ‘암호 취약점’ 확인…“다년 교체장 개막, 장비·인증주 옥석 가려야” By 알파경제 alphabiz",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-07T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlB3anE0TU94MlVsUUVjYVFfNTB0c1A1SmRZSjNSbDR6bVlKaFlnY2YtOWJ6OWhSM3JNdmxqT3NfSUpoNmQwWlo3cEVNOXVHUlh5NlFRMHF6ZmdFS2xjeHotWUstdkpYSkYyX3BWbTU?oc=5",
      "lang": "ko"
     }
    ]
@@ -44,6 +51,13 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러",
+     "office": "천지일보",
+     "publishedAt": "2026-12-25T23:21:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWlNuaXlpek9uMFR3ZXUzU2F5ZnRybFJRVnd6WjM1R0tRdkgtblBpZF9UYnFwMHMzbDRXRnUzTXVzU2s3bENTWXROUmt4bEdFYUpPbjNpNGxXZjJqckFGWFEwajFXN3hQV3c?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "앤트로픽 도서 조달망, 동아시아서 종이책 850톤 넘게 매입",
      "office": "토큰포스트",
@@ -71,13 +85,6 @@
      "publishedAt": "2026-12-25T17:04:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbms1ZWptUzdkVjFVVW53N0thOWVxa0hvLVY1aTQzU1QxWENBTThLVXBSUjB2NWdHbTNIbE9ueVNuUVRvVHNWX1Bpc0JkWlZueGpNVklrT2RuVUkzMFh6Y1pwcW9sQ25kS1Y4b0d1MTA?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "시가총액 2800조 돌파…앤트로픽, 스페이스X 턱밑까지 추격",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-25T16:04:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02ekFoc21mT1JFeG1wOTBmTkRkc0dZdUNvcDFZRGk5OTRxYjVSelpOX3hab0p6R3kyRXdUU0wzN3llOXZza05ZanF3Y0x6dUtUc1BmVzJmMU45SHJWTWc4dtIBeEFVX3lxTE1Hc091VUF1N1BjTC1VcmRnUTZIM1c2R3otb1gtS2JiaGtXYjJEdVBwbHF3NDhhdk05R0k2U3RKV2l6WFJGMFdJZS01MTlRZ21BQlN3MFBhaWNpRU9GN0ZpZUMxVmltX05GQW1xMXpHcG1hbHUwWTlEZQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -87,39 +94,39 @@
    "market": "US",
    "articles": [
     {
-     "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-25T22:17:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
-     "lang": "ko"
+     "title": "Is Nvidia Finally Making A Shield TV Successor? Here's What We Know So Far",
+     "office": "BGR",
+     "publishedAt": "2026-12-25T23:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96TzExdzlHbkM2QzJiNkpvQ0ZtV1pZVER3NmFmNDlTNkl6YURKWk5GamVNOFFJWG9yczVtcmR0SkRPcnRZQl8wWUNsM3VueWE1U1ktT2hLZTdoazRLeEwzTUUxLUN3Tk43UkxpUA?oc=5",
+     "lang": "en"
     },
     {
-     "title": "로켓보다 AI로 더 번다…스페이스X, 엔비디아 최대 고객 부상 : 네이버 블로그",
-     "office": "Naver Blog",
-     "publishedAt": "2026-12-25T21:40:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVlZPX3NhOHlKd2Q1ekVrYnZWaldFeEItTVlBdkMzTFl6bFZwNWNQalRJc0ZCZlFyUVZwVFU1S21raWJ4RjBwTjNHVnFxOG5XSFRNNGd0bkxsRldEWTVlM18tcnZ2eFVxanJoNTU5VUpwN1ozaXhWaUpSd0JveWRQblF2NmUxUlAtMldqX3E2WQ?oc=5",
-     "lang": "ko"
+     "title": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-25T23:40:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdm1qN1l2c21iWVFCYjdQNmZaRXd0NHBwT1F4S1QxTHBwZ3JJSTE1OVRXMkVOdTRVNVVfZ2JpTzdtbDhHcGJtLURfU2FjYk8wcFFYNDhKXzJHZDJEVlR4a2RwSmM5bWI5bFdWbzJ4RFBSR1BvSUVrQ0JJa2thN3RHZ242VjFQVGxTOHZrV2Z4b1dDQzNGSFhmNGZ3SE14b2Q1QmZHWDNnX0V2M0RjWHZIZFFEWDZGUDVj?oc=5",
+     "lang": "en"
     },
     {
-     "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다",
-     "office": "조선일보",
-     "publishedAt": "2026-12-25T19:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZGhNS2dWTkhpWW1CeFVzOTQ1WFNRUHoyYW9LRThQQ181RHBIREM0QkpkODAtZGhERFM5MFU1Wlpidk9HSWlEN1MwWnI0MGtaT2xrY1NWM2syeGVCMXFGTkJaUjVYNFdnck56RklDeVd2QVJDMEoxa0R1SDFFUWtoUG9odw?oc=5",
-     "lang": "ko"
+     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+     "office": "The Motley Fool",
+     "publishedAt": "2026-12-25T23:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
+     "lang": "en"
     },
     {
-     "title": "마이클 버리, 브로드컴 매수…\"엔비디아 시대 저물 것\"",
-     "office": "블루밍비트",
-     "publishedAt": "2026-12-25T18:19:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rdFFoMlRYeWxoNTZuR0t5bzBlNkY4RnA3bTYwOUVFbWVzT2l5ZkRfdk5Nb2RLZGlGMzJnS2hTdjdFd244Z2tObGtUODVYYU41?oc=5",
-     "lang": "ko"
+     "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market",
+     "office": "24/7 Wall St.",
+     "publishedAt": "2026-12-25T22:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdU9SaWs4bEQwc2VmejNMZGtsWkxfTXE5NFB0aEhpS3FOc3R0OE5aZjRPV2ZtNDR0b0tLQ04tQlRoSXA3MWlmbjFKWlFuQXNSYTdwQUdsU01SaWVCMlRyVFF3dFQwVG5hLW5IZVg3cVlocTJDT2kyVFhyNFRiQm91Szc5a2NDcnBqQWx3ZzU2UVJZUWktRFZBSXVfTk0ya1RaV2xBc3l3?oc=5",
+     "lang": "en"
     },
     {
-     "title": "美 서버업체 슈퍼마이크로, 반도체 中 밀수 통로됐다",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T18:06:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53a2V2UmlUWW5Xd2ZzdTJiRmVTODU0YUMtMlFBZ09fOWhqekIwQjc5T0hJaXFVYjNoMVVCN2dKSHdsajVSY0plVkJsYzliZGpCMGI3cGM1V28yUQ?oc=5",
-     "lang": "ko"
+     "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+     "office": "24/7 Wall St.",
+     "publishedAt": "2026-12-25T22:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNemVrcUJGQi10Y1NuWVBJYzdBR2lISWd0Z1BkaUF0dWpKYV9MZ2huWWpTcXVFOHRCRXI1X3Jlbi1IOE9HNlA1STVBZE55Q1FaUDNENk1pOWljTjF1YWJCWnAxdGYydnV3TWlfZ0pibHlwT3dBWU9ydTJnU3h6UktSWVVuQk5LVkppYWtFOVEyS2hoaDBVUHVYNXhRZUpzTFlQTTZ6T3J2MXlhTUQzMlR5QlFVVVhDd3RybDNucVlPcWdmdnJYMldRUVc2OA?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -129,7 +136,7 @@
    "market": "US",
    "articles": [
     {
-     "title": "올해 美 증시서 700% 상승, 압도적 수익률 기록한 종목은?",
+     "title": "\"S&P 8% 오를 때 750% 폭등\"…'괴물 종목' 정체가 뭐길래",
      "office": "이데일리",
      "publishedAt": "2026-12-25T01:38:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXlsWTlOc3hiNUwtN0pHUmxJUzI1OWw3dUhFQ3l0ZVFIT0R6c1dxeWl5bF95ZUlwa1F0bVBwRnBtc3g1Z1hxZUJ1em5oQ3MyYzh6eEo4TE1QekJIUGx4cjJya19MRnRuLWV6MnlyNm9WU2pPdHNrZWRCYnlRRlNYMQ?oc=5",
@@ -171,17 +178,24 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[김대호 진단] 공짜 점심의 경제학 \"삼성전자 12월28일\"",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-26T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGxjajVFeGN5OFo4cVZiNW1RMlVFaWhJejBXLUF6aFdtcFB0QWJZLTFzeVdoMWVWTU1jZk1iSEZ0U21KQzIxbGdteXRIMUhSbEktZFVDWnI3MTBNbXNJM2NGOTI5VzNBMy00UXAxSzJFZ2RGTHAwck1mSi1BdDU0X0h5MFE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "현대차 GV90 타는 '깐부' 이재용...동맹 시너지도?",
+     "office": "YTN",
+     "publishedAt": "2026-12-25T23:34:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/052/0002451963",
+     "lang": "ko"
+    },
+    {
      "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
      "office": "머니투데이",
      "publishedAt": "2026-12-25T21:58:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T21:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
      "lang": "ko"
     },
     {
@@ -192,17 +206,10 @@
      "lang": "ko"
     },
     {
-     "title": "삼성전자, 네덜란드서 직장내 괴롭힘 부실 조사로 패소…8300만 원 지급 명령",
+     "title": "中 휴대용 게임기에 중고 삼성 메모리 썼나…신제품서 마모 흔적",
      "office": "KPI뉴스",
-     "publishedAt": "2026-12-25T18:33:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zMzB1clZNVDlGN0Y4VG1vV2RlVW96Q09mbHpHR2pFSDZUYnQtRWxrdXVHMUQ1WEJuYi13VUFaQjd3ZGgzc0Y2NXFHV0h2YUFVc2dmbzVhONIBU0FVX3lxTE1yVXFnOWxldm1oUF9MY0hYdXJ2ZjZ0OER2anZfSElnWWNrVkV0Y3hSdU9FNk9mSTc2d3ZCVEpJZUo4MlNmOFRZN1RyRkZ0OEJEYzFB?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "\"삼성전자, 새해 HBM 매출 1위\"",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-25T18:16:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/092/0002450953",
+     "publishedAt": "2026-12-25T18:49:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EVjNET0xGR3dQWFRJZzZzX25wVFVMVWtQcVhlZlRfSVRnTmVvUENkYWhPY1c2V0EyVjdDWERDV0oxak8zX01tVDF3T2dLZU4xSXQ1WE9NdXlPZWtL0gFTQVVfeXFMTVFMVlNRNXFCS0JBWHZqN2QzTjQ5VEVKQlNKUEQyT3ZpSmxXbHdfZTVpOW9HTlI0MVkyV3d6NFBYM2NQYlFlZkQtT3pwWXJGUURVLU0?oc=5",
      "lang": "ko"
     }
    ]
@@ -212,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "반도체 소부장, 中 규제 우려↑…용인 클러스터가 새 모멘텀 될까",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-26T00:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014407055",
+     "lang": "ko"
+    },
     {
      "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나?",
      "office": "인더스트리뉴스",
@@ -234,17 +248,10 @@
      "lang": "ko"
     },
     {
-     "title": "[단독] 車 5년경력 버리고 하이닉스 신입으로",
-     "office": "매일경제",
-     "publishedAt": "2026-12-25T17:35:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/009/0005782827",
-     "lang": "ko"
-    },
-    {
-     "title": "[단독] SK하이닉스, 대만협업 강화…핵심 메모리 인재 현지 투입",
-     "office": "매일경제",
-     "publishedAt": "2026-12-25T17:19:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jSU41Z1ZnVThMVDI4M29DZE1iV2s3VEoxcUQ1M0Q5bExoVmZOTEdicUlVcWUzR2NnZ3huRHZCYkI3OTctc0dNdGRodkFXYUFJUG5PMENB?oc=5",
+     "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-25T17:46:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lVEdHbm4tX0tia2lKQmJZQkhqVHZSVF9JQlVOTU1OdzFhakpQY0prZGhMS3FEcVNMS055RHFFVXFfMktNSC0wc3M4eFBDN2xpRXc?oc=5",
      "lang": "ko"
     }
    ]
@@ -339,20 +346,6 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
-     "office": "한국경제",
-     "publishedAt": "2026-12-25T21:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까",
-     "office": "경북매일",
-     "publishedAt": "2026-12-25T21:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50LXlwa3N4dFp2d3RkY1MxeU1BNkJ2Wk9Ha2ZOQUt4YnRBd3d5XzhHNGw0Y1lIb1YtMmduOUJfM2hyMWlJYy1kTUVvYlQ5a3kzSkthNWhwY2U2UQ?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
      "office": "한국경제",
      "publishedAt": "2026-12-25T18:00:00+09:00",
@@ -364,13 +357,6 @@
      "office": "세계일보",
      "publishedAt": "2026-12-25T17:37:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/022/0004185899",
-     "lang": "ko"
-    },
-    {
-     "title": "영업익 149% 뛰는 삼성전기···AI 타고 이익 체급 달라졌다",
-     "office": "스마트비즈",
-     "publishedAt": "2026-12-25T17:20:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ak5WVHA0TzU5VUFIR2ZRanNzWDdUWElZSnNMV1BrMmMxeGxSVUlpeDRDaWlqbFBIbV9odFFBNDllcXJCbDJuMDNSTmNCOU9uOG0tRG9LdnlReE9JYjREZ0NSRkVUVDM3Q19MQg?oc=5",
      "lang": "ko"
     }
    ]
