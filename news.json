@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T15:16:56+09:00",
+ "updatedAt": "2026-12-25T16:16:57+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -52,10 +52,24 @@
    "market": "US",
    "articles": [
     {
+     "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-25T16:09:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwX0tKbXlWOEdRdFhGRVZ3WXNEc2hPT3R4MzMySFk5d0lMZTdkUGNMSHZjd3dSSUlBUU9JNU4tbnVQdmcwZ29UUGthMnZSTkJUZGZWN2l0SU96Q0N3bVUyaDRvUFh3YlpjbXc?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
      "office": "한국경제",
      "publishedAt": "2026-12-25T15:00:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ObmJDNHIxTHlnWnY1NXFCSm5OQ3J1NzVfWjAyVFlEUXJlSFRVOHcycUFIRlZzOEVacV9XaldMX1I0S1JIY0VHVnl1Mk5FSWV2emQ2UjVacXdDQQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "스페이스X·앤트로픽, 1,563억 달러 자금 확보…미국 IPO 역사 다시 썼다",
+     "office": "제민일보",
+     "publishedAt": "2026-12-25T14:58:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZHU1dEhTQVY4cV9EUFRZd19mZVRmOWVfMFBmeW93TVlUMFoyUmVsYWRKd2EyUjZmOFBHN3djc1JjZ1Qtb0VuQUhfaHc1Um5adXEtSF9MSTBZa290ZWRObDZTZDVrZDg?oc=5",
      "lang": "ko"
     },
     {
@@ -71,20 +85,6 @@
      "publishedAt": "2026-12-25T13:32:54+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "[이슈] 최신 AI 모델은 '사내용'…AI 연구소, 모델 판매 넘어 '발견 수익' 겨눈다",
-     "office": "위런치",
-     "publishedAt": "2026-12-25T13:01:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yWEx4d281X3JnUGt2WDFQc29fY1dQYjBwM0tRZGZCUHJBNTN2LUt0ZnVJckdwUlZLSTBDeGdjUWtjdTEtMXd1OUd0WlRDNEY0S3Zab1A4anJYTFU1dXJPbjVJd2o?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 사상 최고 종가…스페이스X와 시총 80억달러 차이",
-     "office": "자본시장뉴스",
-     "publishedAt": "2026-12-25T12:24:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LQzFzOWhmaTNnTkw4WE1VWHlIZ2ZiRUJQMURiQnhnRjFrZVNhbk5fYlVBVnlTQWpZWUhBNmdudi1RZGtLT2NydkluWlRYdWszSWR3c25TR2d0TEh5LWU4ME1XMm9xaWQ0?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,39 +94,39 @@
    "market": "US",
    "articles": [
     {
-     "title": "엔비디아, 올해 AI 투자에 93조원 투입…내년 속도 조절 전망 By EBN",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-25T14:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9naldFX0Q2aEh5TG1OTmpIZjhFNlhVN3psRk10VFdlcVlRajUyQ1ptRWUwOEJhNWQ3QlNKVDljVmJPUmRPakVNeVZzb1Zza0V0NnRlRGRfcDBnaUtWQ1J3aDR2d1FuNTZFakQ4bUctMlA?oc=5",
-     "lang": "ko"
+     "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+     "office": "Al Jazeera",
+     "publishedAt": "2026-12-25T15:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5",
+     "lang": "en"
     },
     {
-     "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-25T14:10:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
-     "lang": "ko"
+     "title": "Nvidia Investors Pay '60% Less' for Doubled Revenue, Says Shay Boloor - NVIDIA (NASDAQ:NVDA)",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-25T15:18:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEI2YlFILWxqdnNqOV9WQjRJWTRra0pPQ2hXa044NGVzdjFGQTlwMDlqaVhoWHJEWXVEdzdCX1FsakxyZ1V1b2d3N3lRN3V0RWZud0xDTzlsdFBxeXN1WFpsTERQOXk0UUhMa0Uwa2dkXzZLTEdEWnF3b2ZGNEt1NWx6OHMxQUwzV1U2UmUxUTRsdWdhVDV5Qi1aZE0xLUF6OHF6TXJZZnNTaU1ZdTk1NEtVbFNoZGNPTG1wOGFwMUFvRUlFWi1LTmtUN1A?oc=5",
+     "lang": "en"
     },
     {
-     "title": "엔비디아 신용등급 강등 후폭풍…노텔 뒤 밟나",
-     "office": "포춘코리아",
-     "publishedAt": "2026-12-25T13:28:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2eUZvdmEtTHBrQmppeXhsMGJzTDVkZHNHRkI2dlJmejNiWTJadTZFM1FISVF5V1FuVW5BX2NLQTNoR082Y0NXSFdWc3J1ci14dDhiRGc1WFNfUm1JX0R2Rzh3VzZERG9PMVJuLUNodTZEUdIBdkFVX3lxTE8xR0NjZkpPeENnWGw1OGlQNFR1QVY3ek80SmxhbnhubVZxdnpJTHpfYW0tZFp0TkMtMHZPcG1DSmNKSWdIVkFmXzdiN0tmVkJ4TGtOenJQbzlpczFPSTZTcDZfMkdLd3JHQnpaNjIwekd4RWFlVXc?oc=5",
-     "lang": "ko"
+     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+     "office": "The Motley Fool",
+     "publishedAt": "2026-12-25T15:11:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
+     "lang": "en"
     },
     {
-     "title": "AMD, 헬리오스 앞세워 엔비디아 추격…AI 데이터센터 매출 97% 급증",
-     "office": "제민일보",
-     "publishedAt": "2026-12-25T13:01:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RaV9MNXdNUURCdEJjcFQ3cnJQSE1UOTNiTVpVMFc3Qk1jbUFRS3dWVjFUQy02bXBJTE05d3Q4S1lhVnpUdEdCb1hJWFVJc0JLaXNWVldOMXFsc0RGRXNrYjA1NjJHdWM?oc=5",
-     "lang": "ko"
+     "title": "Iranian drones targeting US forces contained Nvidia chips: Report",
+     "office": "NewsNation",
+     "publishedAt": "2026-12-25T13:43:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjJxdEtrNXJyOWtTTlYyMHZyM0llSENnVWdzc3BOc0JiUTJrTTljRG5VUmhFcnJFRnc3SHF4YVRDMnF4RF9kQmYxa2NuR0NVX2tONF9WR1VBaTVsWXU3U2xzWE5LQ29zMlJtMEF5aHBxNURyUUtZOEJLUW12ZEUzbHdOTFFIREI1SW1mQUw3S1JoLVV0R2VKQ3VnWWMwbVlJdGJ0ejJEb9IBrAFBVV95cUxPV2tBMUhzbzVnNGY4Z09JaEhQV1NXU0dHc1N4LTRWam14YW1UOU13RC1SX3dhaWtleV83WGpzQTVJVnQxaUtWY2Ntbnp2ekRwNmhaYzBjM2ZGTDFlT3JWa2ViaXBBZ1lwZ3c5VFpMcHk3bExVUGs2Xzg3dm5MYjFMYVBPd0k1REFTUUdWR3NSa1ptNjZ5cmFjQ08tTGFEeWtSYnA3dTU4dnlxUDdF?oc=5",
+     "lang": "en"
     },
     {
-     "title": "트럼프, 중국 AI 칩 통제 강화 예고…엔비디아 수출 전략 시험대",
-     "office": "제민일보",
-     "publishedAt": "2026-12-25T12:37:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xWkRpUHNZbnF1aUMxV1NxWDd6Ykh5WVdjd1JXXzZTVlpaaEJiaElSenVPdTMtbzQ0MllFeUFGSHc5bXhjLUhVd2ltdVdSci1SWDkyNFAzWm8xcl9hdjNzQzYwSjRhRjg?oc=5",
-     "lang": "ko"
+     "title": "Trump Dismisses Nvidia Chips in Iranian Drones - Amazon.com (NASDAQ:AMZN), NVIDIA (NASDAQ:NVDA)",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-25T11:19:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjJoeWxFdkJRRG55M3M1OUVmRGxSMWpKU3JocG9VejRzQW14d3FHOUdqUWo2czZRT2s0dXhQYlEzYW9RRXZxNFlvT2dVU2VJTVpKWTA1c2tfcWdMMEc2RC1sbkU4TmtnZkU0dDFBc2dOMjRYVzRLXzVwSG9uN1BCa0lFQ1JDR29Wak5nUGNYSXA?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -178,38 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
-     "office": "전자신문",
-     "publishedAt": "2026-12-25T15:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003500738",
+     "title": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-25T16:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[경제 헤드라인] 삼성전자 한 달 새 3% 오를 때 79% 뛰었다…현대차그룹에 무슨 일이",
-     "office": "데일리25",
-     "publishedAt": "2026-12-25T14:34:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yYzVGb2JGalVCYUNIWWQ0WWNUVy1sVmljUnhDUU1tbm5xM1BPVDhEb2hsTGVqTTB2UGZSZGlFaGJaVERkN25KY3pFYVdTOHlleGNWRklURUpKQkN2UndQS2VnMHJ6bmFFcGNEc1VB?oc=5",
+     "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-25T15:55:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
-     "office": "월요신문",
-     "publishedAt": "2026-12-25T14:07:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waENpeUk3emRoQWs0QjNVa1BVSENseldCbU1GeWpiNTIwV2ZOOFlHU1NSZDBhbTRuQnVLTlRiM0xhTnI0NE5TTk1meURWOGtSUXk3WWFMb0xiQXN2bHNkVjIwcmRHT1lfcFE?oc=5",
+     "title": "[단독] 삼성이 만든 휴머노이드, CES서 K팝 아이돌과 손발 맞춘다",
+     "office": "매일경제",
+     "publishedAt": "2026-12-25T15:31:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/009/0005782710",
      "lang": "ko"
     },
     {
-     "title": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
-     "office": "뉴스웨이",
-     "publishedAt": "2026-12-25T12:17:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWDlTeFRYYlJEcHFpNkt5R29NRGNFWUc4YTl1MnlwRk9abm9RQUhkandNLU14R1dxbWFZSUNLU0dFM3BzVzZKazBiWGF4dEtCeVR0clE1bWExT3g0anlXRFk5ZDB0SnIzc0E?oc=5",
+     "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+     "office": "동아일보",
+     "publishedAt": "2026-12-25T15:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
      "lang": "ko"
     },
     {
-     "title": "오산시의회·삼성전자, 하수처리수 재이용 점검…오산천 수질·수온 영향 집중 논의",
-     "office": "경기신문",
-     "publishedAt": "2026-12-25T11:34:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV0lJbjdNblY3OGtjWDBhTTl3SFo2NmNDNlNiVk90TGpaTUY0WXJEaGdKLWdrbV95dWxPdkhQbzR2SU5SN1NHTGNCSkhPR0RSX3puWDhQV2Qwa1E3SEVCTnVn?oc=5",
+     "title": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+     "office": "스포츠조선",
+     "publishedAt": "2026-12-25T15:05:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVkMTNGSkxJZ3FzR3dmX0xKX0dRcXlJXzA1cDhCeHhHZURuWktHNW5LVDNSbTF0eThUbFpQaHNIbkFMVEZvWmJsVVhkWU1aSGJHLWZxQUlyMmVNa09UV2N5NTB1M0xvdFpsbV9ybVhNSjNWSjRienZJdE1KclMwYjFyNUY?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,6 +220,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-25T16:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+     "office": "동아일보",
+     "publishedAt": "2026-12-25T15:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "“대리직 버리고 신입사원으로” … 성과급 격차가 부른 인재 이동",
      "office": "매일경제",
      "publishedAt": "2026-12-25T14:24:40+09:00",
@@ -227,31 +241,17 @@
      "lang": "ko"
     },
     {
+     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
+     "office": "뉴데일리 경제",
+     "publishedAt": "2026-12-25T13:49:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "내년 AI 투자 “꺾인다” vs “늘어난다”…엇갈린 월가 전망에 메모...",
      "office": "조선비즈",
      "publishedAt": "2026-12-25T13:02:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/366/0001214024",
-     "lang": "ko"
-    },
-    {
-     "title": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다...",
-     "office": "서울경제",
-     "publishedAt": "2026-12-25T13:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004696566",
-     "lang": "ko"
-    },
-    {
-     "title": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
-     "office": "뉴스웨이",
-     "publishedAt": "2026-12-25T12:17:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWDlTeFRYYlJEcHFpNkt5R29NRGNFWUc4YTl1MnlwRk9abm9RQUhkandNLU14R1dxbWFZSUNLU0dFM3BzVzZKazBiWGF4dEtCeVR0clE1bWExT3g0anlXRFk5ZDB0SnIzc0E?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾일 수도\"",
-     "office": "마켓인",
-     "publishedAt": "2026-12-25T11:52:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QcFNVSGdoX2VzNlZOUDQzNGhBTWM1RkRXNXlEejlPTkZ3VmVzWjQwQzJoeUd0TUZDdHBTc3QwN19BNXQ5Nm9tTXRvdUJJb0p0RUlNYWstZndRR1VhQ3dBVnppQjBaSlNsQTJEU191Mk1Qazg?oc=5",
      "lang": "ko"
     }
    ]
