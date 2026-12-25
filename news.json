@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T05:17:38+09:00",
+ "updatedAt": "2026-12-26T05:47:59+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -80,10 +80,10 @@
      "lang": "ko"
     },
     {
-     "title": "앤트로픽 상장 후 최고가 랠리…시총 2조990억달러 돌파 By EBN",
-     "office": "Investing.com 한국어",
+     "title": "앤트로픽 주가 상장 후 최고… 공모가보다 89% 올라",
+     "office": "한국일보",
      "publishedAt": "2026-12-25T17:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbms1ZWptUzdkVjFVVW53N0thOWVxa0hvLVY1aTQzU1QxWENBTThLVXBSUjB2NWdHbTNIbE9ueVNuUVRvVHNWX1Bpc0JkWlZueGpNVklrT2RuVUkzMFh6Y1pwcW9sQ25kS1Y4b0d1MTA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91QWEyWVVON0J2YmI5M2ZJcTNmdzZQUFk5NWNpYnNLdWR4REdpY1J6U09aRzVRSUV4ZmdkRXpfd3RFci1RYVZqZE85Qkw5djdBRnl5V291VmNGQW84VW05LWpRQURzd0VMMFpsVHh30gFzQVVfeXFMUDBhWVo0S29nY2o0dU5rQXhIdEt5R21NTy1UMHE3LTlrdFFROE1mNTM1VXFTcjVHVEFLSk53NXg4OGFvVVBnOXlZcUdGUHlneFNRS0xKN0t4WU1MYzBVenlYWUx5dFMtcnNLbDVKM1lVWkFzTQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -93,6 +93,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 GPU 담보 채권, 연 10억 달러 재판매 시장이 떠받치기엔 작다",
+     "office": "위키트리",
+     "publishedAt": "2026-12-26T05:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Eem5MNTNWenpVRmthVnhHY28yRmZiRFIySHlBSElleHZNSlk0aWptVzZyUHpZZmU2dUxFdzNxOXFRWjYzdXJNUFdubklXSWUydFlRc0ZB?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목",
      "office": "위키트리",
@@ -119,13 +126,6 @@
      "office": "머니투데이",
      "publishedAt": "2026-12-25T22:17:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다",
-     "office": "조선일보",
-     "publishedAt": "2026-12-25T19:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZGhNS2dWTkhpWW1CeFVzOTQ1WFNRUHoyYW9LRThQQ181RHBIREM0QkpkODAtZGhERFM5MFU1Wlpidk9HSWlEN1MwWnI0MGtaT2xrY1NWM2syeGVCMXFGTkJaUjVYNFdnck56RklDeVd2QVJDMEoxa0R1SDFFUWtoUG9odw?oc=5",
      "lang": "ko"
     }
    ]
