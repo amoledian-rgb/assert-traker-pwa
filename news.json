@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T22:16:55+09:00",
- "count": 43,
+ "updatedAt": "2026-12-25T23:16:54+09:00",
+ "count": 49,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -10,38 +10,31 @@
    "market": "US",
    "articles": [
     {
-     "title": "실스큐 주가 25% 폭락…1억 5,000만 달러 자금 조달에 투심 악화",
-     "office": "제민일보",
-     "publishedAt": "2026-12-17T11:34:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mTS1ySThyVlVXTHdhYXVNd2RJTURoM1JjMTdXUEtuUDNOakVTS3gtWWxmaEpwSTFZT01CRHYtUVlVMUdQYzg3a0ItLTVvYkl6NTd6bFJCeUZRMU5WXzNTQTlPU08yU3M?oc=5",
+     "title": "실스크, 약 천만 달러의 연구 개발 투자로 포스트-퀀텀 반도체 개발 완료",
+     "office": "로이터",
+     "publishedAt": "2025-01-29T01:06:53+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2006348",
      "lang": "ko"
     },
     {
-     "title": "실스크 주가 22% 급락…1억5000만 달러 유상증자, 더 큰 문제는?",
-     "office": "톱스타뉴스",
-     "publishedAt": "2026-12-16T20:25:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BNGpnTkxrOW9xU0ZHbXJRVG9peXZLeHd2cWRWQ2x4TGtQc0pZNk1fSjJWQmxGMG1TWldpUFhYZlBzZlVlOEZkaHRHTFNFRWU5VHdxOWFYQVhZQTRYcDRJOWdOajhhRGwybjI4QmxYU00tZw?oc=5",
+     "title": "실스크, 영국에서 수백만 대의 스마트 계량기에 볼틱 408 보안 마이크로컨트롤러를 장착하도록 선정됨",
+     "office": "로이터",
+     "publishedAt": "2025-01-06T23:52:32+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1980918",
      "lang": "ko"
     },
     {
-     "title": "실스크, 텍사스인스트루먼트에 양자보안칩 원가 공급…로열티로 번다",
-     "office": "데이터투자",
-     "publishedAt": "2026-12-11T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VeTVPN0tPQjNPWXg4RVNtWU5yNmtDV0NQdUt4dUhzN3lvcEpnY0FlcDdTYXV1empqc0RucjY3OXlZZFJ4aVpoZGw1WVNSR2pnQ3pLMkRIRU5OYWJuYTlveVhZaU5RTm1ZNUxSdlJQZ2pXQ2c?oc=5",
+     "title": "나스닥의 최저 입찰 가격 요건을 다시 준수하는 BRIFT-SEALSQ",
+     "office": "로이터",
+     "publishedAt": "2024-12-27T06:47:16+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1975223",
      "lang": "ko"
     },
     {
-     "title": "실스크, 텍사스인스트루먼트와 양자내성 반도체 계약",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-10T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZcDVLRG1VekRnQjBDMlpWUV92bldYT2VJa1RjRENmM19uYTBHYi1KeFo1ZzhRQmtiSjdsUUhQem84VlZ4Ym9RVTZhRVo2Um50TWJR0gFYQVVfeXFMTjJVaFp6U0Nab3U4NkZSMXYzT3hZRFhtUzJsOFZuemFSZzVENGVPUXhKdmo2ejJzd20xaks2SEUxa2pPUnVIY2l0aU5SSE9MQUJVbGJWa0N3bg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[특파원] 오픈AI·앤스로픽 ‘암호 취약점’ 확인…“다년 교체장 개막, 장비·인증주 옥석 가려야” By 알파경제 alphabiz",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-07T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlB3anE0TU94MlVsUUVjYVFfNTB0c1A1SmRZSjNSbDR6bVlKaFlnY2YtOWJ6OWhSM3JNdmxqT3NfSUpoNmQwWlo3cEVNOXVHUlh5NlFRMHF6ZmdFS2xjeHotWUstdkpYSkYyX3BWbTU?oc=5",
+     "title": "Sealsq, 나스닥 규정에 따라 시장보다 높은 가격의 1,000만 달러 등록 직접 공모 가격 발표",
+     "office": "로이터",
+     "publishedAt": "2024-12-13T10:05:03+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/1962709",
      "lang": "ko"
     }
    ]
@@ -51,6 +44,13 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "앤트로픽 도서 조달망, 동아시아서 종이책 850톤 넘게 매입",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-25T22:38:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFOGJsRUNrREN3cG1CRDhZR2VoNlUzYi1YSS1KQUpYZ0dNVzFQb1E2SW9DOWhnTHBZTHdUbTJKTEcxMnd2YjFSYjJEN2ZnOUZ40gFWQVVfeXFMTTdKckxaMWMtd3RYc1hvbEZ4WEw1dWRtaGtfYmFPREZLNnByWXZCUEJKWUNCUXlLdGRhVm53ZTdUVVR1UEJWRU1ZOEl6cU5UUFg0ZlQwMHc?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[AI 예측] 신작 내고도 외면…앤트로픽 ‘최고 AI’ 2%, 8%p 급락",
      "office": "코인리더스",
@@ -78,13 +78,6 @@
      "publishedAt": "2026-12-25T16:04:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02ekFoc21mT1JFeG1wOTBmTkRkc0dZdUNvcDFZRGk5OTRxYjVSelpOX3hab0p6R3kyRXdUU0wzN3llOXZza05ZanF3Y0x6dUtUc1BmVzJmMU45SHJWTWc4dtIBeEFVX3lxTE1Hc091VUF1N1BjTC1VcmRnUTZIM1c2R3otb1gtS2JiaGtXYjJEdVBwbHF3NDhhdk05R0k2U3RKV2l6WFJGMFdJZS01MTlRZ21BQlN3MFBhaWNpRU9GN0ZpZUMxVmltX05GQW1xMXpHcG1hbHUwWTlEZQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "스페이스X·앤트로픽, 1,563억 달러 자금 확보…미국 IPO 역사 다시 썼다",
-     "office": "제민일보",
-     "publishedAt": "2026-12-25T14:58:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZHU1dEhTQVY4cV9EUFRZd19mZVRmOWVfMFBmeW93TVlUMFoyUmVsYWRKd2EyUjZmOFBHN3djc1JjZ1Qtb0VuQUhfaHc1Um5adXEtSF9MSTBZa290ZWRObDZTZDVrZDg?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +86,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-25T22:17:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "로켓보다 AI로 더 번다…스페이스X, 엔비디아 최대 고객 부상 : 네이버 블로그",
      "office": "Naver Blog",
@@ -119,13 +119,6 @@
      "office": "한국경제",
      "publishedAt": "2026-12-25T18:06:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53a2V2UmlUWW5Xd2ZzdTJiRmVTODU0YUMtMlFBZ09fOWhqekIwQjc5T0hJaXFVYjNoMVVCN2dKSHdsajVSY0plVkJsYzliZGpCMGI3cGM1V28yUQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 투자 148건으로 급증…이수페타시스·한미반도체에 '쏠리는 시선'",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-25T17:32:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdsUnB6bVJrSHltRVNOdGZZa1R3NlFKR0NXUnBjQklhekN4TmpKSlJxRFdfTGhaMmxLODhlLUpfV2xJQi1FcDZlYjlMd0ZQNG5hYzJlbmlaaWlyMzMtZHF3MjNjX04tRWU0OVZNLTRkbnfSAXdBVV95cUxPaTZtbkNDTjdVekltQkVaa0FUMnlJMXNPQlJZX1gtc3Z4UC03VVpic2ZnWFdwdFNpSE8tQnFJc3NaY0VSZXJjYWVFTTZJblFFS05zT296ZElwZDJZRTRGeWlPSkZDUUlVS2tyclRscldRbFd5RERsYw?oc=5",
      "lang": "ko"
     }
    ]
@@ -227,13 +220,6 @@
      "lang": "ko"
     },
     {
-     "title": "\"하닉 1년차 성과급 4억이라는데\"… 공채 10명중 3명이 중고신입",
-     "office": "매일경제",
-     "publishedAt": "2026-12-25T19:36:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kVTZxMVhsWndLRGRSSi1TYTBrUUJuVzRIR1l0TDFIZWxZcGpmdU1CQVB6bTk1dl92blJ5NFhKMWNscm80TWFJdjVBS0JTQ294aWlUTENB?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "\"삼성전자, 새해 HBM 매출 1위\"",
      "office": "지디넷코리아",
      "publishedAt": "2026-12-25T18:16:00+09:00",
@@ -253,6 +239,13 @@
      "publishedAt": "2026-12-25T17:35:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/009/0005782827",
      "lang": "ko"
+    },
+    {
+     "title": "[단독] SK하이닉스, 대만협업 강화…핵심 메모리 인재 현지 투입",
+     "office": "매일경제",
+     "publishedAt": "2026-12-25T17:19:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jSU41Z1ZnVThMVDI4M29DZE1iV2s3VEoxcUQ1M0Q5bExoVmZOTEdicUlVcWUzR2NnZ3huRHZCYkI3OTctc0dNdGRodkFXYUFJUG5PMENB?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -262,10 +255,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”",
+     "office": "로봇신문",
+     "publishedAt": "2026-12-15T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rVER5ekhKb3lOaktRRXpDcEtmRVAzZU5IRkpUSDhNQk1tYUEyMWhRR1E5enV0TlU5VjN5NU0yU1lZeHhMdHlwUHBHQjFKRzAwWURMRi1uX3VTUng3T2FEOE1rOUo2NV83My1zUw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업 전환…DLS 실적 반영 본...",
      "office": "이데일리",
      "publishedAt": "2026-12-14T17:00:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/018/0006425137",
+     "lang": "ko"
+    },
+    {
+     "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-14T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
+     "office": "CBC뉴스",
+     "publishedAt": "2026-12-14T09:47:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dHJFV09Wb3Y2NElqMWpzSnN1aFpIM0FUc200ektXOW0xT3V6d1MzdXZSemNJXzcyYzZOYms4cXNqUExRWkR6ZHR3YlY0LWZOcG1Tc19rXzJPZXVseW92MVdBSQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "'적자 전환’ 클로봇, 'DLS' 인수 완료...로봇 솔루션 기업 전환",
+     "office": "금융소비자뉴스",
+     "publishedAt": "2026-12-11T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLbG1xejcxYWR5ajBQd1VIZkhscF96TG9kVVBKQ2JHcUFFRzVOeEZDaGhvUVdnSVpZWk02ZDFhZ2NUN2R4akV5VE1iUElyWFZYMjFCbTVVbXBVZGp1TGRKVzd6Ti1XcXA5OGc?oc=5",
      "lang": "ko"
     }
    ]
@@ -318,6 +339,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+     "office": "한국경제",
+     "publishedAt": "2026-12-25T21:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까",
+     "office": "경북매일",
+     "publishedAt": "2026-12-25T21:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50LXlwa3N4dFp2d3RkY1MxeU1BNkJ2Wk9Ha2ZOQUt4YnRBd3d5XzhHNGw0Y1lIb1YtMmduOUJfM2hyMWlJYy1kTUVvYlQ5a3kzSkthNWhwY2U2UQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
      "office": "한국경제",
      "publishedAt": "2026-12-25T18:00:00+09:00",
@@ -329,6 +364,13 @@
      "office": "세계일보",
      "publishedAt": "2026-12-25T17:37:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/022/0004185899",
+     "lang": "ko"
+    },
+    {
+     "title": "영업익 149% 뛰는 삼성전기···AI 타고 이익 체급 달라졌다",
+     "office": "스마트비즈",
+     "publishedAt": "2026-12-25T17:20:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ak5WVHA0TzU5VUFIR2ZRanNzWDdUWElZSnNMV1BrMmMxeGxSVUlpeDRDaWlqbFBIbV9odFFBNDllcXJCbDJuMDNSTmNCOU9uOG0tRG9LdnlReE9JYjREZ0NSRkVUVDM3Q19MQg?oc=5",
      "lang": "ko"
     }
    ]
