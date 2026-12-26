@@ -42485,6 +42485,41 @@
      "code": "BOXX.K",
      "cur": "USD",
      "price": 119.56
+    },
+    "실스크": {
+     "code": "LAES.O",
+     "cur": "USD",
+     "price": 2.36
+    },
+    "KODEX 반도체": {
+     "code": "091160",
+     "cur": "KRW",
+     "price": 89085
+    },
+    "RISE 삼성전자SK하이닉스채권혼합50": {
+     "code": "0162Z0",
+     "cur": "KRW",
+     "price": 11465
+    },
+    "TIGER 반도체TOP10": {
+     "code": "396500",
+     "cur": "KRW",
+     "price": 25240
+    },
+    "TLT": {
+     "code": "TLT",
+     "cur": "USD",
+     "price": 79.67
+    },
+    "엔키화이트햇": {
+     "code": "0091L0",
+     "cur": "KRW",
+     "price": 99600
+    },
+    "제논": {
+     "code": "0158J0",
+     "cur": "KRW",
+     "price": 24250
     }
    }
   }
