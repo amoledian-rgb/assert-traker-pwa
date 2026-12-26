@@ -1,6 +1,6 @@
 /* 가뛰삶 — 오프라인에서도 앱이 바로 열리도록 껍데기만 캐싱한다.
    사용자가 입력한 자산 데이터는 localStorage 에만 있고 여기로 오지 않는다. */
-var CACHE = 'asset-shell-v86';
+var CACHE = 'asset-shell-v87';
 var ASSETS = ['./', './index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon.png', './vendor/modern-screenshot.min.js', './prices.json', './prices_history.json', './market.json', './market_history.json', './news.json', './candles.json', './disclosures.json'];
 
 self.addEventListener('install', function(e){
@@ -38,6 +38,9 @@ self.addEventListener('fetch', function(e){
   if(req.method !== 'GET') return;
   var url = new URL(req.url);
   if(url.origin !== self.location.origin) return;   /* 이 앱의 파일만 다룬다 */
+
+  /* 날짜별 전 종목 백업(prices_recent/YYYY-MM-DD.json)은 캐시하지 않고 매번 네트워크에서 — 날마다 바뀌고 10개면 9MB 라서 (v87) */
+  if(/\/prices_recent\/\d{4}-\d{2}-\d{2}\.json$/.test(url.pathname)) return;
 
   if(/(^|\/)(prices\.json|prices_history\.json|market\.json|market_history\.json|news\.json|candles\.json|disclosures\.json)$/.test(url.pathname)){
     /* 시세·시장종합·관심종목 뉴스·일봉·전자공시는 네트워크 우선 — 캐시 때문에 옛 값이 보이면 안 된다.

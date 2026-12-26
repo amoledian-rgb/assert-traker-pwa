@@ -320,3 +320,12 @@ test_v83.py
 shots_v83/
 shots_v83_live/
 sites_v83/
+
+# 최근 10거래일 전 종목 백업 생성 스크립트 (2026-12-26, v87 · recent-snap-v1)
+#  — prices_recent/YYYY-MM-DD.json 은 앱이 읽는 공개 시세 데이터라 저장소에 올린다.
+save_recent_snapshot.py
+prices_recent/*.tmp
+test_v87.py
+shots_v87/
+shots_v87_live/
+sites_v87/
