@@ -1284,6 +1284,68 @@
   @media (prefers-reduced-motion: reduce){
     .sp-heart, .sp-halo, .sp-msg, .sp-name, .sp-skip{animation:none}
   }
+  /* ---------- 🔗 기기 간 직접 동기화 (sync-v1 · 2026-12-27 v89) ----------
+     백업 탭의 PC·폰 직접 연결 카드(QR·확인 코드·보내기/받기·진행률), 미리보기 모달, QR 스캔/코드 입력 모달. */
+  #sy-card [hidden]{display:none !important}
+  .sy-tag{font-size:13px; font-weight:700; color:#8b93a4; letter-spacing:-.01em; margin-left:4px}
+  #sy-card p.hint{margin:0 0 9px}
+  .sy-actions{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px}
+  .sy-actions .btn{margin-top:0; width:100%; padding:0 4px; font-size:15.5px; min-width:0; height:auto; min-height:50px}
+  .sy-actions .btn small{display:block; font-size:11.5px; margin-top:1px; white-space:nowrap; letter-spacing:-.02em; opacity:.62}
+  @media (max-width: 480px){
+    .sy-actions{grid-template-columns:1fr}
+    .sy-actions .btn{min-height:48px; font-size:16px;-webkit-justify-content:center}
+    .sy-actions .btn small{display:inline; margin-left:6px; font-size:12.5px; opacity:.66}
+  }
+  .sy-panel{margin-top:12px; border-top:1px solid var(--line); padding-top:12px}
+  .sy-state{display:flex; align-items:center; gap:7px; font-size:16px; font-weight:800; color:#16233d; line-height:1.4}
+  .sy-state b{flex:0 1 auto; word-break:keep-all}
+  .sy-timer{margin-left:auto; font-size:14px; font-weight:700; color:#6b7488; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .dotlive.sy-wait{background:#e0a12a; animation:syPulse 1.1s ease-in-out infinite}
+  .dotlive.sy-off{background:#b9c1cf}
+  .dotlive.sy-err{background:#d9483b}
+  @keyframes syPulse{50%{opacity:.35}}
+  .sy-qrbox{display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:12px}
+  .sy-qr{width:232px; max-width:100%; aspect-ratio:1/1; background:#fff; border:1px solid var(--line); border-radius:14px; padding:7px;
+    box-shadow:0 10px 22px -16px rgba(13,23,41,.55)}
+  .sy-qr svg{display:block; width:100%; height:100%}
+  .sy-qrside{flex:1 1 auto; min-width:0; width:100%; text-align:center}
+  .sy-k{font-size:13.5px; font-weight:700; color:#6b7488}
+  .sy-code{font-size:17px; font-weight:800; color:#16233d; letter-spacing:.01em; word-break:break-all; font-variant-numeric:tabular-nums; margin-top:2px}
+  .sy-copy{margin-top:6px; height:34px; padding:0 12px; border:1px solid var(--line); border-radius:999px; background:#fbfcfe; color:#3a4356; font-size:14px; font-weight:800}
+  .sy-tip{font-size:14.5px; color:#4a5468; line-height:1.55; margin-top:4px; word-break:keep-all}
+  .sy-link{margin-top:8px; font-size:12.5px; color:#8b93a4; word-break:break-all; text-align:center}
+  .sy-conn{margin-top:12px; border-top:1px dashed var(--line); padding-top:12px}
+  .sy-verify{display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; font-size:15px; font-weight:800; color:#16233d;
+    background:#eef7f2; border:1px solid #cfe7da; border-radius:12px; padding:9px 10px}
+  .sy-verify b{font-size:25px; letter-spacing:.14em; font-variant-numeric:tabular-nums; color:#1a7a52}
+  .sy-vnote{flex:1 1 100%; text-align:center; font-size:13.5px; font-weight:600; color:#4a5468}
+  .sy-prog{display:flex; align-items:center; gap:8px; margin-top:10px; font-size:14px; font-weight:700; color:#4a5468; font-variant-numeric:tabular-nums}
+  .sy-progbar{flex:1 1 auto; height:10px; border-radius:999px; background:#e7ebf1; overflow:hidden}
+  .sy-progbar i{display:block; height:100%; width:0; background:linear-gradient(90deg,#22469a,#4f7fd6); border-radius:999px; transition:width .12s linear}
+  .sy-btns{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:10px}
+  .sy-btns .btn{margin-top:0; width:100%; padding:0 6px; font-size:16px; min-width:0}
+  #sy-drop{margin-top:8px}
+  .sy-roll{margin-top:10px; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+  .sy-roll .btn{margin-top:0}
+  .sy-roll-at{font-size:13px; color:#8b93a4}
+  .sy-scanbody{padding:2px 14px 10px; border-top:1px solid var(--line)}
+  .sy-scanbody #sy-cam[hidden]{display:none}
+  .sy-lbl{display:block; font-size:14px; font-weight:800; color:#4a5468; margin:10px 0 5px}
+  #sy-code-in{display:block; width:100%; height:48px; border:1px solid var(--line); border-radius:12px; padding:0 12px; font-size:16px; font-weight:700; color:#16233d; background:#fbfcfe}
+  .sy-err{min-height:18px; margin:6px 0 0; font-size:13.5px; font-weight:700; color:#c02b30}
+  .sy-camnote{font-size:13.5px; color:#6b7488; line-height:1.5; margin:6px 0 0; word-break:keep-all}
+  .sy-cam{position:relative; margin-top:8px; border-radius:12px; overflow:hidden; background:#0d1729}
+  .sy-cam video{display:block; width:100%; max-height:240px; object-fit:cover}
+  .sy-srow{display:flex; align-items:baseline; justify-content:space-between; gap:10px; padding:9px 2px; border-bottom:1px solid var(--line); font-size:15px}
+  .sy-srow:last-child{border-bottom:0}
+  .sy-srow span{color:#6b7488; font-weight:700; flex:0 0 auto}
+  .sy-srow b{color:#16233d; font-weight:800; text-align:right; word-break:keep-all; font-variant-numeric:tabular-nums}
+  .sy-acts{flex:0 0 auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; padding:10px 14px 12px; border-top:1px solid var(--line); background:#fff}
+  .sy-acts .btn{margin-top:0; width:100%; min-width:0; height:50px; font-size:15.75px; padding:0 6px}
+  .sy-acts #sy-cancel{grid-column:1/-1; order:3; height:44px}
+  .sy-modalwarn{flex:0 0 auto; margin:0 14px 12px; font-size:13.5px; color:#6b7488; line-height:1.55; word-break:keep-all}
+  .sy-modalwarn b{color:#4a5468}
   /* ================= 🖥️ PC 와이드 대시보드 (wide-v1 · 2026-12-27 v88) =================
      1024px 이상 넓은 화면에서만 적용한다. 900px 이하 모바일 레이아웃·기능·데이터는 그대로다.
      · 하단 9탭 바 → 좌측 고정 사이드바(nav) 로 전환 (아이콘+라벨, 현재 탭 강조, 관심 배지 유지)
@@ -1455,14 +1517,109 @@
     #tab-backup .bkcell{min-width:0}
     #main #tab-backup .bkcell > .sec{margin:0 4px 8px}
     #main #tab-backup .bkcell > .card{margin:0 0 14px}
+    #tab-backup .bkcell.bk-sync{order:0; grid-column:1/-1}   /* v89: PC·폰 직접 동기화 카드가 맨 위 전체 폭 */
     #tab-backup .bkcell.bk-lock{order:1}
     #tab-backup .bkcell.bk-file{order:2}
     #tab-backup .bkcell.bk-save{order:3}
     #tab-backup .bkcell.bk-reset{order:4}
     #tab-backup .bkcell.bk-check{order:5; grid-column:1/-1}
+    #tab-backup .bkcell.bk-sync .sy-actions{max-width:640px}
+    #tab-backup .bkcell.bk-sync .sy-qrbox{flex-direction:row; align-items:flex-start; justify-content:center}
+    #tab-backup .bkcell.bk-sync .sy-qr{width:264px; flex:0 0 264px}
+    #tab-backup .bkcell.bk-sync .sy-qrside{text-align:left; max-width:360px; width:auto; padding-top:8px}
+    #tab-backup .bkcell.bk-sync .sy-link{text-align:left}
+    #tab-backup .bkcell.bk-sync .sy-conn{max-width:640px}
+    #tab-backup .bkcell.bk-sync .sy-roll{max-width:640px}
+    #tab-backup .bkcell.bk-sync #sy-card > p.hint{max-width:760px}
     #tab-backup .bkcell.bk-check > .card{display:grid; grid-template-columns:1fr 1fr; column-gap:32px}
     #tab-backup .bkcell.bk-check .chk:last-child{grid-column:1/-1}
     #main #tab-backup .pane > .hint{grid-column:1/-1}
+
+    /* ================= 🎨 PC 디자인 시스템 — 9탭 공통 블록 구분 강화 (pc-design-v1 · 2026-12-27 v89) =================
+       1024px 이상 PC 전용. 모바일(<=1023px)은 한 픽셀도 건드리지 않는다.
+       톤다운 캔버스(#e9eef5) ↔ 순백 카드(#fff) + 얇은 블루그레이 테두리 + 은은한 그림자 + 14px 둥근 모서리 + 여유 있는 간격.
+       · 블록 사이 18~20px · 섹션 제목에 얇은 하단 구분선 · 카드 안 서브 타일은 연한 틴트(#f4f7fb)로 계층 분리
+       · 남색/골드/화이트 톤은 유지 — 두꺼운 원색 테두리·과한 그라데이션 없이 절제 */
+    body{background:#e9eef5}
+    #main > .tab.active{padding-bottom:30px}
+
+    /* --- 섹션 제목: 카드 위 머리글을 얇은 구분선으로 내용과 묶는다 --- */
+    #main .sec{margin:22px 2px 9px; padding:0 2px 7px; border-bottom:1px solid #d5deea;
+      font-size:14.5px; font-weight:800; letter-spacing:.005em; color:#1e293b}
+    #main .sec:first-child{margin-top:14px}
+    #main .sec > span, #main .sec .secright{font-size:13.5px; font-weight:600; color:#64748b}
+    #main .card + .sec{margin-top:26px}
+
+    /* --- 블록 카드 --- */
+    #main .card{
+      background:#fff; border:1px solid #d5deea; border-radius:14px;
+      box-shadow:0 2px 10px rgba(15,23,42,.055), 0 1px 2px rgba(15,23,42,.03);
+      padding:18px 20px;
+    }
+    /* 입력·예수금 카드 사이 두꺼운 구분선은 PC 에서는 카드 간격·테두리로 대신한다 */
+    #holds-krw > .card + .card, #holds-usd > .card + .card, #accs-cash > .card + .card{margin-top:0}
+    #holds-krw > .card + .card::before, #holds-usd > .card + .card::before, #accs-cash > .card + .card::before{display:none}
+    #holds-krw > .card, #holds-usd > .card, #accs-cash > .card{border-color:#d5deea}
+
+    /* --- 그리드·블록 간격 18~20px --- */
+    #tab-market .pane{gap:18px 20px}
+    #tab-summary .pane{gap:0 20px}
+    #tab-summary .smcell > .sec{margin-top:20px}
+    #holds-krw, #holds-usd{gap:18px}
+    #accs-cash{gap:18px}
+    #w-cards{gap:18px}
+    #tab-backup .pane{gap:0 20px}
+
+    /* --- 카드 안 서브 타일: 연한 틴트 + 테두리 최소 --- */
+    #main .kv{gap:8px; background:transparent; border-radius:0; overflow:visible; margin-top:14px}
+    #main .kv>div{background:#f4f7fb; border-radius:10px; padding:11px 13px}
+    #main .kv .full{background:#edf3fb}
+    #main .csum, #main .tr-kg{gap:8px; background:transparent; border-radius:0; overflow:visible; margin-top:14px}
+    #main .csum>div, #main .tr-kg>div{background:#f4f7fb; border-radius:10px; padding:11px 13px}
+    #main .csum .full{background:#edf3fb}
+    #main .wsum>div, #main .ccard .cc-px>div{background:#f4f7fb; border:0}
+    #main .bar, #main .wbar2{background:#e4eaf3}
+    #main .note{background:#eaf1fb; border:1px solid #d3e0f3; border-radius:12px; padding:12px 14px}
+    #main .note.warn{background:#fdf3e4; border-color:#f0dcb8}
+    #main .agrp{background:#f4f7fb; border:1px solid #dbe4f0; border-left:3px solid #16233d; border-radius:11px}
+
+    /* --- 요약 탭: 메인 요약 카드에만 얇은 남색 상단 포인트 --- */
+    #tab-summary .smcell:first-child > .card{border-top:3px solid #16233d; padding-top:16px}
+    #tab-summary .smcell > .card{margin-bottom:0}
+
+    /* --- 시장 탭: 표 머리글·행 구분 다듬기 --- */
+    #main .mk-tbl th{color:#64748b; font-weight:700; padding-bottom:7px}
+    #main .mk-tbl td{border-top-color:#e8edf4}
+    #main .mk-tbl-h{color:#334155}
+    #main .mk-row{border-bottom-color:#edf1f6}
+
+    /* --- 추이 탭: 컨트롤 정돈 --- */
+    #main .tr-seg{background:#eef2f8; padding:3px; border-radius:11px; gap:3px}
+    #main .tr-seg button{border:0; background:transparent; border-radius:8px}
+    #main .tr-seg button.on{background:#16233d; box-shadow:0 2px 6px rgba(13,23,41,.25)}
+    #main .tr-row{border-bottom-color:#edf1f6}
+
+    /* --- 관심·코인·종목 카드 --- */
+    #main .wcard{padding:16px 18px}
+    #main .wcard .wseg{background:#eef2f8}
+    #main .ccard .cc-px>div{padding:8px 10px}
+
+    /* --- 버튼·입력: 절제된 호버 디테일 (클릭 가능한 것만) --- */
+    #main .btn, #main .px-btn, #main .mk-btn, #main .cmpall, #main .tr-add, #main .agrp-add, #main .ictab{
+      transition:border-color .15s ease, box-shadow .15s ease, background .15s ease}
+    #main .btn:hover, #main .px-btn:hover, #main .mk-btn:hover, #main .cmpall:hover, #main .tr-add:hover, #main .agrp-add:hover{
+      border-color:#b6c4d8; box-shadow:0 2px 8px rgba(15,23,42,.08)}
+    #main .btn.primary{background:linear-gradient(180deg,#1b2f51 0%,#0d1729 100%); border-color:#0d1729}
+    #main .btn.primary:hover{filter:brightness(1.1)}
+    #main .ictab:hover{border-color:#b6c4d8}
+    #main .cmp-row:hover, #main .tr-row:hover{background:#f7fafd}
+    #main input.t, #main select{background:#f8fafd; border-color:#cfd9e6}
+    #main input.t:focus{background:#fff; border-color:var(--accent)}
+
+    /* --- 백업 탭: 동기화 카드(얇은 남색 상단선) · 카드 내부 여백 --- */
+    #tab-backup .bkcell > .card{padding:18px 20px}
+    #tab-backup .bkcell.bk-sync > .card{border-top:3px solid #16233d; padding-top:16px}
+    #tab-backup .lk-row{padding:8px 0}
   }
   /* 1360px+: 시장 카드 3열 */
   @media (min-width: 1360px){
@@ -2625,6 +2782,45 @@
   <!-- ============ 백업 ============ -->
   <section class="tab" id="tab-backup">
     <div class="pane">
+    <div class="bkcell bk-sync">
+    <div class="sec">🔗 기기 간 직접 동기화 <span class="sy-tag">PC ↔ 폰 · 서버 저장 없음</span></div>
+    <div class="card" id="sy-card">
+      <p class="hint"><b>PC 화면에 1회용 QR</b>을 띄우고 <b>폰 카메라</b>로 찍으면 두 기기가 <b>직접(WebRTC)</b> 연결됩니다. 자산 데이터는 어떤 서버에도 저장되지 않고 두 기기 사이에서만 암호화되어 오갑니다.</p>
+      <div class="sy-actions">
+        <button type="button" class="btn primary" id="sy-qr-btn">🔗 연결 QR 만들기<small>이 화면에 표시</small></button>
+        <button type="button" class="btn" id="sy-scan-btn">📷 QR로 연결하기<small>코드 붙여넣기 · 카메라</small></button>
+      </div>
+      <div class="sy-panel" id="sy-panel" hidden>
+        <div class="sy-state"><span class="dotlive" id="sy-dot"></span><b id="sy-status">—</b><span class="sy-timer" id="sy-timer"></span></div>
+        <div class="sy-qrbox" id="sy-qrbox" hidden>
+          <div class="sy-qr" id="sy-qr" aria-label="연결 QR 코드"></div>
+          <div class="sy-qrside">
+            <div class="sy-k">연결 코드</div>
+            <div class="sy-code" id="sy-code">—</div>
+            <button type="button" class="sy-copy" id="sy-copy">📋 복사</button>
+            <div class="sy-k" style="margin-top:10px">폰에서</div>
+            <div class="sy-tip">① 폰 <b>기본 카메라</b>로 왼쪽 QR을 찍거나<br>② 백업 탭 <b>📷 QR로 연결하기</b>에 위 코드를 붙여넣으세요.</div>
+          </div>
+        </div>
+        <div class="sy-link" id="sy-link" hidden></div>
+        <div class="sy-conn" id="sy-conn" hidden>
+          <div class="sy-verify"><span>확인 코드</span><b id="sy-vcode">----</b><span class="sy-vnote">PC·폰 화면 숫자가 <b>같아야</b> 합니다 — 다르면 바로 연결을 끊으세요</span></div>
+          <div class="sy-prog" id="sy-prog" hidden><div class="sy-progbar"><i id="sy-progbar"></i></div><span id="sy-progtxt">0%</span></div>
+          <div class="sy-btns">
+            <button type="button" class="btn primary" id="sy-send">📤 PC → 폰 보내기</button>
+            <button type="button" class="btn" id="sy-pull">📥 폰 → PC 받기</button>
+          </div>
+          <button type="button" class="btn danger" id="sy-drop">🔌 연결 끊기</button>
+        </div>
+      </div>
+      <div class="sy-roll" id="sy-roll" hidden>
+        <button type="button" class="btn" id="sy-rollback">↩ 동기화 전 상태로 되돌리기</button>
+        <span class="sy-roll-at" id="sy-roll-at"></span>
+      </div>
+      <p class="hint" style="margin:10px 0 0">🔒 지문·PIN 잠금 설정은 기기마다 따로이며 이 동기화로 바뀌지 않습니다. 받은 데이터는 <b>미리보기</b>를 보고 직접 고른 뒤에만 반영됩니다.</p>
+    </div>
+    </div>
+
     <div class="bkcell bk-lock">
     <div class="sec">🔒 앱 잠금 보안</div>
     <div class="card">
@@ -2690,7 +2886,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-27 · 가뛰삶 — PC 와이드 반응형 대시보드 (v88)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-27 · 가뛰삶 — PC 연결 QR·WebRTC 양방향 동기화 (v89)</span></div>
     </div>
     </div>
 
@@ -2804,8 +3000,53 @@
   </div>
 </div>
 
+<!-- 🔗 기기 간 직접 동기화 (sync-v1 · 2026-12-27 v89) — 받은 데이터 미리보기 모달 -->
+<div class="pk" id="sy-modal" aria-hidden="true">
+  <div class="pk-bd" id="sy-modal-bd"></div>
+  <div class="pk-panel" role="dialog" aria-modal="true" aria-labelledby="sy-modal-title">
+    <div class="pk-head">
+      <b id="sy-modal-title">📥 데이터가 도착했습니다</b>
+      <button type="button" class="pk-x" id="sy-modal-x" aria-label="닫기">✕</button>
+    </div>
+    <p class="pk-note" id="sy-modal-note">지금 이 기기의 데이터는 아직 바뀌지 않았습니다. 어떻게 반영할지 고르세요.</p>
+    <div class="pk-list" id="sy-summary"></div>
+    <div class="sy-acts">
+      <button type="button" class="btn" id="sy-merge">📅 날짜만 합치기</button>
+      <button type="button" class="btn primary" id="sy-overwrite">🗂 전체 덮어쓰기</button>
+      <button type="button" class="btn" id="sy-cancel">취소</button>
+    </div>
+    <p class="sy-modalwarn" id="sy-modal-warn"></p>
+  </div>
+</div>
+<!-- 🔗 QR로 연결하기 — 연결 코드 입력 · 카메라 스캔 모달 -->
+<div class="pk" id="sy-scan" aria-hidden="true">
+  <div class="pk-bd" id="sy-scan-bd"></div>
+  <div class="pk-panel" role="dialog" aria-modal="true" aria-labelledby="sy-scan-title">
+    <div class="pk-head">
+      <b id="sy-scan-title">📷 QR로 연결하기</b>
+      <button type="button" class="pk-x" id="sy-scan-x" aria-label="닫기">✕</button>
+    </div>
+    <p class="pk-note">PC 화면의 QR을 <b>폰 기본 카메라</b>로 찍으면 이 앱이 열리며 저절로 연결됩니다. 앱이 이미 열려 있으면 아래에 <b>연결 코드</b>를 붙여넣거나 카메라로 스캔하세요.</p>
+    <div class="sy-scanbody">
+      <div class="sy-cam" id="sy-cam" hidden><video id="sy-video" playsinline muted></video></div>
+      <button type="button" class="btn" id="sy-cam-btn">📷 카메라로 QR 스캔</button>
+      <p class="sy-camnote" id="sy-camnote">카메라 QR 인식은 일부 브라우저(크롬·엣지)에서만 됩니다. 안 되면 폰 기본 카메라로 PC의 QR을 찍어 주세요.</p>
+      <label class="sy-lbl" for="sy-code-in">연결 코드 (또는 연결 주소 붙여넣기)</label>
+      <input type="text" id="sy-code-in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="예: gtt-3f9a… 또는 https://…?sync=gtt-…">
+      <p class="sy-err" id="sy-err"></p>
+    </div>
+    <div class="pk-foot">
+      <button type="button" class="btn" id="sy-scan-cancel">취소</button>
+      <button type="button" class="btn primary" id="sy-scan-go">연결하기</button>
+    </div>
+  </div>
+</div>
+
 <!-- 캡처 라이브러리 modern-screenshot v4.7.0 (MIT) — 저장소 안 vendor/ 로컬 파일. 외부 CDN·전송 없음 -->
 <script src="./vendor/modern-screenshot.min.js"></script>
+<!-- v89: QR 생성(qrcode-generator 1.4.4 · MIT) · WebRTC 시그널링(PeerJS 1.5.4 · MIT) — 저장소 안 vendor/ 로컬 파일 -->
+<script src="./vendor/qrcode.min.js"></script>
+<script src="./vendor/peerjs.min.js"></script>
 <script>
 "use strict";
 /* ===== 초기 데이터: 빈 껍데기 — 계좌 틀 6개(0원), 보유종목 없음. 개인 금액 데이터 없음 ===== */
@@ -12969,6 +13210,648 @@ function capShare(){
   });
 })();
 
+/* ---------- 🔗 기기 간 직접 동기화 (sync-v1 · 2026-12-27 v89) ----------
+   PC 백업 탭에서 1회용 QR(또는 연결 코드)을 만들고, 폰 기본 카메라로 찍어 ?sync=<roomId> 로 열면
+   PeerJS 공용 시그널링(0.peerjs.com)으로 SDP/ICE 만 주고받은 뒤, 자산 데이터는 WebRTC DataChannel
+   (DTLS 종단간 암호화)로 두 기기 사이에서만 직접 오간다. 자산 데이터는 어떤 서버에도 저장되지 않는다.
+   · 방 ID: 매번 새로 만드는 80비트 난수 (gtt- + 20 hex) — 추측 불가 · 1회용(대기 5분, 끊으면 폐기)
+   · 확인 코드: 방을 연 PC 가 만든 4자리 숫자를 연결 즉시 양쪽 화면에 보여, 서로 같은지 눈으로 확인
+   · 전송: 백업 JSON 과 같은 스키마({app,version,savedAt,data,watch})를 UTF-8 16KB 조각으로 잘라
+     조각 번호·전체 바이트·체크섬(FNV-1a)과 함께 보낸다 → 받는 쪽에서 순서대로 재조립 + 길이·체크섬 검증
+     → JSON.parse. 531KB 백업이면 33조각. 양쪽 진행률(%)을 보여 준다.
+   · 받은 데이터는 바로 덮어쓰지 않는다 — 미리보기 모달(날짜 수·최신일·계좌·종목·코인·관심·크기·겹침)을
+     보고 [전체 덮어쓰기] / [날짜만 합치기(병합)] / [취소] 를 고른다. 반영 전 상태는 롤백 키에 1회 자동 백업.
+   · 잠금(지문·PIN) 설정은 기기마다 다른 저장 키에 따로 있어 이 동기화로 바뀌지 않는다.
+   · 검증용 모의 전송로: 테스트에서만 window.__SYNC_TRANSPORT_FACTORY 를 심으면 PeerJS 대신 그것을 쓴다. */
+var SY_ROLL_KEY = 'asset_tracker_sync_rollback_v1';
+var SY_LIVE_URL = 'https://amoledian-rgb.github.io/assert-traker-pwa/';
+var SY_CHUNK = 16384;             /* 16KB 조각 — DataChannel 한 메시지 크기 제한(16~64KB) 안쪽 */
+var SY_WAIT_MS = 5 * 60 * 1000;   /* QR 대기 유효 시간 5분 */
+var SY_ICE = { iceServers: [ { urls: 'stun:stun.l.google.com:19302' }, { urls: 'stun:stun1.l.google.com:19302' } ] };
+var SY = {
+  role: '', room: '', code: '', state: 'idle',
+  transport: null, timerT: null, expiresAt: 0,
+  sending: null, rx: null, lastSent: null, lastError: '',
+  incomingPayload: null, incomingMeta: null, prevOverflow: '',
+  camStream: null, camTimer: null, booted: false
+};
+
+function syRandHex(n){
+  var u = new Uint8Array(Math.ceil(n / 2));
+  if(window.crypto && crypto.getRandomValues) crypto.getRandomValues(u);
+  else for(var i = 0; i < u.length; i++) u[i] = Math.floor(Math.random() * 256);
+  var s = '';
+  for(var j = 0; j < u.length; j++) s += ('0' + u[j].toString(16)).slice(-2);
+  return s.slice(0, n);
+}
+function syRoomId(){ return 'gtt-' + syRandHex(20); }          /* 80비트 난수 */
+function syCode4(){
+  var u = new Uint8Array(2), v = 0;
+  if(window.crypto && crypto.getRandomValues) crypto.getRandomValues(u);
+  else { u[0] = Math.floor(Math.random() * 256); u[1] = Math.floor(Math.random() * 256); }
+  v = (u[0] * 256 + u[1]) % 9000;
+  return String(1000 + v);
+}
+function syBaseUrl(){
+  var base = /^https?:$/.test(location.protocol) ? (location.origin + location.pathname) : SY_LIVE_URL;
+  return base.replace(/\?.*$/, '').replace(/#.*$/, '');
+}
+function syJoinUrl(room){ return syBaseUrl() + '?sync=' + encodeURIComponent(room); }
+
+/* QR — qrcode-generator(로컬 vendor)로 모듈을 읽어 SVG 로 그린다. 흰 여백 4칸(quiet zone) 포함 */
+function syQrSvg(text){
+  if(typeof qrcode !== 'function') return '';
+  var qr = qrcode(0, 'M');                 /* 0 = 내용에 맞게 크기 자동 */
+  qr.addData(text);
+  qr.make();
+  var n = qr.getModuleCount(), q = 4, size = n + q * 2, d = '';
+  for(var r = 0; r < n; r++){
+    for(var c = 0; c < n; c++) if(qr.isDark(r, c)) d += 'M' + (c + q) + ',' + (r + q) + 'h1v1h-1z';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + size + ' ' + size + '" shape-rendering="crispEdges" role="img" aria-label="연결 QR">' +
+         '<rect width="' + size + '" height="' + size + '" fill="#fff"/><path d="' + d + '" fill="#0d1729"/></svg>';
+}
+function syParseJoin(text){
+  text = String(text || '').trim();
+  if(!text) return '';
+  if(/^gtt-[0-9a-f]{16,32}$/i.test(text)) return text.toLowerCase();
+  var m = text.match(/[?&]sync=([^&#\s]+)/);
+  if(m){
+    try{ var v = decodeURIComponent(m[1]); if(/^gtt-[0-9a-f]{16,32}$/i.test(v)) return v.toLowerCase(); }catch(e){}
+  }
+  return '';
+}
+
+/* ---------- 상태 표시 ---------- */
+function sySetState(st, text, dotCls){
+  SY.state = st;
+  var dot = document.getElementById('sy-dot'), s = document.getElementById('sy-status');
+  if(dot) dot.className = 'dotlive' + (dotCls ? ' ' + dotCls : '');
+  if(s && text != null) s.textContent = text;
+  sySyncUI();
+}
+function syProg(show, pct, text){
+  var box = document.getElementById('sy-prog'); if(!box) return;
+  box.hidden = !show;
+  if(!show) return;
+  document.getElementById('sy-progbar').style.width = Math.max(0, Math.min(100, pct || 0)) + '%';
+  document.getElementById('sy-progtxt').textContent = text || (Math.round(pct || 0) + '%');
+}
+function sySyncUI(){
+  var panel = document.getElementById('sy-panel'); if(!panel) return;
+  var st = SY.state, host = SY.role === 'host';
+  panel.hidden = (st === 'idle');
+  var showQr = host && !!SY.room && (st === 'opening' || st === 'waiting');
+  var qrbox = document.getElementById('sy-qrbox'); if(qrbox) qrbox.hidden = !showQr;
+  var linkEl = document.getElementById('sy-link');
+  if(linkEl){ linkEl.hidden = !showQr; if(showQr) linkEl.textContent = syJoinUrl(SY.room); }
+  var conn = document.getElementById('sy-conn'); if(conn) conn.hidden = (st !== 'connected');
+  var busy = !!(SY.sending || SY.rx);
+  var sendB = document.getElementById('sy-send'), pullB = document.getElementById('sy-pull');
+  if(sendB){
+    sendB.disabled = busy;
+    sendB.textContent = SY.sending ? '📤 보내는 중…' : (host ? '📤 PC → 폰 보내기' : '📤 폰 → PC 보내기');
+  }
+  if(pullB){
+    pullB.disabled = busy;
+    pullB.textContent = host ? '📥 폰 → PC 받기' : '📥 PC → 폰 받기';
+  }
+  var timerEl = document.getElementById('sy-timer');
+  if(timerEl && st !== 'waiting') timerEl.textContent = '';
+  var qrB = document.getElementById('sy-qr-btn');
+  if(qrB) qrB.innerHTML = showQr || st === 'opening' || st === 'connecting' || st === 'connected'
+    ? '🔗 새 QR 만들기<small>이 화면에 표시</small>' : '🔗 연결 QR 만들기<small>이 화면에 표시</small>';
+}
+
+/* ---------- 전송로 (PeerJS 또는 검증용 모의 전송로) ---------- */
+function syMakeTransport(role, room){
+  var h = { onReady: syOnReady, onOpen: syOnOpen, onData: syOnData, onClose: syOnClose, onError: syOnError };
+  if(typeof window.__SYNC_TRANSPORT_FACTORY === 'function') return window.__SYNC_TRANSPORT_FACTORY(role, room, h);
+  return syPeerTransport(role, room, h);
+}
+function syBindConn(t, c, h){
+  if(t.c && t.c.open){ try{ c.close(); }catch(e){} return; }   /* 이미 연결된 상대 — 새 연결은 무시 */
+  t.c = c;
+  SY.connAttempts = (SY.connAttempts || 0) + 1;                /* 시그널링으로 상대 연결이 들어온 횟수 (검증용) */
+  var opened = false;
+  c.on('open', function(){ opened = true; h.onOpen(); });
+  c.on('data', function(d){ h.onData(d); });
+  c.on('close', function(){ if(opened) h.onClose(); });
+  c.on('error', function(e){ h.onError('연결 오류: ' + (e && e.message || e)); });
+}
+function syErrText(err){
+  var ty = (err && err.type) || '';
+  if(ty === 'peer-unavailable') return 'PC 화면의 연결을 찾지 못했습니다 — QR을 새로 만들어 주세요';
+  if(ty === 'unavailable-id') return '연결 코드가 이미 쓰이고 있습니다 — 다시 만들어 주세요';
+  if(ty === 'network' || ty === 'server-error' || ty === 'socket-error' || ty === 'socket-closed') return '연결 서버에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요';
+  if(ty === 'browser-incompatible') return '이 브라우저는 WebRTC 직접 연결을 지원하지 않습니다';
+  if(ty === 'webrtc') return '두 기기 사이 직접 연결을 맺지 못했습니다 — 같은 Wi‑Fi에서 다시 시도해 보세요';
+  return '연결 오류: ' + ((err && (err.message || err.type)) || '알 수 없음');
+}
+function syPeerTransport(role, room, h){
+  var t = { c: null, peer: null };
+  if(typeof Peer !== 'function'){ setTimeout(function(){ h.onError('WebRTC 라이브러리를 불러오지 못했습니다 — 인터넷 연결을 확인해 주세요'); }, 0); return t; }
+  try{
+    t.peer = (role === 'host') ? new Peer(room, { config: SY_ICE, debug: 0 }) : new Peer({ config: SY_ICE, debug: 0 });
+  }catch(e){ setTimeout(function(){ h.onError('연결을 시작하지 못했습니다: ' + (e && e.message || e)); }, 0); return t; }
+  t.peer.on('open', function(){
+    if(role === 'host'){ h.onReady(); return; }
+    try{ syBindConn(t, t.peer.connect(room, { reliable: true }), h); }
+    catch(e){ h.onError('연결에 실패했습니다'); }
+  });
+  t.peer.on('connection', function(c){ if(role === 'host') syBindConn(t, c, h); });
+  t.peer.on('error', function(err){ h.onError(syErrText(err)); });
+  t.peer.on('disconnected', function(){ try{ t.peer.reconnect(); }catch(e){} });
+  t.send = function(obj){ try{ if(t.c) t.c.send(obj); }catch(e){} };
+  t.close = function(){ try{ if(t.c) t.c.close(); }catch(e){} try{ if(t.peer) t.peer.destroy(); }catch(e){} };
+  t.buffered = function(){ try{ return (t.c && t.c.dataChannel && t.c.dataChannel.bufferedAmount) || 0; }catch(e){ return 0; } };
+  return t;
+}
+
+/* ---------- 연결 흐름 ---------- */
+function syOnReady(){                       /* host: 시그널링 서버에 방 등록 완료 */
+  if(SY.state !== 'opening') return;
+  SY.expiresAt = Date.now() + SY_WAIT_MS;
+  sySetState('waiting', '대기 중 — 폰으로 QR을 찍으세요', 'sy-wait');
+  clearInterval(SY.timerT);
+  SY.timerT = setInterval(syTickTimer, 500);
+  syTickTimer();
+}
+function syTickTimer(){
+  if(SY.state !== 'waiting'){ clearInterval(SY.timerT); SY.timerT = null; return; }
+  var left = Math.max(0, Math.ceil((SY.expiresAt - Date.now()) / 1000));
+  setTxt('sy-timer', '남은 시간 ' + Math.floor(left / 60) + ':' + pad2(left % 60));
+  if(left <= 0){
+    clearInterval(SY.timerT); SY.timerT = null;
+    syTeardown();
+    sySetState('ended', '대기 시간이 지났습니다 — QR을 다시 만들어 주세요', 'sy-off');
+  }
+}
+function syOnOpen(){                        /* DataChannel 열림 — 여기부터 두 기기 직접 통신 */
+  if(SY.state === 'connected') return;
+  if(SY.role === 'host'){
+    sySetState('connecting', '폰이 연결됐어요 — 확인 중…', 'sy-wait');
+    SY.transport.send({ t: 'hello', v: 1, role: 'host' });
+    SY.transport.send({ t: 'code', v: 1, code: SY.code });
+  }else{
+    sySetState('connecting', 'PC와 연결됐어요 — 확인 중…', 'sy-wait');
+    SY.transport.send({ t: 'hello', v: 1, role: 'guest' });
+  }
+}
+function syConnected(){
+  if(SY.state === 'connected') return;
+  clearInterval(SY.timerT); SY.timerT = null;
+  sySetState('connected', '연결됨 — 확인 코드가 양쪽 화면에 같은지 보세요', 'sy-on');
+  var vc = document.getElementById('sy-vcode'); if(vc) vc.textContent = SY.code || '----';
+  toast('🟢 기기 연결됨 — 확인 코드 ' + SY.code, 2600);
+  /* 연결된 뒤에는 주소창의 1회용 ?sync= 를 지운다 — 새로고침해도 다시 붙지 않게 */
+  try{ if(/[?&]sync=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash); }catch(e){}
+}
+function syTeardown(){
+  clearInterval(SY.timerT); SY.timerT = null;
+  var tr = SY.transport; SY.transport = null;
+  if(tr){ try{ tr.close(); }catch(e){} }
+  SY.sending = null; SY.rx = null;
+  syProg(false);
+}
+function syClose(silent){
+  syTeardown();
+  if(silent){ SY.state = 'idle'; sySyncUI(); }
+  else sySetState('ended', '연결이 끊겼습니다', 'sy-off');
+}
+function syOnClose(){
+  if(SY.state === 'ended' || SY.state === 'idle') return;
+  syTeardown();
+  sySetState('ended', '연결이 끊겼습니다', 'sy-off');
+  toast('기기 연결이 끊겼습니다', 2400);
+}
+function syOnError(text){
+  SY.lastError = text || '';
+  if(SY.state === 'connected'){ toast(text || '연결에 문제가 생겼습니다', 3200, 'warn'); return; }
+  syTeardown();
+  sySetState('error', text || '연결하지 못했습니다', 'sy-err');
+  toast(text || '연결하지 못했습니다', 3200, 'warn');
+}
+function syStartHost(){
+  syTeardown();
+  SY.role = 'host';
+  SY.room = syRoomId();
+  SY.code = syCode4();
+  SY.lastError = '';
+  var qrEl = document.getElementById('sy-qr');
+  if(qrEl) qrEl.innerHTML = syQrSvg(syJoinUrl(SY.room));
+  setTxt('sy-code', SY.room);
+  sySetState('opening', '연결 준비 중…', 'sy-wait');
+  try{ SY.transport = syMakeTransport('host', SY.room); }
+  catch(e){ syOnError('연결을 시작하지 못했습니다'); }
+  sySyncUI();
+  return SY.room;
+}
+function syStartGuest(room){
+  syTeardown();
+  room = syParseJoin(room);
+  if(!room){ toast('연결 코드가 올바르지 않습니다', 2600, 'warn'); return false; }
+  SY.role = 'guest';
+  SY.room = room;
+  SY.code = '';
+  SY.lastError = '';
+  var qrEl = document.getElementById('sy-qr'); if(qrEl) qrEl.innerHTML = '';
+  setTxt('sy-code', room);
+  sySetState('connecting', 'PC와 연결 중…', 'sy-wait');
+  try{ SY.transport = syMakeTransport('guest', room); }
+  catch(e){ syOnError('연결을 시작하지 못했습니다'); return false; }
+  sySyncUI();
+  return true;
+}
+
+/* ---------- 데이터 주고받기 ---------- */
+function sySum(u8){                          /* FNV-1a 32비트 체크섬 */
+  var h = 0x811c9dc5;
+  for(var i = 0; i < u8.length; i++){
+    h ^= u8[i];
+    h = (h + ((h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24))) >>> 0;
+  }
+  return ('00000000' + h.toString(16)).slice(-8);
+}
+function syB64(u8){
+  var s = '', step = 0x8000;
+  for(var i = 0; i < u8.length; i += step) s += String.fromCharCode.apply(null, u8.subarray(i, Math.min(u8.length, i + step)));
+  return btoa(s);
+}
+function syPayloadText(){                    /* 백업 파일(.json) 내보내기와 완전히 같은 스키마 */
+  return JSON.stringify({ app: '자산관리', version: 1, savedAt: new Date().toISOString(), data: state, watch: watch });
+}
+function sySendMine(auto){
+  if(SY.state !== 'connected' || !SY.transport){ toast('먼저 상대 기기와 연결해 주세요', 2400, 'warn'); return false; }
+  if(SY.sending || SY.rx) return false;
+  var text = syPayloadText(), bytes;
+  try{ bytes = new TextEncoder().encode(text); }catch(e){ toast('데이터를 준비하지 못했습니다', 2600, 'warn'); return false; }
+  var total = Math.max(1, Math.ceil(bytes.length / SY_CHUNK));
+  var id = syRandHex(8);
+  SY.sending = { id: id, bytes: bytes, total: total, seq: 0, auto: !!auto };
+  SY.transport.send({ t: 'tx', id: id, total: total, bytes: bytes.length, sum: sySum(bytes) });
+  syProg(true, 0, '보내는 중… 0% (0/' + total + ')');
+  sySyncUI();
+  setTimeout(sySendStep, 0);
+  return true;
+}
+function sySendStep(){
+  var s = SY.sending; if(!s) return;
+  if(s.seq >= s.total){
+    SY.transport.send({ t: 'te', id: s.id, chunks: s.total });
+    SY.lastSent = { chunks: s.total, bytes: s.bytes.length, at: Date.now() };
+    SY.sending = null;
+    syProg(true, 100, '보냄 — 상대 화면에서 확인 중');
+    sySyncUI();
+    setTimeout(function(){ if(!SY.sending && !SY.rx) syProg(false); }, 1400);
+    toast('📤 데이터 ' + s.total + '조각을 보냈습니다 (' + Math.round(s.bytes.length / 1024) + 'KB)', 2600);
+    return;
+  }
+  var from = s.seq * SY_CHUNK, to = Math.min(s.bytes.length, from + SY_CHUNK);
+  SY.transport.send({ t: 'tc', id: s.id, seq: s.seq, d: syB64(s.bytes.subarray(from, to)) });
+  s.seq++;
+  var pct = Math.round(s.seq / s.total * 100);
+  syProg(true, pct, '보내는 중… ' + pct + '% (' + s.seq + '/' + s.total + ')');
+  /* 보내는 쪽 버퍼가 밀리면 잠깐 쉬었다가 다음 조각 — 큰 데이터(500KB+)도 순서대로 안전하게 */
+  var wait = (SY.transport && SY.transport.buffered && SY.transport.buffered() > 262144) ? 24 : 0;
+  setTimeout(sySendStep, wait);
+}
+function syOnData(raw){
+  var msg = raw;
+  if(typeof msg === 'string'){ try{ msg = JSON.parse(msg); }catch(e){ return; } }
+  if(!msg || typeof msg !== 'object') return;
+  var t = msg.t;
+  if(t === 'hello'){
+    if(SY.role === 'host') syConnected();                   /* 폰의 인사 도착 → 확인 코드는 PC 가 만든 것 */
+  }else if(t === 'code'){
+    if(SY.role === 'guest' && /^\d{4}$/.test(String(msg.code || ''))){ SY.code = String(msg.code); syConnected(); }
+  }else if(t === 'pull'){
+    if(SY.state === 'connected' && !SY.sending && !SY.rx) sySendMine(true);
+  }else if(t === 'tx'){
+    if(SY.rx || SY.sending || SY.state !== 'connected') return;
+    SY.rx = { id: msg.id, total: msg.total, bytes: msg.bytes, sum: msg.sum, parts: [], got: 0, chunks: 0 };
+    syProg(true, 0, '받는 중… 0% (0/' + msg.total + ')');
+  }else if(t === 'tc'){
+    var rx = SY.rx; if(!rx || msg.id !== rx.id) return;
+    if(msg.seq !== rx.chunks) return;                       /* 순서가 어긋난 조각은 버린다 */
+    var bin = atob(String(msg.d || ''));
+    var u = new Uint8Array(bin.length);
+    for(var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    rx.parts.push(u); rx.got += u.length; rx.chunks++;
+    var pct = rx.bytes ? Math.min(100, Math.round(rx.got / rx.bytes * 100)) : 0;
+    syProg(true, pct, '받는 중… ' + pct + '% (' + rx.chunks + '/' + rx.total + ')');
+  }else if(t === 'te'){
+    var r2 = SY.rx; if(!r2 || msg.id !== r2.id) return;
+    SY.rx = null;
+    var all = new Uint8Array(r2.got), off = 0;
+    r2.parts.forEach(function(p){ all.set(p, off); off += p.length; });
+    sySyncUI();
+    if(all.length !== r2.bytes || sySum(all) !== r2.sum){
+      syProg(false);
+      toast('받은 데이터가 손상되었습니다 — 다시 보내 주세요', 3000, 'warn');
+      if(SY.transport) SY.transport.send({ t: 'txerr', id: r2.id });
+      return;
+    }
+    var text = '';
+    try{ text = new TextDecoder('utf-8').decode(all); }catch(e){}
+    var payload = null;
+    try{ payload = JSON.parse(text); }catch(e){}
+    if(!payload || !payload.data){ syProg(false); toast('받은 내용이 백업 형식이 아닙니다', 3000, 'warn'); return; }
+    if(SY.transport) SY.transport.send({ t: 'txok', id: r2.id });
+    syProg(false);
+    syOpenPreview(payload, all.length, r2.total);
+  }else if(t === 'txok'){
+    toast('상대 기기가 데이터를 받았습니다', 2400);
+  }else if(t === 'txerr'){
+    toast('상대가 데이터를 받지 못했습니다 — 다시 보내 주세요', 3000, 'warn');
+  }else if(t === 'bye'){
+    syOnClose();
+  }
+}
+
+/* ---------- 받은 데이터 미리보기 → 덮어쓰기 / 날짜만 합치기 ---------- */
+function syHumanSize(bytes){
+  if(bytes >= 1024 * 1024) return (Math.round(bytes / 1024 / 102.4) / 10) + 'MB';
+  return Math.max(1, Math.round(bytes / 1024)) + 'KB';
+}
+function syOpenPreview(payload, bytes, chunks){
+  var src = payload.data || {};
+  var remote = normSnapshots(src.snapshots);
+  var rKeys = Object.keys(remote);
+  var rAsOf = (typeof src.asOf === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(src.asOf)) ? src.asOf : null;
+  if(rAsOf && rKeys.indexOf(rAsOf) < 0) rKeys.push(rAsOf);   /* 오늘 기록이 스냅샷에 없으면 합칠 때 1건 만든다 */
+  rKeys.sort();
+  var base = liveState || state;
+  var cur = base.snapshots || {};
+  var overlap = rKeys.filter(function(d){ return !!cur[d]; }).length;
+  var fresh = rKeys.length - overlap;
+  var w = watchFromBackup(payload) || [];
+  var holdN = 0, coinCash = 0;
+  if(src.coins){
+    coinCash = num(src.coins.cashKrw);
+    if(src.coins.hold) Object.keys(src.coins.hold).forEach(function(k){ if(num(src.coins.hold[k] && src.coins.hold[k].qty) > 0) holdN++; });
+  }
+  var coinTxt = (holdN || coinCash > 0) ? (holdN + '종목 보유' + (coinCash > 0 ? ' · 예수금 ' + won(coinCash) : '')) : '없음';
+  var fromName = SY.role === 'host' ? '폰' : 'PC';
+  SY.incomingPayload = payload;
+  SY.incomingMeta = { bytes: bytes, chunks: chunks, dates: rKeys.length, latest: rKeys.length ? rKeys[rKeys.length - 1] : '—',
+                      overlap: overlap, fresh: fresh, accounts: (src.accounts || []).length, holdings: (src.holdings || []).length,
+                      watch: w.length, coins: holdN };
+  var rows = [
+    ['보낸 기기', fromName],
+    ['스냅샷 날짜', rKeys.length + '일'],
+    ['최신 기록 날짜', rKeys.length ? rKeys[rKeys.length - 1] : '—'],
+    ['기준일 (오늘 데이터)', rAsOf || '—'],
+    ['계좌 수', (src.accounts || []).length + '개'],
+    ['종목 수', (src.holdings || []).length + '건'],
+    ['코인', coinTxt],
+    ['관심종목', w.length + '개'],
+    ['데이터 크기', syHumanSize(bytes) + ' (' + chunks + '조각)'],
+    ['이 기기와 겹치는 날짜', overlap + '일 · 새 날짜 ' + fresh + '일']
+  ];
+  var html = '';
+  rows.forEach(function(r){ html += '<div class="sy-srow"><span>' + r[0] + '</span><b>' + esc(String(r[1])) + '</b></div>'; });
+  document.getElementById('sy-summary').innerHTML = html;
+  setTxt('sy-modal-title', '📥 ' + fromName + '에서 데이터가 도착했습니다');
+  document.getElementById('sy-modal-warn').innerHTML =
+    '<b>🗂 전체 덮어쓰기</b> — 지금 데이터를 ' + fromName + ' 것으로 바꿉니다(잠금 설정은 그대로). 바꾸기 전 상태는 자동 백업되어 <b>↩ 되돌리기</b>로 복구됩니다.<br>' +
+    '<b>📅 날짜만 합치기(병합)</b> — 없는 날짜 ' + fresh + '일을 추가하고, 겹치는 ' + overlap + '일은 <b>더 최근에 저장된 기록</b>으로 갱신합니다. 오늘 보유·예수금은 그대로입니다.';
+  SY.prevOverflow = document.body.style.overflow;
+  document.body.style.overflow = 'hidden';
+  var m = document.getElementById('sy-modal');
+  m.classList.add('on'); m.setAttribute('aria-hidden', 'false');
+}
+function syCloseModal(){
+  var m = document.getElementById('sy-modal'); if(!m) return;
+  m.classList.remove('on'); m.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = SY.prevOverflow || '';
+  SY.incomingPayload = null;
+}
+function syApplyOverwrite(){
+  var p = SY.incomingPayload; if(!p) return;
+  syCloseModal();
+  if(viewingDate) backToLatest(true);
+  if(dirty && !confirm('저장하지 않은 변경이 있습니다.\n\n지금 화면 값은 버리고 상대 기기 데이터로 덮어쓸까요?')) return;
+  var next;
+  try{ next = withSnaps(normalize(p.data)); }catch(err){ toast('상대 데이터 형식이 올바르지 않습니다', 3000, 'warn'); return; }
+  var wBack = watchFromBackup(p);
+  sySaveRollback();
+  state = next; filters = { KRW: 'all', USD: 'all' };
+  if(wBack){ watch = wBack; watchSave(); watchFilter = 'all'; }
+  recordSnapshot(state.asOf, 'import');      /* 백업 불러오기와 같은 처리 — 기준일도 기록으로 남긴다 */
+  saveState();                               /* 명시적 동작 — 그대로 저장한다 (dirty 해제) */
+  renderAll(); renderSavebar(); syncBar();
+  loadPrices(); loadLiveFx(); loadHistory();
+  toast('🗂 상대 기기 데이터로 덮어썼습니다', 3000);
+}
+function syApplyMerge(){
+  var p = SY.incomingPayload; if(!p) return;
+  syCloseModal();
+  if(viewingDate) backToLatest(true);
+  var src = p.data || {};
+  var remote = normSnapshots(src.snapshots);
+  var rAsOf = (typeof src.asOf === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(src.asOf)) ? src.asOf : null;
+  if(rAsOf && !remote[rAsOf]){
+    var body = { fx: num(src.fx), accounts: normAccounts(src.accounts), holdings: normHoldings(src.holdings), coins: normCoins(src.coins) };
+    remote[rAsOf] = { asOf: rAsOf, fx: body.fx, accounts: body.accounts, holdings: body.holdings, coins: body.coins,
+                      total: Math.round(bodyTotal(body)), savedAt: (typeof p.savedAt === 'string' ? p.savedAt : null), source: 'import' };
+  }
+  var cur = state.snapshots || (state.snapshots = {});
+  var added = 0, newer = 0, kept = 0;
+  sySaveRollback();
+  Object.keys(remote).forEach(function(d){
+    var r = remote[d], c = cur[d];
+    if(!c){ cur[d] = clone(r); added++; }
+    else {
+      var rs = Date.parse(r.savedAt || '') || 0, cs = Date.parse(c.savedAt || '') || 0;
+      if(rs >= cs){ cur[d] = clone(r); newer++; } else kept++;
+    }
+    unsnapSkip(d);                           /* 지운 날짜에서 해제 — 시세 기록으로 다시 메우지 않게 */
+  });
+  trimSnapshots();
+  saveState();
+  renderAll(); renderSavebar(); syncBar();
+  if(activeTab === 'trend') renderTrend();
+  toast('📅 날짜 기록 ' + added + '일 추가 · ' + newer + '일 갱신' + (kept ? ' · ' + kept + '일은 이 기기 기록 유지' : ''), 3200);
+}
+
+/* ---------- 동기화 전 상태 자동 백업(롤백 1회분) ---------- */
+function sySaveRollback(){
+  try{
+    var rec = { at: new Date().toISOString(), raw: window.localStorage.getItem(KEY), watch: window.localStorage.getItem(WATCH_KEY) };
+    window.localStorage.setItem(SY_ROLL_KEY, JSON.stringify(rec));
+  }catch(e){}
+  syRollReset();
+}
+function syRollGet(){ try{ var r = window.localStorage.getItem(SY_ROLL_KEY); return r ? JSON.parse(r) : null; }catch(e){ return null; } }
+function syRollReset(){
+  var r = syRollGet(), box = document.getElementById('sy-roll'), at = document.getElementById('sy-roll-at');
+  if(!box) return;
+  box.hidden = !r;
+  if(r && at){
+    var d = new Date(r.at);
+    at.textContent = isNaN(d.getTime()) ? '' : ((d.getMonth() + 1) + '/' + d.getDate() + ' ' + clockOf(d) + ' 동기화 전 상태 백업됨');
+  }
+}
+function syRollback(){
+  var r = syRollGet(); if(!r) return;
+  if(!confirm('동기화 하기 전 상태로 되돌릴까요?\n지금 데이터는 이 백업으로 바뀝니다.')) return;
+  if(viewingDate) backToLatest(true);
+  try{
+    if(r.raw != null) window.localStorage.setItem(KEY, r.raw); else window.localStorage.removeItem(KEY);
+    if(r.watch != null) window.localStorage.setItem(WATCH_KEY, r.watch); else window.localStorage.removeItem(WATCH_KEY);
+    window.localStorage.removeItem(SY_ROLL_KEY);
+  }catch(e){ toast('되돌리지 못했습니다', 2600, 'warn'); return; }
+  state = loadState();
+  state.coins = normCoins(state.coins);
+  watch = watchLoad();
+  baselineText = JSON.stringify(state); dirty = false;
+  renderAll(); renderSavebar(); syncBar();
+  syRollReset();
+  toast('↩ 동기화 전 상태로 되돌렸습니다', 2800);
+}
+
+/* ---------- QR 스캔(코드 붙여넣기 · 카메라) 모달 ---------- */
+function syOpenScan(){
+  setTxt('sy-err', '');
+  document.getElementById('sy-code-in').value = '';
+  document.getElementById('sy-cam').hidden = true;
+  document.getElementById('sy-scan').classList.add('on');
+  document.getElementById('sy-scan').setAttribute('aria-hidden', 'false');
+  SY.prevOverflow = document.body.style.overflow;
+  document.body.style.overflow = 'hidden';
+}
+function syCloseScan(){
+  syStopCam();
+  var m = document.getElementById('sy-scan'); if(!m) return;
+  m.classList.remove('on'); m.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = SY.prevOverflow || '';
+}
+function syScanGo(){
+  var room = syParseJoin(document.getElementById('sy-code-in').value);
+  if(!room){ setTxt('sy-err', '연결 코드를 찾지 못했습니다 — 예: gtt-… (PC 화면의 연결 코드나 주소를 붙여넣으세요)'); return; }
+  syCloseScan();
+  if(syStartGuest(room)) switchTab('backup');
+  var card = document.getElementById('sy-card');
+  if(card && card.scrollIntoView){ try{ card.scrollIntoView({ block: 'start' }); }catch(e){} }
+}
+function syCamStart(){
+  var note = document.getElementById('sy-camnote');
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || location.protocol === 'file:'){
+    note.textContent = '이 환경에서는 카메라를 열 수 없습니다 — 폰 기본 카메라로 PC의 QR을 찍거나, 아래에 연결 코드를 붙여넣어 주세요.';
+    return;
+  }
+  if(!('BarcodeDetector' in window)){
+    note.textContent = '이 브라우저는 QR 자동 인식을 지원하지 않습니다 — 폰 기본 카메라로 PC의 QR을 찍거나 아래에 연결 코드를 붙여넣어 주세요.';
+    return;
+  }
+  navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }).then(function(stream){
+    SY.camStream = stream;
+    var v = document.getElementById('sy-video');
+    v.srcObject = stream; document.getElementById('sy-cam').hidden = false;
+    try{ v.play(); }catch(e){}
+    var det = new BarcodeDetector({ formats: ['qr_code'] });
+    var busy = false;
+    SY.camTimer = setInterval(function(){
+      if(busy || !SY.camStream || v.readyState < 2) return;
+      busy = true;
+      det.detect(v).then(function(codes){
+        busy = false;
+        for(var i = 0; i < codes.length; i++){
+          var room = syParseJoin(codes[i].rawValue || '');
+          if(room){ syCloseScan(); if(syStartGuest(room)) switchTab('backup'); return; }
+        }
+      }).catch(function(){ busy = false; });
+    }, 450);
+    note.textContent = '카메라를 PC의 QR에 맞추세요…';
+  }).catch(function(err){
+    note.textContent = '카메라를 열지 못했습니다(' + ((err && err.name) || '거부됨') + ') — 폰 기본 카메라로 찍거나 아래에 연결 코드를 붙여넣어 주세요.';
+  });
+}
+function syStopCam(){
+  if(SY.camTimer){ clearInterval(SY.camTimer); SY.camTimer = null; }
+  if(SY.camStream){ try{ SY.camStream.getTracks().forEach(function(t){ t.stop(); }); }catch(e){} SY.camStream = null; }
+  var v = document.getElementById('sy-video'); if(v){ try{ v.srcObject = null; }catch(e){} }
+}
+
+/* ---------- QR(폰 기본 카메라)로 열렸을 때: ?sync=<roomId> 자동 연결 ----------
+   잠금이 켜져 있으면 잠금을 푼 뒤에만 시작한다 — 잠금 화면·잠금 규칙은 건드리지 않는다. */
+function syBootFromUrl(){
+  var room = '';
+  try{
+    var m = String(location.search || '').match(/[?&]sync=([^&#]+)/);
+    if(m) room = syParseJoin('?sync=' + decodeURIComponent(m[1]));
+  }catch(e){}
+  if(!room) return false;
+  var go = function(){
+    if(SY.booted) return;
+    SY.booted = true;
+    switchTab('backup');
+    syStartGuest(room);
+    var card = document.getElementById('sy-card');
+    if(card && card.scrollIntoView){ try{ card.scrollIntoView({ block: 'start' }); }catch(e){} }
+  };
+  if(document.documentElement.hasAttribute('data-lock')){
+    var mo = new MutationObserver(function(){
+      if(!document.documentElement.hasAttribute('data-lock')){ mo.disconnect(); go(); }
+    });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-lock'] });
+    return true;
+  }
+  go();
+  return true;
+}
+
+/* ---------- 바인딩 ---------- */
+(function(){
+  var q = function(id){ return document.getElementById(id); };
+  if(q('sy-qr-btn')) q('sy-qr-btn').addEventListener('click', function(){ syStartHost(); });
+  if(q('sy-scan-btn')) q('sy-scan-btn').addEventListener('click', function(){ syOpenScan(); });
+  if(q('sy-copy')) q('sy-copy').addEventListener('click', function(){
+    if(!SY.room) return;
+    var done = false;
+    try{ if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(SY.room); done = true; } }catch(e){}
+    toast(done ? '연결 코드를 복사했습니다' : '연결 코드: ' + SY.room, 2400);
+  });
+  if(q('sy-send')) q('sy-send').addEventListener('click', function(){ sySendMine(false); });
+  if(q('sy-pull')) q('sy-pull').addEventListener('click', function(){
+    if(SY.state !== 'connected' || !SY.transport) return;
+    if(SY.sending || SY.rx) return;
+    SY.transport.send({ t: 'pull' });
+    toast('상대 기기에 데이터를 요청했습니다', 2200);
+  });
+  if(q('sy-drop')) q('sy-drop').addEventListener('click', function(){ syClose(false); toast('연결을 끊었습니다', 2200); });
+  if(q('sy-rollback')) q('sy-rollback').addEventListener('click', syRollback);
+  ['sy-modal-x', 'sy-modal-bd', 'sy-cancel'].forEach(function(id){ if(q(id)) q(id).addEventListener('click', syCloseModal); });
+  if(q('sy-merge')) q('sy-merge').addEventListener('click', syApplyMerge);
+  if(q('sy-overwrite')) q('sy-overwrite').addEventListener('click', syApplyOverwrite);
+  ['sy-scan-x', 'sy-scan-bd', 'sy-scan-cancel'].forEach(function(id){ if(q(id)) q(id).addEventListener('click', syCloseScan); });
+  if(q('sy-scan-go')) q('sy-scan-go').addEventListener('click', syScanGo);
+  if(q('sy-cam-btn')) q('sy-cam-btn').addEventListener('click', syCamStart);
+  if(q('sy-code-in')){ q('sy-code-in').addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); syScanGo(); } });
+    q('sy-code-in').addEventListener('input', function(){ setTxt('sy-err', ''); }); }
+  document.addEventListener('keydown', function(e){
+    if(e.key !== 'Escape' && e.key !== 'Esc') return;
+    if(q('sy-modal') && q('sy-modal').classList.contains('on')) syCloseModal();
+    if(q('sy-scan') && q('sy-scan').classList.contains('on')) syCloseScan();
+  });
+  window.addEventListener('pagehide', function(){ if(SY.state !== 'idle' && SY.transport) syClose(true); });
+  syRollReset();
+  sySyncUI();
+})();
+
+/* 검증·안내용 */
+window.__sync = {
+  get state(){ return SY.state; }, get role(){ return SY.role; }, get room(){ return SY.room; },
+  get code(){ return SY.code; }, get lastError(){ return SY.lastError; },
+  get sending(){ return !!SY.sending; }, get rx(){ return !!SY.rx; },
+  get lastSent(){ return SY.lastSent; }, get incoming(){ return SY.incomingPayload ? SY.incomingMeta : null; },
+  get attempts(){ return SY.connAttempts || 0; },
+  startHost: syStartHost, startGuest: syStartGuest, send: sySendMine, close: syClose, deliver: function(s){ syOnData(s); },
+  overwrite: syApplyOverwrite, merge: syApplyMerge, cancelModal: syCloseModal, rollback: syRollback,
+  qrSvg: syQrSvg, joinUrl: syJoinUrl, parseJoin: syParseJoin, chunkSize: SY_CHUNK
+};
+
 /* ---------- 시작 ---------- */
 function boot(){
   state = loadState();
@@ -13058,6 +13941,7 @@ function boot(){
   loadHistory();  /* 시세 기록으로 빠진 날짜 보충 + 추이 탭 준비 */
   window.addEventListener('online', function(){ loadLiveFx(); if(activeTab === 'market') liveMarket(true); });   /* 끊겼던 연결이 돌아오면 환율도 새로 */
   window.addEventListener('pageshow', function(e){ if(e && e.persisted){ coinResumeRefresh(); if(!newsBusy) loadNews({quiet:true}); if(!disclosuresBusy) loadDisclosures({quiet:true}); } });   /* 뒤로 가기로 되살아난 화면(v58 · v76 뉴스 · v82 공시 포함) */
+  syBootFromUrl();   /* ?sync=<roomId> 로 열렸으면 (잠금 해제 뒤) 자동 연결 (v89) */
 }
 boot();
 </script>

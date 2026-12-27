@@ -336,3 +336,13 @@ shots_v88/
 shots_v88_live/
 sites_v88/
 sites_v88_old/
+
+# PC 연결 QR + WebRTC 양방향 P2P 동기화 검증 (2026-12-27, v89 · sync-v1)
+#  — vendor/qrcode.min.js · vendor/peerjs.min.js 는 앱이 쓰는 공개 라이브러리(MIT)라 저장소에 올린다.
+#  — 실제 자산 데이터·방 ID·키는 저장소·테스트에 넣지 않는다 (검증은 더미 시드).
+test_v89.py
+test_v89_live.py
+shots_v89/
+shots_v89_live/
+sites_v89/
+sites_v89_old/
