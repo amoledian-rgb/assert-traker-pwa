@@ -748,6 +748,8 @@
   nav button.on i{filter:none; opacity:1}
   /* PC 사이드바 브랜드 — 기본(모바일)에서는 감춘다. PC 미디어쿼리에서만 보인다 (wide-v1 · v88) */
   nav.nav9 .nav-brand{display:none}
+  /* PC 사이드바 맨 아래 앱 버전 배지 — 모바일 하단 9탭 바에서는 감춘다 (nav-ver · v90) */
+  nav.nav9 .nav-ver{display:none}
   .toast{
     position:fixed; left:50%; bottom:calc(92px + env(safe-area-inset-bottom,0px)); transform:translateX(-50%) translateY(8px);
     background:rgba(13,23,41,.94); color:#fff; font-size:15.75px; font-weight:600; padding:10px 16px; border-radius:999px;
@@ -1620,6 +1622,208 @@
     #tab-backup .bkcell > .card{padding:18px 20px}
     #tab-backup .bkcell.bk-sync > .card{border-top:3px solid #16233d; padding-top:16px}
     #tab-backup .lk-row{padding:8px 0}
+
+    /* ================= 🎨 PC 디자인 시스템 v2 — 전 탭 블록 구분 초명확화 (pc-design-v2 · 2026-12-27 v90) =================
+       1024px 이상 PC 전용. 모바일(<=1023px)은 한 픽셀도 건드리지 않는다. 📷 캡처 무대(.cap-stage)에도 같은 규칙을 쓴다.
+       · 캔버스(본문·캡처 무대) #dbe3ef ↔ 순백 블록(#fff) · 1.5px #bcc9db 테두리 · 입체 그림자 · 14px 둥근 모서리
+       · 블록 1개 = 박스 1개: 셀(.mkcell/.smcell/.bkcell/.wcell)이 외곽 카드, 그 안의 .sec 는 상단 틴트 헤더 바
+       · .sec + .card 가 형제인 탭(입력·예수금·종목·코인·추이)은 헤더 바 + 본문 박스를 이어 붙여 같은 모양으로 통일
+       · 블록 간격 22px · 서브 타일 1px 테두리 · 계좌별 요약/비교는 여유 있는 미니 카드로 구획 */
+    body{background:#dbe3ef}
+    .cap-stage{background:#dbe3ef !important}
+    #main > .tab.active{padding-top:16px; padding-bottom:36px}
+    .cap-stage .tab.active{padding-top:16px}
+
+    /* --- 기본 카드: 순백 + 선명한 1.5px 테두리 + 입체 그림자 --- */
+    :is(#main, .cap-stage) .card{
+      background:#fff; border:1.5px solid #bcc9db; border-radius:14px;
+      box-shadow:0 4px 14px rgba(15,23,42,.08), 0 1px 3px rgba(15,23,42,.05);
+      padding:18px 20px; margin:0 0 16px;
+    }
+    :is(#main, .cap-stage) .note{
+      background:#eaf1fb; border:1.5px solid #c9d8ec; border-left:4px solid #1e3a5f;
+      border-radius:12px; padding:13px 16px;
+    }
+    :is(#main, .cap-stage) .note.warn{background:#fdf3e4; border-color:#f0dcb8; border-left-color:#c8931f}
+
+    /* ===== 1) 셀 블록(.mkcell · .smcell · .bkcell · .wcell) = 블록 1개 = 박스 1개 ===== */
+    :is(#main, .cap-stage) .mkcell,
+    :is(#main, .cap-stage) .smcell,
+    :is(#main, .cap-stage) .bkcell,
+    :is(#main, .cap-stage) .wcell{
+      background:#fff; border:1.5px solid #bcc9db; border-radius:14px;
+      box-shadow:0 4px 14px rgba(15,23,42,.08), 0 1px 3px rgba(15,23,42,.05);
+      overflow:hidden;
+    }
+    :is(#main, .cap-stage) .mkcell > .sec,
+    :is(#main, .cap-stage) .smcell > .sec,
+    :is(#main, .cap-stage) .bkcell > .sec,
+    :is(#main, .cap-stage) .wcell > .sec{
+      margin:0 !important; padding:12px 18px; min-height:48px; box-sizing:border-box;
+      display:flex; align-items:center; justify-content:space-between; flex-wrap:nowrap; gap:8px 10px;
+      background:#f1f5fb; border:0; border-bottom:1px solid #d5dfed;
+      font-size:14.5px; font-weight:800; letter-spacing:.005em; color:#162447; line-height:1.35;
+    }
+    :is(#main, .cap-stage) .mkcell > .sec > span,
+    :is(#main, .cap-stage) .smcell > .sec > span,
+    :is(#main, .cap-stage) .bkcell > .sec > span,
+    :is(#main, .cap-stage) .wcell > .sec > span{
+      margin-left:auto; flex:0 1 auto; min-width:0; padding:3px 11px; border-radius:999px;
+      background:#fff; border:1px solid #d2dcec; color:#4a5a73;
+      font-size:12.5px; font-weight:700; line-height:1.45; text-align:right; word-break:keep-all;
+    }
+    :is(#main, .cap-stage) .mkcell > .card,
+    :is(#main, .cap-stage) .smcell > .card,
+    :is(#main, .cap-stage) .bkcell > .card,
+    :is(#main, .cap-stage) .wcell > .card{
+      background:transparent; border:0; border-radius:0; box-shadow:none; margin:0; padding:17px 20px;
+    }
+    :is(#main, .cap-stage) #tab-market .mkcell > .card{flex:1 1 auto}
+    :is(#main, .cap-stage) .smcell.sm-cmp > .hint,
+    :is(#main, .cap-stage) .smcell.sm-cur > .hint{
+      margin:0 !important; padding:11px 20px 13px; border-top:1px dashed #d5dfed; background:#f8fafd;
+      font-size:12.5px; line-height:1.6; color:#5b6b85;
+    }
+    /* 요약 전체 자산 · 백업 동기화 카드: 절제된 남색 포인트 바 */
+    :is(#main, .cap-stage) #tab-summary .pane > .smcell:first-child,
+    :is(#main, .cap-stage) #tab-backup .pane > .bkcell.bk-sync{border-top:3px solid #1e3a5f}
+    :is(#main, .cap-stage) #tab-summary .smcell:first-child > .card,
+    :is(#main, .cap-stage) #tab-backup .bkcell.bk-sync > .card{border-top:0; padding-top:17px}
+
+    /* ===== 2) 블록 간격 22px — 카드 사이로 쿨 슬레이트 배경이 또렷이 보이게 ===== */
+    :is(#main, .cap-stage) #tab-market .pane{gap:22px}
+    :is(#main, .cap-stage) #tab-summary .pane{gap:22px}
+    :is(#main, .cap-stage) #tab-backup .pane{gap:22px}
+    :is(#main, .cap-stage) #tab-watch .wtop{gap:22px}
+    :is(#main, .cap-stage) #w-cards{gap:22px}
+    :is(#main, .cap-stage) #accs-cash{gap:22px}
+    :is(#main, .cap-stage) #holds-krw, :is(#main, .cap-stage) #holds-usd{gap:18px}
+    :is(#main, .cap-stage) #holds-krw > .card,
+    :is(#main, .cap-stage) #holds-usd > .card,
+    :is(#main, .cap-stage) #accs-cash > .card,
+    :is(#main, .cap-stage) #w-cards > .wcard{margin:0}
+
+    /* ===== 3) 래퍼 없는 탭 — .sec 를 헤더 바로 만들어 아래 .card 와 이어 붙인다 ===== */
+    :is(#main, .cap-stage) .tab > .sec{
+      margin:26px 0 0; padding:12px 18px; min-height:48px; box-sizing:border-box;
+      display:flex; align-items:center; justify-content:space-between; flex-wrap:nowrap; gap:8px 10px;
+      background:#f1f5fb; border:1.5px solid #bcc9db; border-bottom:1px solid #d5dfed;
+      border-radius:14px 14px 0 0;
+      font-size:14.5px; font-weight:800; letter-spacing:.005em; color:#162447; line-height:1.35;
+    }
+    :is(#main, .cap-stage) .tab > .sec:first-child{margin-top:0}
+    :is(#main, .cap-stage) .tab > .sec > span:not(.secright):not(.tr-sright):not(#w-sec2-lbl),
+    :is(#main, .cap-stage) .tab > .sec .secright > span{
+      margin-left:auto; flex:0 1 auto; min-width:0; padding:3px 11px; border-radius:999px;
+      background:#fff; border:1px solid #d2dcec; color:#4a5a73;
+      font-size:12.5px; font-weight:700; line-height:1.45; text-align:right; word-break:keep-all;
+    }
+    :is(#main, .cap-stage) #w-sec2-lbl{font-size:inherit; font-weight:inherit; color:inherit}
+    :is(#main, .cap-stage) .tab > .sec .secright{gap:8px}
+    :is(#main, .cap-stage) .tab > .sec .tr-sright{gap:8px}
+    :is(#main, .cap-stage) .tab > .sec + .card{
+      margin:0; border-top:0; border-radius:0 0 14px 14px;
+    }
+    :is(#main, .cap-stage) .tab > .sec + .note{
+      margin:0 0 20px; border-top:0; border-left:1.5px solid #bcc9db; border-radius:0 0 14px 14px;
+    }
+
+    /* ===== 4) 블록 내부 구분 — 서브 타일 · 행 · 미니 카드 ===== */
+    :is(#main, .cap-stage) .kv{gap:10px; background:transparent; border-radius:0; overflow:visible; margin-top:14px}
+    :is(#main, .cap-stage) .kv>div{background:#f3f6fb; border:1px solid #d8e1ee; border-radius:10px; padding:12px 14px}
+    :is(#main, .cap-stage) .kv .full{background:#eaf1fb; border-color:#cbd9ec}
+    :is(#main, .cap-stage) .csum, :is(#main, .cap-stage) .tr-kg{gap:10px; background:transparent; border-radius:0; overflow:visible; margin-top:14px}
+    :is(#main, .cap-stage) .csum>div, :is(#main, .cap-stage) .tr-kg>div{background:#f3f6fb; border:1px solid #d8e1ee; border-radius:10px; padding:12px 14px}
+    :is(#main, .cap-stage) .csum .full{background:#eaf1fb; border-color:#cbd9ec}
+    :is(#main, .cap-stage) .cur2{gap:10px}
+    :is(#main, .cap-stage) .cur2>div{background:#f3f6fb; border:1px solid #d8e1ee; border-radius:10px; padding:12px 14px}
+    :is(#main, .cap-stage) .wsum{gap:10px}
+    :is(#main, .cap-stage) .wsum>div{background:#f3f6fb; border:1px solid #d8e1ee; border-radius:10px; padding:12px 14px}
+    :is(#main, .cap-stage) .bar, :is(#main, .cap-stage) .wbar2{background:#dbe3ef}
+    :is(#main, .cap-stage) .agrp{background:#e9eff8; border:1px solid #c9d6e8; border-left:3px solid #1e3a5f; border-radius:11px}
+    :is(#main, .cap-stage) .ictab{border-width:1.5px; border-color:#bcc9db}
+    :is(#main, .cap-stage) .ictab.on{border-color:var(--navy2)}
+    :is(#main, .cap-stage) .ictabs{margin:20px 0 16px; max-width:560px}
+    :is(#main, .cap-stage) #chips-wrap-krw, :is(#main, .cap-stage) #chips-wrap-usd{margin-bottom:16px}
+
+    /* --- 요약: 계좌별 요약 8행 — 여유 있는 행 패딩 + 또렷한 구분선 + 짝수 행 틴트 --- */
+    :is(#main, .cap-stage) #s-accs .acc-row{padding:13px 10px; border-bottom:1px solid #e1e8f2}
+    :is(#main, .cap-stage) #s-accs .acc-row:first-child{padding-top:13px}
+    :is(#main, .cap-stage) #s-accs .acc-row:last-child{border-bottom:0; padding-bottom:13px}
+    :is(#main, .cap-stage) #s-accs .acc-row:nth-child(even){background:#f6f9fd}
+    :is(#main, .cap-stage) #s-accs .acc-row:hover{background:#eef3fa}
+
+    /* --- 요약: 계좌별 비교 — 각 계좌를 독립된 미니 카드로, 2열 간격 넉넉하게 --- */
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows{column-gap:16px; row-gap:16px}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows .cmp-row{
+      margin:0; padding:14px 16px 15px; background:#f7f9fc; border:1px solid #d5dfed; border-radius:10px;
+    }
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows .cmp-row:last-child{padding-bottom:15px}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows .cmp-row:hover{background:#eef3fa; border-color:#b6c7dd}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows .cmp-row.open{background:#fff; border-color:#a9bcd4; box-shadow:0 2px 10px rgba(15,23,42,.07)}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows .cmp-row .cmp-det{background:#f2f6fb; border-color:#dbe4f0}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-rows .cmp-more{grid-column:1/-1; margin:0; padding:2px 4px}
+    :is(#main, .cap-stage) #tab-summary #s-cmp .cmpfx{margin-top:10px; color:#5b6b85}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-foot{margin-top:18px; padding-top:16px; border-top:1.5px solid #cfdbeb}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-foot .cmpmix{margin:0 0 2px; font-size:13.5px; font-weight:700; color:#5b6b85}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-foot .cmpf{
+      margin-top:10px; padding:12px 14px 11px; background:#f8fafd; border:1px solid #dfe6f1; border-radius:10px;
+    }
+    :is(#main, .cap-stage) #tab-summary #s-cmp-foot .cmpf.tot{background:#eaf1fb; border-color:#c9d8ec}
+    :is(#main, .cap-stage) #tab-summary #s-cmp-foot .cmp-chk{margin-top:14px; border:1px solid #d4e0f2}
+
+    /* --- 시장 탭: 표 머리글·행 구분 --- */
+    :is(#main, .cap-stage) .mk-tbl th{color:#64748b; font-weight:700; padding-bottom:7px}
+    :is(#main, .cap-stage) .mk-tbl td{border-top-color:#e1e8f2}
+    :is(#main, .cap-stage) .mk-tbl-h{color:#334155}
+    :is(#main, .cap-stage) .mk-row{border-bottom-color:#e3e9f1}
+
+    /* --- 관심·코인·추이·종목·백업 카드 내부 --- */
+    :is(#main, .cap-stage) .wcard{padding:16px 18px}
+    :is(#main, .cap-stage) .wcard .wseg{background:#eef2f8}
+    :is(#main, .cap-stage) #tab-watch > .sec + .wvbar{
+      margin:0 0 22px; padding:11px 18px 12px; background:#fff;
+      border:1.5px solid #bcc9db; border-top:0; border-radius:0 0 14px 14px;
+      box-shadow:0 4px 14px rgba(15,23,42,.08), 0 1px 3px rgba(15,23,42,.05);
+    }
+    :is(#main, .cap-stage) #tab-watch .wvbar button{flex:0 1 128px}
+    :is(#main, .cap-stage) #c-cards{gap:14px; padding:18px 20px}
+    :is(#main, .cap-stage) #c-cards .ccard{
+      border:1px solid #d5dfed; border-radius:10px; background:#f7f9fc; padding:14px 16px;
+    }
+    :is(#main, .cap-stage) #c-cards .ccard .cc-px>div{background:#fff; border:1px solid #dde5f0; border-radius:9px; padding:8px 10px}
+    :is(#main, .cap-stage) #tr-list .tr-row{border-bottom-color:#e3e9f1}
+    :is(#main, .cap-stage) .tr-seg{background:#eef2f8; padding:3px; border-radius:11px; gap:3px}
+    :is(#main, .cap-stage) .tr-seg button{border:0; background:transparent; border-radius:8px}
+    :is(#main, .cap-stage) .tr-seg button.on{background:#16233d; box-shadow:0 2px 6px rgba(13,23,41,.25)}
+    :is(#main, .cap-stage) .tr-now{margin:14px 0 4px !important; padding:11px 14px; border-radius:12px; background:#eef3fb; border:1px solid #cfdbeb}
+    :is(#main, .cap-stage) #stocks .wrow{border-bottom-color:#e1e8f2}
+    :is(#main, .cap-stage) #tab-backup .lk-row{padding:9px 0; border-bottom-color:#e3e9f1}
+    :is(#main, .cap-stage) #tab-backup .chk{padding:9px 0}
+
+    /* --- 탭 맨 아래 안내문 --- */
+    :is(#main, .cap-stage) .tab > .hint,
+    :is(#main, .cap-stage) .pane > .hint{margin:2px 2px 0 !important; padding:0 4px; font-size:13px; line-height:1.6; color:#56657e}
+
+    /* --- 버튼·입력 호버 디테일 (v89 유지 + 캡처 무대 포함) --- */
+    :is(#main, .cap-stage) .btn, :is(#main, .cap-stage) .px-btn, :is(#main, .cap-stage) .mk-btn, :is(#main, .cap-stage) .cmpall, :is(#main, .cap-stage) .tr-add, :is(#main, .cap-stage) .agrp-add{
+      transition:border-color .15s ease, box-shadow .15s ease, background .15s ease}
+    :is(#main, .cap-stage) .btn:hover, :is(#main, .cap-stage) .px-btn:hover, :is(#main, .cap-stage) .mk-btn:hover, :is(#main, .cap-stage) .cmpall:hover, :is(#main, .cap-stage) .tr-add:hover, :is(#main, .cap-stage) .agrp-add:hover{
+      border-color:#b6c4d8; box-shadow:0 2px 8px rgba(15,23,42,.08)}
+    :is(#main, .cap-stage) input.t, :is(#main, .cap-stage) select{background:#f8fafd; border-color:#bcc9db}
+    :is(#main, .cap-stage) input.t:focus{background:#fff; border-color:var(--accent)}
+
+    /* --- PC 좌측 사이드바 맨 아래 앱 버전 배지 (nav-ver · v90) --- */
+    nav.nav9 .nav-ver{
+      margin-top:auto; align-self:stretch; display:flex; align-items:center; justify-content:center; gap:7px;
+      padding:11px 6px 2px; border-top:1px solid rgba(255,255,255,.1);
+      font-size:12px; font-weight:600; letter-spacing:.02em; color:#8ea1c0;
+    }
+    nav.nav9 .nav-ver b{
+      display:inline-block; padding:2px 9px; border-radius:999px;
+      background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.16);
+      color:#d5dff2; font-size:12px; font-weight:800; letter-spacing:.04em; font-variant-numeric:tabular-nums;
+    }
   }
   /* 1360px+: 시장 카드 3열 */
   @media (min-width: 1360px){
@@ -2886,7 +3090,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-27 · 가뛰삶 — PC 연결 QR·WebRTC 양방향 동기화 (v89)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-27 · 가뛰삶 — PC 전 탭 블록 구분 강화 · 동기화 연결 종료 정리 (v90)</span></div>
     </div>
     </div>
 
@@ -2922,6 +3126,7 @@
   <button data-tab="coins"><i>🪙</i>코인</button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
+  <span class="nav-ver" id="nav-ver" data-ver="v90" role="note" aria-label="가뛰삶 앱 버전 v90"><span>버전</span><b>v90</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -13026,7 +13231,7 @@ function capBuildStage(){
   stage.setAttribute('data-cap-stage', tab);
   /* 화면 밖 왼쪽에 둔다 — 레이아웃·계산 스타일은 그대로라 캡처에는 영향이 없고 화면에는 보이지 않는다.
      (루트 복제본은 라이브러리가 position·margin 을 지우고 width/height 만 남겨 그린다) */
-  stage.style.cssText = 'position:fixed; left:-30000px; top:0; width:' + W + 'px; z-index:-1; pointer-events:none; background:#f2f4f8;';
+  stage.style.cssText = 'position:fixed; left:-30000px; top:0; width:' + W + 'px; z-index:-1; pointer-events:none; background:' + (isWideLayout() ? '#dbe3ef' : '#f2f4f8') + ';';   /* PC(v90): 캡처지 배경도 쿨 슬레이트 */
   /* 헤더 — 고정(fixed)을 풀어 그림 맨 위에 그대로 붙이고, 캡처 버튼은 그림에서 뺀다 */
   var hd0 = document.getElementById('hd'), hc = hd0.cloneNode(true);
   hc.style.position = 'static'; hc.style.left = 'auto'; hc.style.right = 'auto'; hc.style.top = 'auto';
@@ -13108,7 +13313,7 @@ function capShoot(built, btn){
     toast('캡처가 오래 걸려 취소했습니다 — 다시 시도해 주세요', 3600, 'warn');
   }, 25000);
   window.modernScreenshot.domToCanvas(stage, {
-    width: W, height: H, scale: scale, backgroundColor: '#f2f4f8',
+    width: W, height: H, scale: scale, backgroundColor: isWideLayout() ? '#dbe3ef' : '#f2f4f8',   /* PC(v90): 캡처 배경 = 본문 캔버스 */
     font: false, timeout: 20000, maximumCanvasSize: CAP_MAX_SIDE
   }).then(function(canvas){
     return new Promise(function(resolve, reject){
@@ -13361,7 +13566,9 @@ function syPeerTransport(role, room, h){
   });
   t.peer.on('connection', function(c){ if(role === 'host') syBindConn(t, c, h); });
   t.peer.on('error', function(err){ h.onError(syErrText(err)); });
-  t.peer.on('disconnected', function(){ try{ t.peer.reconnect(); }catch(e){} });
+  /* v90: 시그널링이 끊기거나 Peer 가 닫히면 자동 재연결(peer.reconnect)을 하지 않는다 — 즉시 종료, 다시 연결은 새 QR 로만 */
+  t.peer.on('disconnected', function(){ h.onClose(); });
+  t.peer.on('close', function(){ h.onClose(); });
   t.send = function(obj){ try{ if(t.c) t.c.send(obj); }catch(e){} };
   t.close = function(){ try{ if(t.c) t.c.close(); }catch(e){} try{ if(t.peer) t.peer.destroy(); }catch(e){} };
   t.buffered = function(){ try{ return (t.c && t.c.dataChannel && t.c.dataChannel.bufferedAmount) || 0; }catch(e){ return 0; } };
@@ -13383,8 +13590,7 @@ function syTickTimer(){
   setTxt('sy-timer', '남은 시간 ' + Math.floor(left / 60) + ':' + pad2(left % 60));
   if(left <= 0){
     clearInterval(SY.timerT); SY.timerT = null;
-    syTeardown();
-    sySetState('ended', '대기 시간이 지났습니다 — QR을 다시 만들어 주세요', 'sy-off');
+    syEnd('대기 시간이 지났습니다 — QR을 다시 만들어 주세요');
   }
 }
 function syOnOpen(){                        /* DataChannel 열림 — 여기부터 두 기기 직접 통신 */
@@ -13398,14 +13604,25 @@ function syOnOpen(){                        /* DataChannel 열림 — 여기부�
     SY.transport.send({ t: 'hello', v: 1, role: 'guest' });
   }
 }
+var SY_END_TEXT = '연결이 종료됐습니다 — 다시 연결하려면 새 QR을 만들어 주세요';
+function syClearSyncUrl(){                    /* 주소창의 1회용 ?sync= 제거 — 새로고침·재열기 때 옛 방으로 자동 재연결 금지 (v90) */
+  try{ if(/[?&]sync=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash); }catch(e){}
+}
+function syClearRoomState(){                  /* 이전 방 ID·코드·확인 코드 초기화 — 다음 연결은 새 QR 로만 (v90) */
+  SY.room = ''; SY.code = '';
+  var qrEl = document.getElementById('sy-qr'); if(qrEl) qrEl.innerHTML = '';
+  var cEl = document.getElementById('sy-code'); if(cEl) cEl.textContent = '—';
+  var lEl = document.getElementById('sy-link'); if(lEl) lEl.textContent = '';
+  var vEl = document.getElementById('sy-vcode'); if(vEl) vEl.textContent = '----';
+}
 function syConnected(){
   if(SY.state === 'connected') return;
   clearInterval(SY.timerT); SY.timerT = null;
   sySetState('connected', '연결됨 — 확인 코드가 양쪽 화면에 같은지 보세요', 'sy-on');
   var vc = document.getElementById('sy-vcode'); if(vc) vc.textContent = SY.code || '----';
   toast('🟢 기기 연결됨 — 확인 코드 ' + SY.code, 2600);
-  /* 연결된 뒤에는 주소창의 1회용 ?sync= 를 지운다 — 새로고침해도 다시 붙지 않게 */
-  try{ if(/[?&]sync=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash); }catch(e){}
+  /* 연결되면 주소창의 1회용 ?sync= 를 지운다 — 새로고침해도 다시 붙지 않게 */
+  syClearSyncUrl();
 }
 function syTeardown(){
   clearInterval(SY.timerT); SY.timerT = null;
@@ -13414,21 +13631,48 @@ function syTeardown(){
   SY.sending = null; SY.rx = null;
   syProg(false);
 }
+/* 연결 완전 종료 — 상대 종료(bye)·채널/Peer 종료·오류 어느 쪽이든 여기로 모은다. 자동 재연결 없음 (v90) */
+function syEnd(text, toastText){
+  if(SY.state === 'ending') return;
+  SY.state = 'ending';                        /* teardown 중 close 이벤트가 되돌아와도 한 번만 */
+  clearInterval(SY.timerT); SY.timerT = null;
+  var tr = SY.transport; SY.transport = null;
+  if(tr){ try{ tr.close(); }catch(e){} }
+  SY.sending = null; SY.rx = null;
+  syProg(false);
+  syClearRoomState();
+  syClearSyncUrl();
+  sySetState('ended', text || SY_END_TEXT, 'sy-off');
+  if(toastText) toast(toastText, 2800);
+}
 function syClose(silent){
-  syTeardown();
-  if(silent){ SY.state = 'idle'; sySyncUI(); }
-  else sySetState('ended', '연결이 끊겼습니다', 'sy-off');
+  if(SY.state === 'ending') return;
+  if(SY.state !== 'idle' && SY.transport){ try{ SY.transport.send({ t: 'bye' }); }catch(e){} }   /* 상대에게 종료를 먼저 알린다 (v90) */
+  if(silent){
+    /* 페이지가 떠나는 중(pagehide·beforeunload)에는 replaceState 를 하지 않는다 —
+       새 QR 주소(?sync=…)로 이동하는 중이면 그 주소의 쿼리를 지워 버리기 때문 (v90) */
+    SY.state = 'ending';
+    clearInterval(SY.timerT); SY.timerT = null;
+    var tr = SY.transport; SY.transport = null;
+    if(tr){ try{ tr.close(); }catch(e){} }
+    SY.sending = null; SY.rx = null;
+    syProg(false);
+    syClearRoomState();
+    SY.state = 'idle'; sySyncUI();
+  }else{
+    syEnd(SY_END_TEXT);
+  }
 }
 function syOnClose(){
-  if(SY.state === 'ended' || SY.state === 'idle') return;
-  syTeardown();
-  sySetState('ended', '연결이 끊겼습니다', 'sy-off');
-  toast('기기 연결이 끊겼습니다', 2400);
+  if(SY.state === 'ended' || SY.state === 'idle' || SY.state === 'ending') return;
+  syEnd(SY_END_TEXT, '기기 연결이 종료됐습니다 — 다시 연결하려면 새 QR을 만들어 주세요');
 }
 function syOnError(text){
   SY.lastError = text || '';
-  if(SY.state === 'connected'){ toast(text || '연결에 문제가 생겼습니다', 3200, 'warn'); return; }
+  if(SY.state === 'connected'){ syEnd(SY_END_TEXT, text || '기기 연결이 종료됐습니다 — 다시 연결하려면 새 QR을 만들어 주세요'); return; }
   syTeardown();
+  syClearRoomState();
+  syClearSyncUrl();
   sySetState('error', text || '연결하지 못했습니다', 'sy-err');
   toast(text || '연결하지 못했습니다', 3200, 'warn');
 }
@@ -13455,6 +13699,7 @@ function syStartGuest(room){
   SY.room = room;
   SY.code = '';
   SY.lastError = '';
+  syClearSyncUrl();                          /* ?sync= 로 열렸으면 바로 주소를 정리 — 새로고침해도 옛 방으로 다시 붙지 않게 (v90) */
   var qrEl = document.getElementById('sy-qr'); if(qrEl) qrEl.innerHTML = '';
   setTxt('sy-code', room);
   sySetState('connecting', 'PC와 연결 중…', 'sy-wait');
@@ -13835,7 +14080,10 @@ function syBootFromUrl(){
     if(q('sy-modal') && q('sy-modal').classList.contains('on')) syCloseModal();
     if(q('sy-scan') && q('sy-scan').classList.contains('on')) syCloseScan();
   });
-  window.addEventListener('pagehide', function(){ if(SY.state !== 'idle' && SY.transport) syClose(true); });
+  /* 탭을 닫거나 다른 곳으로 떠나면 상대에게 종료(bye)를 보내고 즉시 닫는다 — 자동 재연결 없음 (v90) */
+  var syLeave = function(){ if(SY.state !== 'idle' && SY.state !== 'ending') syClose(true); };
+  window.addEventListener('pagehide', syLeave);
+  window.addEventListener('beforeunload', syLeave);
   syRollReset();
   sySyncUI();
 })();
@@ -13851,6 +14099,21 @@ window.__sync = {
   overwrite: syApplyOverwrite, merge: syApplyMerge, cancelModal: syCloseModal, rollback: syRollback,
   qrSvg: syQrSvg, joinUrl: syJoinUrl, parseJoin: syParseJoin, chunkSize: SY_CHUNK
 };
+
+/* PC 사이드바 맨 아래 버전 배지 — 백업 탭 '앱 버전' 문구의 (vNN)과 항상 같게 맞춘다 (nav-ver · v90) */
+function syncNavVer(){
+  var el = document.getElementById('nav-ver'); if(!el) return;
+  var vs = document.querySelectorAll('#tab-backup .chk .v');
+  for(var i = vs.length - 1; i >= 0; i--){
+    var m = /\(v(\d+)\)/.exec(vs[i].textContent || '');
+    if(m){
+      var b = el.querySelector('b'); if(b) b.textContent = 'v' + m[1];
+      el.setAttribute('data-ver', 'v' + m[1]);
+      el.setAttribute('aria-label', '가뛰삶 앱 버전 v' + m[1]);
+      break;
+    }
+  }
+}
 
 /* ---------- 시작 ---------- */
 function boot(){
@@ -13942,6 +14205,7 @@ function boot(){
   window.addEventListener('online', function(){ loadLiveFx(); if(activeTab === 'market') liveMarket(true); });   /* 끊겼던 연결이 돌아오면 환율도 새로 */
   window.addEventListener('pageshow', function(e){ if(e && e.persisted){ coinResumeRefresh(); if(!newsBusy) loadNews({quiet:true}); if(!disclosuresBusy) loadDisclosures({quiet:true}); } });   /* 뒤로 가기로 되살아난 화면(v58 · v76 뉴스 · v82 공시 포함) */
   syBootFromUrl();   /* ?sync=<roomId> 로 열렸으면 (잠금 해제 뒤) 자동 연결 (v89) */
+  syncNavVer();      /* PC 사이드바 맨 아래 버전 배지 = 백업 탭 앱 버전 문구 (v90) */
 }
 boot();
 </script>

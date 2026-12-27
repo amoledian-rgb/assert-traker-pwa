@@ -346,3 +346,13 @@ shots_v89/
 shots_v89_live/
 sites_v89/
 sites_v89_old/
+
+# PC 전 탭 블록 구분 v2 · 사이드바 버전 배지 · 동기화 종료 처리 검증 (2026-12-27, v90 · pc-design-v2)
+test_v90.py
+test_v90_live.py
+shots_v90/
+shots_v90_live/
+sites_v90/
+sites_v90_old/
+probe_v90.py
+probe_dbg.py
