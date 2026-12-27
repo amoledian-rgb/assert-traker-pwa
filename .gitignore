@@ -329,3 +329,10 @@ test_v87.py
 shots_v87/
 shots_v87_live/
 sites_v87/
+
+# PC 와이드 반응형 대시보드 검증 (2026-12-27, v88 · wide-v1)
+test_v88.py
+shots_v88/
+shots_v88_live/
+sites_v88/
+sites_v88_old/
