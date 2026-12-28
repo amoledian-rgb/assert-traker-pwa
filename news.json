@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T01:46:08+09:00",
+ "updatedAt": "2026-12-29T02:46:13+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -55,6 +55,28 @@
    "market": "US",
    "articles": [
     {
+     "title": "크레이머 신탁, 앤트로픽·스페이스X 245주씩 편입",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-29T02:07:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZFh4aWNDbkFRcHVEVHNyQ1NIV3dZTTN5ZDcyU0JKSzdiVURmSmUyWmMtWW82dWNTckpWWjgySVFSUU15MGpIQWxGZDcyVkxEa1pVcjJR0gFbQVVfeXFMTzdZUjJlTW13YzhxQy05RkpuVjNyei1BOGdTV29LNXREd3dqVm9raGhtU1hOZG5HUUd0d01scS00V19xeXh0clgwNTcyS2NVS2Z1WkdIVkZLdVFXOA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "법원 문서에 따르면, 전 OpenAI 및 Anthropic 연구원들이 안전 기준을 낮추기 위한 노력을 상세히 밝힌 것으로 드러났다",
+     "office": "로이터",
+     "publishedAt": "2026-12-29T02:05:39+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863990",
+     "lang": "ko",
+     "summary": "12월 28일 (로이터) - 수년 동안 인공지능(AI) 연구자들은 무분별한 AI 개발의 위험성에 대해 대중에게 경고해 왔으며, 그 경고는 점점 더 종말론적인 어조로 이어져 왔다. 하지만 최근까지 이들은 주요 AI 기업들이 어떻게 운영되는지에 대해서는 구체적인 내용을 거의 제시하지 않았다. 이번 달, 오픈AI, 앤트로픽, 메타 등 주요 AI 기업들의 가."
+    },
+    {
+     "title": "앤트로픽 민낯, 클로드 엄버 핀치·과잉 정렬·오픈소스 반란으로",
+     "office": "사이언스모니터",
+     "publishedAt": "2026-12-29T02:05:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2haRDBDQXg3aDVGVzF6RUVMaGktM3FGVzRHUFBRVDVEZktVamJsZTdRWWItM2J1YktTcURIdEFKaGQySm1jNEVYWVpkeHhQLTNBLTQ3NTJxMjBrbF9nNy1FemtraHR2cWhoTFIwNzJTMjZWa2U1VnFUbUZpV0EyS0JLdXl4R0RaWXR1aQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[속보]뉴욕증시, 테슬라 3%대 하락…마이크론·엔비디아·앤트로픽도 약세, 쿠바공습 영향",
      "office": "CBC뉴스",
      "publishedAt": "2026-12-29T00:15:00+09:00",
@@ -69,30 +91,6 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90b09nUmtQUHhqT3djSmJ5UUt3UTJrOWhtVEFtd0JtSzU4eVU1aFlHYzhrTmlDREVEeGlPWkFmOTBSYVFPOWVuWlJwV1BZdDUzcXFMRVl3T1JQMG1Ndm5pLURmeWlLWkZVa2dwUi1LUGnSAXRBVV95cUxPOVZNa1ZpQ2g3SmVPTW1jelVFbnp0RFJsZ192dllxdGZEekc5WW1qNzZ5LV96U1hSWThSR1dFbDVEWUN5YnhxcUZ0YnRwOS1hRExWcUx4N0hIS3JYQkhCMGpXNVVwRWgwN3NiY2NCUzZnZFlNTA?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI) 기업 앤트로픽(ANT)이 차세대 AI 모델을 앞세워 기업용 AI 시장 확대에 나섰다. 반면 월가에서는 높은 기업가치와 대규모 인프라 투자 부담을 둘러싼 경계감도 커지고 있다. 28일(현지시간) 로이터와 바차트, 벤징가 등 해외 경제매체…"
-    },
-    {
-     "title": "앤트로픽, 클로드 데스크톱 몰래 점검 껐지만…모듈 남아 원격으로 다시 켤 수 있다",
-     "office": "위키트리",
-     "publishedAt": "2026-12-28T22:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SdGFJZzR4dnYxZnc0RzdRU01DcEU3YndlYnZPX3RueUFQbUV4RFhTQUdnM0FUQjluZEJBQ21aUjFXOXB4WTNBeHBUa0g2N3JyY0VkSlRB?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽, 클로드 데스크톱 숨은 기기 점검 중단,윈도우 오프라인 분석서 질의 153건·136개 항목…"
-    },
-    {
-     "title": "앤트로픽, 클로드 데스크톱 기기 점검 기능 테스트 중단...재판매 계정 잡으려다 논란",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-28T21:08:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uXy16d2tJemFlSzdWMG9fRlpEWmtWNFI3YXROTm1yaEx6SlpKRFNWQld2QkJHcUM5R1NSLS16cm1aUm1LSkZ1eWFhM1R5V0FvMXZfTWtKbC0xenJrU3djRzFvcVJHNHZaYzh4MVQ1ajdVT1E?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽이 일부 클로드 데스크톱 계정에서 시험하던 기기 점검 기능을 중단했다고 디파이언트가 28일(현지시간) 보도했다. 앤트로픽이 테스트한 기능은 '엄버 핀치(Umber Finch)'로 불리며 계정을 대량으로 운영하거나 AI 서비스 접속 권한을 되파는 이용자를 찾아내는데 초점이 맞춰져 있다. 보도에 따르면 클로드 코드를 담당하는 앤트로픽 기술직원 애디 오스마니는 27일 X(트위터)룰 를 통해 \"\"이용자가 클로드와 나눈 대화는 들여다보지 않았다."
-    },
-    {
-     "title": "\"주민 마음 돌려라\" 빅테크, 연봉4억 '설득 전문가' 모셔간다",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-28T19:57:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLNG9DdnFEd3g0ZWNQMTk2eTBFWWhOU3hxQUJTRUsxSGpJc0UzWUdUWm1hZVFNc1dIV1RJM09NM1kxSGlmbHZNdko5UGpSc09vUDFIYTNMdVNhWERwQXp6eTZCMnFDVzBC0gFuQVVfeXFMT2pnYW9VbnhlckUtcngxWmRseHlqWmJFSkxWekZqbWZrUDQ0SFFTLWdHb25GczJPSFEwMzUtSTJfXzNIVzZkeUdsaEl2bGpsY3ppeUVzbmZxUWZrNGVlWkNFRzZzMGdFakx5VzlzY3c?oc=5",
-     "lang": "ko",
-     "summary": "주민 반발로 데이터센터 사업이 잇따라 막히자 지역사회와 관계를 쌓고 여론을 돌릴 인력을 직접 뽑기 시작했다. 27일(현지시간) 외신에 따르면 앤트로픽은 '지역사회 참여 매니저(CEM)'라는 이름으로 데이터센터 건립 예정지마다 담당자를 뽑고 있다."
     }
    ]
   },
@@ -101,6 +99,30 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 공시 지연과 내부통제의 중요성[MT시평/김범준]",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-29T02:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GQjFEZUZ1SlFxQzhhT3VlRUd6SmhsU0NzYWRtWXJqQ1RXZ0VwaGkxV0tMNFdnYzV0cjJ3Z2JoSmdRTHZRdXM5TG9aZ2lNNzZFQjlKdEVVbnVyZ0dVOVE2SWF3Uk9odEotek000gFwQVVfeXFMT3BjZmE4eHBLQTJEbWNmYVQ0TV9mN05EcjZjVE9xUTdNdU9vdTMtNDF5SzVPME5pZmtzaWJlejQ0MUxMZUtkQ0FLZXlUTkduN1NVQ1ZzaGtxOTlPcDNXd29yOGxxMnY4OVF2OU5leWlQdQ?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아 이사회는 젠슨 황 CEO(최고경영자)의 신고 의무 위반과 내부통제 운영의 적절성에 대해 독립이사 중심의 위원회를 구성하여 조사를 진행하고 있다. 조사 과정에서 경영진이 적절한 기조(tone at the top)를 세우지 못해 내부통제 환경이 악화되었으며, 임원들이 행동강령과 이해충돌 정책상 신고해야 할 관계를 회사에 신고하지 않아 특수관계자 거래 공시 검토가 적절히 수행되지 못하는 내부통제의 '중대한 취약점'이 발견되었다."
+    },
+    {
+     "title": "美 앱티브-윈드리버, 엔비디아와 협력 확대",
+     "office": "로봇신문",
+     "publishedAt": "2026-12-29T02:07:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UGZqeHpNbFFtOTR6Y1hYbGVaTzFLMUZPZjVwZkdUNGRGem5qVG5lRlRzVHdkR29JQkt2SFhWR090ZG9JLW9vSGtZWTBycmxsTlE4SG12Qk5nanhrbGphdTRETU9CQXpxallBVQ?oc=5",
+     "lang": "ko",
+     "summary": "미국의 글로벌 산업 기술 기업 앱티브(Aptiv)가 대규모 피지컬 AI 배포를 가속화하기 위해 젯슨에 상용 리눅스 지원을 확대한다고 로보틱스247이 지난…"
+    },
+    {
+     "title": "트럼프 대통령이 법으로 발효시키기로 한 중국의 반도체 수출 규제 법안 내용",
+     "office": "로이터",
+     "publishedAt": "2026-12-29T01:39:27+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863954",
+     "lang": "ko",
+     "summary": "12월 24일 (로이터) - 도널드 트럼프 미국 대통령은 인공지능(AI) 칩 업계 선두주자인 엔비디아(Nvidia)와 관련된 사건 이후, 중국의 첨단 미국산 컴퓨터 칩 수입에 대한 광범위한 새로운 제한 조치가 자신의 서명 없이도 법으로 발효되도록 허용하겠다고 밝혔으며, 이로써 미국 수출 통제 체계 개편의 길이 열렸다. 이 법안은 의회에 첨단 반도체 수. .."
+    },
     {
      "title": "엔비디아 주가 3% 하락, 싱가포르 메가스피드 기소",
      "office": "FinanceFeeds",
@@ -116,29 +138,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWlItTFVpQlpNTGlURGN6aG5QSU14WjF0OWdGWEVtMXVWMUtzTHpHbEJEeC1saWZhODc2dXN1QkQ2WENJN0VldW5TdzJpcGJyc2tlXzNYLWE3U21jZjk0U0tFVi1CZU9jWlpxbA?oc=5",
      "lang": "ko",
      "summary": "엔비디아의 그래픽처리장치(GPU), SK하이닉스와 삼성전자의 고대역폭메모리(HBM), TSMC의 첨단 반도체 제조기술, 브로드컴의 네트워크 반도체, 버티브의…"
-    },
-    {
-     "title": "호르무즈 봉쇄에 유가 급등… 불륜에 휘청인 엔비디아 [국외 10대 뉴스]",
-     "office": "서울신문",
-     "publishedAt": "2026-12-29T00:11:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82Xy10eHVqUWJhc0xsZkNyNDlFQUI1UGZEZFFWbUxZUmFGaEYwVW91V1FwZy1qdjh0X081UV8zRmxTWmhEakpMZzRrMnJITHlXNzNQVUI2NGJTMVM3OC05SzVJTXVUVHljcmcxeUpYQm1pTmFtVzgw?oc=5",
-     "lang": "ko",
-     "summary": "이란과 미국·이스라엘의 충돌로 중동 전역이 전쟁에 휘말렸고, 호르무즈 해협 봉쇄로 국제유가가 급등했다. 미국 중간선거에서는 민주당이 상하원을 모두 차지해 트럼프 대통령의 조기 레임덕 관측이 나왔고, AI 해킹과 기후 재난도 세계를 흔들었다."
-    },
-    {
-     "title": "\"3000만원 있다면 절반은 삼성전자, 나머지는 TSMC·엔비디아\"",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-29T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcElSdGxLbzd2WjN2dHB3ZXl1OEduN3VPaGxjSmI0Sk0xdGFfcWdzR01yMy10cFFiVmRjMUdxZlR0SVV5TV9vXzdLTnhjdWNJT0RGc181N2ViRmlGZTJKR9IBeEFVX3lxTE0zdFFaVHpiMExjWURXY1lQdXlRbnJTVF9CLWNlMUVPOS1ZVTdDektmWE16dTBsYUZXZVZ3RWxFbmhwcDh6cUV3RHQ4b0JaNDFIeTB6c1JIdVVaeDYyZlZoQVRZa19pSDRCOG5IV0RFeWRITWtQNEdrNg?oc=5",
-     "lang": "ko",
-     "summary": "변동성 큰 소부장보다 대형주·대체 불가 핵심 장비·기판주에 무게 \"단기 악재에 흔들리기보다 최소 3년 이상 펀더멘털 보고 버텨야\""
-    },
-    {
-     "title": "엔비디아 주가, 오늘 왜 하락하나?",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-28T23:54:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JY3FzUXlWOUhHNkR3ajNsNFZ1Q2R4aWxONE9qMEIwYU1Xa0VHN3dYZEJWWjFFbllDb0IxMzlKdWVJU1dJbXlvYzF5LXpqMXJEMEJiUFhDQ0pHMGI0blo1bmtBSWJfelNiX0xITHVRNDliV2lhU01n?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -148,18 +147,20 @@
    "market": "US",
    "articles": [
     {
-     "title": "모더나 주가, 오늘 하락하는 이유는?",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-28T23:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNVZVT1dqS290T1VTcHU4N0V0dXhWbGRSTTlhdWxOQUZ0WUZ0QjRMVi1vbEh1MVR0ai0xZGNtSmI2Mmd6c0pQSVcyWUI5UENqaTNmRlNrYlhWZDNVU3dIRFFYai1ZNGtwWVFzVXFPY3JUNzBQamFv?oc=5",
-     "lang": "ko"
+     "title": "미국 동부 표준시 기준 오후 12시경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
+     "office": "로이터",
+     "publishedAt": "2026-12-29T02:00:06+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863986",
+     "lang": "ko",
+     "summary": "S&P 500 최우수 선수들 변동률 달러 트리(Dollar Tree Inc) +4.1% 허쉬 컴퍼니 +3.4% 타겟 코퍼레이션 +2.5% 달러 제너럴 코퍼레이션 +2.3% 룰루레몬 애슬레티카 주식회사 +2.1% 성적이 가장 저조한 팀들 변동률 모더나(Moderna, Inc.) -8.1% Dell Technologies Inc. -4.2% 코인베이스 글. .."
     },
     {
      "title": "모더나, 희귀질환·항암 임상 호재…파이퍼샌들러 '비중확대' 유지",
-     "office": "마켓인",
+     "office": "이데일리",
      "publishedAt": "2026-12-28T21:46:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5ODNHV3JwMkRVV2RqMWdTLVNMUUt0Y2VJaDdsZ1FEZjl6cXVXbnE0ck1XaXNTZ0phekdIbngzVzVOd1h5VzJvS2JvcjRhbGZqQ0JNWWg2azZKN2lqbVZUY01BZ0dadjMzY3JTNEtjZFBZcnc?oc=5",
-     "lang": "ko"
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzJVV3B4WkVhRGE3V1FsaVhkeFJ0bmlaanJRQzZCN0NCaEJlbzM3Y1NoR1pUSXZBQUZROHNQQXQwcmFTb3dVYTYyZ2NwcTlSbkRaendsZWRFeHY5ampsNHNyb2tkN2VBSGU0ckF5bGpuMWptWDdRWThxNU9IQVZGTQ?oc=5",
+     "lang": "ko",
+     "summary": "모더나(MRNA)가 희귀질환·항암 임상 호재에 대한 긍정적인 분석이 나왔다. 28일(현지시간) 파이퍼샌들러는 보고서를 통해 프로피온산혈증 치료제 후보물질 mRNA-3927의 긍정적 핵심 임상 결과와 항암 파이프라인 진전을 근거로 모더나에 대한 투자의견 ‘비중확대’와. .."
     },
     {
      "title": "모더나 751%·블랙베리 245%…내년에도 소리없이 질주할 ‘닌자 4인방’ [플러스 관심종목]",
@@ -197,7 +198,7 @@
      "publishedAt": "2026-12-29T01:29:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iMU44eWpzTDhYbTVpT3pNLWw3bEJHUzl1b3JlN3FIZElOMzVESmNFd0ptRmJUdHlodFhsTGdHSHBlVjZQZVBVdTlhY2J2YWctdzI5S3diaFlTYTdzU0wyeEdNVWFpa3hTU012TEJR?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 내년 고대역폭메모리(HBM) 출하량에서 SK하이닉스를 앞설 수 있다는 전망이 나온 가운데 SK하이닉스가 차세대 제품의 양산 일정을 앞당겼다.…"
+     "summary": "삼성전자가 내년 고대역폭메모리(HBM) 출하량에서 SK하이닉스를 앞설 수 있다는 전망이 나온 가운데 SK하이닉스가 차세대 제품의 양산 일정을 앞당겼다. …"
     },
     {
      "title": "삼성전자·SK하이닉스 아니었다…올해 580% 넘게 뛴 증시의 숨은 승자들",
@@ -224,12 +225,11 @@
      "summary": "변동성 큰 소부장보다 대형주·대체 불가 핵심 장비·기판주에 무게 \"단기 악재에 흔들리기보다 최소 3년 이상 펀더멘털 보고 버텨야\""
     },
     {
-     "title": "'삼전' 5만원대 매수하고도 속앓이…김구라 \"이런 마인드면 가시밭길\"",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-29T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RbnpiOVVPOGlkUURNNVBWTUZIYWYtSVZUTmFYS1l1RTltcEtyWU9HWkhOUHMxOUs5VHFKMUNuVkhYb3lualRHbE1UWlpMdjFSM3V4ZXFtM3RPNTZYUDNIUdIBeEFVX3lxTE15bEtaVnlSeFlnTmtWZXlhMHJqbnI4c1VlX0pxeGJHMmk2d09CdURFMlJva1UwY2tjTDlBaDVmRkZhaVFZZ3NrQ3IyWjdnYzQzc3lEOGRjbmZIV1pqd1doX25hM1NDcEwwbVNCTVZ5UHhfSmdkNDFBeA?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자 주식을 5만원대에 매수해 한때 2억원 가까운 평가이익을 냈으나 최근 주가 하락으로 고민에 빠졌다는 투자자의 사연이 전해졌다. 방송인 김구라는 과거 고점에 집착하는 투자 태도를 바꿔야 한다고 조언했다."
+     "title": "삼성전자 ‘새해 세일 페스타’… 갤럭시폰 포함",
+     "office": "서울신문",
+     "publishedAt": "2026-12-28T23:16:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WeGFRR3VRTHZ5b2RuaVQ5dGdKQlRIeUROZ3FoU3FPZjFTMXpmWFlxdHhwQXdfbk5TR2RxQXRHaDVzVk1QTmNic2NGZ0pWNTgzSFR4ZzgyOWwtNDJvc0dnalFlbXFQYmYzWDl1enNRR0NhNHJVZE5nbk1IYw?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -244,7 +244,7 @@
      "publishedAt": "2026-12-29T01:29:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iMU44eWpzTDhYbTVpT3pNLWw3bEJHUzl1b3JlN3FIZElOMzVESmNFd0ptRmJUdHlodFhsTGdHSHBlVjZQZVBVdTlhY2J2YWctdzI5S3diaFlTYTdzU0wyeEdNVWFpa3hTU012TEJR?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 내년 고대역폭메모리(HBM) 출하량에서 SK하이닉스를 앞설 수 있다는 전망이 나온 가운데 SK하이닉스가 차세대 제품의 양산 일정을 앞당겼다.…"
+     "summary": "삼성전자가 내년 고대역폭메모리(HBM) 출하량에서 SK하이닉스를 앞설 수 있다는 전망이 나온 가운데 SK하이닉스가 차세대 제품의 양산 일정을 앞당겼다. …"
     },
     {
      "title": "삼성전자·SK하이닉스 아니었다…올해 580% 넘게 뛴 증시의 숨은 승자들",
@@ -270,12 +270,12 @@
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…\"반도체업계 세계 최초 양산\"",
-     "office": "비즈월드",
-     "publishedAt": "2026-12-28T22:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORmZXR0YzUzdSN3A1UmlFcldsQkk3c2N1NlNnd2VYdjZ6RTJrLUQ3NWozbFVud2JwVzNUNmg2NlNzVU5Md2pIQ1dhQVVxR0hmREUzT1FyRE1aQTQyVFdlNVJQVWNwZkNZZWc?oc=5",
+     "title": "[기자의 눈] 메모리팹 둘러싼 동상이몽",
+     "office": "서울경제",
+     "publishedAt": "2026-12-28T23:47:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMHZsQkNiWXpsNWFrUjB2eU1VUWV0LTc0S1lSeS1VU19kazZ4MVRZRXFrdlhqVTUyWW9LNzhSQk9iZDNOUWVXVmE0Qmxwc2lwT2fSAVNBVV95cUxNTllYaWtScjNFNEI4aDBxZEx4Z1FMUTVFbWRISU1QSG9GOFNQSmFCV0F4LWhYUFR1bVhXeWlNUFhjTEtPUzZ4V3o4VVZEWmtWNjBMSQ?oc=5",
      "lang": "ko",
-     "summary": "SK하이닉스가 7세대 고대역폭메모리인 'HBM4E' 제품 개발을 완료하고 양산을 시작했다. SK하이닉스에 따르면 이 제품은 HBM4E 8단으로 HBM4E 제품 중에서 8단 양산은 세계 반도체 업계에서 이번이 처음이다. AI 인프라 시장 변화에 따라 고객들이 요구하는 HBM 용량과 적층 단수가 32Gb(기가비트) D램 단품 칩 8개를 적층한 HBM4E 8단 32GB(기가바이트) 제품 중심으로 재편됨에 따라 개발이 이뤄졌다."
+     "summary": "“청와대와 백악관 눈치도 보지만 무엇보다 공급과잉을 우려하는 시장 눈치가 가장 신경이 쓰이죠. ” 최근 만난 메모리반도체 업계 관계자의 말이다. 삼성전자(005930)와 SK하이닉스(000660)의 내년 합산 영업이익이 1000조 원 안팎에 이를 수 있다는 전망이…"
     }
    ]
   },
@@ -377,6 +377,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[오늘의 경제뉴스] 中 희토류 대일 수출 제한…삼성전기·삼화콘덴서 수혜 기대",
+     "office": "뉴스버스",
+     "publishedAt": "2026-12-29T01:45:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IQUdIblQxN3VjQVg4UE9ITUpEYURkOGlaYUdpWUlJVHFOQklsdHFrelVVYXlwRjJlSEduZTNZSkpzOXkxdHdibllOZmczTlZ0eXNMSlhQMGNOZ0hHVmtLNlNKZE5KbEhkZ0HSAW5BVV95cUxQVFlucXdGUURLYklJZXNxOVI4dWpVbXhrM2sydkZUSGkxRzlvczdmejR0YkdraEZPQXFYMlJ0c1YtRzQ1MjhqYXFwc29yQlA0R2xUWEZ5eW9qWnQwMTFHZFk4VloyMlU3OUJvVFBydw?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 서버용 부품 시장에서 일본 무라타제작소와 경쟁하는 삼성전기가 중국의 대일 희토류 수출 제한에 힘입어 내년 적층세라믹콘덴서(MLCC) 원가 경쟁력에서 우위를 확보할 수 있다는 전망이 나온다. 아울러 무라타와 삼성전기가 수익성 높은 AI 서버용 부품 생산에 집중하면서 스마트폰과 가전 등에 쓰이는 범용 제품 가격도 올라 삼화콘덴서가 반사이익을 얻게 될 것으로 보인다. MLCC는 전기를 저장했다가 필요할 때 공급해 전자기기의 전압을 안정적으로 유지할 수 있도록 하는 부품이다."
+    },
+    {
      "title": "기관 5조 순매수 속 현대차·삼성전기 주가 상승세",
      "office": "재경일보",
      "publishedAt": "2026-12-28T16:53:04+09:00",
@@ -405,14 +413,6 @@
      "publishedAt": "2026-12-28T15:12:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSlI5STYtemlRNkFnM1h1OU56WTQwSlNwUlpHczBWWFk3UF9aZlZ5d3JvSnN1M0xMbmMzUnVvcm5XbFozamNINnFMNkJmYVNhb1E?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성E&A 6만9100원으로 하락…삼성전기 세종 신공장 공사 진행",
-     "office": "잡포스트",
-     "publishedAt": "2026-12-28T14:44:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zNlJLZ3h1VzlWNHRJZkUwSzFWWjdISGNLX0hJc2trZF9nbkRuQXFoYzE2cHdhUGZrX1dIRnJzbEE4WWtKbWswNHRQSTJfbTBndnJGMkU0dnJyUkhmdFBYaUpHMVFtWlpwWDRnY1Nn0gFyQVVfeXFMTlBTcDlpSWNheGJMa1VYdXNjdkJoMzlSM1k0d1RFdHVJSXR0akxQX2tOTmFnVExqZFlJdnFPNndMeXA1ci1od1o0UVFPWHozZWZvV3Z4aF92aXIxd0FDLWhxc1JZMmhtYjlsVmEzSkhKRDln?oc=5",
-     "lang": "ko",
-     "summary": "28일 오후 2시35분 기준 유가증권시장에서 삼성E&A는 전 거래일 대비 2,000원(2.81%) 내린 6만9,100원에 거래됐다. …"
     }
    ]
   },
