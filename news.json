@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T06:20:24+09:00",
+ "updatedAt": "2026-12-29T07:20:30+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -55,19 +55,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "반도체 규제 우려 속 안전 논란… 앤트로픽 1.8% 하락",
+     "office": "IT조선",
+     "publishedAt": "2026-12-29T06:51:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51eVpPdk9WTjhwd25jaFhGNzJPOF81TnZPaUZIS3F3ZHBDaV9CRDl1clAtV0hwRVp1Yl9IOWdRVVQ3RFMxMlBBTkxHUjE2LXNpUHA4Sm5yVXFZZjU0M1VvZnZSSTI1THV1bXk5UnVkNVnSAXRBVV95cUxON29PeVZaemF1V3FOOVBKVXBMM3hZODJvWUhCa1k3alNXbUdZVEliUjVUTVZSaTF2WTNDczM3NU5QdXVvWUZyVHE2Z3ZDTTJGZ2g4SjVvT2xFcUs3Y0RUZ29hVnEwNmhJc093OFh1MTA4M0dnbw?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽 주가가 대중국 반도체 수출 규제 강화 법안과 미국의 쿠바 공습으로 AI 투자 심리가 위축된 가운데 하락했다. 같은 날 앤트로픽 전직 직원들이 회사가…"
+    },
+    {
      "title": "[김용춘의 Re:Think]앤트로픽 상장, 한국이라면 불가능",
      "office": "매일산업뉴스",
      "publishedAt": "2026-12-29T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qV3JjU2g5d0o0OU1oOHVYNVdrdnZnTUVmTjBWTjl5Z0xXUjRQU1BVMWxVTEwxcjM0LXlrTjhyeExxNDVwNFgtQ3lCNEV1NEl3TGhuY0J5X3Q4SzRtQ3FQX0t4QQ?oc=5",
      "lang": "ko",
      "summary": "지난 11월 미국 나스닥에 상장한 인공지능(AI) 기업 앤트로픽은 세계 자본시장의 이목을 집중시켰다. 공모가 83달러, 발행 물량 11억 2,700만 주에 달하는 초대형 상장이었다. 그런데 시장이 진짜 주목해야 할 대목은 몸값이 아니다."
-    },
-    {
-     "title": "Anthropic, ‘스파이웨어’ 논란에 Claude Desktop 숨겨진 검사 도구 제거",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-29T05:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZEk2dGlhYW0wbldMVFM0TkNLbTdna014eG1xUFZKY2Zpczd4Sjkwejl2SVJKT0xMb3FRcDkwNmc4RUhnMkYyMTQxVXdzclpCNUpoalhFMFVwQWlDVFpiVmY0U0VQdktmTmlzWGFxajA?oc=5",
-     "lang": "ko"
     },
     {
      "title": "앤트로픽, 클로드 데스크톱 '스파이웨어' 논란…\"계정 악용 탐지 테스트\"",
@@ -100,42 +101,42 @@
    "market": "US",
    "articles": [
     {
+     "title": "[TODAY엔비디아]장 막판 반등에 140달러 회복…브로드컴·인텔도 '상승 마감'",
+     "office": "이데일리",
+     "publishedAt": "2026-12-29T07:12:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUTFSUlNIUDRkQ2hYYVUyd1BLRFg2V2d6SWNkcER0Si1laW5zaHp4VC1rQldvazByVWZ0U2R6eDI0cERWRmRMT2tYcVZzaDBwNDNTRVk5LUdnSXpxQ1FfSHZPVzAwbU9OV25ySHFwdEZXcjZpbHB0Qm9JRFkya2FpaQ?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아(NVDA)가 장 초반 2% 넘는 하락을 딛고 반등에 성공했다. 28일(현지시간) 정규장 거래에서 엔비디아는 기술주 부진으로 137달러대까지 내려가기도 했으나 장 막판 빠르게 낙폭을 줄였다. 결국 전 거래일 대비 0.01% 오른 141.85달러에 마감됐다."
+    },
+    {
+     "title": "[단독]젠슨 황, “한국 AI칩 추적 불필요”…삼성SDS·네이버의 AI칩 소유권은 엔비디아?[김주완의 AX 인사이드]",
+     "office": "한국경제",
+     "publishedAt": "2026-12-29T07:00:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NTlSckZBeVN2ZmlTeEJqdHBqZXVlOUhXOXJ2cDh2a1M0eVJYTkwycGZhTU1kX2tlbE93ZnVEVFdWVlFKMTVFR01tRVdNZUhkNk1SSGFiUlVmUQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "싱가포르, ‘엔비디아 칩 스캔들’ 중심 기업 기소",
+     "office": "www.cn-insight.kr",
+     "publishedAt": "2026-12-29T06:54:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CS2F2VkJldlRYODNDcTRRbzhFeXVHSC1MNDV1T3NFOWR1LTZwZ1JtcmNxcVM1Zm0ya1dPMkZMMVNlUTVCSTNuc2RibWtwa3YyTVMyaktvS3gtMEpxMWE5VlZGTTFhT2VKVmc?oc=5",
+     "lang": "ko",
+     "summary": "자금세탁 혐의로 기소된 메가스피드싱가포르 검찰은 수출 통제를 위반해 엔비디아의 첨단 칩을 중국으로 밀반출했다는 의혹에 대한 미국의 조사가 진행 중인 가운데…"
+    },
+    {
+     "title": "“스페이스X, 엔비디아 특별 대우 파트너사”…반도체 우선 공급·가격 할인 -",
+     "office": "마켓인",
+     "publishedAt": "2026-12-29T06:38:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZS0wOWNWSE5vZXpYX3V2cWtSZDh4VVluaUpaOXllLUVZYi0tMWpVcUZjUXBMVFpyY1pId1phd3RhRER5Q0YwRWtQU1Znb3RweVY2aHZUMnRRNmxwcWYwRFFrQzJ5eE5wYk40ZmMxbnRSX1E?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "‘脫엔비디아’ 가속하는 中 AI… 딥시크·문샷AI, 화웨이 어센드 칩 채택",
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-29T05:45:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN29jY0l5QTlCcTVXSFp4NGFFWWpzRXZ3TEFUWlFwa0tEN1Z1d3BzVzJyNkgtVnNDRzdwTVlMZDhTLXZLYzlVVk1Hby1vLWJ1LUhZck5RNzBUaWNtbzZkRnVURWJmeFBnREJkWk1TOGxTdFlYT2dfb3hqZ1M5TEVkYkFn?oc=5",
      "lang": "ko",
      "summary": "미국의 첨단 인공지능(AI) 반도체 수출통제가 갈수록 조여 오는 가운데, 딥시크(DeepSeek)와 문샷AI(Moonshot AI) 등 중국의 주요 AI 개발사들이 엔비디아(Nvidia) 의존도를 줄이기 위해 화웨이 테크놀로지스와의 협력을 대폭 강화하고 있다. 그동안 제한적인 추론…"
-    },
-    {
-     "title": "엔비디아 AI 칩 불법 이전 의혹…싱가포르 기업 첫 형사 기소",
-     "office": "라디오코리아",
-     "publishedAt": "2026-12-29T04:38:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWi1TdlNBYVVFb1dpRTI4TjlNSDdwZ1gwTWpLZEtLaUdYTDl5QlNvdzM5c1U4QUJKcGliZEFYSnpybnpkWS1ZSUl1cnQ5QkFCVG9sNG9rMVhfeTR3T3Z6NGhDZVM?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄",
-     "office": "라디오코리아",
-     "publishedAt": "2026-12-29T03:57:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxcTl2eWFRbFVOYm9GdjRFNkVTZ1E1OGswODNZZEx1aWRTYS05aTQ0N2o3cmwybUdzZTJsUDhUMUE5UE1KU0pKWTM2MGNmU0R2bExGRUp1a3BieXVMMm9EWlZyTDE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 공시 지연과 내부통제의 중요성[MT시평/김범준]",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-29T02:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GQjFEZUZ1SlFxQzhhT3VlRUd6SmhsU0NzYWRtWXJqQ1RXZ0VwaGkxV0tMNFdnYzV0cjJ3Z2JoSmdRTHZRdXM5TG9aZ2lNNzZFQjlKdEVVbnVyZ0dVOVE2SWF3Uk9odEotek000gFwQVVfeXFMT3BjZmE4eHBLQTJEbWNmYVQ0TV9mN05EcjZjVE9xUTdNdU9vdTMtNDF5SzVPME5pZmtzaWJlejQ0MUxMZUtkQ0FLZXlUTkduN1NVQ1ZzaGtxOTlPcDNXd29yOGxxMnY4OVF2OU5leWlQdQ?oc=5",
-     "lang": "ko",
-     "summary": "엔비디아 이사회는 젠슨 황 CEO(최고경영자)의 신고 의무 위반과 내부통제 운영의 적절성에 대해 독립이사 중심의 위원회를 구성하여 조사를 진행하고 있다. 조사 과정에서 경영진이 적절한 기조(tone at the top)를 세우지 못해 내부통제 환경이 악화되었으며, 임원들이 행동강령과 이해충돌 정책상 신고해야 할 관계를 회사에 신고하지 않아 특수관계자 거래 공시 검토가 적절히 수행되지 못하는 내부통제의 '중대한 취약점'이 발견되었다."
-    },
-    {
-     "title": "美 앱티브-윈드리버, 엔비디아와 협력 확대",
-     "office": "로봇신문",
-     "publishedAt": "2026-12-29T02:07:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UGZqeHpNbFFtOTR6Y1hYbGVaTzFLMUZPZjVwZkdUNGRGem5qVG5lRlRzVHdkR29JQkt2SFhWR090ZG9JLW9vSGtZWTBycmxsTlE4SG12Qk5nanhrbGphdTRETU9CQXpxallBVQ?oc=5",
-     "lang": "ko",
-     "summary": "미국의 글로벌 산업 기술 기업 앱티브(Aptiv)가 대규모 피지컬 AI 배포를 가속화하기 위해 젯슨에 상용 리눅스 지원을 확대한다고 로보틱스247이 지난…"
     }
    ]
   },
@@ -191,44 +192,42 @@
    "market": "KR",
    "articles": [
     {
-     "title": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?",
-     "office": "매일신문",
-     "publishedAt": "2026-12-29T06:16:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93OHQxT20wTUUyZlBqZUw4Zi1DNXFacTNub0xwRnNrWmVuMzhPUk4yRDU0eXdWUEg1UG9ZU2VWRXlwdGVVM2tSU1dsVjV2VXZOZ01QNTdZd1NoOWJkU2cwVk93?oc=5",
+     "title": "[단독]② 모덱서스 19조 인수 의결… 공시 적정했나? [기업분석] 삼성...",
+     "office": "조세일보",
+     "publishedAt": "2026-12-29T07:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/123/0002397057",
      "lang": "ko",
-     "summary": "삼성전자가 내년 사업계획 수립을 위한 하반기 글로벌 전략회의. .."
+     "summary": "삼성전자 이사회가 19조원을 들여 미국 냉각업체 모덱서스(옛 모딘)를 인수하는 안을 만장일치로 의결했지만, 주당 267.35달러를 적정가로 본 근거와 의결과정은 확정공시에 담기지 않았다. 삼성전자가 국내에서 공시한 이사회 관련 내용은 결의. .."
     },
     {
-     "title": "나보다 나를 더 잘 아는… TV도 ‘초개인화’",
-     "office": "세계일보",
-     "publishedAt": "2026-12-29T06:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004186513",
+     "title": "삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2026-12-29T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QcVZ2WDdKd1Fsdm1HYm05NU9iZ0k0TXRNZXIwNDVVYjh0U0tUbHItUkJpSkstWkJmT2wwWUx3N2lQTnZFOUp3TVJ6RVFYRWxTcmh4T2txRkhCbkczYTM1ZWx4VTVVdDE3Z19WWTFuMTZYU1hG?oc=5",
      "lang": "ko",
-     "summary": "삼성전자, 에이전틱 AI 탑재 일상 녹아드는 제품 승부수 다음 달 ‘CES 2027’서 선봬 원가 상승과 시장 침체, 후발 주자 중국의 맹추격이라는 삼중고에 처한 삼성전자 TV사업부가 ‘초개인화 TV’를 내세워 위기 돌파에 나선다. 개인의 생활습관과. .."
+     "summary": "전 산업 기준 한국의 최종수요는 미국으로 기울었지만 전자산업의 최종 판매와 중간재 조달에서는 중국 의존도가 오히려 높아지며 반도체 중심의 유사 수출국인 대만과…"
     },
     {
-     "title": "[CES 2027 프리뷰 下] 삼성·LG TV 대전⋯ ‘개인화’ vs ‘화질’ 맞불",
-     "office": "브릿지경제",
-     "publishedAt": "2026-12-29T06:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTEt4RkJKLXNkVlNhR0dUdkxQREpJektFTHJPb3BRTUlfSmJOMS1xWXZZTXhLVG03VDRyQ2VzaUVNQ3I3SXNuVHdvV0FNMXdKZVdSMm44eC1PQQ?oc=5",
-     "lang": "ko",
-     "summary": "1967년 미국 뉴욕에서 가전 전시회로 출발한 CES가 이제는 전 세계 최첨단 기술산업 흐름을 보여주는 간판 전시회로 자리 잡았다. 2022년 이후 인공지능(AI)의 등장으로 전시 영역이 가전에서 IT 기기로 확장되고 있지만, CES의 뿌리는 여전히…"
+     "title": "악취 나는 상가서 시작한 반란…삼성이 3000억 베팅 검토하는 NPU [리벨리온 대해부]",
+     "office": "한국경제",
+     "publishedAt": "2026-12-29T06:58:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZThNZEdZRGVpcG5pQ0pCNnVlSWNvekNjaExMNDZqUlNRT1h3OEhiSTZTUVFIR0kzUXZxRWp4R3d4TE5MY01nSUtWUzJVR2ZwNWFTbjFsOTR1Zw?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "60돌 맞은 CES 2027, 中 참전 확대에 판 커진다… AI 가전·로봇 기술 ...",
-     "office": "조선비즈",
-     "publishedAt": "2026-12-29T06:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/366/0001214481",
+     "title": "美국방부, 중국 CXMT '군사기업' 명단에서 제외...삼성전자 SK하이닉스에 영향 줄 듯",
+     "office": "비욘드포스트",
+     "publishedAt": "2026-12-29T06:58:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TVDlpcUhiOEZlcUxTTTdNQ0FyQWNkUU5YS3FodzV3R2NGMEFIZkJyejBnalkzbENKRXNPZF9HOVhmNWtUXy1KYjRES21CdWFIbmp4b3dLSTJndXlZbk9ieGdNMVRTMUNFaFE2RmotNnc0WmtLQTQ5Y1JLXzM?oc=5",
      "lang": "ko",
-     "summary": "내년 1월 6일 美 라스베이거스서 개막… 4500여개 기업 참가 中 로봇 참가업체 수 美 추월… 韓은 혁신상 58% 차지 삼성전자, 자체 개발 휴머노이드 첫선… LG전자, 두 발로 걷는 홈로봇 공개 한국과 중국 기업들이 60돌을 맞는 세계 최대 정보기술. .."
+     "summary": "미국 국방부가 중국 최대 D램 업체인 창신메모리테크놀로지(CXMT)를 '중국 군사기업' 명단에서 제외했다. 그 영향으로 뉴욕증시에서 마이크론과 SK하이닉스 ADR가 약세로 마감했다. 28일(현지시간) 로이터 통신에 따르면 미국 국방부는 이날 연방관보 공고를 통해 CXMT를…"
     },
     {
-     "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
-     "office": "아이뉴스24",
-     "publishedAt": "2026-12-29T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcjJRT0NSYUtMVl9ZODdVdURwMFplZGZzUmhxNW1CVmFQUmhndF9TczNsY0pwOVdFb2Q2dlozNmNkZnJMZ05DR2Etdw?oc=5",
-     "lang": "ko",
-     "summary": "800조원 투자해 메모리 반도체 팹 4기 건설⋯2030년 첫 양산 목표 삼성전자와 SK하이닉스의 800조원 규모 호남권 반도체 클러스터 조성 사업이 새해부터 구체화될 전망이다. 29일 업계에 따르면 호남권 반도체 첨단 국가산업단지 기업 입주협약식이 내년 1월 7일 개최될 예정이다. 당초 연내 입주 삼성전자와 SK하이닉스의 800조원 규모 호남권 반도체 클러스터 조성 사업이 새해부터 구체화될 전망이다."
+     "title": "삼성전자, CES 2027 앞두고 ‘에이전틱 AI TV’ 비전 공개",
+     "office": "위런치",
+     "publishedAt": "2026-12-29T06:46:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GYVhQVkF2U2ozTVR5eFB2NFl2NWdDeDcwSnotYk0xT0Fic2pDVHRFcDl0SXJQejdCNFhsUGUxYnpYRE00WlBIM0NIdGZZSTNLTk84VTFJWUdfcG9qc2xJa3hYbVk?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -238,44 +237,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
-     "office": "아이뉴스24",
-     "publishedAt": "2026-12-29T06:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/031/0001087659",
+     "title": "삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2026-12-29T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QcVZ2WDdKd1Fsdm1HYm05NU9iZ0k0TXRNZXIwNDVVYjh0U0tUbHItUkJpSkstWkJmT2wwWUx3N2lQTnZFOUp3TVJ6RVFYRWxTcmh4T2txRkhCbkczYTM1ZWx4VTVVdDE3Z19WWTFuMTZYU1hG?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 800조원 규모 호남권 반도체 클러스터 조성 사업이 새해부터 구체화될 전망이다. 29일 업계에 따르면 호남권 반도체 첨단 국가산업단지 기업 입주협약식이 내년 1월 7일 개최될 예정이다. 당초 연내 입주협약 체결을."
+     "summary": "전 산업 기준 한국의 최종수요는 미국으로 기울었지만 전자산업의 최종 판매와 중간재 조달에서는 중국 의존도가 오히려 높아지며 반도체 중심의 유사 수출국인 대만과…"
     },
     {
-     "title": "\"메모리 수요 안 줄었다\"던 삼성·SK·마이크론⋯이유가 있었다",
-     "office": "아이뉴스24",
-     "publishedAt": "2026-12-29T06:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/031/0001087653",
+     "title": "美국방부, 중국 CXMT '군사기업' 명단에서 제외...삼성전자 SK하이닉스에 영향 줄 듯",
+     "office": "비욘드포스트",
+     "publishedAt": "2026-12-29T06:58:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TVDlpcUhiOEZlcUxTTTdNQ0FyQWNkUU5YS3FodzV3R2NGMEFIZkJyejBnalkzbENKRXNPZF9HOVhmNWtUXy1KYjRES21CdWFIbmp4b3dLSTJndXlZbk9ieGdNMVRTMUNFaFE2RmotNnc0WmtLQTQ5Y1JLXzM?oc=5",
      "lang": "ko",
-     "summary": "인공지능(AI) 거품론과 미국의 데이터센터 건설 규제 강화 우려에도 메모리 반도체 수요가 줄지 않았다는 삼성전자·SK하이닉스·마이크론의 설명에 힘이 실리고 있다. 올해 미국의 데이터센터 관련 인허가 접수 건수가 전년 대비 80% 이상. .."
+     "summary": "미국 국방부가 중국 최대 D램 업체인 창신메모리테크놀로지(CXMT)를 '중국 군사기업' 명단에서 제외했다. 그 영향으로 뉴욕증시에서 마이크론과 SK하이닉스 ADR가 약세로 마감했다. 28일(현지시간) 로이터 통신에 따르면 미국 국방부는 이날 연방관보 공고를 통해 CXMT를…"
     },
     {
-     "title": "SK하이닉스 대만 AI연구센터 신설해 폭스콘 등 협력 전선 확대",
-     "office": "한국신용신문",
-     "publishedAt": "2026-12-29T05:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSTdWbEI4azZ5MkVoRkRwdFZwS2FSdHdYYzdXM0pCai12Z2lFQUxvUnZXWWRTX0s0b01zZjV2N0FveHdIYWp3T3JybjNLcHB6OG5Gam1BRkExYWJDNXpTYUVNT3lOdG9uMXFB?oc=5",
+     "title": "코스피에 뉴욕증시도 휘청.. 삼성전자·SK하이닉스 겹악재 > 뉴스",
+     "office": "지데일리",
+     "publishedAt": "2026-12-29T06:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1WHBUSHM4WUJOWGluWHEyVmtzay1lTW9DSGlicmM0Mlh4U0tGVWhNbVFQaUU0bTVxQ0V4eWljOV9oNTNMRzZzUjZoc2FfOEdNZUxOVEZlSU5aVlpRRENWRjNUUFZDNGlrb3hSZw?oc=5",
      "lang": "ko",
-     "summary": "SK하이닉스가 대만에 인공지능(AI) 연구센터를 신설하고 차세대 메모리 담당 임원을 현지에 파견한다. 파운드리(반도체 위탁생산) 파트너인 TSMC뿐만 아니라…"
+     "summary": "개인투자자 2조1717억원 순매도…코스피 2.05% 하락하며 5100선 후퇴삼성전자·SK하이닉스 동반 하락…반도체 대형주가 지수 하락 주도트럼프 대중국 반도체 규제 압박…한국 기업 공급망 불확실성 확대쿠바 공습·미중 기술갈등까지…글로벌 지정학적 리스크에 투자심리…"
     },
     {
-     "title": "[경제 PICK] 삼성전자·SK하이닉스에 남은 또 다른 시한…31일 끝나는 美 장비 반입 허가",
-     "office": "데일리25",
-     "publishedAt": "2026-12-29T04:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMVRBaWxSVkJ4eVZpNm0xd0xQb0JjeG5FdTgzbkpfX2kyN1d5eVl2Qk9ZQWZmQmpta1psakwzam5iS3dNNG11d2xZcnRlWlMwblJPckhiNjJ0RzhOZkhvWGFaYm1RcGZ6ZDhkYkF3?oc=5",
+     "title": "뉴욕증시 일제히 하락.. 미국發 악재에 SK하이닉스 ADR 급락 > 뉴스",
+     "office": "지데일리",
+     "publishedAt": "2026-12-29T06:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mY3hLc3FhUnVuYUFyUHhIX3ZzRTFQSkxrbmhCQVJFTnNqblV4WU5fcmdrdWE2d1dDaktsUG5uUTNVUHlZb3ZmV0p5eTMyY1lZQ2hINkFpNFR5V2lYXzg2THczRGVQMktLdlhmYQ?oc=5",
      "lang": "ko",
-     "summary": "미국의 대중국 반도체 수출통제 강화법이 법률 성립을 앞둔 가운데 삼성전자와 SK하이닉스가 또 다른 시한을 맞고 있다. 중국 반도체 공장에 미국산 규제 대상…"
+     "summary": "쿠바 공습에 지정학적 긴장 고조…뉴욕증시 3대 지수 일제히 하락트럼프발 대중국 AI 반도체 규제 우려…SK하이닉스 ADR 2.37%↓쿠바 공습에도 원유 공급 충격 제한…WTI 배럴당 80달러선…"
     },
     {
-     "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
-     "office": "데일리25",
-     "publishedAt": "2026-12-29T02:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
+     "title": "[심층분석] 치열해지는 HBM 경쟁…삼성 VS SK하이닉스의 본격 주도권 잡기",
+     "office": "굿모닝경제",
+     "publishedAt": "2026-12-29T06:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nOW4wbjhka1hreDh3Tk1naEZJbV9jbFRDTFd1VmFQdTJBOXhkZHd3ZmxabjBTdklJMWpWR1pYS0FoeFpPWDEwajdiaDBtbVpYWXNTTkFGam53cTdIV1QtRm5tVVB4dmZZdFZRWA?oc=5",
      "lang": "ko",
-     "summary": "올해 삼성전자와 SK하이닉스를 집중적으로 사들였던 개인투자자들이 연말 들어 두 종목의 비중을 줄이는 모습을 보이고 있다. 올해 들어 지난 24일까지 두 종목을…"
+     "summary": "고대역폭메모리(HBM) 왕좌 자리를 지키던 SK하이닉스와 추격하는 삼성전자의 시장 지각 변동 전망이 나오는 가운데 내년 6세대 HBM(HBM4) 시대에…"
     }
    ]
   },
@@ -377,6 +376,22 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2026-12-29T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QcVZ2WDdKd1Fsdm1HYm05NU9iZ0k0TXRNZXIwNDVVYjh0U0tUbHItUkJpSkstWkJmT2wwWUx3N2lQTnZFOUp3TVJ6RVFYRWxTcmh4T2txRkhCbkczYTM1ZWx4VTVVdDE3Z19WWTFuMTZYU1hG?oc=5",
+     "lang": "ko",
+     "summary": "전 산업 기준 한국의 최종수요는 미국으로 기울었지만 전자산업의 최종 판매와 중간재 조달에서는 중국 의존도가 오히려 높아지며 반도체 중심의 유사 수출국인 대만과…"
+    },
+    {
+     "title": "[미리 보는 2027]내년 이익 6조…AI가 바꾼 전자부품 성장 공식",
+     "office": "비즈워치",
+     "publishedAt": "2026-12-29T06:50:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NVNiaU5fdlI4LVEtcEdEbFFFN1RZZzQ5ZGltNmdxM0NOR1g4TFJ5MTZ2Znd2NzQ1ck5MMVhrUFZqdThnM2pnNENZMEpLRlNDTWV0NEkwSlFVODZWSWdKNjNWRHh2N0RSTHJNMQ?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 열풍이 국내 전자부품 업계의 성장 공식을 바꾸고 있다. 스마트폰이 주도해 온 부품 시장의 무게중심이 AI 데이터센터로 옮겨가면서다. 삼성전기와 LG이노텍의 합산 영업이익은 올해 3조원을 넘어 내."
+    },
+    {
      "title": "올해 증시 폐장 D-1…코스피 시총 10위권 얼마나 바꼈나",
      "office": "뉴시스",
      "publishedAt": "2026-12-29T06:00:00+09:00",
@@ -393,27 +408,11 @@
      "summary": "인공지능(AI) 서버용 부품 시장에서 일본 무라타제작소와 경쟁하는 삼성전기가 중국의 대일 희토류 수출 제한에 힘입어 내년 적층세라믹콘덴서(MLCC) 원가 경쟁력에서 우위를 확보할 수 있다는 전망이 나온다. 아울러 무라타와 삼성전기가 수익성 높은 AI 서버용 부품 생산에 집중하면서 스마트폰과 가전 등에 쓰이는 범용 제품 가격도 올라 삼화콘덴서가 반사이익을 얻게 될 것으로 보인다. MLCC는 전기를 저장했다가 필요할 때 공급해 전자기기의 전압을 안정적으로 유지할 수 있도록 하는 부품이다."
     },
     {
-     "title": "기관 5조 순매수 속 현대차·삼성전기 주가 상승세",
-     "office": "재경일보",
-     "publishedAt": "2026-12-28T16:53:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuSkNtbmc1X1ZvdjZleGJYQnBXUTJJMVRVc0tzTW5ld19PTGlVZ25IeTl5ZGN2TFJLSC1UOW9RYzRwM19wWm00NTdLVQ?oc=5",
+     "title": "[고래사냥] '비아트론·태성·OCI홀딩스'! 내일장 고래 종목은?!",
+     "office": "MTN 머니투데이방송",
+     "publishedAt": "2026-12-28T23:59:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44N2ZZTDk3bFpuLVRwQklDOVVhN1psY3JreWtBcVZrek1CNm5qZWhHY1lEMlh5NmNTeXk2U1ZCV1pGQ1lKZDVlNUpZaENhaE1fdTFCLVdjZU45VlZMX0dB?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "[거래소 기관] 현대차·LG화학·LS ELECTRIC 집중 매수… AI·전력·자동차로 확산",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-28T16:13:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJOGRsNXpXRm9ubEpqM0JFWk9jRG5FMUhDRG1jMmZoRjRMTUhZZmhqcF8wb3ljZXlYLWl2emozRUl0MjV3UzJwN1ZMMlBiamhhQTdsRlVZc3poREl1Skd4akRkdnI0U01vNVA2Sjh0V0E5LVE?oc=5",
-     "lang": "ko",
-     "summary": "기관투자가들이 28일 증시에서 SK하이닉스와 삼성전자를 집중적으로 사들이며 반도체 대형주에 강한 매수세를 보였다. 인공지능(AI) 산업 확산에 따른 고성능 메모리 수요 증가와 반도체 업황 개선 기대가 투자심리를 자극한 것으로 풀이된다. 삼성전기와 셀트리온, 삼성전자우 등도 순매수 상위권에 이름을 올리면서 전기·전자와 바이오 업종으로 매수세가 확산됐다."
-    },
-    {
-     "title": "[이슈] 삼성 이재용, 새해 첫 주말 사장단 새해 사업전략 회의",
-     "office": "서울타임즈뉴스",
-     "publishedAt": "2026-12-28T15:32:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnQnAzSDU0ZE9zY1ptb0hLQnBCUmpiWVZzZnUtRElNTTNpWTU4MlpXRTQyV0MwQ3BDeHp1Vk5KMkhNWlhlbkQxaU44N1RkQjU2S1ZOaVdkRFIyQVBoY2JiQmxGM0ZlUU1MclNj?oc=5",
-     "lang": "ko",
-     "summary": "이재용 삼성전자 회장이 새해 첫 주말인 내년 1월 2일 삼성 전 계열사 사장단과 저녁을 먹으며 사업 전략을 논의할 예정이다. 28일 재계에 따르면 장소는 서울 서초구 삼성전자 서초사옥이다. 이 회장은 2023년부터 새해 첫 출근일에 사장단 만찬을 열었다."
     }
    ]
   },
@@ -423,6 +422,28 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[IB토마토]셀트리온, 재고 1000억 줄었는데…이익 깎인 돈은 5배",
+     "office": "뉴스토마토",
+     "publishedAt": "2026-12-29T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pODRNVHVacEtRc2tCS0dGR0xqV0JsTWlwVlBTcWtleDA1b3hBZ2lzMXJlNDhPTkgtUEk1ajlUS3R6Y3RfZWZFRmM5bG8teHlnLXRqek1yRGRPRUFJaFludw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
+     "office": "데일리팜",
+     "publishedAt": "2026-12-29T06:55:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온, 日 항암제 시장 공략 가속…'트룩시마' 품목허가",
+     "office": "메디코파마",
+     "publishedAt": "2026-12-29T06:33:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yTl9PLU5pdlZrc1FCU0xnMEs2ekpWX2paMjZ4R3JNajBLNUtXR2twaXRDVDMwNG1zOERaWE1neng0UDg4UUpZTUw3V0p5TFRoUzZPOUl3VDRLYW9QUUFva2VqN21hMDVTR3U1emVrcXV6Zw?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온이 일본 항암 바이오시밀러 사업 영역을 고형암에서 혈액암까지 확대하며 현지 시장 공략에 속도를 낸다. 28일 셀트리온은 일본 후생노동성(MHLW)으로부터 '트룩시마(성분명 리툭시맙)'의 품목허가를 획득했다고 밝혔다. 트룩시마는 리툭시맙…"
+    },
+    {
      "title": "빅파마 약 만들던 셀트리온, ‘매출 5조’ 눈앞…운명 바꾼 한 수",
      "office": "중앙일보",
      "publishedAt": "2026-12-29T05:00:01+09:00",
@@ -431,35 +452,12 @@
      "summary": "2002년 바다를 메운 허허벌판에 컨테이너 한 대가 놓였다. 지금의 인천 송도 셀트리온 부지다. 중고 가구로 채워진 가설 사무실에서 출발한 회사는 올해 연매출 5조원을 눈앞에 두고 있다."
     },
     {
-     "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
-     "office": "데일리팜",
-     "publishedAt": "2026-12-29T03:45:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "셀트리온, ‘트룩시마’ 日 품목허가 획득",
      "office": "비즈트리뷴",
      "publishedAt": "2026-12-28T22:24:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kc0tLZzhVVjh1c2IxNVJfNk9DZzg5cWF4S0V2Z2lXVmZha1BoZ2FDRTBacWNqcjNmRmQwbVNkSVpONTJ1aTBLQTMtM3lkUzB2N0lwNnQ5NXBpdFRqVGtEeUp5UFQ5UDRZNEZfVEpMQjA?oc=5",
      "lang": "ko",
      "summary": "셀트리온은 일본 후생노동성으로부터 혈액암 치료제 '트룩시마'(성분명 리툭시맙)의 품목허가를 획득했다고 28일 밝혔다. 이로써 고형암 치료제 '허쥬마'(성분명 트라스투주맙)와 '베그젤마'(성분명 베바시주맙)에 이어 혈액암 치료제까지 현지 항암제 포트폴리오를 넓히게 됐다. 리툭시맙 바이오시밀러인 트룩시마는 CD20 양성 B세포성 비호지킨 림프종 등을 주요 적응증으로 승인받았으며, 임상에서 오리지널 의약품과 동등한 유효성을 확인했다."
-    },
-    {
-     "title": "삼성바이오로직스·셀트리온 등 JPMHC 출격…글로벌 사업 전략 공개하고 기술수출 모색한다",
-     "office": "MEDI:GATE NEWS",
-     "publishedAt": "2026-12-28T21:58:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yTEVlUDNGVEg1R2twXzM5Tm45ZEpPQURpcDhCejBBNHptcGRubmw1R04tS2tmMjBIbkVBUkNVbmdjelFFLWRmR0xSM1JsNzlUZGtFRlpGVQ?oc=5",
-     "lang": "ko",
-     "summary": "사진=AI 재구성 국내 제약·바이오 기업들이 새해 첫 글로벌 헬스케어 투자 행사인 JP모건 헬스케어 콘퍼런스(J.P. Morgan Healthcare Conference·JPMHC)에서 글로벌 사업 확대에 나선다. 중장기 성장 전략 공개부터 신규 수주, 기존 기술이전 논의 구체화, 공동개발, 신규 기술도입까지 기업별로 다양한 사업 전략을 펼칠 예정이다."
-    },
-    {
-     "title": "코스피, 2% 낙폭에 5200선 밑으로...셀트리온, 삼성바이오로직스 등 상승",
-     "office": "이코노뉴스",
-     "publishedAt": "2026-12-28T21:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFaVJPVGlWV2c2Y3o5TjJtVFg0dDFhOHdodWoxV0ZjSUEwaU0xSDZVYjdUd0FINmQ3VWZUSS1mbmZPREU4a2gycFc4WUZ0MEdSMEtBUXRtT1pHT01aTGcxMkZyX3RENVlzakZLd3NhNA?oc=5",
-     "lang": "ko",
-     "summary": "코스피가 2%대 낙폭을 기록하면서 5200선 밑으로 떨어졌다. 28일 코스피는 전 거래일 종가와 비교해 2.05%(107.34포인트) 하락한 5139.09로 거래를 마쳤다. 유가증권시장에서 외국인과 기관은 각각 5503억원, 1조7003억원을 순매수했지만 개인은 2조1699억원을 순매도했다."
     }
    ]
   }
