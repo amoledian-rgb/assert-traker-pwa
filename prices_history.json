@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T00:45:56+09:00",
+ "updatedAt": "2026-12-29T01:15:23+09:00",
  "count": 119,
  "dates": {
   "2026-07-14": {
@@ -42524,7 +42524,7 @@
    }
   },
   "2026-12-28": {
-   "fx": 1338.4,
+   "fx": 1338.8,
    "prices": {
     "삼성전자": {
      "code": "005930",
@@ -42594,17 +42594,17 @@
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 139.53
+     "price": 140.02
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 343.74
+     "price": 343.54
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 37.36
+     "price": 37.33
     },
     "SGOV": {
      "code": "SGOV.K",
@@ -42619,7 +42619,7 @@
     "실스크": {
      "code": "LAES.O",
      "cur": "USD",
-     "price": 2.19
+     "price": 2.21
     },
     "KODEX 반도체": {
      "code": "091160",
@@ -42639,7 +42639,7 @@
     "TLT": {
      "code": "TLT.O",
      "cur": "USD",
-     "price": 79.77
+     "price": 79.75
     },
     "엔키화이트햇": {
      "code": "0091L0",
