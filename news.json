@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T02:46:13+09:00",
- "count": 50,
+ "updatedAt": "2026-12-29T03:46:11+09:00",
+ "count": 47,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -147,12 +147,27 @@
    "market": "US",
    "articles": [
     {
+     "title": "[美특징주]모더나, 신장암 백신 임상 불확실성에 주가 8%↓",
+     "office": "이데일리",
+     "publishedAt": "2026-12-29T03:34:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVd3MVVMdWNVTk00RnNkcndPWGtOcWhoSkZVbTdrZXpac2h0WWd3N1psMDN3eWVfQUhfclVSSUYyNTdvMXplMmlqR2QxVjdWOXBZQ2xyOUp6WVJFSmMtSU95N3o2cl9TU1Iyb1hhV1lGVERRbVpfcTRWVlJBUEM2TA?oc=5",
+     "lang": "ko",
+     "summary": "바이오업체 모더나(MRNA)가 개발 중인 신장암 백신의 임상 결과 발표 시점을 둘러싼 불확실성이 부각되며 주가가 급락세다. 28일(현지시간) 인베스팅닷컴에 따르면 TD코웬은 모더나에 대한 투자의견 ‘보유’와 목표가 110달러를 유지했다. ..."
+    },
+    {
      "title": "미국 동부 표준시 기준 오후 12시경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
      "office": "로이터",
      "publishedAt": "2026-12-29T02:00:06+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863986",
      "lang": "ko",
      "summary": "S&P 500 최우수 선수들 변동률 달러 트리(Dollar Tree Inc) +4.1% 허쉬 컴퍼니 +3.4% 타겟 코퍼레이션 +2.5% 달러 제너럴 코퍼레이션 +2.3% 룰루레몬 애슬레티카 주식회사 +2.1% 성적이 가장 저조한 팀들 변동률 모더나(Moderna, Inc.) -8.1% Dell Technologies Inc. -4.2% 코인베이스 글. .."
+    },
+    {
+     "title": "모더나 주가, 오늘 하락하는 이유는?",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-28T23:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNVZVT1dqS290T1VTcHU4N0V0dXhWbGRSTTlhdWxOQUZ0WUZ0QjRMVi1vbEh1MVR0ai0xZGNtSmI2Mmd6c0pQSVcyWUI5UENqaTNmRlNrYlhWZDNVU3dIRFFYai1ZNGtwWVFzVXFPY3JUNzBQamFv?oc=5",
+     "lang": "ko"
     },
     {
      "title": "모더나, 희귀질환·항암 임상 호재…파이퍼샌들러 '비중확대' 유지",
@@ -168,22 +183,6 @@
      "publishedAt": "2026-12-28T17:33:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxdGFJUEdjSXpGOXRhNVNDQzFXM05zM3dsQ2dVYndjeXdtZk1hc3BnSjlVWjRWMDZmazBselpQajFlUFhscW9NSl96dXFCSHFGa2c?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "마크로젠, 모더나 거래 관계 부각에 27% 급등하며 신고가",
-     "office": "데이터투자",
-     "publishedAt": "2026-12-28T14:49:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5eXZaaV9neDFQNVhmZVJqTDVVZ0ljOHM4c2Nlb0JleFltSFBTSTRwV3R6OEswQkItbG1fUG96akU3OVd0YUV6ZzNFSDl0Mk9GWTZWU2J1ellyOFVLSGJ2XzFiSnBNSzJzbS1tdWdZaFBSemM?oc=5",
-     "lang": "ko",
-     "summary": "28일 장중 27% 이상 급등하며 52주 신고가인 2만5250원 기록모더나·아스트라제네카 등 글로벌 제약사 대상 유전체 분석 사업 부각올해 1~9월 NGS 부문 매출 955억 원 달성하며 핵심 수익원 확인마크로젠이 미국 암백신 시장 성장에 따른 수혜 기대감으로 28일 장중 52주…"
-    },
-    {
-     "title": "[특징주] 마크로젠, 美 모더나 암백신 상용화 기대감에 27% 급등",
-     "office": "아주경제",
-     "publishedAt": "2026-12-28T14:48:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1SkR2WFhfSi1IOTFlN2syQzROLWNtTGpqQThfdWZkWWZ3emdrSTU5dXRVNXZudTB2VTM0bG9ldzk0cHdBdkVzSnFWUTFERUd5c2hmLTcwcm1ZUQ?oc=5",
-     "lang": "ko",
-     "summary": "마크로젠이 미국 제약사 모더나의 개인 맞춤형 암백신 상용화 기대감과 유전체 분석 시장 확대 전망에 장중 급등하고 있다. 28일 한국거래소에 따르면 이날 오후 2시 ..."
     }
    ]
   },
@@ -193,6 +192,30 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자, 2나노 설계키트 갈아엎었다…TSMC 정조준 '모바일 반격'",
+     "office": "한국신용신문",
+     "publishedAt": "2026-12-29T03:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WdjZCMHRCU1pyZnBPUkROSm1CeGxsOEFuU3dpa0pfMzFNc0xCejJFTzRZUkVKeno5YTVPdjBHWWFoRDAwSUhHaWNHRnllbGpTd3o3NHp5bWs5TEItU1VESmczQ2ZDWjJJZ0RN?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 시스템LSI와 파운드리 사업부 간 협력을 강화해 2나노미터(㎚·10억분의 1m) 공정설계키트(PDK)를 전면 개편했다. 칩 설계와 제조 공정을 초기…"
+    },
+    {
+     "title": "삼성전자부터 ASML까지…美 대중 규제에 반도체주 약세",
+     "office": "초이스스탁US",
+     "publishedAt": "2026-12-29T03:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYTjI1UGVPRjN6bHl0WDJlYWFKcVFNdks2ZFA2Vzk5RHQ4M2VfQVpRLWtaNi1sb2Q5UENDcWRGUlFheXZkQ3ItMlR3X2lWUUtkVVNYMTVPYl85OU5SeFdSQjk4cWFQTmc?oc=5",
+     "lang": "ko",
+     "summary": "| 뉴스 - 초이스스탁US|SK하이닉스 3.74%·中 SMIC 5.2% 하락…유럽 증시 강보합에도 ASML 장 초반 1.7% 내려지난 9일(현지시각) 네덜란드 펠트호번에 있는 반도체 장비업체 ASML 건물 ..."
+    },
+    {
+     "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
+     "office": "데일리25",
+     "publishedAt": "2026-12-29T02:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
+     "lang": "ko",
+     "summary": "올해 삼성전자와 SK하이닉스를 집중적으로 사들였던 개인투자자들이 연말 들어 두 종목의 비중을 줄이는 모습을 보이고 있다. 올해 들어 지난 24일까지 두 종목을…"
+    },
+    {
      "title": "[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM 세계 첫 양산으로 반격",
      "office": "데일리25",
      "publishedAt": "2026-12-29T01:29:18+09:00",
@@ -207,29 +230,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dUhtSzFpajNoVmhPX0xkZDczTk1zX0s1ZzBNNDlLUTNva2ViZHpidDRFbHNsSEZVTmdVSWVzdHNjUHlpeU9wV3IxaTUxWHBRRU9vWEtYNXB1T2FJcWRDTlVudFVPZU5JRUJlZ0NB?oc=5",
      "lang": "ko",
      "summary": "올해 국내 증시에서 삼성전자와 SK하이닉스가 투자자들의 관심을 한몸에 받았지만 수익률 경쟁에서는 인공지능(AI) 산업의 성장을 뒷받침하는 전력설비와 광통신…"
-    },
-    {
-     "title": "\"손정의 돈줄 막혔다\"…삼전닉스 '완판 행진'에도 긴장하는 이유",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-29T00:36:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014411021",
-     "lang": "ko",
-     "summary": "손정의(일본명 손 마사요시) 소프트뱅크그룹 회장이 이끄는 초대형 인공지능(AI) 데이터센터 사업에 제동이 걸리면서 삼성전자와 SK하이닉스의 향후 수익성에 영향을 미칠 수 있다는 분석이 나왔다. 신규 발주 경쟁이 약해지면서 메모리 업체들의 가격. .."
-    },
-    {
-     "title": "\"3000만원 있다면 절반은 삼성전자, 나머지는 TSMC·엔비디아\"",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-29T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcElSdGxLbzd2WjN2dHB3ZXl1OEduN3VPaGxjSmI0Sk0xdGFfcWdzR01yMy10cFFiVmRjMUdxZlR0SVV5TV9vXzdLTnhjdWNJT0RGc181N2ViRmlGZTJKR9IBeEFVX3lxTE0zdFFaVHpiMExjWURXY1lQdXlRbnJTVF9CLWNlMUVPOS1ZVTdDektmWE16dTBsYUZXZVZ3RWxFbmhwcDh6cUV3RHQ4b0JaNDFIeTB6c1JIdVVaeDYyZlZoQVRZa19pSDRCOG5IV0RFeWRITWtQNEdrNg?oc=5",
-     "lang": "ko",
-     "summary": "변동성 큰 소부장보다 대형주·대체 불가 핵심 장비·기판주에 무게 \"단기 악재에 흔들리기보다 최소 3년 이상 펀더멘털 보고 버텨야\""
-    },
-    {
-     "title": "삼성전자 ‘새해 세일 페스타’… 갤럭시폰 포함",
-     "office": "서울신문",
-     "publishedAt": "2026-12-28T23:16:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WeGFRR3VRTHZ5b2RuaVQ5dGdKQlRIeUROZ3FoU3FPZjFTMXpmWFlxdHhwQXdfbk5TR2RxQXRHaDVzVk1QTmNic2NGZ0pWNTgzSFR4ZzgyOWwtNDJvc0dnalFlbXFQYmYzWDl1enNRR0NhNHJVZE5nbk1IYw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -239,6 +239,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
+     "office": "데일리25",
+     "publishedAt": "2026-12-29T02:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
+     "lang": "ko",
+     "summary": "올해 삼성전자와 SK하이닉스를 집중적으로 사들였던 개인투자자들이 연말 들어 두 종목의 비중을 줄이는 모습을 보이고 있다. 올해 들어 지난 24일까지 두 종목을…"
+    },
+    {
      "title": "[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM 세계 첫 양산으로 반격",
      "office": "데일리25",
      "publishedAt": "2026-12-29T01:29:18+09:00",
@@ -261,13 +269,6 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014411021",
      "lang": "ko",
      "summary": "손정의(일본명 손 마사요시) 소프트뱅크그룹 회장이 이끄는 초대형 인공지능(AI) 데이터센터 사업에 제동이 걸리면서 삼성전자와 SK하이닉스의 향후 수익성에 영향을 미칠 수 있다는 분석이 나왔다. 신규 발주 경쟁이 약해지면서 메모리 업체들의 가격. .."
-    },
-    {
-     "title": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락",
-     "office": "한국경제",
-     "publishedAt": "2026-12-29T00:09:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWEowZERFbE9VUEhybjRGZERHQlNFTnF5SVZsVkVyLTNaYnY4bmVGRUQ0S1luSlJROVRfRGhiWkdVWnpWOUh2VUxhTGxNSzE1UUlXcDROcmwyUQ?oc=5",
-     "lang": "ko"
     },
     {
      "title": "[기자의 눈] 메모리팹 둘러싼 동상이몽",
@@ -285,14 +286,6 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[여의도 투자본부 2부] LS에코에너지 vs 흥구석유 vs 멜콘 vs 클로봇, 공략법은?",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-29T00:12:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZTAya2xma3A3TTRWWFplNDlCUU9GeU1TbW5UbFBhMXhDUVg3Z094UlZRYVFYaHhCVVE5cUdFblZ3OHI1WVl5dXlxUUdMbEtQVzBGN0VOaFpxdWl1Ul80VElLalZOenhN0gFuQVVfeXFMUGItQUh4NzBzeFVneExDNFQ4RUJwTC1WRDl2VWJQY3VVX3hDajNlZGMzY3hXLTJqMUhCQklhT3VsNU9VTElqRnVnWkVfeksyZ1JYYjVaVHpOQW13dHh5akphek8xUlp4Zy1XaTd6MVE?oc=5",
-     "lang": "ko",
-     "summary": "▶ 진행 - 이수연 앵커 ▶ 출연 - 임광빈 MTNW 어드바이저 좋은정보 MTNW 어드바이저 황민혁 MTNW 어드바이저 ▶▶▶ 마스터의 전략 임광빈 관심주 ① LS에코에너지 - 미중 갈등 속 희토류 사업 부각 - AI DC 전력 인프라· 초고압 케이블 수출 확대 - 목표가 70,000원 / 손절가 44,000원 임광빈 관심주 ② 흥구석유 - 미국· 쿠바, 지정학적 긴장 고조 - 국제유가 상승 변수 부각 - 목표가 15,000원 / 손절가 9,500원 ▶▶▶ 세 가지 시선 좋은정보 관심주…"
-    },
-    {
      "title": "클로봇, 보스턴다이내믹스 '스팟' 통합 파트너 자격 갱신",
      "office": "지디넷코리아",
      "publishedAt": "2026-12-28T17:05:00+09:00",
@@ -301,27 +294,12 @@
      "summary": "지능형 로봇 서비스 기업 클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟' 공인 시스템 통합 파트너(Certified Integrator) 자격을 갱신했다. 클로봇은 지난해에 이어 2년 연속 파트너 인증을 획득했다고 28일 밝혔다. 양사는 2027년에도 기술, 사업."
     },
     {
-     "title": "클로봇, 보스턴다이내믹스 ‘스팟’ 공인 시스템 통합 파트너 자격 갱신",
-     "office": "데이터넷",
-     "publishedAt": "2026-12-28T15:19:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeWhmRDJpd1E0WVJkOVppelMyczVudlRCQ1ZnbUFjVTM1TzBKNmZMTjRZcDNUQTBmcUtmbGUwTnlmdEtZTXN1NW1CS1dzcGFhWjI1dWVBbF9rX3I5WFdsN2VIOWhpd2pBbG9ESw?oc=5",
+     "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업 전환…DLS 실적 반영 본...",
+     "office": "이데일리",
+     "publishedAt": "2026-12-14T17:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006425137",
      "lang": "ko",
-     "summary": "지능형 로봇 서비스 전문기업 클로봇은 보스턴다이내믹스의 사족보행 로봇 ‘스팟(Spot)’에 대한 공인 시스템 통합 파트너 자격을 갱신했다고 밝혔다."
-    },
-    {
-     "title": "클로봇, 보스턴다이내믹스 스팟 통합 파트너 2년 연속 인증",
-     "office": "마켓인",
-     "publishedAt": "2026-12-28T15:17:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaGdYbjczVmRnNmZOSG82TGlaem1EUHhXVlUtcDdNN25GZ2xLWW5GaHE1eGU0eE82V0F2b29CZDd6dnkyQVhsajVfbjJEWlRiLXd4bWNGMzkyWk1tVjdBVWkyQjNRZlFqUkFnZDlQWW82d1U?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "클로봇, 보스턴다이내믹스 시스템 통합 파트너 2년 연속 인증",
-     "office": "전자신문",
-     "publishedAt": "2026-12-28T14:21:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NV3BMN1ozSmw4a3p5eU5BVjRuV0Q1YS15bUxsNHZhTzBpY3R4TnFkLXUzUy1yUHF3eE0yZFV5UTNoT0l0VGVyZnF5dklQZw?oc=5",
-     "lang": "ko",
-     "summary": "클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟(Spot)'에 대한 공인 시스템 통합 파트너(Certified Integrator) 자격을 2년 연속 획득했다. 양사는 2021년부터 협력해 왔으며 2024년 전략적 파트너십을 체결했다. 클로봇은 같은 해 보스턴다이내믹스 글로벌 파트너 프로그램 최고 등급인 플래티넘을 획득하고 국내 최초로 공식 인증 수리를 수행했다."
+     "summary": "클로봇(466100)이 두산로지스틱스솔루션(DLS) 인수를 계기로 로봇 운영 소프트웨어 기업에서 물류자동화 시스템 설계·구축·운영까지 아우르는 종합 로봇 솔루션 기업으로 사업 영역을 확대하고 있다는 증권가 분석이 나왔다. 클로봇 CI.(사진. .."
     }
    ]
   },
