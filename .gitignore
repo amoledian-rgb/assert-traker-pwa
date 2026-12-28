@@ -361,3 +361,8 @@ probe_dbg.py
 test_v91.py
 shots_v91/
 sites_v91/
+
+# 📰 관심 뉴스 핵심 요약 팝업 검증 (2026-12-28, v92 · news-summary-v1)
+test_v92.py
+shots_v92/
+sites_v92/
