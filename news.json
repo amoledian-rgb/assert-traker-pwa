@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T03:46:11+09:00",
- "count": 47,
+ "updatedAt": "2026-12-29T04:46:36+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -55,6 +55,22 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 클로드 데스크톱 '스파이웨어' 논란…\"계정 악용 탐지 테스트\"",
+     "office": "블루밍비트",
+     "publishedAt": "2026-12-29T04:17:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fSG91c3Fhdy1CTnNKUHhsb3E1Y3poNm9rN04wMG5TOFdiVGp4S3RxRXIzdWtmRHpRRDF6dEhyY2RFLU1YZXlkT0RqWEFhdzBM?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 기업 앤트로픽이 자사 AI 어시스턴트 클로드 데스크톱(Claude Desktop)에 사용자 동의 없이 시스템 정보를 수집할 수 있는 프로그램을 탑재했다는 논란에 휩싸였다. 28일(현지시간) 가상자산(암호화폐) 전문 미디어 디크립트에 따르면 클로드…"
+    },
+    {
+     "title": "앤트로픽, 클로드 ‘스파이웨어’ 논란에 정보수집 기능 중단",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-29T04:01:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvQnRYMi11RnJZM2NHZmpyZEFoN1EtamFFSlZfT2lxaXVLQ2ZmaEk4b0ljNE5fSlVjX0tBSVRUMV9qek9ablJ5bVhLZDJQNVpxNUNWbTZ5V3U?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽의 AI 서비스 클로드 데스크톱에 사전 공개되지 않은 기기정보 검사 기능 ‘엄버핀치’가 탑재된 사실이 드러나 스파이웨어 논란이 재점화됐고, 회사는 이를 비활성화했다."
+    },
+    {
      "title": "크레이머 신탁, 앤트로픽·스페이스X 245주씩 편입",
      "office": "토큰포스트",
      "publishedAt": "2026-12-29T02:07:43+09:00",
@@ -75,22 +91,6 @@
      "publishedAt": "2026-12-29T02:05:20+09:00",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2haRDBDQXg3aDVGVzF6RUVMaGktM3FGVzRHUFBRVDVEZktVamJsZTdRWWItM2J1YktTcURIdEFKaGQySm1jNEVYWVpkeHhQLTNBLTQ3NTJxMjBrbF9nNy1FemtraHR2cWhoTFIwNzJTMjZWa2U1VnFUbUZpV0EyS0JLdXl4R0RaWXR1aQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "[속보]뉴욕증시, 테슬라 3%대 하락…마이크론·엔비디아·앤트로픽도 약세, 쿠바공습 영향",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-29T00:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeUJZMEpGYlR1b2pGM1dvTEFNbFdqQllPeTJiSmpYdnpWNm02YXRYOUFjeG5hYVFvV2F6VGxIdVlUTmhyMmRnMG9ZN21SSjk1aktWZjAzVjlnYW9oYlFzZ3MxUGZWLXdJ?oc=5",
-     "lang": "ko",
-     "summary": "미국 증시에서 연말 주요 기술주와 반도체 종목들이 동반 내림세를 보이고 있다. 거래대금 상위권에 이름을 올린 주요 종목들이 일제히 하락하면서 기술주 중심의 나스닥종합지수도 1% 넘게 밀리고 있다. 쿠바 공습 영향이 변수이다."
-    },
-    {
-     "title": "앤트로픽 매출 12배 성장…AI 성장 기대와 10억 주 보호예수 해제 교차",
-     "office": "더페어",
-     "publishedAt": "2026-12-29T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90b09nUmtQUHhqT3djSmJ5UUt3UTJrOWhtVEFtd0JtSzU4eVU1aFlHYzhrTmlDREVEeGlPWkFmOTBSYVFPOWVuWlJwV1BZdDUzcXFMRVl3T1JQMG1Ndm5pLURmeWlLWkZVa2dwUi1LUGnSAXRBVV95cUxPOVZNa1ZpQ2g3SmVPTW1jelVFbnp0RFJsZ192dllxdGZEekc5WW1qNzZ5LV96U1hSWThSR1dFbDVEWUN5YnhxcUZ0YnRwOS1hRExWcUx4N0hIS3JYQkhCMGpXNVVwRWgwN3NiY2NCUzZnZFlNTA?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 기업 앤트로픽(ANT)이 차세대 AI 모델을 앞세워 기업용 AI 시장 확대에 나섰다. 반면 월가에서는 높은 기업가치와 대규모 인프라 투자 부담을 둘러싼 경계감도 커지고 있다. 28일(현지시간) 로이터와 바차트, 벤징가 등 해외 경제매체…"
     }
    ]
   },
@@ -99,6 +99,20 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 AI 칩 불법 이전 의혹…싱가포르 기업 첫 형사 기소",
+     "office": "라디오코리아",
+     "publishedAt": "2026-12-29T04:38:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWi1TdlNBYVVFb1dpRTI4TjlNSDdwZ1gwTWpLZEtLaUdYTDl5QlNvdzM5c1U4QUJKcGliZEFYSnpybnpkWS1ZSUl1cnQ5QkFCVG9sNG9rMVhfeTR3T3Z6NGhDZVM?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄",
+     "office": "라디오코리아",
+     "publishedAt": "2026-12-29T03:57:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxcTl2eWFRbFVOYm9GdjRFNkVTZ1E1OGswODNZZEx1aWRTYS05aTQ0N2o3cmwybUdzZTJsUDhUMUE5UE1KU0pKWTM2MGNmU0R2bExGRUp1a3BieXVMMm9EWlZyTDE?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아 공시 지연과 내부통제의 중요성[MT시평/김범준]",
      "office": "머니투데이",
@@ -122,22 +136,6 @@
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863954",
      "lang": "ko",
      "summary": "12월 24일 (로이터) - 도널드 트럼프 미국 대통령은 인공지능(AI) 칩 업계 선두주자인 엔비디아(Nvidia)와 관련된 사건 이후, 중국의 첨단 미국산 컴퓨터 칩 수입에 대한 광범위한 새로운 제한 조치가 자신의 서명 없이도 법으로 발효되도록 허용하겠다고 밝혔으며, 이로써 미국 수출 통제 체계 개편의 길이 열렸다. 이 법안은 의회에 첨단 반도체 수. .."
-    },
-    {
-     "title": "엔비디아 주가 3% 하락, 싱가포르 메가스피드 기소",
-     "office": "FinanceFeeds",
-     "publishedAt": "2026-12-29T00:20:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OVl95dWNuTUZfRXBOdlFHcGRqY0R4VDE0akVqOXNfUEJ5SEc1cGJIZnNvSFI0YmFqTkozTjRxa3NiQWgwTzVjRHVVdnNDeVpnNDN4MmZPaTctTTZ0alRMWFAyTEFOOF9RQkdJQVFLWmtnbi1xOUJNdEdvRQ?oc=5",
-     "lang": "ko",
-     "summary": "엔비디아 주가는 싱가포르가 메가스피드에 1억 6,184만 달러 규모 엔비디아 칩 서버 576대를 불법 이전한 혐의로 기소한 뒤 프리마켓에서 2.92% 하락한 137.69달러를 기록했다."
-    },
-    {
-     "title": "[데이터센터 REPORT ⑥] 엔비디아가 바꾼 산업지도… AI 데이터센터의 새로운 생태계",
-     "office": "https://www.climatepol.com/",
-     "publishedAt": "2026-12-29T00:18:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWlItTFVpQlpNTGlURGN6aG5QSU14WjF0OWdGWEVtMXVWMUtzTHpHbEJEeC1saWZhODc2dXN1QkQ2WENJN0VldW5TdzJpcGJyc2tlXzNYLWE3U21jZjk0U0tFVi1CZU9jWlpxbA?oc=5",
-     "lang": "ko",
-     "summary": "엔비디아의 그래픽처리장치(GPU), SK하이닉스와 삼성전자의 고대역폭메모리(HBM), TSMC의 첨단 반도체 제조기술, 브로드컴의 네트워크 반도체, 버티브의…"
     }
    ]
   },
@@ -147,27 +145,12 @@
    "market": "US",
    "articles": [
     {
-     "title": "[美특징주]모더나, 신장암 백신 임상 불확실성에 주가 8%↓",
-     "office": "이데일리",
-     "publishedAt": "2026-12-29T03:34:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVd3MVVMdWNVTk00RnNkcndPWGtOcWhoSkZVbTdrZXpac2h0WWd3N1psMDN3eWVfQUhfclVSSUYyNTdvMXplMmlqR2QxVjdWOXBZQ2xyOUp6WVJFSmMtSU95N3o2cl9TU1Iyb1hhV1lGVERRbVpfcTRWVlJBUEM2TA?oc=5",
-     "lang": "ko",
-     "summary": "바이오업체 모더나(MRNA)가 개발 중인 신장암 백신의 임상 결과 발표 시점을 둘러싼 불확실성이 부각되며 주가가 급락세다. 28일(현지시간) 인베스팅닷컴에 따르면 TD코웬은 모더나에 대한 투자의견 ‘보유’와 목표가 110달러를 유지했다. ..."
-    },
-    {
      "title": "미국 동부 표준시 기준 오후 12시경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
      "office": "로이터",
      "publishedAt": "2026-12-29T02:00:06+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863986",
      "lang": "ko",
      "summary": "S&P 500 최우수 선수들 변동률 달러 트리(Dollar Tree Inc) +4.1% 허쉬 컴퍼니 +3.4% 타겟 코퍼레이션 +2.5% 달러 제너럴 코퍼레이션 +2.3% 룰루레몬 애슬레티카 주식회사 +2.1% 성적이 가장 저조한 팀들 변동률 모더나(Moderna, Inc.) -8.1% Dell Technologies Inc. -4.2% 코인베이스 글. .."
-    },
-    {
-     "title": "모더나 주가, 오늘 하락하는 이유는?",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-28T23:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNVZVT1dqS290T1VTcHU4N0V0dXhWbGRSTTlhdWxOQUZ0WUZ0QjRMVi1vbEh1MVR0ai0xZGNtSmI2Mmd6c0pQSVcyWUI5UENqaTNmRlNrYlhWZDNVU3dIRFFYai1ZNGtwWVFzVXFPY3JUNzBQamFv?oc=5",
-     "lang": "ko"
     },
     {
      "title": "모더나, 희귀질환·항암 임상 호재…파이퍼샌들러 '비중확대' 유지",
@@ -183,6 +166,22 @@
      "publishedAt": "2026-12-28T17:33:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxdGFJUEdjSXpGOXRhNVNDQzFXM05zM3dsQ2dVYndjeXdtZk1hc3BnSjlVWjRWMDZmazBselpQajFlUFhscW9NSl96dXFCSHFGa2c?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "마크로젠, 모더나 거래 관계 부각에 27% 급등하며 신고가",
+     "office": "데이터투자",
+     "publishedAt": "2026-12-28T14:49:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5eXZaaV9neDFQNVhmZVJqTDVVZ0ljOHM4c2Nlb0JleFltSFBTSTRwV3R6OEswQkItbG1fUG96akU3OVd0YUV6ZzNFSDl0Mk9GWTZWU2J1ellyOFVLSGJ2XzFiSnBNSzJzbS1tdWdZaFBSemM?oc=5",
+     "lang": "ko",
+     "summary": "28일 장중 27% 이상 급등하며 52주 신고가인 2만5250원 기록모더나·아스트라제네카 등 글로벌 제약사 대상 유전체 분석 사업 부각올해 1~9월 NGS 부문 매출 955억 원 달성하며 핵심 수익원 확인마크로젠이 미국 암백신 시장 성장에 따른 수혜 기대감으로 28일 장중 52주…"
+    },
+    {
+     "title": "[특징주] 마크로젠, 美 모더나 암백신 상용화 기대감에 27% 급등",
+     "office": "아주경제",
+     "publishedAt": "2026-12-28T14:48:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1SkR2WFhfSi1IOTFlN2syQzROLWNtTGpqQThfdWZkWWZ3emdrSTU5dXRVNXZudTB2VTM0bG9ldzk0cHdBdkVzSnFWUTFERUd5c2hmLTcwcm1ZUQ?oc=5",
+     "lang": "ko",
+     "summary": "마크로젠이 미국 제약사 모더나의 개인 맞춤형 암백신 상용화 기대감과 유전체 분석 시장 확대 전망에 장중 급등하고 있다. 28일 한국거래소에 따르면 이날 오후 2시 ..."
     }
    ]
   },
@@ -191,6 +190,22 @@
    "code": "005930",
    "market": "KR",
    "articles": [
+    {
+     "title": "[N2포커스] 반토막 난 삼성전자, 배당락 후 반등할까…목표가 27만~53만원",
+     "office": "뉴스투데이",
+     "publishedAt": "2026-12-29T04:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rNmZTUjFtbXd3TWRYdkFpU09YZFNNLVJvZzQwR3hDLVNJbTFLVjFUaFU0R1ZLcEtGSXpkYXdvR0ttNWxtWDB5NkJ5YkRNbzNlSllQclA3WjQyMC1vdlE?oc=5",
+     "lang": "ko",
+     "summary": "연중 고점 대비 주가가 반토막 난 삼성전자가 연말 배당락을 맞으면서 향후 주가 반등 여력에 투자자들의 관심이 쏠리고 있다. 증권가에서는 삼성전자의 실적 둔화 우려가 주가에 상당 부분 반영됐다는 데 공감하면서도 내년 메모리 반도체 업황을…"
+    },
+    {
+     "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학]",
+     "office": "주간조선",
+     "publishedAt": "2026-12-29T04:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/053/0000064228",
+     "lang": "ko",
+     "summary": "반도체 산업에서 광물은 단순한 원자재가 아니다. 반도체 생산의 출발이자 국가 산업경쟁력과 경제 안보를 좌우하는 전략 자산이다. 특히 한국은 삼성전자와 SK하이닉스라는 세계적 반도체 기업을 보유하고 있지만 반도체 제조에 필요한 기초 원료."
+    },
     {
      "title": "삼성전자, 2나노 설계키트 갈아엎었다…TSMC 정조준 '모바일 반격'",
      "office": "한국신용신문",
@@ -201,11 +216,11 @@
     },
     {
      "title": "삼성전자부터 ASML까지…美 대중 규제에 반도체주 약세",
-     "office": "초이스스탁US",
+     "office": "글로벌이코노믹",
      "publishedAt": "2026-12-29T03:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYTjI1UGVPRjN6bHl0WDJlYWFKcVFNdks2ZFA2Vzk5RHQ4M2VfQVpRLWtaNi1sb2Q5UENDcWRGUlFheXZkQ3ItMlR3X2lWUUtkVVNYMTVPYl85OU5SeFdSQjk4cWFQTmc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVh5NUZTcVJQZ1NNN2hfZGFJOFdpYkstel9GbXFZY1VHSE9STTU2ZTBDU2l6N3ExYkFKNXFCRHlRLU84MmVhdllFaWtnU3ItSDgzOERYdkdJSkx5RHMxRlJ3RXF4aXRmQXBBb2J4TkFjanhqRTdTMWJwNHVPUWtNbHRB?oc=5",
      "lang": "ko",
-     "summary": "| 뉴스 - 초이스스탁US|SK하이닉스 3.74%·中 SMIC 5.2% 하락…유럽 증시 강보합에도 ASML 장 초반 1.7% 내려지난 9일(현지시각) 네덜란드 펠트호번에 있는 반도체 장비업체 ASML 건물 ..."
+     "summary": "SK하이닉스 3.74%·中 SMIC 5.2% 하락…유럽 증시 강보합에도 ASML 장 초반 1.7% 내려지난 9일(현지시각) 네덜란드 펠트호번에 있는 반도체 장비업체 ASML 건물 ..."
     },
     {
      "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
@@ -214,22 +229,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
      "lang": "ko",
      "summary": "올해 삼성전자와 SK하이닉스를 집중적으로 사들였던 개인투자자들이 연말 들어 두 종목의 비중을 줄이는 모습을 보이고 있다. 올해 들어 지난 24일까지 두 종목을…"
-    },
-    {
-     "title": "[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM 세계 첫 양산으로 반격",
-     "office": "데일리25",
-     "publishedAt": "2026-12-29T01:29:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iMU44eWpzTDhYbTVpT3pNLWw3bEJHUzl1b3JlN3FIZElOMzVESmNFd0ptRmJUdHlodFhsTGdHSHBlVjZQZVBVdTlhY2J2YWctdzI5S3diaFlTYTdzU0wyeEdNVWFpa3hTU012TEJR?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 내년 고대역폭메모리(HBM) 출하량에서 SK하이닉스를 앞설 수 있다는 전망이 나온 가운데 SK하이닉스가 차세대 제품의 양산 일정을 앞당겼다. …"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 아니었다…올해 580% 넘게 뛴 증시의 숨은 승자들",
-     "office": "데일리25",
-     "publishedAt": "2026-12-29T00:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dUhtSzFpajNoVmhPX0xkZDczTk1zX0s1ZzBNNDlLUTNva2ViZHpidDRFbHNsSEZVTmdVSWVzdHNjUHlpeU9wV3IxaTUxWHBRRU9vWEtYNXB1T2FJcWRDTlVudFVPZU5JRUJlZ0NB?oc=5",
-     "lang": "ko",
-     "summary": "올해 국내 증시에서 삼성전자와 SK하이닉스가 투자자들의 관심을 한몸에 받았지만 수익률 경쟁에서는 인공지능(AI) 산업의 성장을 뒷받침하는 전력설비와 광통신…"
     }
    ]
   },
@@ -239,6 +238,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학]",
+     "office": "주간조선",
+     "publishedAt": "2026-12-29T04:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/053/0000064228",
+     "lang": "ko",
+     "summary": "반도체 산업에서 광물은 단순한 원자재가 아니다. 반도체 생산의 출발이자 국가 산업경쟁력과 경제 안보를 좌우하는 전략 자산이다. 특히 한국은 삼성전자와 SK하이닉스라는 세계적 반도체 기업을 보유하고 있지만 반도체 제조에 필요한 기초 원료."
+    },
+    {
      "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
      "office": "데일리25",
      "publishedAt": "2026-12-29T02:40:00+09:00",
@@ -263,20 +270,12 @@
      "summary": "올해 국내 증시에서 삼성전자와 SK하이닉스가 투자자들의 관심을 한몸에 받았지만 수익률 경쟁에서는 인공지능(AI) 산업의 성장을 뒷받침하는 전력설비와 광통신…"
     },
     {
-     "title": "\"손정의 돈줄 막혔다\"…삼전닉스 '완판 행진'에도 긴장하는 이유",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-29T00:36:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014411021",
+     "title": "SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…\"반도체업계 세계 최초 양산\"",
+     "office": "비즈월드",
+     "publishedAt": "2026-12-28T22:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORmZXR0YzUzdSN3A1UmlFcldsQkk3c2N1NlNnd2VYdjZ6RTJrLUQ3NWozbFVud2JwVzNUNmg2NlNzVU5Md2pIQ1dhQVVxR0hmREUzT1FyRE1aQTQyVFdlNVJQVWNwZkNZZWc?oc=5",
      "lang": "ko",
-     "summary": "손정의(일본명 손 마사요시) 소프트뱅크그룹 회장이 이끄는 초대형 인공지능(AI) 데이터센터 사업에 제동이 걸리면서 삼성전자와 SK하이닉스의 향후 수익성에 영향을 미칠 수 있다는 분석이 나왔다. 신규 발주 경쟁이 약해지면서 메모리 업체들의 가격. .."
-    },
-    {
-     "title": "[기자의 눈] 메모리팹 둘러싼 동상이몽",
-     "office": "서울경제",
-     "publishedAt": "2026-12-28T23:47:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMHZsQkNiWXpsNWFrUjB2eU1VUWV0LTc0S1lSeS1VU19kazZ4MVRZRXFrdlhqVTUyWW9LNzhSQk9iZDNOUWVXVmE0Qmxwc2lwT2fSAVNBVV95cUxNTllYaWtScjNFNEI4aDBxZEx4Z1FMUTVFbWRISU1QSG9GOFNQSmFCV0F4LWhYUFR1bVhXeWlNUFhjTEtPUzZ4V3o4VVZEWmtWNjBMSQ?oc=5",
-     "lang": "ko",
-     "summary": "“청와대와 백악관 눈치도 보지만 무엇보다 공급과잉을 우려하는 시장 눈치가 가장 신경이 쓰이죠. ” 최근 만난 메모리반도체 업계 관계자의 말이다. 삼성전자(005930)와 SK하이닉스(000660)의 내년 합산 영업이익이 1000조 원 안팎에 이를 수 있다는 전망이…"
+     "summary": "SK하이닉스가 7세대 고대역폭메모리인 'HBM4E' 제품 개발을 완료하고 양산을 시작했다. SK하이닉스에 따르면 이 제품은 HBM4E 8단으로 HBM4E 제품 중에서 8단 양산은 세계 반도체 업계에서 이번이 처음이다. AI 인프라 시장 변화에 따라 고객들이 요구하는 HBM 용량과 적층 단수가 32Gb(기가비트) D램 단품 칩 8개를 적층한 HBM4E 8단 32GB(기가바이트) 제품 중심으로 재편됨에 따라 개발이 이뤄졌다."
     }
    ]
   },
@@ -286,6 +285,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[여의도 투자본부 2부] LS에코에너지 vs 흥구석유 vs 멜콘 vs 클로봇, 공략법은?",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-29T00:12:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZTAya2xma3A3TTRWWFplNDlCUU9GeU1TbW5UbFBhMXhDUVg3Z094UlZRYVFYaHhCVVE5cUdFblZ3OHI1WVl5dXlxUUdMbEtQVzBGN0VOaFpxdWl1Ul80VElLalZOenhN0gFuQVVfeXFMUGItQUh4NzBzeFVneExDNFQ4RUJwTC1WRDl2VWJQY3VVX3hDajNlZGMzY3hXLTJqMUhCQklhT3VsNU9VTElqRnVnWkVfeksyZ1JYYjVaVHpOQW13dHh5akphek8xUlp4Zy1XaTd6MVE?oc=5",
+     "lang": "ko",
+     "summary": "▶ 진행 - 이수연 앵커 ▶ 출연 - 임광빈 MTNW 어드바이저 좋은정보 MTNW 어드바이저 황민혁 MTNW 어드바이저 ▶▶▶ 마스터의 전략 임광빈 관심주 ① LS에코에너지 - 미중 갈등 속 희토류 사업 부각 - AI DC 전력 인프라· 초고압 케이블 수출 확대 - 목표가 70,000원 / 손절가 44,000원 임광빈 관심주 ② 흥구석유 - 미국· 쿠바, 지정학적 긴장 고조 - 국제유가 상승 변수 부각 - 목표가 15,000원 / 손절가 9,500원 ▶▶▶ 세 가지 시선 좋은정보 관심주…"
+    },
+    {
      "title": "클로봇, 보스턴다이내믹스 '스팟' 통합 파트너 자격 갱신",
      "office": "지디넷코리아",
      "publishedAt": "2026-12-28T17:05:00+09:00",
@@ -294,12 +301,27 @@
      "summary": "지능형 로봇 서비스 기업 클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟' 공인 시스템 통합 파트너(Certified Integrator) 자격을 갱신했다. 클로봇은 지난해에 이어 2년 연속 파트너 인증을 획득했다고 28일 밝혔다. 양사는 2027년에도 기술, 사업."
     },
     {
-     "title": "미래에셋證 “클로봇, 종합 로봇 솔루션 기업 전환…DLS 실적 반영 본...",
-     "office": "이데일리",
-     "publishedAt": "2026-12-14T17:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006425137",
+     "title": "클로봇, 보스턴다이내믹스 ‘스팟’ 공인 시스템 통합 파트너 자격 갱신",
+     "office": "데이터넷",
+     "publishedAt": "2026-12-28T15:19:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeWhmRDJpd1E0WVJkOVppelMyczVudlRCQ1ZnbUFjVTM1TzBKNmZMTjRZcDNUQTBmcUtmbGUwTnlmdEtZTXN1NW1CS1dzcGFhWjI1dWVBbF9rX3I5WFdsN2VIOWhpd2pBbG9ESw?oc=5",
      "lang": "ko",
-     "summary": "클로봇(466100)이 두산로지스틱스솔루션(DLS) 인수를 계기로 로봇 운영 소프트웨어 기업에서 물류자동화 시스템 설계·구축·운영까지 아우르는 종합 로봇 솔루션 기업으로 사업 영역을 확대하고 있다는 증권가 분석이 나왔다. 클로봇 CI.(사진. .."
+     "summary": "지능형 로봇 서비스 전문기업 클로봇은 보스턴다이내믹스의 사족보행 로봇 ‘스팟(Spot)’에 대한 공인 시스템 통합 파트너 자격을 갱신했다고 밝혔다."
+    },
+    {
+     "title": "클로봇, 보스턴다이내믹스 스팟 통합 파트너 2년 연속 인증",
+     "office": "마켓인",
+     "publishedAt": "2026-12-28T15:17:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaGdYbjczVmRnNmZOSG82TGlaem1EUHhXVlUtcDdNN25GZ2xLWW5GaHE1eGU0eE82V0F2b29CZDd6dnkyQVhsajVfbjJEWlRiLXd4bWNGMzkyWk1tVjdBVWkyQjNRZlFqUkFnZDlQWW82d1U?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "클로봇, 보스턴다이내믹스 시스템 통합 파트너 2년 연속 인증",
+     "office": "전자신문",
+     "publishedAt": "2026-12-28T14:21:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NV3BMN1ozSmw4a3p5eU5BVjRuV0Q1YS15bUxsNHZhTzBpY3R4TnFkLXUzUy1yUHF3eE0yZFV5UTNoT0l0VGVyZnF5dklQZw?oc=5",
+     "lang": "ko",
+     "summary": "클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟(Spot)'에 대한 공인 시스템 통합 파트너(Certified Integrator) 자격을 2년 연속 획득했다. 양사는 2021년부터 협력해 왔으며 2024년 전략적 파트너십을 체결했다. 클로봇은 같은 해 보스턴다이내믹스 글로벌 파트너 프로그램 최고 등급인 플래티넘을 획득하고 국내 최초로 공식 인증 수리를 수행했다."
     }
    ]
   },
@@ -400,6 +422,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
+     "office": "데일리팜",
+     "publishedAt": "2026-12-29T03:45:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "셀트리온, ‘트룩시마’ 日 품목허가 획득",
      "office": "비즈트리뷴",
      "publishedAt": "2026-12-28T22:24:16+09:00",
@@ -430,14 +459,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JaTlhSTRXSTVXUzJMUzlwWkFHLUlDOTlhRkkwZ1hOX3luaW1sUDktekpWQ3VNTWJsZ1VNNmpGbzBXLVplVUFUM0w3cmtpaHBLM3FmTnRfVDBpenJNRUpRRFE2WmI?oc=5",
      "lang": "ko",
      "summary": "■ 셀트리온, 트룩시마 일본 품목허가 획득 셀트리온이 리툭시맙 바이오시밀러 트룩시마의 일본 품목허가를 획득했다. 회사는 허가에 따라 일본 시장에서 제품 포트폴리오를 확대할 계획이다. ■ 케이메디허브·바스젠바이오, 탈모 신약개발 협력 케이메디허브 신약개발지원센터와 바스젠바이오가 안드로겐성 탈모 치료제 공동연구 및 기술교류를 위한 업무협약을 체결했다."
-    },
-    {
-     "title": "고형암에 혈액암까지…셀트리온, 日 항암제시장 확장",
-     "office": "서울경제",
-     "publishedAt": "2026-12-28T17:55:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80RENhVzMxRTJmSzFJbERzUWstQXRKMHhPQjREcl9aV2p1TnNqNGw2YnFhdDVNcTAtSW1jYlFQbXh4ckFwYjFhWUtHZWxmRXV3RmfSAVNBVV95cUxOYjdqdlU2TDJ1QnlRMzBYZHhvRlVYMGpBQUVZSk1KN2ktcWdxd2N6dXRSSHlsR1dFT256dTN3blpFS2lwSlVJRVlIbXBoenhYdWswMA?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온(068270)이 일본에서 유방암·대장암 등 고형암에 이어 혈액암까지 항암제 사업 영역을 확대한다. 기존 고형암 치료제로 확보한 시장 지배력을 바탕으로 현지 혈액암 치료제 시장 공략에 속도를 낼 방침이다. 셀트리온은 일본 후생노동성으로부터 혈액암 치료제…"
     }
    ]
   }
