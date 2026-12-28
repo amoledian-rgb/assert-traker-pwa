@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:16:38+09:00",
+ "updatedAt": "2026-12-28T09:45:44+09:00",
  "count": 119,
  "dates": {
   "2026-07-14": {
@@ -42524,22 +42524,22 @@
    }
   },
   "2026-12-28": {
-   "fx": 1335.6,
+   "fx": 1335.5,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 180800
+     "price": 181000
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 155900
+     "price": 156100
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 29690
+     "price": 29630
     },
     "SK하이닉스": {
      "code": "000660",
@@ -42549,47 +42549,47 @@
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 13330
+     "price": 13305
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 21740
+     "price": 21715
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
      "cur": "KRW",
-     "price": 8425
+     "price": 8440
     },
     "TIGER 기술이전바이오": {
      "code": "0168K0",
      "cur": "KRW",
-     "price": 5695
+     "price": 5755
     },
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 7270
+     "price": 7290
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 29795
+     "price": 30075
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 12015
+     "price": 12010
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 5780
+     "price": 5790
     },
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 923500
+     "price": 929000
     },
     "NVDA": {
      "code": "NVDA.O",
@@ -42624,17 +42624,17 @@
     "KODEX 반도체": {
      "code": "091160",
      "cur": "KRW",
-     "price": 87655
+     "price": 87535
     },
     "RISE 삼성전자SK하이닉스채권혼합50": {
      "code": "0162Z0",
      "cur": "KRW",
-     "price": 11375
+     "price": 11365
     },
     "TIGER 반도체TOP10": {
      "code": "396500",
      "cur": "KRW",
-     "price": 24875
+     "price": 24865
     },
     "TLT": {
      "code": "TLT.O",
@@ -42644,12 +42644,12 @@
     "엔키화이트햇": {
      "code": "0091L0",
      "cur": "KRW",
-     "price": 105100
+     "price": 102500
     },
     "제논": {
      "code": "0158J0",
      "cur": "KRW",
-     "price": 28300
+     "price": 27850
     }
    }
   }
