@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T19:16:05+09:00",
- "count": 50,
+ "updatedAt": "2026-12-28T20:16:06+09:00",
+ "count": 45,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,38 +52,17 @@
    "market": "US",
    "articles": [
     {
-     "title": "'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-28T18:11:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZNmZlWjBjaGlCb2hpZEtQaWNfVUJWanZtRG51aFpPeExGZ1NjOUJFU0lBaUJHUHZSX0trcEdFUUdBcGdmcnZZTEF0eG0yM0dINmpQZWxkdGpfMkRTNlVCWE85RzFoMlE4UVE?oc=5",
+     "title": "US AI 관련주 하락, ‘산타 랠리’ 기대에 먹구름",
+     "office": "로이터",
+     "publishedAt": "2026-12-28T19:17:19+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863468",
      "lang": "ko"
     },
     {
-     "title": "서울대 교수 연구실에서 클로드 사용이 중단된 까닭?…\"앤트로픽 신뢰 훼손\"",
-     "office": "머니앤로",
-     "publishedAt": "2026-12-28T18:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETElKZ19KRWlrS0lVMDNidU1EWFJ0cWVBSTRPZmkzMThKZWwyRnZ3RmdOWGtrVjJLQmNsZWxKbUJua0xpMUNTWjdDUWRyMmN6VGVPQ2xVS3dzRWFmOVZPTG5Tbl9pNVlzeGhlQg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽 1.5조 담은 AI ETF, 수익률 상위권 휩쓸어",
-     "office": "서울경제",
-     "publishedAt": "2026-12-28T18:03:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MOUtYdnlFa0p6OThwdEZWa18zdnFOajUyaDdMSUZtTHBwTVRvaGlTMzlRdHk2bVctM0VFWk5rRTFiSHFkRFVMMmFGVlVTNlJ4ZUHSAVNBVV95cUxQWWRiYjFUZmM3ei1hSHhieEJZY25YRGJPOC1wNG1JU0dPSlFKc0RpNHRwSkxwQkdrVDBOdGVGcF85bU5mdTR1VVlUb3ViNzd0eGV6aw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "젠슨 황, 사회의 반격, 자본의 질주... 2026년, AI는 권력이 됐다",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-28T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcldJMlprckpyRW8wa0dEWXBBS2FZVVIwam5jdVVsREltT0dRem5Ra2R5ZWJDYzR0MUwxa3c4N1dPSENmR0ZHaldHWDI0by1DS0pmd1pRczZtUXZkNnRCcHE4LThVUXdHSXVpenVQVy1HTHN1VUNiV3U1cHAxc3VtcE4yQVprQQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-28T17:56:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SUTU2SEdnMXc3UkdVaXhrRm1idmloZHJja2NQRTJ6Z19qQkhHMXJpMkJNOU05SjdfTkd4U0xVdVo3SmZWQ09wUzhJZFVFS1dYcDM0dEN5S01ZVXJ6azlaMDJVRGEtdi1EREE?oc=5",
+     "title": "2026년 12월 23일 오후 2시 45분(미국 동부 표준시) 기준 나스닥 상승률 및 하락률 상위·하위 종목",
+     "office": "로이터",
+     "publishedAt": "2026-12-24T04:45:05+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2861472",
      "lang": "ko"
     }
    ]
@@ -93,6 +72,20 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "US, 반도체 수출 통제 법안 우려로 반도체주 하락",
+     "office": "로이터",
+     "publishedAt": "2026-12-28T19:11:43+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863456",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아 42%↓vs 발레로 2배↑…가치주, ‘닷컴 이후 최대’ 역습 [마켓무버]",
+     "office": "서울경제",
+     "publishedAt": "2026-12-28T18:56:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBha1ZBWlZ0SUpVOTR5Nk8wOENLYWVwbkRBNHJyNFV6MlA5TkVLS0k2SW1JUHFXM3FfbXZMZjQ3Tk1YMHhTMjhwZXZmTkg1R0pvRGfSAVNBVV95cUxQTGtaclJtXy1RdkZHSnpYalE2ckd3UGdrQ1pDNzRLaDdQNWpyTWduVFQ4SDlZaDBEcmlfWHFZSjR4UzVLV1J5ZlJYMk0wbi01LTRnYw?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아와 자체 AI 개발… 포티투닷, 2028년 자율주행 기능 양산 목표",
      "office": "오토뷰",
@@ -112,20 +105,6 @@
      "office": "FinanceFeeds",
      "publishedAt": "2026-12-28T18:10:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nN0ZMa3hMQWdnU2VwYkpYaWtCQXNlcVpkVHJOclhnd0NEVlBVbUtkdFQ3eDFWZzBCcWJJN2ttWTJ3Skcxb2U4dDNsaEdLeURyMGtQQTVWR29rZzcycjd2NHlHam5zRGVF?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "두산로보틱스, CES서 AI 로봇 솔루션 공개…엔비디아 피지컬AI 접목",
-     "office": "뉴스락",
-     "publishedAt": "2026-12-28T17:50:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vc0Qycmlkc0VNa3Z1SGNqSm9EZVRIU2lVYkNXQ2FvdWxjRkFJUUcwUUNPeGhFMjJLRTZzUThKYjc4QVdLTWZWWUh4ZlZkWWVYT2dwSExKR1MyUV9lRTlmVUdKajNpelpJQlY1Zg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 신용등급 '강등'…韓 AI 인프라 기업 자금조달 시험대",
-     "office": "블로터",
-     "publishedAt": "2026-12-28T17:44:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDN1FnZ3ViZVpKZU5VaVlZQWQ5NnlhNkVTTVU5cDdvNUV0dUEzcXI3NFpLYWNNMHk3cEFPcHRZV1lVd3dDb29pRHFucXRqM29kS1BMTld5WG9xNXIzWnY3dXV6S1JmT0Vl0gFsQVVfeXFMT05JM1pYWm1qc19Jek1GLVhoc2ctUlRGeWdzTnFlTm1yb3BsVndKNGZPSmhyNm5fVEpQa3NZMkhndjI3MWdSRV9WWW9NcDRDOGlabVR5N2ZmM2xYbGhMdTNQNjJLbnJUYmcxZjQ2?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,38 +157,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "'美中 칩워' 불똥 튄 K칩…中 공장 장비 반입 촉각",
-     "office": "이데일리",
-     "publishedAt": "2026-12-28T19:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006431862",
+     "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
+     "office": "한국경제",
+     "publishedAt": "2026-12-28T20:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005370669",
      "lang": "ko"
     },
     {
-     "title": "삼성전자 새해 ‘세일페스타’",
-     "office": "국제신문",
-     "publishedAt": "2026-12-28T18:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXlkQ1ZnWV9pcUNmdjlrNXR3Q0tKS2xkUE1Za0lKRmFmUTJwVEtoUnpMLTJBeTNkYUFfUF9qWHRsaTdvWS1Pc0Z2Q0pQTF85TElqLVZqRU9xeHdkZE9TX1IxT1hJX19UdFhBei1PaVk2VTF0RVlkMXVTOE0xdWc0QXpoaVRQb19aNXg0?oc=5",
+     "title": "\"37만전자 간다더니\"…여의도 삼성전자 목표가 하향에 개미 '술렁' [종...",
+     "office": "한국경제",
+     "publishedAt": "2026-12-28T20:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005370667",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, ‘2027 삼성전자 세일 페스타’ 진행",
-     "office": "충청매일",
-     "publishedAt": "2026-12-28T18:45:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oY3JTNnIwbDl6Y2tXN0lLOWlhOExteEszeUJiMWsyYUg0cUwzNFNxV0o5LU1xMjV1Q3dhRjVqaHpDMHJibkh6MTdMNlBvMFVEdmlGM2NueDM5dUUtS0xjTHcxX2psTDV0RXc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자, 개인정보 유출에 시스템 인증서 15개 삭제…협력사 보안 실사",
-     "office": "뉴스저널리즘",
-     "publishedAt": "2026-12-28T18:34:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZGgtUWxQVEQzcmxZMzBXclVkd1ZCekJxRUtsbWhCWkpZM0RsSFUxdlZ4WmZBMWVnOFoyNUpxZUl3bXN4ZHhsNFRoWXNqRGYzcmxIemo2aFNyRlhYMXFKWWxoelNDMnplZTNv?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "원자잿값 상승·중국 약진에…삼성·LG 가전, 수익성 강화 고군분투",
-     "office": "한겨레",
-     "publishedAt": "2026-12-28T18:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pb1lRNTVyTDk0WVhuTEVNaW0xM3NzcUVTX0dDTDZDODlvRFRpbmwtcml2VFh1OC1CV1pFQ1Z3Z0J3NWNOUy1jWGxBVGFEMWY4a1RmOFR2Y3BEakY2djJIMDUtTlZsalZuR2c?oc=5",
+     "title": "떠난 외국인 돌아올까…삼성전자 주주환원에 쏠린 눈",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-28T19:50:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014410876",
      "lang": "ko"
     }
    ]
@@ -220,10 +185,24 @@
    "market": "KR",
    "articles": [
     {
-     "title": "'美中 칩워' 불똥 튄 K칩…中 공장 장비 반입 촉각",
-     "office": "이데일리",
-     "publishedAt": "2026-12-28T19:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006431862",
+     "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
+     "office": "한국경제",
+     "publishedAt": "2026-12-28T20:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005370669",
+     "lang": "ko"
+    },
+    {
+     "title": "中, SK하이닉스 기술력 치켜세우더니…한국에 손 내민 속내는",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-28T19:21:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277766",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 주가 동반 하락에 공매도 증가…잔고는 얼마나 줄었나",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-28T19:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTkpTb0xhZXZfWHhHbWZaZnZlZW5iZ3RZSzQ5NEhKcjhDalFuV2ZsM2JMZEpjdFQ2LWFVY3FZeUtZNUJONS00bG9oQkQ3ZFp0MlhZOVlTZTVrMHdfeHFXUmZRUmVFUWxycExvdDRhTkxwdw?oc=5",
      "lang": "ko"
     },
     {
@@ -234,24 +213,10 @@
      "lang": "ko"
     },
     {
-     "title": "‘주주환원 200조 시대’ 삼전닉스 112조 쐈다 [주주환원 200조 시대]",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-28T18:05:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZVlNTGFsbVdqQUwtVzhJcW83VUFQaVk1bkZOUk5hQmxxSWNpXzdwTGx5aUNqRVlSbURsejhFd0JDT0pHN3VlaW9Ublg1WkhpTGxsem1XUC1vdw?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남에 새 둥지",
      "office": "메디컬투데이",
      "publishedAt": "2026-12-28T17:54:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2X0hGdW5jd211aV9XTXpTVTFqVzJGelFsZjA0T2hlclMtczZoeWZyR2lZLU5ld2s3aUdUVEVfZmdUdXdTQnNKRTBuYjN3UDJKZnBZMVlQekhDejRpdXhFM2hwY2tENnM1NFdYUw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-28T17:38:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hV3RxaFRteGxYLXg2VWhxUFFkYnhnY1lvZVA1Q2w4QnZDcVYzMEE3Y2hmVVhMa3hvY1RVeTF1SGx5NWF0MmtPY0RidzZTV0pya1BUc0c2MGdPUQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -277,23 +242,23 @@
     },
     {
      "title": "클로봇, 보스턴다이내믹스 스팟 통합 파트너 2년 연속 인증",
-     "office": "마켓인",
-     "publishedAt": "2026-12-28T15:17:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaGdYbjczVmRnNmZOSG82TGlaem1EUHhXVlUtcDdNN25GZ2xLWW5GaHE1eGU0eE82V0F2b29CZDd6dnkyQVhsajVfbjJEWlRiLXd4bWNGMzkyWk1tVjdBVWkyQjNRZlFqUkFnZDlQWW82d1U?oc=5",
+     "office": "이데일리",
+     "publishedAt": "2026-12-28T15:18:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431705",
      "lang": "ko"
     },
     {
      "title": "클로봇, 보스턴다이내믹스 시스템 통합 파트너 2년 연속 인증",
      "office": "전자신문",
-     "publishedAt": "2026-12-28T14:22:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003501388",
+     "publishedAt": "2026-12-28T14:21:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NV3BMN1ozSmw4a3p5eU5BVjRuV0Q1YS15bUxsNHZhTzBpY3R4TnFkLXUzUy1yUHF3eE0yZFV5UTNoT0l0VGVyZnF5dklQZw?oc=5",
      "lang": "ko"
     },
     {
      "title": "클로봇, 보스턴다이내믹스 '스팟' 파트너 2년 연속 인증",
      "office": "한스경제",
      "publishedAt": "2026-12-28T14:20:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQQmpzcGRVVVd2Q0ZObF8zNFJMUnRFZlNEZVlXRGNablA2RWhiR3BLQTBSZFNBdXhEQW5XdHJBZzhUaUtZQVJ6S0pFV1MwcWJaS2xwTDBUM2EtRmx0Wl8tZEo3MnFCMVNzQlh3bdIBb0FVX3lxTE1od1VIaEdaNjh1SC1LNHA2ZU9ZWE1adkdtdW9qMTk2TjU0Q2xTdmEzZ09OUDlqX1E2X0xCNk9QcmktVUZaVHlFSWpHeEczUHZKQkNJLWVZSXh5ZmVHcDd0WTFjYXo2OWhsWk1xYWJ4VQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14M1dOV2xSTjhvUXdfXzJrZjJXYUNVVEd3cjFLdDNPQ3liZ19wN0hEMzQ4UUY5ZXZXYXYteTBaX3BEZDcyUGRxVUpITVV0SjVJSFdyaGtrOGR0RlZZZUsxN3N3NTRFMW94bmpn0gFvQVVfeXFMTWh3VUhoR1o2OHVILUs0cDZlT1lYTVp2R211b2oxOTZONTRDbFN2YTNnT05QOWpfUTZfTEI2T1ByaS1VRlpUeUVJakd4RzNQdkpCQ0ktZVlJeHlmZUdwN3RZMWNhejY5aGxaTXFhYnhV?oc=5",
      "lang": "ko"
     }
    ]
