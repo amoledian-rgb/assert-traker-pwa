@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T16:15:56+09:00",
- "count": 34,
+ "updatedAt": "2026-12-28T17:15:59+09:00",
+ "count": 43,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,27 @@
    "market": "US",
    "articles": [
     {
+     "title": "월요일 주목해야 할 주식: 메타, 앤트로픽 등 5종목",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-28T16:56:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOYmROQi0zdlNiRlppODlhbWR4RHBOU2lHZGYwckVJTEVGUEZQbFpyVXdjRFhnaVotcGZHLVhYbzZfN2lFLTZyM3dKX2ZYQlV3OTI0R2RvZllSRXVYWkxzbi00aTkwdVJ0VVJjelNEekVMQTdTYWoxNHpMOUM3UEtOZjFOWkVtMXNUc3dHN0xCeHVsRWtqdFhIcTFhRWdMYk1QUnpoYUFoRDhiQ2Z3R3FTd0k4RVJyTjMzY19xZ2pFSmVVa29TU3YzTHlqN05VY0tHTjBnR3VmRFpKZFROanFIWW0tQ1ozRmpWWThvYmlxWHZVSU9ZdXAyaVd3T1I1QkxBUDJfcnBfM3FqMUN0NEtnLXFWZk1aVVFDbVlfTVZCSmQxYWphZU5lV3BYMjNyRmZzSWtRQkl0ZlJIenNLMmFKZ3F0OA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽 선물, 숏 주소 61.7%…대형 보유액은 롱 우위",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-28T16:26:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzdjdLRy1vdlAwenBsd1pxSU1oQzNwXzlfQWFXTXA3QllSZE1hbzhsQXBUSnlZemZ6TEVWQmNMY25hYmdCbDJFcWVsb1E4NVk2RWFOb1h6akVfWEtfYVlDctIBZkFVX3lxTE5QVV85dnZEallrUmM1RkVsQjl3bTlsR0lTdFJyVmk3ZFlacVBCdVhnSTM0MHZkUUV5OURmT3NKZEJnZ2xBa2hyeUpGRXdsVmdOb0tfeXVnWlJZMnNRWHdzUkJxQzNUQQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "데이비드 색스 “앤트로픽은 가장 위험한 초지능 기업”···에픽게임즈 CEO도 AI 통제 위험 경고",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-28T16:25:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNTkRVbGk4MEdnaHdpa2cxQ1NHZk5nUDc4TUpWWjh4S0c0S1RnUnF6aUNXdEFhZjdFX0V2b1ZDcGpzc1JiVkdyUl9kbEhUMFZ6N2t2V05pUHZnMnlvTGFWczFudUw4X09yOXlRWnVQUlJqZHVGQk42QXg5UGQyX0R4d0pXZEVUd1B3YlBLTUpxR1doeXFQQzZMc1hKZWx1MHY4bng5eUowT0NocHg5c0liSFdDeUR5YWRwXzNfVG9kS2dfOFhMeGk3RGRETGdPY3oyOE9rcS1zQlVJQkpEbjNtYWw4c0tyRk5HX3ZySFRDdnU5M05Sd0xtWEFYZUFjMm1UaXNCcDNXZGdiNHhvRURBRGs0QVdlbG5rSDNFc1BNMzQwemlDM2JXTTlVQU84NW81NjBWNEppWi1xQ08zZHlqSVc5RVlPVGNOdlpVTGxrN2oxQkU?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원",
      "office": "AI타임스",
      "publishedAt": "2026-12-28T16:06:53+09:00",
@@ -64,27 +85,6 @@
      "publishedAt": "2026-12-28T15:52:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1maXkwQUp4NXl1Z1RPMDhlajRVNWE0MXkybHhxNUF4YXJPcUF6bjEydW5LZ0V5eEx4azlWZlFmWkdWUkQ5UkUzMEx1bG1ydnRXYldUWQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "'클로드' PC 앱서 비공개 기기 정보 수집…앤트로픽 \"시험이었고 지금은 껐다\"",
-     "office": "아주경제",
-     "publishedAt": "2026-12-28T15:38:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQkJtcG9aV1RjMzA1SnVGdml5TURIYW56VGhjejhvX094X2xGWlNHWG0xdF9va21ETGhieXVFWklPUjBBREFnSVZSWVU3a0duRGpOV2pQdFFaZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "58년간 아무도 몰랐다…AI가 찾아낸 中 핵실험 흔적",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-28T14:50:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HaDJnZW5zS09oRlMyOUNXQ2NGb1d1S1gzYWd6ZXFEZmdkeFE4aFFMeEhHamlxOWZnVFhsaVZ3aTd2TzE0cl9nZ2VtQ1VEaUhGUWlJel9n?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "챗GPT 나오기 전 앤트로픽 찍었다…그가 주목한 다음 AI 투자처 [fn이사람]",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-28T14:45:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzT2lHSnQ3bldqWTdnYVl5bzc2N0FVcnJncm8tSnpUVExfWl9jaHpTNzYzbFlhUjlDVzYzT0hvNHRtSVVKMFJWQjNWaUVuczE3eHRKYWp1NTdpZw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -94,38 +94,38 @@
    "market": "US",
    "articles": [
     {
-     "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
+     "title": "엔비디아·아마존도 찾는다…AI 추론비용 깎는 노타",
      "office": "머니투데이",
-     "publishedAt": "2026-12-28T16:05:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmSnEyVnpZcjM4V2p6enpYVDFDSGhVajRzWnVpTEV0R3liUTA2VEJuQzFfYWxjYXF2TEs1TFM2aWFVekVhbmoxV3BpS2pSOWxBNGlVWTd0WVVEa3VPS1pFcnhoc0Mwa2U10gFuQVVfeXFMTU9MekdnNWxxYTBCYzFKbTQ1UUZjc2U5a2RHYnlXQ1NyT3oyYmFKamczNmtkMDduWnIyY1NmbFlreXNfVlRfbXk4SVIwdWhUR1J0WTUzQ3B6QzFYTFhuQlFEVUhQYnI3UFZsdWFrM2c?oc=5",
+     "publishedAt": "2026-12-28T17:05:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hQjI5a1p4WVdjZTN2UDNQNVlpTFVoVjZSSTFNQmZwTl8tVTRyUnM5SjFoQkpzc0h1Nk93TG9Ba0tQRnNmTzg2YWUzNzRrM0U3YjBteS01VkJ1V1Y3eUIxOVpUdkh2Rk5p0gFuQVVfeXFMTXIzNE9CMEVtVlZZNkZUMHB2S1FqRnFMX3FQbE9sb2ZXUHpGdjExWnlmX2FDNVRpQ01TUzc2S2FNTDFZWm8xU1JwUFplYTlUSko4QXpDTTZicm9XNkdhR01SVWZTSlM4X3IwTk1hYWc?oc=5",
      "lang": "ko"
     },
     {
-     "title": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 기소",
-     "office": "연합뉴스",
-     "publishedAt": "2026-12-28T16:05:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOS1YaXhaQTRjR2s3X0VhdnVndS13OEVqSW1PSjk4U3U4ME1QR3gzZmVLazA0UTJzeURyQzhiYVUxUldIc25DeVhPV2tmRkVmdWpVb2lHOWR2cm_SAWBBVV95cUxOYUMxUXAyMjBneW8wTko1cmxEbTVYcS1UNjI3SGw5THpLLVNXc1YwOUVNMUFjUXppa3lOZjROa01XcGFXX0lJdHVZeWxuZmJXWWxWNWJZR1BoX2QzcWdmNDg?oc=5",
+     "title": "中 기업이 美서 빌려 쓰는 AI칩 ‘8만 개’…엔비디아 안방 매출도 비상 [김주완의 글로벌머니 X파일]",
+     "office": "한국경제",
+     "publishedAt": "2026-12-28T17:00:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXcWhaU1d6YUxXTWw0QnJ6OTllS1dSN1pWb08wT0RCd3c2T2xBcEstdnEwQlowaDRIZEQxWUd6emhhejN6WTVSOEVMSkRPRk10OUcyTU51UTl4QQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "엔비디아 칩 중국 밀반출 의혹…싱가포르, 메가스피드 첫 기소 국가",
-     "office": "아주경제",
-     "publishedAt": "2026-12-28T15:50:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVelN1QWZrREhzT0ZqZmY3dy1sMG1VU0ZNX256emwxV0t5SU02UlpILTR1S19ONmlOWEE1U0t6a1REMnpzNUxvUnQxN1FuSlhkc3NQQUJ1bkJGZw?oc=5",
+     "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+     "office": "데일리25",
+     "publishedAt": "2026-12-28T16:56:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
      "lang": "ko"
     },
     {
-     "title": "두산로보틱스, CES서 '에이전틱 샌딩' 공개…엔비디아 피지컬 AI 접목",
-     "office": "연합인포맥스",
-     "publishedAt": "2026-12-28T15:49:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9abk5KbkljS09KdUJkZUNpZHVzOTUxOUE3cENrQlBFOXFVZ3dhakd2VGFXcXlyZkhDeVlBbXZHMzFoNndLZmhLVnQ1VEtKMzEycU5vdGt0VjZVeHdQN0h2eUlpOE5lb3NmNDZvS0s1dTg?oc=5",
+     "title": "엔비디아 AI 서버 576대 불법 이전 의혹…싱가포르, 메가스피드 기소",
+     "office": "중앙이코노미뉴스",
+     "publishedAt": "2026-12-28T16:33:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GZi1UY2VYVU1NVXBGYlhQWGF3azdyVDZ3QU5yRFg3Q2xkRUlmRmRhSVR3aVR5SmY3Tm5WaXdFTnd2X3c3cWd0YnFUWVpmYWgwSUZYTWJIejZSNUVBYm1RWGl0ajdjY3ZJeTFNTGw0czZIZw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "인텔, GPU 한 장으로 초당 2000토큰 처리...엔비디아 독주에 도전",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-28T15:43:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaWnFEUTNFS0xkN3dDbUtjU2RtM0ZodlhfRDdxUFZPckp5YW9DX05EMndJYWF1eTFlSjg1dU1EMVRRVlVXZ05BLXhNZzdhWGZjSEZLX0tVa2dKMTB0SXQ3WVJscFE4RGxfVEE?oc=5",
+     "title": "한국 시장용 엔비디아 그래픽카드, 美 제재 뚫고 中으로…선전 전자상가서 유통 포착",
+     "office": "전자신문",
+     "publishedAt": "2026-12-28T16:29:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfOGprS0Y5ZnJGZWxkenp3OF9LbFVyOFpmNGQtaG1MN3RLV0xFakREMGprNDB0WXA5RE5iNWVTcHgwNjE4U3lUT0NCUVctQQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -178,38 +178,10 @@
    "market": "KR",
    "articles": [
     {
-     "title": "美 대중 반도체 수출규제에 삼성전자·SK하이닉스 약세…코스피 5140선...",
-     "office": "헤럴드경제",
-     "publishedAt": "2026-12-28T16:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/016/0002742410",
-     "lang": "ko"
-    },
-    {
-     "title": "코스피 2%대 하락 마감‥삼전닉스 동반 하락",
-     "office": "MBC",
-     "publishedAt": "2026-12-28T16:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/214/0001544851",
-     "lang": "ko"
-    },
-    {
-     "title": "[포토뉴스] 삼성전자, ‘2027 세일 페스타’ 진행",
-     "office": "CNB뉴스",
-     "publishedAt": "2026-12-28T16:03:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02TlRid1BSYXZDSmt2SENPZ3QzaHlUZXpRYlo1TThBYXVoY25ic0s2MG1DNmtPVlNKMEJEalpNSVc0NnJmTXVrTi04ckcwYVNqcENwWkVmVGxqZ2FacThRZTRCa04wcDNya244?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "이원진 삼성전자 사장 “‘에이전틱 AI, TV 역할 새롭게 정의할 것”",
-     "office": "문화일보",
-     "publishedAt": "2026-12-28T15:51:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pSWlWYjczX25BNUJMRjJVRjFURmh3RW5JdDNWbWpYYTNjSEM4Nm1HaG5HVTRPWlRJc1pSd0VtSzBUb25MVkFpdWlrQzg1TDBU?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 “에이전틱 AI, TV 재정의”…초개인화 TV 비전 제시",
-     "office": "경향신문",
-     "publishedAt": "2026-12-28T15:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5ZnBoUmNpODFOTEd2bjFtVXp0TGdIQ21XcFI4QlQ1R0tiWFBDNzZ0Q2lYTVlpamswUDdjR1I3Wml1VmxVaWVCTEsyYVFGQ2JSYWFNQXNTVjlMUdIBX0FVX3lxTE04SkdxaEUtaXl0Z3M2Ml8yeUI5T1haOHIzWUw2SUJRQXkyZFNRb05sSjMzVjFubXB6WWhzZjk4dVdWbGNxcEh1MjVSaURxa1RWcWw5QXVyUFItWnBaV2hj?oc=5",
+     "title": "삼전·SK하닉, 美 쿠바 공습 소식에 애프터마켓서도↓",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-28T17:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014410660",
      "lang": "ko"
     }
    ]
@@ -220,17 +192,17 @@
    "market": "KR",
    "articles": [
     {
-     "title": "美 대중 반도체 수출규제에 삼성전자·SK하이닉스 약세…코스피 5140선...",
-     "office": "헤럴드경제",
-     "publishedAt": "2026-12-28T16:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/016/0002742410",
+     "title": "삼전·SK하닉, 美 쿠바 공습 소식에 애프터마켓서도↓",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-28T17:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014410660",
      "lang": "ko"
     },
     {
-     "title": "코스피 2%대 하락 마감‥삼전닉스 동반 하락",
-     "office": "MBC",
-     "publishedAt": "2026-12-28T16:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/214/0001544851",
+     "title": "반도체 규제 강화 우려…코스피 2.05% 하락 마감·코스닥은 강보합",
+     "office": "KBS",
+     "publishedAt": "2026-12-28T16:55:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/056/0012321407",
      "lang": "ko"
     }
    ]
@@ -241,17 +213,38 @@
    "market": "KR",
    "articles": [
     {
+     "title": "클로봇, 보스턴다이내믹스 '스팟' 통합 파트너 자격 갱신",
+     "office": "지디넷코리아",
+     "publishedAt": "2026-12-28T17:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/092/0002451164",
+     "lang": "ko"
+    },
+    {
+     "title": "클로봇, 보스턴다이내믹스 ‘스팟’ 공인 시스템 통합 파트너 자격 갱신",
+     "office": "데이터넷",
+     "publishedAt": "2026-12-28T15:19:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeWhmRDJpd1E0WVJkOVppelMyczVudlRCQ1ZnbUFjVTM1TzBKNmZMTjRZcDNUQTBmcUtmbGUwTnlmdEtZTXN1NW1CS1dzcGFhWjI1dWVBbF9rX3I5WFdsN2VIOWhpd2pBbG9ESw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "클로봇, 보스턴다이내믹스 스팟 통합 파트너 2년 연속 인증",
-     "office": "이데일리",
-     "publishedAt": "2026-12-28T15:18:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006431705",
+     "office": "마켓인",
+     "publishedAt": "2026-12-28T15:17:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaGdYbjczVmRnNmZOSG82TGlaem1EUHhXVlUtcDdNN25GZ2xLWW5GaHE1eGU0eE82V0F2b29CZDd6dnkyQVhsajVfbjJEWlRiLXd4bWNGMzkyWk1tVjdBVWkyQjNRZlFqUkFnZDlQWW82d1U?oc=5",
      "lang": "ko"
     },
     {
      "title": "클로봇, 보스턴다이내믹스 시스템 통합 파트너 2년 연속 인증",
      "office": "전자신문",
-     "publishedAt": "2026-12-28T14:22:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003501388",
+     "publishedAt": "2026-12-28T14:21:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NV3BMN1ozSmw4a3p5eU5BVjRuV0Q1YS15bUxsNHZhTzBpY3R4TnFkLXUzUy1yUHF3eE0yZFV5UTNoT0l0VGVyZnF5dklQZw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "클로봇, 보스턴다이내믹스 '스팟' 파트너 2년 연속 인증",
+     "office": "한스경제",
+     "publishedAt": "2026-12-28T14:20:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14M1dOV2xSTjhvUXdfXzJrZjJXYUNVVEd3cjFLdDNPQ3liZ19wN0hEMzQ4UUY5ZXZXYXYteTBaX3BEZDcyUGRxVUpITVV0SjVJSFdyaGtrOGR0RlZZZUsxN3N3NTRFMW94bmpn0gFvQVVfeXFMTWh3VUhoR1o2OHVILUs0cDZlT1lYTVp2R211b2oxOTZONTRDbFN2YTNnT05QOWpfUTZfTEI2T1ByaS1VRlpUeUVJakd4RzNQdkpCQ0ktZVlJeHlmZUdwN3RZMWNhejY5aGxaTXFhYnhV?oc=5",
      "lang": "ko"
     }
    ]
@@ -260,14 +253,63 @@
    "name": "엔키화이트햇",
    "code": "0091L0",
    "market": "KR",
-   "articles": [],
-   "note": "수집 실패 — 다음에 다시 시도합니다"
+   "articles": [
+    {
+     "title": "엔키화이트햇 10만1000원…장중 상하단 1만500원 차",
+     "office": "잡포스트",
+     "publishedAt": "2026-12-28T13:56:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13aG5CdFB0dEFZemhkTEtmelJwcktNRVhsN2U0MkFfNWE1ejFBV1hQZGJBTjl6bUxfckVxVWZzZUY3Sjl1cHZEU1FhZkdYbWpsS0tHRXYyaXF0aS15MjRhREM1QlV1NGpOV2xqVjl30gFyQVVfeXFMTUhBMmRUR3UwaF91VWU5VVQ2aTlXWWlHdk1SWE1tUFlVN3NYV2VwOXpKNWhOTHhLUjdDNG9WV3VwanlyeTNfUTF2WU83bkMyODVmTFZnRTNsOG1NaTRZTzZwcTduQ1J0S1ZmQ00zSkpfWmV3?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔키화이트햇(0091L0)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
+     "office": "ThinkPool",
+     "publishedAt": "2026-12-28T03:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jODVPdEhlNnNBaFdhajBNWHIxMXVGQlluYkNRSmxZWkdtVTNPVzJWZ3h3ZUVxRDRNX0xuUENfU1B0UXVvclVfbm43VjJuX3l5TVE0R1NTRDZuUXpi?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "#엔키화이트햇 : 모멘탈 시그널(MOMENTAL) : 네이버 프리미엄 콘텐츠",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-25T19:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1l0YmhRR3NkMk96alJwa19faktRNU1YcHNieHllNHI4NjJlWnR6a280UGhGaWZwM0xidHZLck5Ha21xQmkyaHBjR010VW5CRldhREhUb0R2M2lSUXpEbkZCNjJGYTBVTEMxMlpRb2VfMzdZS3JHNllxdzlaX19LbUUxcjVjcW82amZXZUgzTlJyU2tseTVfMThESjNVMzZuSjFDWmNWY2M3SHByX1lYNTRrN21LNDFUMHhSOHVaTXQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "12월 신규 상장 공모주들, 상장일 대비 주가는…엔키화이트햇부터 제논까지",
+     "office": "CBC뉴스",
+     "publishedAt": "2026-12-25T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pb29hWnZVOXktVkUtd1BfbHRqZkxQVkR2bVVZNTRwVWlld1FLalF5alRwRWlRRlpnQXk4X0RyRjdvU3NyUWRFeVRKdlFSLUY5My1rZnVlT2tMbWtnWEF3UzJqbTFvYVgw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[마감영상] 12/28(월) 관심종목 10선 — 엔키화이트햇 10만원 횡보 후 돌파 확인",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-24T19:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWZRMDZfRjZKSlZndm56QjVfdFJ3bk8ybERLRFVlVjdSOVluZ2N5OEMwejhxbDhmMGFWaWdpYWlYUlJTS0pVWlFXekJPYXFnNjRZaFEyLWlDMjNoZ2NvZlB6SUpsVGJBYmlyS3oyZGFnRkFfRDAyckJMS2JRMzJxY2txTG12M0NGNHZqb2dNbEM?oc=5",
+     "lang": "ko"
+    }
+   ]
   },
   "009150": {
    "name": "삼성전기",
    "code": "009150",
    "market": "KR",
    "articles": [
+    {
+     "title": "기관 5조 순매수 속 현대차·삼성전기 주가 상승세",
+     "office": "재경일보",
+     "publishedAt": "2026-12-28T16:53:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuSkNtbmc1X1ZvdjZleGJYQnBXUTJJMVRVc0tzTW5ld19PTGlVZ25IeTl5ZGN2TFJLSC1UOW9RYzRwM19wWm00NTdLVQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "[거래소 기관] 현대차·LG화학·LS ELECTRIC 집중 매수… AI·전력·자동차로 확산",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-28T16:13:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJOGRsNXpXRm9ubEpqM0JFWk9jRG5FMUhDRG1jMmZoRjRMTUhZZmhqcF8wb3ljZXlYLWl2emozRUl0MjV3UzJwN1ZMMlBiamhhQTdsRlVZc3poREl1Skd4akRkdnI0U01vNVA2Sjh0V0E5LVE?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[이슈] 삼성 이재용, 새해 첫 주말 사장단 새해 사업전략 회의",
      "office": "서울타임즈뉴스",
@@ -288,20 +330,6 @@
      "publishedAt": "2026-12-28T14:47:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnNrN0lMU3duNTA1dFNidl9YWlg1blljcTJEbzdFQ2ZyODA2VDhqWHZGZjhwMnY2NXpJaGNrMjNWaFp3Ylh3TVJ5YzBiQmlTbkF4aHRrZVYwV05BYTBBbHVSaWdNQmZJeUtHRDg0NXJLYmZ0RGJJUnRQVk8yTmcyUk9taFByTksw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성E&A 6만9100원으로 하락…삼성전기 세종 신공장 공사 진행",
-     "office": "잡포스트",
-     "publishedAt": "2026-12-28T14:44:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zNlJLZ3h1VzlWNHRJZkUwSzFWWjdISGNLX0hJc2trZF9nbkRuQXFoYzE2cHdhUGZrX1dIRnJzbEE4WWtKbWswNHRQSTJfbTBndnJGMkU0dnJyUkhmdFBYaUpHMVFtWlpwWDRnY1Nn0gFyQVVfeXFMTlBTcDlpSWNheGJMa1VYdXNjdkJoMzlSM1k0d1RFdHVJSXR0akxQX2tOTmFnVExqZFlJdnFPNndMeXA1ci1od1o0UVFPWHozZWZvV3Z4aF92aXIxd0FDLWhxc1JZMmhtYjlsVmEzSkhKRDln?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전기 92만원…AI 서버용 MLCC 공급 사업 점검",
-     "office": "잡포스트",
-     "publishedAt": "2026-12-28T13:54:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sQTkxQlMxY0ROeVNCZmpWRWtJTTViU1JiTE1MZFoxa09WUFBOX2JMLXFXc1ZQbVpCOEUyM3hvcVRRbFdEU3VLZHhYQ1Q1WXd2NjFZMGFzNDdQOWFQd1U2WHdPdnNBVU84NDl1MENB0gFyQVVfeXFMUGRrODYzV3c4a0ZaUFFZWkdJVVI3aFJhall1c2ZMWTdpRlFQcDNqaHhBdG5WYTdTVTRJb3FVSXBlbUZaSzNmUHRrXzJWWGl4ajRVcDhBdGZqTU9mSWt1bU9JUUQ1OUxlbnJrNTRERTFCLWZ3?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -309,8 +337,43 @@
    "name": "셀트리온",
    "code": "068270",
    "market": "KR",
-   "articles": [],
-   "note": "수집 실패 — 다음에 다시 시도합니다"
+   "articles": [
+    {
+     "title": "임오경 국회의원, 셀트리온복지재단과 연말 나눔 함께해",
+     "office": "경기종합뉴스",
+     "publishedAt": "2026-12-28T17:05:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZjZxYW1xNEVEMzA5QVNfcFpLVkVqRzBiUjM4TlBvazd0MnNXZklSY3ZoZGNNQkVYcjBNRVBkQmYtbmNPWEh2eEVkX2I0ZlVnWmV1WDJyV1dJV1FROE9oV0lIMEpJMUM2Qk1LLTdSYzJDTTgy?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "고형암 넘어 혈액암까지…셀트리온, 일본 항암제 포트폴리오 확장",
+     "office": "뉴스티앤티",
+     "publishedAt": "2026-12-28T16:37:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41NU1DMWlZVUpxMWdoOFI1WUhRa0RlNl84UERIREJBQ19adVVRSDZ0bVlRam5xZkFNZlEtcWdGdXZOaHk1a1ZMcHFxQ0txTlFTOENDbTZpT2duU1I2eDVYazN2bk5RMGhQTnc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온, 혈액암 치료제 트룩시마 日 품목허가…항암제 시장 공략 확대",
+     "office": "알파경제",
+     "publishedAt": "2026-12-28T16:19:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUZkpNY250UXdIeURMM1BpdThQZ3EtYXI2ZjBVUmZIZlFQQkd0eTBaRnRFTUtoZHhDSFJpOGtyR2cycFd6YURPQmVzZjlBcU1ocDJxWFFkcVJLSmt4ZVU4eWRzc1ZwYUFqWjJJVlZ3?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온, 혈액암 치료제 '트룩시마' 일본 품목허가 획득",
+     "office": "신아일보",
+     "publishedAt": "2026-12-28T16:07:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3dVBha3BsRFVJTTdVN0x2MDZGUmZ5R3BITzV2SEdaUm5SMERiTVFaT2w2bnBXOGxpVm5tTjFBUUdoT214TFE3NTBwVmMxOVlFV2g3WWtxd0FGRmdvYVZ4bWVpRXNJTWxTa3VoM2xpdlk?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온, 일본서 혈액암 치료제 ‘트룩시마’ 품목허가",
+     "office": "아시아투데이",
+     "publishedAt": "2026-12-28T15:50:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BTEVFRDhKdFVaRFhwZHVQNnJmUTZnYmt6Vml3WjMtUk9JOWJyZUFkZ1h0NUpIdGVMN05IYXZOZDhxUG53WF80VUhLUW8tRi1ZVEZ4RmFGQ2pWbUs0aEtpQWxiektBOXIycmdKRjJR?oc=5",
+     "lang": "ko"
+    }
+   ]
   }
  }
 }
