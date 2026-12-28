@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T20:16:06+09:00",
- "count": 45,
+ "updatedAt": "2026-12-28T21:16:11+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "\"주민 마음 돌려라\" 빅테크, 연봉4억 '설득 전문가' 모셔간다",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-28T19:57:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLNG9DdnFEd3g0ZWNQMTk2eTBFWWhOU3hxQUJTRUsxSGpJc0UzWUdUWm1hZVFNc1dIV1RJM09NM1kxSGlmbHZNdko5UGpSc09vUDFIYTNMdVNhWERwQXp6eTZCMnFDVzBC0gFuQVVfeXFMT2pnYW9VbnhlckUtcngxWmRseHlqWmJFSkxWekZqbWZrUDQ0SFFTLWdHb25GczJPSFEwMzUtSTJfXzNIVzZkeUdsaEl2bGpsY3ppeUVzbmZxUWZrNGVlWkNFRzZzMGdFakx5VzlzY3c?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "US AI 관련주 하락, ‘산타 랠리’ 기대에 먹구름",
      "office": "로이터",
      "publishedAt": "2026-12-28T19:17:19+09:00",
@@ -59,10 +66,24 @@
      "lang": "ko"
     },
     {
-     "title": "2026년 12월 23일 오후 2시 45분(미국 동부 표준시) 기준 나스닥 상승률 및 하락률 상위·하위 종목",
-     "office": "로이터",
-     "publishedAt": "2026-12-24T04:45:05+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2861472",
+     "title": "중국 개발자들, 앤트로픽에 집단 반격...'클로드 금지' 라이선스 잇따라",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-28T18:22:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51enNTdzZKWF80aXZDM1h3eHZ6Z2NoZDliTEUtb2JsYXF6blQxc0RDR0k3TnRVVXBOSU01UXVFWlZaWHc1MG00QTJROTQ4X0dHVGNUN052WURlV25oMVg2cmIzOWFfTDYyQWc?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-28T18:11:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZNmZlWjBjaGlCb2hpZEtQaWNfVUJWanZtRG51aFpPeExGZ1NjOUJFU0lBaUJHUHZSX0trcEdFUUdBcGdmcnZZTEF0eG0yM0dINmpQZWxkdGpfMkRTNlVCWE85RzFoMlE4UVE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "서울대 교수 연구실에서 클로드 사용이 중단된 까닭?…\"앤트로픽 신뢰 훼손\"",
+     "office": "머니앤로",
+     "publishedAt": "2026-12-28T18:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETElKZ19KRWlrS0lVMDNidU1EWFJ0cWVBSTRPZmkzMThKZWwyRnZ3RmdOWGtrVjJLQmNsZWxKbUJua0xpMUNTWjdDUWRyMmN6VGVPQ2xVS3dzRWFmOVZPTG5Tbl9pNVlzeGhlQg?oc=5",
      "lang": "ko"
     }
    ]
@@ -73,38 +94,38 @@
    "market": "US",
    "articles": [
     {
+     "title": "[서학개미 레이더] 엔비디아 주가 2.65% 털렸다…공습·반도체 규제 겹악재",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-28T20:47:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzZTNJUUkxRjBlZVpzRUtPelNyZS1vZ3RDM0p0SG9jb3liZE5yT0tNYzdkajlOWmkwWXNwenhPVkxlWFN3LUp2MTdB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "현대차 포티투닷, 엔비디아와 맞붙는다…도심 자율주행 시험",
+     "office": "자본시장뉴스",
+     "publishedAt": "2026-12-28T20:43:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqRnVqdzE5cHhfSDdBVUUtUlRucWxfaXRKbGQ3Zm56Y0w1dHdqOGRneFRoMzlJTW5Ha0FWMW9JdHNUQlZZOUVVSDkzdklaNjdYM2R6WnNacHVnRHpiVUVKbS00bGtIbUVQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "두산로보틱스, ‘CES 2027’ 엔비디아 쇼케이스서 ‘에이전틱 샌딩’ 첫 공개",
+     "office": "IT조선",
+     "publishedAt": "2026-12-28T20:32:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rSjE3STFjZE84WDIzNFhnZDZWVm1LNjk3VGRZbmFiNFdWRXZRUE12RnBRb3d3WTR3NVZpWkJ6bmcyV1lWaVZlQ0pYRkRJaGpFaVozTzNJejZRT2NmZV9qdk5CSDJKaGRnMkl5NUE0OTjSAXRBVV95cUxOVzdNSTNJUW1mUWxmQkRkNnpZeHhhMExZSFMxN3JkSUdlUEwtcVF3YXcyZXN0ck1hSmhVclQ3dUpwN0R3WmxkUWVhWW9iWFFSZWUzSVZSTWllYmY1MUNEeHRCS3lRM1lySloxTmJNNVc5N2V3Nw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아, 장전 2.77% 하락…중국 반도체 수출규제에 매도세 확산",
+     "office": "제민일보",
+     "publishedAt": "2026-12-28T19:40:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VWHZjbEstckdTeGFESjBtLXVnOG96V05mLV94Q0ZnVzhNM053ZWZMQVBjTENJZkJ2S2o2WFBoM25uQUxfQk91enpQbExYeFlQQm5GV1l3THRPdVhPajBaVGRYUDVqajg?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "US, 반도체 수출 통제 법안 우려로 반도체주 하락",
      "office": "로이터",
      "publishedAt": "2026-12-28T19:11:43+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863456",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 42%↓vs 발레로 2배↑…가치주, ‘닷컴 이후 최대’ 역습 [마켓무버]",
-     "office": "서울경제",
-     "publishedAt": "2026-12-28T18:56:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBha1ZBWlZ0SUpVOTR5Nk8wOENLYWVwbkRBNHJyNFV6MlA5TkVLS0k2SW1JUHFXM3FfbXZMZjQ3Tk1YMHhTMjhwZXZmTkg1R0pvRGfSAVNBVV95cUxQTGtaclJtXy1RdkZHSnpYalE2ckd3UGdrQ1pDNzRLaDdQNWpyTWduVFQ4SDlZaDBEcmlfWHFZSjR4UzVLV1J5ZlJYMk0wbi01LTRnYw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아와 자체 AI 개발… 포티투닷, 2028년 자율주행 기능 양산 목표",
-     "office": "오토뷰",
-     "publishedAt": "2026-12-28T18:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyaTV6ZDVvTDJVVnpRUUJxQU15NWRkYVBqWXV2UFhTYk9ubHFxcmEzZFpBLTZ3bFhlSHgwTGR5LUJYVGZ5czQ2N2FyeU5LbFV2eU1LS01tRFZKa0cw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "싱가포르, 엔비디아 옛 고객사 메가스피드 실제 기소 (12/28)",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-28T18:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0F4NWNuTWN1RHk3Zks0dWpMYVV1LTZBVzRmQ2dYaHRQbDlyVTBHTjZuYUR5M2FUR2RySm9RbVlDaVNYQm92MWQ0TVV6cldaSWFraVEtNnk1cnhraUU0RG9hb2RwdHRrVnpfMHRoM3JjUzdveWRVVkRuUVNXSGg0dWpkbVpmZ0k?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "트럼프 칩 수출 법안 서명 없이 통과…엔비디아 영향은",
-     "office": "FinanceFeeds",
-     "publishedAt": "2026-12-28T18:10:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nN0ZMa3hMQWdnU2VwYkpYaWtCQXNlcVpkVHJOclhnd0NEVlBVbUtkdFQ3eDFWZzBCcWJJN2ttWTJ3Skcxb2U4dDNsaEdLeURyMGtQQTVWR29rZzcycjd2NHlHam5zRGVF?oc=5",
      "lang": "ko"
     }
    ]
@@ -157,24 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
-     "office": "한국경제",
-     "publishedAt": "2026-12-28T20:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005370669",
+     "title": "[포토뉴스]새해맞이 ‘삼성전자 세일 페스타’",
+     "office": "경향신문",
+     "publishedAt": "2026-12-28T20:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3eHVLLXJSVXZZVm1VTUV2clJQRk80S1FoTUxsb0FRZ1NzZGxhVXJKYk1KbnBOMjZqX1ZkYWxReGxxSnVycExHYWZXTkZucjAxVkk0SHNmazFwQdIBX0FVX3lxTE14UC1TaGFSVDAzNlA1ODRWQXVVdWFKU3BPMXVOR1hwR2NZOVhLOEVuRHo2QUpVMEI0RTk1YmFPaXlOY015cXM0VENUWUg5RjAxYWVYZk1aUTZmZnZSWHRj?oc=5",
      "lang": "ko"
     },
     {
-     "title": "\"37만전자 간다더니\"…여의도 삼성전자 목표가 하향에 개미 '술렁' [종...",
+     "title": "46%대 31%였는데…내년엔 삼성전자가 웃는 이유",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-28T20:45:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277776",
+     "lang": "ko"
+    },
+    {
+     "title": "\"37만전자 간다더니\"…여의도 삼성전자 목표가 하향에 개미 '술렁' [종목+]",
      "office": "한국경제",
-     "publishedAt": "2026-12-28T20:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005370667",
+     "publishedAt": "2026-12-28T20:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12NjJwUTZBT0toTVFpTU45d3pCZjRHUENUbnNiVUtweFBCS0lBN1hiejc4THNxbU5lZDdBWmNaR3pyWjBWVnQxVFVMTkkzY0FjWElfeFFrUHBCdw?oc=5",
      "lang": "ko"
     },
     {
      "title": "떠난 외국인 돌아올까…삼성전자 주주환원에 쏠린 눈",
      "office": "뉴시스",
-     "publishedAt": "2026-12-28T19:50:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014410876",
+     "publishedAt": "2026-12-28T19:50:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDUTlnVS1pZ09jVWw3dDZuUHBlMTRmR3BDZ0VhcUxCMVhKOVZrT1pNeG0zT1hHRnBLOUVWbnFUN0dScVQwTkVTeW1ZeW1zR1ZPMnFQWXExUTdDUkliSXp6atIBeEFVX3lxTE13N0U3dGpzVWY4TGlYZXNmTmFBR3Vtd0tlUTRLT3NvdlZCRFBDd1RKWHNRei1FNlZuZmNIZWJUeVcxdU1SV0FMSzVFZGtDNk53dlozMGV6Y0t4SnlRLWU2QkdRbDcwc1hWZERwaC1VaGpuTkpZVlFteg?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자 새해 ‘세일페스타’",
+     "office": "국제신문",
+     "publishedAt": "2026-12-28T18:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXlkQ1ZnWV9pcUNmdjlrNXR3Q0tKS2xkUE1Za0lKRmFmUTJwVEtoUnpMLTJBeTNkYUFfUF9qWHRsaTdvWS1Pc0Z2Q0pQTF85TElqLVZqRU9xeHdkZE9TX1IxT1hJX19UdFhBei1PaVk2VTF0RVlkMXVTOE0xdWc0QXpoaVRQb19aNXg0?oc=5",
      "lang": "ko"
     }
    ]
@@ -184,6 +219,13 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "46%대 31%였는데…내년엔 삼성전자가 웃는 이유",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-28T20:45:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277776",
+     "lang": "ko"
+    },
     {
      "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
      "office": "한국경제",
@@ -196,27 +238,6 @@
      "office": "한국경제TV",
      "publishedAt": "2026-12-28T19:21:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/215/0001277766",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 주가 동반 하락에 공매도 증가…잔고는 얼마나 줄었나",
-     "office": "톱스타뉴스",
-     "publishedAt": "2026-12-28T19:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTkpTb0xhZXZfWHhHbWZaZnZlZW5iZ3RZSzQ5NEhKcjhDalFuV2ZsM2JMZEpjdFQ2LWFVY3FZeUtZNUJONS00bG9oQkQ3ZFp0MlhZOVlTZTVrMHdfeHFXUmZRUmVFUWxycExvdDRhTkxwdw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[마감시황] 코스피 2.05% 하락 5139···SK하이닉스 4.16%·삼성전자 2.45% 하락",
-     "office": "위클리오늘",
-     "publishedAt": "2026-12-28T18:48:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mNURtVmo1M0ZlNnU0MUtnMXhLdGRjZXFuTXBPRTlwTmgwV04teGplQ0xZSzBqaGNlM1JWQVRJd0w5SGVFZEpGdnU3WjNaX0M3ODByLWxiZEMyalM5dEZEY0IxUkJkNEw2b3R1WWhR?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남에 새 둥지",
-     "office": "메디컬투데이",
-     "publishedAt": "2026-12-28T17:54:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2X0hGdW5jd211aV9XTXpTVTFqVzJGelFsZjA0T2hlclMtczZoeWZyR2lZLU5ld2s3aUdUVEVfZmdUdXdTQnNKRTBuYjN3UDJKZnBZMVlQekhDejRpdXhFM2hwY2tENnM1NFdYUw?oc=5",
      "lang": "ko"
     }
    ]
@@ -339,10 +360,10 @@
      "lang": "ko"
     },
     {
-     "title": "삼성은 전기레인지로 인한 가정 화재 사건으로 미국에서 소송에 직면해 있다.",
-     "office": "Vietnam.vn",
-     "publishedAt": "2026-12-28T14:47:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnNrN0lMU3duNTA1dFNidl9YWlg1blljcTJEbzdFQ2ZyODA2VDhqWHZGZjhwMnY2NXpJaGNrMjNWaFp3Ylh3TVJ5YzBiQmlTbkF4aHRrZVYwV05BYTBBbHVSaWdNQmZJeUtHRDg0NXJLYmZ0RGJJUnRQVk8yTmcyUk9taFByTksw?oc=5",
+     "title": "삼성E&A 6만9100원으로 하락…삼성전기 세종 신공장 공사 진행",
+     "office": "잡포스트",
+     "publishedAt": "2026-12-28T14:44:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zNlJLZ3h1VzlWNHRJZkUwSzFWWjdISGNLX0hJc2trZF9nbkRuQXFoYzE2cHdhUGZrX1dIRnJzbEE4WWtKbWswNHRQSTJfbTBndnJGMkU0dnJyUkhmdFBYaUpHMVFtWlpwWDRnY1Nn0gFyQVVfeXFMTlBTcDlpSWNheGJMa1VYdXNjdkJoMzlSM1k0d1RFdHVJSXR0akxQX2tOTmFnVExqZFlJdnFPNndMeXA1ci1od1o0UVFPWHozZWZvV3Z4aF92aXIxd0FDLWhxc1JZMmhtYjlsVmEzSkhKRDln?oc=5",
      "lang": "ko"
     }
    ]
