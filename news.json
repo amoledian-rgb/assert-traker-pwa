@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T04:46:36+09:00",
+ "updatedAt": "2026-12-29T05:46:24+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -191,44 +191,44 @@
    "market": "KR",
    "articles": [
     {
+     "title": "■ 12월 29일 (화) 경제 캘린더",
+     "office": "YTN",
+     "publishedAt": "2026-12-29T05:13:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/052/0002453190",
+     "lang": "ko",
+     "summary": "■ 미 쿠바 공격·배당락일…증시 향방은? 오늘은 삼성전자 등 12월 말 결산배당 기준일을 적용하는 종목의 배당락일입니다. 미국의 쿠바 공격에 더해 배당락에 따른 수급 변화가 우리 증시에 어떤 영향을 미칠지 주목됩니다."
+    },
+    {
+     "title": "삼성전자 ‘새해 세일 페스타’… 갤럭시폰 포함",
+     "office": "서울신문",
+     "publishedAt": "2026-12-29T05:06:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/081/0003713033",
+     "lang": "ko",
+     "summary": "삼성전자 모델들이 새해부터 각종 가전제품과 갤럭시 시리즈 등에 구매 혜택을 제공하는 ‘2027 삼성전자 세일 페스타’를 소개하고 있다. 7회차를 맞는 페스타는 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널을. .."
+    },
+    {
+     "title": "월가 \"메모리 가격 정점 온다\"…그래도 삼전닉스는 'HBM 방패'",
+     "office": "마켓인",
+     "publishedAt": "2026-12-29T05:00:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaWjM1cnJWZDJOVEVzMThqbGFNRTV3d1NWd0MxSWpRMzBWakd5WHRjUU1jdlpsMTRMMDlJTkFObFdtQUFCUktNUkR0S0tXZTVIcXJhU015aDVsRWNqUEU0UDM3dWdndTAzZ2k4Z1RnU3NILXc?oc=5",
+     "lang": "ko",
+     "summary": "[월가 2027년 증시 전망]② 번스타인 \"가격 하락은 점진적일 것\" 모닝스타 \"HBM 노출 감안 땐 저평가\" 내년 HBM 출하 삼성 40%…SK 제친다 골드만 \"내년 HBM값 삼성이 더 오른다\""
+    },
+    {
+     "title": "[경제 PICK] 삼성전자·SK하이닉스에 남은 또 다른 시한…31일 끝나는 美 장비 반입 허가",
+     "office": "데일리25",
+     "publishedAt": "2026-12-29T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMVRBaWxSVkJ4eVZpNm0xd0xQb0JjeG5FdTgzbkpfX2kyN1d5eVl2Qk9ZQWZmQmpta1psakwzam5iS3dNNG11d2xZcnRlWlMwblJPckhiNjJ0RzhOZkhvWGFaYm1RcGZ6ZDhkYkF3?oc=5",
+     "lang": "ko",
+     "summary": "미국의 대중국 반도체 수출통제 강화법이 법률 성립을 앞둔 가운데 삼성전자와 SK하이닉스가 또 다른 시한을 맞고 있다. 중국 반도체 공장에 미국산 규제 대상…"
+    },
+    {
      "title": "[N2포커스] 반토막 난 삼성전자, 배당락 후 반등할까…목표가 27만~53만원",
      "office": "뉴스투데이",
      "publishedAt": "2026-12-29T04:32:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rNmZTUjFtbXd3TWRYdkFpU09YZFNNLVJvZzQwR3hDLVNJbTFLVjFUaFU0R1ZLcEtGSXpkYXdvR0ttNWxtWDB5NkJ5YkRNbzNlSllQclA3WjQyMC1vdlE?oc=5",
      "lang": "ko",
      "summary": "연중 고점 대비 주가가 반토막 난 삼성전자가 연말 배당락을 맞으면서 향후 주가 반등 여력에 투자자들의 관심이 쏠리고 있다. 증권가에서는 삼성전자의 실적 둔화 우려가 주가에 상당 부분 반영됐다는 데 공감하면서도 내년 메모리 반도체 업황을…"
-    },
-    {
-     "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학]",
-     "office": "주간조선",
-     "publishedAt": "2026-12-29T04:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/053/0000064228",
-     "lang": "ko",
-     "summary": "반도체 산업에서 광물은 단순한 원자재가 아니다. 반도체 생산의 출발이자 국가 산업경쟁력과 경제 안보를 좌우하는 전략 자산이다. 특히 한국은 삼성전자와 SK하이닉스라는 세계적 반도체 기업을 보유하고 있지만 반도체 제조에 필요한 기초 원료."
-    },
-    {
-     "title": "삼성전자, 2나노 설계키트 갈아엎었다…TSMC 정조준 '모바일 반격'",
-     "office": "한국신용신문",
-     "publishedAt": "2026-12-29T03:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WdjZCMHRCU1pyZnBPUkROSm1CeGxsOEFuU3dpa0pfMzFNc0xCejJFTzRZUkVKeno5YTVPdjBHWWFoRDAwSUhHaWNHRnllbGpTd3o3NHp5bWs5TEItU1VESmczQ2ZDWjJJZ0RN?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 시스템LSI와 파운드리 사업부 간 협력을 강화해 2나노미터(㎚·10억분의 1m) 공정설계키트(PDK)를 전면 개편했다. 칩 설계와 제조 공정을 초기…"
-    },
-    {
-     "title": "삼성전자부터 ASML까지…美 대중 규제에 반도체주 약세",
-     "office": "글로벌이코노믹",
-     "publishedAt": "2026-12-29T03:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVh5NUZTcVJQZ1NNN2hfZGFJOFdpYkstel9GbXFZY1VHSE9STTU2ZTBDU2l6N3ExYkFKNXFCRHlRLU84MmVhdllFaWtnU3ItSDgzOERYdkdJSkx5RHMxRlJ3RXF4aXRmQXBBb2J4TkFjanhqRTdTMWJwNHVPUWtNbHRB?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스 3.74%·中 SMIC 5.2% 하락…유럽 증시 강보합에도 ASML 장 초반 1.7% 내려지난 9일(현지시각) 네덜란드 펠트호번에 있는 반도체 장비업체 ASML 건물 ..."
-    },
-    {
-     "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
-     "office": "데일리25",
-     "publishedAt": "2026-12-29T02:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
-     "lang": "ko",
-     "summary": "올해 삼성전자와 SK하이닉스를 집중적으로 사들였던 개인투자자들이 연말 들어 두 종목의 비중을 줄이는 모습을 보이고 있다. 올해 들어 지난 24일까지 두 종목을…"
     }
    ]
   },
@@ -238,12 +238,20 @@
    "market": "KR",
    "articles": [
     {
-     "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학]",
-     "office": "주간조선",
-     "publishedAt": "2026-12-29T04:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/053/0000064228",
+     "title": "SK하이닉스 2028년 목표가 105만 vs 380만원... 어느 쪽을 믿어야 하나",
+     "office": "세계일보",
+     "publishedAt": "2026-12-29T05:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/022/0004186476",
      "lang": "ko",
-     "summary": "반도체 산업에서 광물은 단순한 원자재가 아니다. 반도체 생산의 출발이자 국가 산업경쟁력과 경제 안보를 좌우하는 전략 자산이다. 특히 한국은 삼성전자와 SK하이닉스라는 세계적 반도체 기업을 보유하고 있지만 반도체 제조에 필요한 기초 원료."
+     "summary": "금융업계 영업익 전망 34조 vs 548조 국내 증권사 한 달 새 목표 상향 ‘0곳’ 역대급 수출에도 D램 현물가 17% 하락 “2028년 AI 서버용 메모리 부족” 낙관도 SK하이닉스 주가가 지금보다 더 떨어진다는 전망과 세 배 넘게 오른다는 관측이. .."
+    },
+    {
+     "title": "[경제 PICK] 삼성전자·SK하이닉스에 남은 또 다른 시한…31일 끝나는 美 장비 반입 허가",
+     "office": "데일리25",
+     "publishedAt": "2026-12-29T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMVRBaWxSVkJ4eVZpNm0xd0xQb0JjeG5FdTgzbkpfX2kyN1d5eVl2Qk9ZQWZmQmpta1psakwzam5iS3dNNG11d2xZcnRlWlMwblJPckhiNjJ0RzhOZkhvWGFaYm1RcGZ6ZDhkYkF3?oc=5",
+     "lang": "ko",
+     "summary": "미국의 대중국 반도체 수출통제 강화법이 법률 성립을 앞둔 가운데 삼성전자와 SK하이닉스가 또 다른 시한을 맞고 있다. 중국 반도체 공장에 미국산 규제 대상…"
     },
     {
      "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
@@ -268,14 +276,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dUhtSzFpajNoVmhPX0xkZDczTk1zX0s1ZzBNNDlLUTNva2ViZHpidDRFbHNsSEZVTmdVSWVzdHNjUHlpeU9wV3IxaTUxWHBRRU9vWEtYNXB1T2FJcWRDTlVudFVPZU5JRUJlZ0NB?oc=5",
      "lang": "ko",
      "summary": "올해 국내 증시에서 삼성전자와 SK하이닉스가 투자자들의 관심을 한몸에 받았지만 수익률 경쟁에서는 인공지능(AI) 산업의 성장을 뒷받침하는 전력설비와 광통신…"
-    },
-    {
-     "title": "SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…\"반도체업계 세계 최초 양산\"",
-     "office": "비즈월드",
-     "publishedAt": "2026-12-28T22:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORmZXR0YzUzdSN3A1UmlFcldsQkk3c2N1NlNnd2VYdjZ6RTJrLUQ3NWozbFVud2JwVzNUNmg2NlNzVU5Md2pIQ1dhQVVxR0hmREUzT1FyRE1aQTQyVFdlNVJQVWNwZkNZZWc?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스가 7세대 고대역폭메모리인 'HBM4E' 제품 개발을 완료하고 양산을 시작했다. SK하이닉스에 따르면 이 제품은 HBM4E 8단으로 HBM4E 제품 중에서 8단 양산은 세계 반도체 업계에서 이번이 처음이다. AI 인프라 시장 변화에 따라 고객들이 요구하는 HBM 용량과 적층 단수가 32Gb(기가비트) D램 단품 칩 8개를 적층한 HBM4E 8단 32GB(기가바이트) 제품 중심으로 재편됨에 따라 개발이 이뤄졌다."
     }
    ]
   },
@@ -422,6 +422,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "빅파마 약 만들던 셀트리온, ‘매출 5조’ 눈앞…운명 바꾼 한 수",
+     "office": "중앙일보",
+     "publishedAt": "2026-12-29T05:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zbUE0TXhPV3ZtZUZCREJTQS1aUDV3ek00VnNYNDFzdmttZ3NTYTV0Umdfak1DcHBkTG9yd2tOTlVTbllGTGx4Tk9zVjA0Q1JldExNRGNn?oc=5",
+     "lang": "ko",
+     "summary": "2002년 바다를 메운 허허벌판에 컨테이너 한 대가 놓였다. 지금의 인천 송도 셀트리온 부지다. 중고 가구로 채워진 가설 사무실에서 출발한 회사는 올해 연매출 5조원을 눈앞에 두고 있다."
+    },
+    {
      "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
      "office": "데일리팜",
      "publishedAt": "2026-12-29T03:45:17+09:00",
@@ -451,14 +459,6 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFaVJPVGlWV2c2Y3o5TjJtVFg0dDFhOHdodWoxV0ZjSUEwaU0xSDZVYjdUd0FINmQ3VWZUSS1mbmZPREU4a2gycFc4WUZ0MEdSMEtBUXRtT1pHT01aTGcxMkZyX3RENVlzakZLd3NhNA?oc=5",
      "lang": "ko",
      "summary": "코스피가 2%대 낙폭을 기록하면서 5200선 밑으로 떨어졌다. 28일 코스피는 전 거래일 종가와 비교해 2.05%(107.34포인트) 하락한 5139.09로 거래를 마쳤다. 유가증권시장에서 외국인과 기관은 각각 5503억원, 1조7003억원을 순매수했지만 개인은 2조1699억원을 순매도했다."
-    },
-    {
-     "title": "[간추린 소식] 제약업계 12월 28일",
-     "office": "메디포뉴스",
-     "publishedAt": "2026-12-28T18:13:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JaTlhSTRXSTVXUzJMUzlwWkFHLUlDOTlhRkkwZ1hOX3luaW1sUDktekpWQ3VNTWJsZ1VNNmpGbzBXLVplVUFUM0w3cmtpaHBLM3FmTnRfVDBpenJNRUpRRFE2WmI?oc=5",
-     "lang": "ko",
-     "summary": "■ 셀트리온, 트룩시마 일본 품목허가 획득 셀트리온이 리툭시맙 바이오시밀러 트룩시마의 일본 품목허가를 획득했다. 회사는 허가에 따라 일본 시장에서 제품 포트폴리오를 확대할 계획이다. ■ 케이메디허브·바스젠바이오, 탈모 신약개발 협력 케이메디허브 신약개발지원센터와 바스젠바이오가 안드로겐성 탈모 치료제 공동연구 및 기술교류를 위한 업무협약을 체결했다."
     }
    ]
   }
