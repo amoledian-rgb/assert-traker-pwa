@@ -356,3 +356,8 @@ sites_v90/
 sites_v90_old/
 probe_v90.py
 probe_dbg.py
+
+# 📋 브리핑 종목만 복사 검증 (2026-12-28, v91 · brief-list-v1)
+test_v91.py
+shots_v91/
+sites_v91/
