@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T21:16:11+09:00",
- "count": 48,
+ "updatedAt": "2026-12-28T22:16:13+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 클로드 데스크톱 몰래 점검 껐지만…모듈 남아 원격으로 다시 켤 수 있다",
+     "office": "위키트리",
+     "publishedAt": "2026-12-28T22:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SdGFJZzR4dnYxZnc0RzdRU01DcEU3YndlYnZPX3RueUFQbUV4RFhTQUdnM0FUQjluZEJBQ21aUjFXOXB4WTNBeHBUa0g2N3JyY0VkSlRB?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "앤트로픽, 클로드 데스크톱 기기 점검 기능 테스트 중단...재판매 계정 잡으려다 논란",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-28T21:08:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uXy16d2tJemFlSzdWMG9fRlpEWmtWNFI3YXROTm1yaEx6SlpKRFNWQld2QkJHcUM5R1NSLS16cm1aUm1LSkZ1eWFhM1R5V0FvMXZfTWtKbC0xenJrU3djRzFvcVJHNHZaYzh4MVQ1ajdVT1E?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "\"주민 마음 돌려라\" 빅테크, 연봉4억 '설득 전문가' 모셔간다",
      "office": "머니투데이",
      "publishedAt": "2026-12-28T19:57:43+09:00",
@@ -71,20 +85,6 @@
      "publishedAt": "2026-12-28T18:22:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51enNTdzZKWF80aXZDM1h3eHZ6Z2NoZDliTEUtb2JsYXF6blQxc0RDR0k3TnRVVXBOSU01UXVFWlZaWHc1MG00QTJROTQ4X0dHVGNUN052WURlV25oMVg2cmIzOWFfTDYyQWc?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-28T18:11:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZNmZlWjBjaGlCb2hpZEtQaWNfVUJWanZtRG51aFpPeExGZ1NjOUJFU0lBaUJHUHZSX0trcEdFUUdBcGdmcnZZTEF0eG0yM0dINmpQZWxkdGpfMkRTNlVCWE85RzFoMlE4UVE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "서울대 교수 연구실에서 클로드 사용이 중단된 까닭?…\"앤트로픽 신뢰 훼손\"",
-     "office": "머니앤로",
-     "publishedAt": "2026-12-28T18:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETElKZ19KRWlrS0lVMDNidU1EWFJ0cWVBSTRPZmkzMThKZWwyRnZ3RmdOWGtrVjJLQmNsZWxKbUJua0xpMUNTWjdDUWRyMmN6VGVPQ2xVS3dzRWFmOVZPTG5Tbl9pNVlzeGhlQg?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -93,6 +93,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[개장전특징주]엔비디아, 브로드컴, 코인베이스 外",
+     "office": "이데일리",
+     "publishedAt": "2026-12-28T21:52:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEhjNnMxTU03MUNZS1dHRGlUdUwxOXlNc3paMEhlemYtaW5uS25HZVJhS2xRaW9VMGtKVVhJbU93bzFlRDRxQ2UyalNqb0tIcTNmaGdnZTN5NE9xT0IyWW1RTkNfdXR1WTBoSlFNVUNRU1I2ZHlzcTJiTWpWMjV4Qw?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[서학개미 레이더] 엔비디아 주가 2.65% 털렸다…공습·반도체 규제 겹악재",
      "office": "코인리더스",
@@ -120,13 +127,6 @@
      "publishedAt": "2026-12-28T19:40:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VWHZjbEstckdTeGFESjBtLXVnOG96V05mLV94Q0ZnVzhNM053ZWZMQVBjTENJZkJ2S2o2WFBoM25uQUxfQk91enpQbExYeFlQQm5GV1l3THRPdVhPajBaVGRYUDVqajg?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "US, 반도체 수출 통제 법안 우려로 반도체주 하락",
-     "office": "로이터",
-     "publishedAt": "2026-12-28T19:11:43+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2863456",
-     "lang": "ko"
     }
    ]
   },
@@ -135,6 +135,13 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "모더나, 희귀질환·항암 임상 호재…파이퍼샌들러 '비중확대' 유지",
+     "office": "마켓인",
+     "publishedAt": "2026-12-28T21:46:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5ODNHV3JwMkRVV2RqMWdTLVNMUUt0Y2VJaDdsZ1FEZjl6cXVXbnE0ck1XaXNTZ0phekdIbngzVzVOd1h5VzJvS2JvcjRhbGZqQ0JNWWg2azZKN2lqbVZUY01BZ0dadjMzY3JTNEtjZFBZcnc?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "모더나 751%·블랙베리 245%…내년에도 소리없이 질주할 ‘닌자 4인방’ [플러스 관심종목]",
      "office": "매일경제 마켓",
@@ -162,13 +169,6 @@
      "publishedAt": "2026-12-28T14:31:03+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jYTk4RzhwSGdBbTJoLTFrYVJVUW0xYk1GN19wcy1aMzhhU2t0OGpKaENVYjl2elE5QlFRamlkNXFDUFB4VUpQd2dGZ0oxelJmT1o4d0MzaURadk5CLWRBWDNHdzI5RjJYUmFkY09KSFhmZw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "환자마다 다른 백신…맞춤형 암백신 상용화 눈앞",
-     "office": "뉴스1",
-     "publishedAt": "2026-12-28T13:42:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xTFhHeXFfb1ZmLU8wU2hHU2xPdVl3QWFiWVRxT2NfdGs3ckhxWXFUOVU3U2h2MnZOd1dCS0VybXk5WXN0Y3VYemlBRG5yb1JyTzVENjNaOHN3NC0xdWhOOQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -178,38 +178,38 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[포토뉴스]새해맞이 ‘삼성전자 세일 페스타’",
-     "office": "경향신문",
-     "publishedAt": "2026-12-28T20:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3eHVLLXJSVXZZVm1VTUV2clJQRk80S1FoTUxsb0FRZ1NzZGxhVXJKYk1KbnBOMjZqX1ZkYWxReGxxSnVycExHYWZXTkZucjAxVkk0SHNmazFwQdIBX0FVX3lxTE14UC1TaGFSVDAzNlA1ODRWQXVVdWFKU3BPMXVOR1hwR2NZOVhLOEVuRHo2QUpVMEI0RTk1YmFPaXlOY015cXM0VENUWUg5RjAxYWVYZk1aUTZmZnZSWHRj?oc=5",
+     "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+     "office": "매일경제",
+     "publishedAt": "2026-12-28T22:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/009/0005783867",
      "lang": "ko"
     },
     {
-     "title": "46%대 31%였는데…내년엔 삼성전자가 웃는 이유",
-     "office": "한국경제TV",
-     "publishedAt": "2026-12-28T20:45:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001277776",
+     "title": "삼성전자 임단협, DS·DX 보상 갈등 새 국면…교섭체계 분리 가능성",
+     "office": "녹색경제신문",
+     "publishedAt": "2026-12-28T21:28:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ibFlpRTlRbU5Rb00wV3R4em5rNW5HWUJIb29ZUEF6NTZ4Mi1weWJqaVY1aV9FQ0loRGJnMjVNbWptQWpFZU9LUFV6amsxeFFZWXN5Vi1aTS1zUGs3MjBLaVViYi1ZeWlo?oc=5",
      "lang": "ko"
     },
     {
-     "title": "\"37만전자 간다더니\"…여의도 삼성전자 목표가 하향에 개미 '술렁' [종목+]",
+     "title": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
+     "office": "KBS",
+     "publishedAt": "2026-12-28T21:28:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/056/0012321633",
+     "lang": "ko"
+    },
+    {
+     "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
      "office": "한국경제",
-     "publishedAt": "2026-12-28T20:00:01+09:00",
+     "publishedAt": "2026-12-28T21:18:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12NjJwUTZBT0toTVFpTU45d3pCZjRHUENUbnNiVUtweFBCS0lBN1hiejc4THNxbU5lZDdBWmNaR3pyWjBWVnQxVFVMTkkzY0FjWElfeFFrUHBCdw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "떠난 외국인 돌아올까…삼성전자 주주환원에 쏠린 눈",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-28T19:50:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDUTlnVS1pZ09jVWw3dDZuUHBlMTRmR3BDZ0VhcUxCMVhKOVZrT1pNeG0zT1hHRnBLOUVWbnFUN0dScVQwTkVTeW1ZeW1zR1ZPMnFQWXExUTdDUkliSXp6atIBeEFVX3lxTE13N0U3dGpzVWY4TGlYZXNmTmFBR3Vtd0tlUTRLT3NvdlZCRFBDd1RKWHNRei1FNlZuZmNIZWJUeVcxdU1SV0FMSzVFZGtDNk53dlozMGV6Y0t4SnlRLWU2QkdRbDcwc1hWZERwaC1VaGpuTkpZVlFteg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전자 새해 ‘세일페스타’",
-     "office": "국제신문",
-     "publishedAt": "2026-12-28T18:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXlkQ1ZnWV9pcUNmdjlrNXR3Q0tKS2xkUE1Za0lKRmFmUTJwVEtoUnpMLTJBeTNkYUFfUF9qWHRsaTdvWS1Pc0Z2Q0pQTF85TElqLVZqRU9xeHdkZE9TX1IxT1hJX19UdFhBei1PaVk2VTF0RVlkMXVTOE0xdWc0QXpoaVRQb19aNXg0?oc=5",
+     "title": "삼성전자·SK하이닉스 반도체 팹 입주협약식 다음달 7일",
+     "office": "KBC광주방송",
+     "publishedAt": "2026-12-28T21:17:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tdUVNTVZzOFMzU1JIRmtjMTM4VzEzUmtuS0tpZHpWR21idGhrSUZjWjZRRFlUMmxiSGpMUjh5eUF4S2hJQjA1d3ZWV3pPeHE3RE80VWt6cFRFUG4wdm5wbzVR?oc=5",
      "lang": "ko"
     }
    ]
@@ -220,6 +220,27 @@
    "market": "KR",
    "articles": [
     {
+     "title": "SK하이닉스 계약 축소 나선 알리바바와 텐센트…낸드 라인 조정 관측",
+     "office": "센머니",
+     "publishedAt": "2026-12-28T21:50:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KY1psWm1pSmc2ODNZTE82bWh3MlNVNi1FZ19MbkdlcVBDYl92eC0xNngyZW1TVVhwa2ZMdlZweHJQRnZ2cFpqbmV3ZXZWeG8?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수",
+     "office": "녹색경제신문",
+     "publishedAt": "2026-12-28T21:27:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4c3JTS1E0Z2IzeFBHaVl3QzFwanhDaS1SNDZjd0VNbXUtZkp5SXFWQUZpanhFRkU3Tmc2azE5YnFnTmxyQ2ZiNmVCdWVHZnhQMVNIYlljaTNlYVZQRm1kSVlib0trVi12?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 반도체 팹 입주협약식 다음달 7일",
+     "office": "KBC광주방송",
+     "publishedAt": "2026-12-28T21:17:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tdUVNTVZzOFMzU1JIRmtjMTM4VzEzUmtuS0tpZHpWR21idGhrSUZjWjZRRFlUMmxiSGpMUjh5eUF4S2hJQjA1d3ZWV3pPeHE3RE80VWt6cFRFUG4wdm5wbzVR?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "46%대 31%였는데…내년엔 삼성전자가 웃는 이유",
      "office": "한국경제TV",
      "publishedAt": "2026-12-28T20:45:00+09:00",
@@ -227,17 +248,10 @@
      "lang": "ko"
     },
     {
-     "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
-     "office": "한국경제",
-     "publishedAt": "2026-12-28T20:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005370669",
-     "lang": "ko"
-    },
-    {
-     "title": "中, SK하이닉스 기술력 치켜세우더니…한국에 손 내민 속내는",
-     "office": "한국경제TV",
-     "publishedAt": "2026-12-28T19:21:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001277766",
+     "title": "[美특징주]SK하이닉스, HBM4E 개발 완료·양산 돌입…개장 전 주가는↓",
+     "office": "이데일리",
+     "publishedAt": "2026-12-28T20:30:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjduQlYyMUZ4blQ0bUtGVndPREhLWExJaEw0THVnS0RKT2FiSWpQN2MwTzI0eFdTYzZCOTZxR3h3akpUaVV6c0VDckxjV1NvdHcxY2NXcHZnbFJtUXljSjc0Wk5ELVMzVW1HTmpJRFRmNjQ5bGVxWjFYdjYtTXBBYQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -290,6 +304,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[마감영상] 12/29(화) 관심종목 8선 — 엔키화이트햇 11만원 돌파 시 공략",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-28T21:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODYwY1dzWXpnYTBqbjJIRF9FWllWTUlZVV85cnZ4VlNGVDZCTERGemh2M0kwNWYtLXVTdzVUbm1SNVZSRmlTSlpGd0FzZ3VSczFpTEhBSUJ1U1ludmdjb0I2YzlqUm1qcHB5c3paQVBrZHhuZi1Eb0psSWZCUUlYbC1HRndTcmZ2dl9BNTVaZDU?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔키화이트햇 10만1000원…장중 상하단 1만500원 차",
      "office": "잡포스트",
      "publishedAt": "2026-12-28T13:56:06+09:00",
@@ -315,13 +336,6 @@
      "office": "CBC뉴스",
      "publishedAt": "2026-12-25T15:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pb29hWnZVOXktVkUtd1BfbHRqZkxQVkR2bVVZNTRwVWlld1FLalF5alRwRWlRRlpnQXk4X0RyRjdvU3NyUWRFeVRKdlFSLUY5My1rZnVlT2tMbWtnWEF3UzJqbTFvYVgw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[마감영상] 12/28(월) 관심종목 10선 — 엔키화이트햇 10만원 횡보 후 돌파 확인",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-24T19:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWZRMDZfRjZKSlZndm56QjVfdFJ3bk8ybERLRFVlVjdSOVluZ2N5OEMwejhxbDhmMGFWaWdpYWlYUlJTS0pVWlFXekJPYXFnNjRZaFEyLWlDMjNoZ2NvZlB6SUpsVGJBYmlyS3oyZGFnRkFfRDAyckJMS2JRMzJxY2txTG12M0NGNHZqb2dNbEM?oc=5",
      "lang": "ko"
     }
    ]
@@ -374,6 +388,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성바이오로직스·셀트리온 등 JPMHC 출격…글로벌 사업 전략 공개하고 기술수출 모색한다",
+     "office": "MEDI:GATE NEWS",
+     "publishedAt": "2026-12-28T21:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yTEVlUDNGVEg1R2twXzM5Tm45ZEpPQURpcDhCejBBNHptcGRubmw1R04tS2tmMjBIbkVBUkNVbmdjelFFLWRmR0xSM1JsNzlUZGtFRlpGVQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "코스피, 2% 낙폭에 5200선 밑으로...셀트리온, 삼성바이오로직스 등 상승",
+     "office": "이코노뉴스",
+     "publishedAt": "2026-12-28T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFaVJPVGlWV2c2Y3o5TjJtVFg0dDFhOHdodWoxV0ZjSUEwaU0xSDZVYjdUd0FINmQ3VWZUSS1mbmZPREU4a2gycFc4WUZ0MEdSMEtBUXRtT1pHT01aTGcxMkZyX3RENVlzakZLd3NhNA?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[간추린 소식] 제약업계 12월 28일",
      "office": "메디포뉴스",
      "publishedAt": "2026-12-28T18:13:23+09:00",
@@ -392,20 +420,6 @@
      "office": "인더스트리뉴스",
      "publishedAt": "2026-12-28T17:19:19+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92X0hFSFJ3VGhZMFdiU0hTR19DSDQyaXVYc1Noc28zVmwxdGlWeG1GN3JvcUw4YkNRaHdvbFpUbVZ2akZMbkxqVWpRTXlkSEZTMnNQODdoWlJGV05NcjFBRkk0SmJ4M2hRZnRmcGJqR0M2QQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "임오경 국회의원, 셀트리온복지재단과 연말 나눔 함께해",
-     "office": "경기종합뉴스",
-     "publishedAt": "2026-12-28T17:05:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZjZxYW1xNEVEMzA5QVNfcFpLVkVqRzBiUjM4TlBvazd0MnNXZklSY3ZoZGNNQkVYcjBNRVBkQmYtbmNPWEh2eEVkX2I0ZlVnWmV1WDJyV1dJV1FROE9oV0lIMEpJMUM2Qk1LLTdSYzJDTTgy?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "고형암 넘어 혈액암까지…셀트리온, 일본 항암제 포트폴리오 확장",
-     "office": "뉴스티앤티",
-     "publishedAt": "2026-12-28T16:37:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41NU1DMWlZVUpxMWdoOFI1WUhRa0RlNl84UERIREJBQ19adVVRSDZ0bVlRam5xZkFNZlEtcWdGdXZOaHk1a1ZMcHFxQ0txTlFTOENDbTZpT2duU1I2eDVYazN2bk5RMGhQTnc?oc=5",
      "lang": "ko"
     }
    ]
