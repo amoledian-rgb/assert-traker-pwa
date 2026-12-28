@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T23:32:30+09:00",
+ "updatedAt": "2026-12-28T23:45:55+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -192,6 +192,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자 ‘새해 세일 페스타’… 갤럭시폰 포함",
+     "office": "서울신문",
+     "publishedAt": "2026-12-28T23:16:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WeGFRR3VRTHZ5b2RuaVQ5dGdKQlRIeUROZ3FoU3FPZjFTMXpmWFlxdHhwQXdfbk5TR2RxQXRHaDVzVk1QTmNic2NGZ0pWNTgzSFR4ZzgyOWwtNDJvc0dnalFlbXFQYmYzWDl1enNRR0NhNHJVZE5nbk1IYw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자, 새해 첫날부터 세일 페스타",
      "office": "세계일보",
      "publishedAt": "2026-12-28T23:02:00+09:00",
@@ -222,14 +229,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YVmZVdm8xM1U1b1FCMEZueGRMR1ZiV0RnWlBiczZFMU81Z3Zja1k2Q181TEJIMVFDQm9YRm9TWXlVb0VHbExOakJ4Vl90blBOMFV2ZVVwZzMtZnEzLTJHalE2VVpXUQ?oc=5",
      "lang": "ko",
      "summary": "기업 내부 시스템에 접속할 수 있는 일종의 디지털 열쇠를 외부 업체에 줬다가 해커에게 뺏기는 사. .."
-    },
-    {
-     "title": "삼성전자·SK하이닉스 반도체 팹 입주협약식 다음달 7일",
-     "office": "KBC광주방송",
-     "publishedAt": "2026-12-28T21:17:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wMWZYdExSdWppR1ZXRFF1VGdNbTFNaVJPckxzWnl0aEdaVi1fVHhkNkNUNGJuYVpuQkdvN0dhMm9KWVlpcmdwSHFMbzYyWF9IZTByYnJxaVZNOUpXYzRGZg?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 호남권 반도체 클러스터 입주협약식이 다음 달 7일 열릴 것으로 보입니다. 입주 협약식은 당초 올해 안에 체결될…"
     }
    ]
   },
@@ -255,14 +254,6 @@
      "summary": "중국 기업의 계약 변경 추진과 SK하이닉스의 낸드 라인 조정 움직임이 외신을 통해 전해졌다. 미국의 대중국 반도체 통제와 현지 메모리 가격 하락세 속에서 중국 기술 대기업들이 SK하이닉스를 상대로 장기 공급계약 축소와 가격 인하를 요구하고 있다는 외신 보도가 잇따르고 있다."
     },
     {
-     "title": "SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수",
-     "office": "녹색경제신문",
-     "publishedAt": "2026-12-28T21:27:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4c3JTS1E0Z2IzeFBHaVl3QzFwanhDaS1SNDZjd0VNbXUtZkp5SXFWQUZpanhFRkU3Tmc2azE5YnFnTmxyQ2ZiNmVCdWVHZnhQMVNIYlljaTNlYVZQRm1kSVlib0trVi12?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스가 7세대 고대역폭메모리(HBM4E)의 양산 일정을 앞당기는 동시에 고용량 12단보다 8단 제품을 먼저 생산하기로 했다. AI 가속기 시장의 고객 저변이 확대되는 가운데 제품의 기술적 우위뿐 아니라 고객사별 수요에 대응하는 양산 경쟁력을 앞세워 시장 주도권을 유지하려는 전략으로 풀이된다. 28일 반도체 업계에 따르면 SK하이닉스는 최근 HBM4E 8단 제품 개발을 완료하고 양산에 돌입했다."
-    },
-    {
      "title": "삼성전자·SK하이닉스 반도체 팹 입주협약식 다음달 7일",
      "office": "KBC광주방송",
      "publishedAt": "2026-12-28T21:17:59+09:00",
@@ -277,6 +268,14 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjduQlYyMUZ4blQ0bUtGVndPREhLWExJaEw0THVnS0RKT2FiSWpQN2MwTzI0eFdTYzZCOTZxR3h3akpUaVV6c0VDckxjV1NvdHcxY2NXcHZnbFJtUXljSjc0Wk5ELVMzVW1HTmpJRFRmNjQ5bGVxWjFYdjYtTXBBYQ?oc=5",
      "lang": "ko",
      "summary": "SK하이닉스(SKHY)가 고대역폭메모리 HBM4E 개발을 완료하고 양산에 돌입했다는 소식에도 개장 전 거래에서 주가는 3% 넘게 밀리고 있다. 28일(현지시간) 오전 6시 23분 미국 증시 개장 전 거래에서 SK하이닉스 주가는 전 거래일 대비 3.5% 하락하며 12..."
+    },
+    {
+     "title": "삼성전자·SK하이닉스 주가 동반 하락에 공매도 증가…잔고는 얼마나 줄었나",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-28T19:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTkpTb0xhZXZfWHhHbWZaZnZlZW5iZ3RZSzQ5NEhKcjhDalFuV2ZsM2JMZEpjdFQ2LWFVY3FZeUtZNUJONS00bG9oQkQ3ZFp0MlhZOVlTZTVrMHdfeHFXUmZRUmVFUWxycExvdDRhTkxwdw?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스 주가가 동반 하락하면서 공매도 거래대금이 증가했다. 다만 최근 공개된 공매도 순보유잔고는 두 종목 모두 이달 초중순보다 크게 감소한 것으로 나타났다."
     }
    ]
   },
