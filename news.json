@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T07:21:30+09:00",
+ "updatedAt": "2026-12-30T08:21:11+09:00",
  "count": 47,
  "stockCount": 10,
  "items": {
@@ -55,6 +55,22 @@
    "market": "US",
    "articles": [
     {
+     "title": "머스크·올트먼·저커버그, 내년 2월 美의회 선다…AI 안전 청문회",
+     "office": "m.edaily.co.kr",
+     "publishedAt": "2026-12-30T08:04:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObElpQzM3Zm5oaWpWWXA4anRrS1lWaWZ2VlBLY0NEUE5CS1VEQm1yUW1Bd2w0ZGxBcU5ZTVEtODd4OWQ2ZWlTZDJoODdQcDIxWG1oN2E3NkJYUTZLMVRWSk11aUdjQjlwVW82RjhzUzNIRGp1MXlUZHUwT1pjZ2JvdQ?oc=5",
+     "lang": "ko",
+     "summary": "일론 머스크와 샘 올트먼, 마크 저커버그 등 미국 인공지능(AI) 업계를 이끄는 최고경영자(CEO) 5명이 내년 2월 미 의회 청문회에 나란히 선다. 민주당이 주도권을 쥔 새 의회가 AI 안전 문제를 따져 묻는 자리다. (왼쪽 위부터 시계방향)마크 저커버그 메타 최."
+    },
+    {
+     "title": "앤트로픽, 150.20달러 마감…개인정보 논란 속 보호예수 해제 부담",
+     "office": "제민일보",
+     "publishedAt": "2026-12-30T07:09:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBUVB5VW54eHphTVJOSTZXeVBSOU4yY01RSF83XzVBYVhKcGtZamN4aGtraUdZY0w2dThHMGREenhiQW41VXNpOGxhLU90eERkTjZkYUdBSjkycFdfWVBWNk9lMUF1bnM?oc=5",
+     "lang": "ko",
+     "summary": "미국 인공지능(AI) 기업 앤트로픽이 개인정보 보호 논란과 대규모 보호예수 해제를 앞둔 경계감 속에 이틀 연속 하락했다. 상장 이후 가파르게 상승했던 주가가 조정 국면에 진입하면서 기업가치와 수익성을 둘러싼 시장의 관심도 높아지고 있다. 29일 뉴욕증시에서 앤트로픽은 전 거래일보다 3.96달러(2.57%) 떨어진 150.20달러에 정규장 거래를 마쳤다."
+    },
+    {
      "title": "[서학개미 레이더] 앤트로픽 주가 ‘스파이웨어’ 논란에도 2% 반등",
      "office": "코인리더스",
      "publishedAt": "2026-12-30T07:03:57+09:00",
@@ -63,34 +79,19 @@
      "summary": "앤트로픽 주가가 29일(현지시간) 미국 증시 오전 거래에서 2% 안팎 올라 전날 하락분 대부분을 만회했다. ‘스파이웨어’ 논란을 부른 사기 방지 테스트의 수집 데이터를 앤트로픽이 모두 지우겠다고 밝힌 날이다. 12월 29일(현지시간) 미국 경제방송 CNBC에 따르면, 이 테스트는 12월 15일부터 27일까지 클로드 데스크톱의 프리·프로·맥스·울트라 계정 중 10% 미만에서 돌아갔다."
     },
     {
+     "title": "[12월29일] 2026년 AI 결산...예상을 앞지른 기술, 시험대에 오른 산업",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-30T06:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05b1pSM09na1lNQU5tVVlhUl9RRlRDMEx2dzJGNlN0VF9MeEo5N01ibGpaX25maDhtbmQyZElZZXF1NmtvckRkYUhpa3pNQW5UZ3FOSXZkRkxxcmJNZzZSZVZUeUQzbGR1a0E?oc=5",
+     "lang": "ko",
+     "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다. 2026년을 마무리하는 지금, AI는 당시의 예상을 훌쩍…"
+    },
+    {
      "title": "AI 개발 속도 늦춘다더니… 오픈AI·앤트로픽·구글, 올해 AI 모델 70개 이상 출시",
      "office": "Chosunbiz",
      "publishedAt": "2026-12-30T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcV9SbV8wSjF0QzF1Yjl0MmFuMmFGVlhDNkxOQkd4RG9ZRkRYRmJBcDBTRVV6cXRubzkyYVNuMkNmZjZlQ3FuOWdWWmc4YXRJVjFWWks0a0hNbzJsR2F3ZndmcUloX1ZTbUROSE9SNVRXU1VTUE1zV1p1ZWRJb19kZi1R0gGWAUFVX3lxTE91MWN3TXRpQkhTcnNmajVPdTRBMkhlY3NrZjhIX1BrVGk1OXd5aUpFOExfaDJiaU5UT2l4NE5NWTdlOWRGd3ZJRUo0T1pXVWdaSTM4ZVRyNkNYbnRFajZjSWt6TDlQY3gxVFZTelZLRHFPYXg5RWhGUjJhVlQwS05pamZyUGoxQ0hhZ3l1b0dneEJhcU1NUQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-30T04:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMlJNQU5hOEVVUDNTZnFMUlc5clp0T3A2NVNvR3c1azJ2Slg4V016d3AzZm4wWTFlQ2FVTUJDTHlPcTdJS0Y2VEx6cmVoMkhjdHhDUExENlg?oc=5",
-     "lang": "ko",
-     "summary": "골드만삭스는 글로벌 AI 투자 규모가 올해 1조1000억달러에서 내년 1조8000억달러로 약 64% 증가할 것으로 전망했다. 엔비디아는 2028회계연도 매출 성장률 전망치를 75%로 높였고, 목표주가는 모건스탠리 260달러와 골드만삭스 220달러로 제시됐다."
-    },
-    {
-     "title": "앤트로픽, 클로드 기기 점검 종료…구독 취소 보도",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-30T03:52:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtanU4RzR1dnNFTWFVdHNZcjEwY2FCbDcxWGtDcUcxZDBZRVVXbTEwcExTR3YzRkdnTlJYVEJaM2cyMnJDT2hGS1NNLTREaXU10gFWQVVfeXFMTUpUMTB2Rm5yX3JnZV9hTlYyc0RFMWlNZmNmQVBwdUliaTZnM2stYjUxeTZSSXVOME1pOUozcXlWbTl2dWtsLW13WEV0dERBYlQzS0dTOUE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "클로드 ‘스파이웨어’ 논란, PC 넘어 스마트폰까지(종합)",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-30T03:48:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ucldFU2FLVlFMR1JQZmY4MzFsMGVwWmxGejBrRFhrVE1FYnBock93VTY4NEVCdDNjQ3c2dzZsVXZNZ0VZLTVjTnhyRFN3dnJwenF6cllUUmw?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽은 클로드 iOS·안드로이드 앱에서 부정 이용 방지 실험용 코드로 기기정보를 수집한 사실을 인정하고 기능을 중단했다고 밝혔다. 데스크톱 실험은 15일부터 27일까지 개인 계정 10% 미만을 대상으로 진행됐으며, 하드웨어 일련번호와 보안 설정 등이 수집됐다."
     }
    ]
   },
@@ -99,6 +100,29 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\"",
+     "office": "KB Think",
+     "publishedAt": "2026-12-30T08:10:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZXhMaFBJcTVnVUVOSmVBUWlhUEZVeHFfMlBHUVhKQk5MM0s0YS1wOVhrS0pJanVVdWhNYVJMMlp5Qy03Wnl5TW9oallGRjN2dHo5SUJhT2V6Q2g1LWVYSzFvSk91WFV6Q2FMUkVxNGlGUQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "내년 HBM 시장...엔비디아 과반이 무너지면, 한국 메모리의 반전이 시작된다",
+     "office": "테크42",
+     "publishedAt": "2026-12-30T08:07:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPcE9iOWFjcXYxQ3M4TDFfMGUxdUtyek9kU2FwNjdsLWQ3SnhiTWFRbzZORVZvSE9YT0lGNkhIZkdSZ2RoM3FYOWRyMnFvWHBsMUNqM3ZSZVJLXzBZX2R0WDNCemhlNzBrZ1RaVkhLZVY4TG40ZjF3ZXUzSDJkMG04c05CRnE3UHdzUWVDaHd2WXE5M2pVUi0wSUhXc3dyNVdmWm82R3hYR2V3NVBSck9QeXl2cHlmUy1TZkZ2RF9IQUtKV1N3dVlvaVpGY2ZpX2VuTWVuUTZGT3FWaEdyZFg5NzdJRk9oQnZKN1FwclZEcWM5UkxxZzRiWmhUblZmeDk0cm1RVjZiMy03cm1CbXNiN3RxMVM1NjJnZ0ZPRFBpeXUzN2I2aUJfQXdwd0ZKYmtqMnV6VzZNeVVqTTFC?oc=5",
+     "lang": "ko",
+     "summary": "테크42는 AI기반 테크 저널리즘을 추구하는 디지털&비즈니스 미디어입니다."
+    },
+    {
+     "title": "구글 AI칩 생산량, 내년 엔비디아 맞먹는다…빅테크 ‘탈엔비디아’ 가속",
+     "office": "이데일리",
+     "publishedAt": "2026-12-30T07:54:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSU9xOE5YTlVSOVplMmZsQnlfRDBfTFR1b0hWUlV2cG5qaXRTcV9OOWdvbVBKaWl2WklOVlpmNFlHM3hmSFU4VTUyejRvXzNGT3FUZFhOZnB3WWdpTFRreGFEdEw0WHpFYVl5NXhUNVQ3N1ZCNEZhbmFoN3BfYkhJWg?oc=5",
+     "lang": "ko",
+     "summary": "구글이 내년 인공지능(AI) 반도체 생산량을 엔비디아와 비슷한 수준까지 끌어올릴 것으로 전망된다. 엔비디아의 주요 고객사인 메타와 마이크로소프트(MS)도 반도체 공급망 다변화에 속도를 내고 있다. 젠슨 황 엔비디아 최고경영자(CEO)의 복귀에도 AI반도체 시장에서."
+    },
     {
      "title": "[속보] 마이크론·엔비디아 주가 동반 하락…뉴욕증시 반도체·AI 관련주 약세",
      "office": "CBC뉴스",
@@ -114,29 +138,6 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJZHBHMjBydEZ3aGtmakx6d0lnVUpvZHFoVmFMSFV6YTRZUExST09Cd25OOUpVVnpObVNjb1VqdGhWRmxMUHUtY1lJRDF6bUgxb2ExUHNJa9IBUkFVX3lxTE90eThtSGk2cmpmcjZ3dERjSFM4TnpXcDdxRnJmSUw1NF83MlN3Y1NvQldIeVhmelRvaXE4Q0tNMDgtMWs2SGwtcW12VE1vd3FpLWc?oc=5",
      "lang": "ko",
      "summary": "美 국채금리 5.1% 돌파…AI 투자 부담 확대 마이크론 4.54%·SK하이닉스 ADR 3.42% 하락 뉴욕증시가 미국 국채금리 상승과 반도체주 약세에 이틀 연속 하락 마감했다. 29일(현지시간…"
-    },
-    {
-     "title": "엔비디아, AI 수익성 우려에 주가 약세…미국 국채금리 상승 부담",
-     "office": "제민일보",
-     "publishedAt": "2026-12-30T06:35:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1V1RXRnFLVFpnWjVReGdqTVlPc19CVjFqME03NHFzd05fRUh4Q2R3ZlBtNElIUGdpUnlPb2RYa2ZiRmptQTlkUXRqdFZXX2RfdkFQaGpobV8wMWdFUEFRMDVkQWhOOVk?oc=5",
-     "lang": "ko",
-     "summary": "미국 인공지능(AI) 반도체 기업 엔비디아가 기술주 전반의 투자심리 위축과 미국 국채 수익률 상승 여파로 하락했다. 연말 주가 반등에 대한 기대감이 약해지는 가운데 반도체 산업을 둘러싼 대외 불확실성도 확대되고 있다. 29일 뉴욕증시에서 엔비디아는 141.85달러에 거래를 시작한 뒤 장중 143.15달러까지 상승했으나 매도 압력이 확대되면서 139.33달러까지 밀렸다."
-    },
-    {
-     "title": "엔비디아, 경쟁 구도 변화 속 주가 하락…고객사들, 구글·AMD 칩 검토 확대",
-     "office": "마켓인",
-     "publishedAt": "2026-12-30T06:34:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vdXppOTNJTG4tbkJ5c2dxakhFTDIxYmxoRThxc3NWOXVaNUR4OU1oZWtibjJvV2poZlh3d1pkaVZIQl9ydEJOUW9BdlJxUV94cVF6em4tblp5WGtydXBKLUhCUnFCZkk1LVd2bFpWNnRYLTQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 독주 흔들려도 구글과 HBM 수요 72% 차지할 듯…삼성·SK, 장기계약으로 증설 위험 낮춘다",
-     "office": "글로벌이코노믹",
-     "publishedAt": "2026-12-30T06:28:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3VwWkl5NklEOVdsSzZoWVJReFkxLTdvdVBMa2dYNE1OYldPUF9IbU5hN0ZJbU1IZVhKZVBQT1V4VTlBWlF5Y2IyOE5HUDN3eC14ODQtR01jM0xkQXV0WWZ3Rlc1eXdnM0k5alNJRzFhdExZckxsYTZLbm9VZmloM2tsQTZDYUNr?oc=5",
-     "lang": "ko",
-     "summary": "2027년 세계 고대역폭메모리(HBM) 수요에서 엔비디아가 차지하는 비중이 절반 아래로 떨어질 전망이다. 구글이 자체 인공지능(AI) 칩으로 엔비디아를 추격하면서 두 회사의 수요 비중 격차는 2025년 61.3%포인트에서 2027년 5.3%포인트로 좁혀지지만, 두 회사가 설계한 칩에…"
     }
    ]
   },
@@ -146,34 +147,41 @@
    "market": "US",
    "articles": [
     {
-     "title": "미국 동부 표준시 기준 오후 3시 30분경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T05:30:07+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865304",
+     "title": "소마젠, 모더나 암백신 수혜…지니너스는 첫 기술수출 기대[바이오맥짚기]",
+     "office": "이데일리",
+     "publishedAt": "2026-12-30T07:31:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZVNXYjdXcFJDN1VuV0hxUm5vUTJDbHJQa05nYV8xN2hsaTdWejJkYXlld2diZHB3b2F1NFZrb2FtcmtvZFdXYzdUc1ppTm5mUXFOWk5WRnJ4eGJ0dFIwYkVjRHZtdjAwLXB6RlJSWS01MkR0RWtsNGlMa2tPX0pDVg?oc=5",
      "lang": "ko",
-     "summary": "S&P 500 최우수 선수들 변동률 모더나(Moderna, Inc.) +7.5% Okta, Inc. +4.9% 아카마이 테크놀로지스(주) +4.1% 발레로 에너지 코퍼레이션 +3.0% 필립스 66 +3.0% 성적이 가장 저조한 팀들 변동률 마이크론 테크놀로지(주) -4.6% 레딧(Reddit, Inc.) -4.0% 테라다인(Teradyne, Inc) ..."
+     "summary": "이 기사는 2026년12월29일 07시30분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 28일 국내 제약바이오 업계는 제약(2.75%)을 비롯해 생명과학(1.28%), 건강관리장비·서비스(1.20%) 등 주요 업종이 일제히 강세를 보였다. 소마젠 연구원이 유전체 ..."
     },
     {
-     "title": "모더나가 미국 항소심에서 승소함에 따라 아부투스 바이오파마, 6년 만에 최악의 하루 맞이할 전망",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T02:55:30+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865191",
+     "title": "미 연방순회항소법원, Arbutus-모더나 특허소송 판결 뒤집어",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-30T06:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fckpJdkEtOWhnZXNaWlpCdmpzQUNFZFA2eWRlTGhsd3p0V3N0VUpWSFZfUFdNUjh4MTlGVmVnaURwNjIyZzRRMTQ4UDVmUy12VU00Y2pXY2QzM3d4WWFNb1Y3bENkZXd6cFJ6d1VQZzM?oc=5",
      "lang": "ko"
     },
     {
-     "title": "미국 동부 표준시 기준 오후 12시경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T02:00:06+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865154",
-     "lang": "ko",
-     "summary": "S&P 500 최우수 선수들 변동률 모더나(Moderna, Inc.) +6.9% Okta, Inc. +4% 아카마이 테크놀로지스(주) +2.8% Fortinet, Inc. +2.6% 발레로 에너지 코퍼레이션 +2.4% 성적이 가장 저조한 팀들 변동률 테라다인(Teradyne, Inc) -3.1% 레딧(Reddit, Inc.) -2.9% 스카이댄스 코퍼."
+     "title": "모더나, 아이온큐, 알파벳",
+     "office": "마켓인",
+     "publishedAt": "2026-12-30T05:54:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RV01QeEd3WUlLdHdzRi1mZEFWQ0hHdjVlTHQ3Y2o5T0RoOENMdk04S2ZySHVxUWlJVkN6WndaR25sMTRMeE5WX3ZUM09fejlRNnMyYmhfTEdlaHRXZnJYSWstWkhvOU9Jd3BHeFlBTGZ3NHc?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "모더나가 13억 달러 규모의 특허 배상금 지급을 피하면서 아부투스 주가 급락",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T01:10:30+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865111",
+     "title": "모더나, 백신 특허소송 항소심서 13억 달러 추가 배상 면제",
+     "office": "데일리바이트",
+     "publishedAt": "2026-12-30T05:32:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZpZHpGVlpybVdaTjhJaWdZQmNrM2tiMXZ3cVB4MVFtZW1EZXFjS0dTLWNaUG8xMmRiT0ZMSXlqb041ckFSYVNIaVRiR3FMRl9JcWFPU1dzSEJWSlo1bFFGWDdEb0F6elBqMGVRemswbS1KM1dzSDlrbVlUUjVnd1RCVzJpYTFVQkFvN1ZZNWZEMWc?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "[미국 특징주] 모더나, 13억 달러 추가 배상 면해 장중 7%대↑",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-30T05:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4WUZNbmFrTlRyZlpQR3kzRUl1NWVDSkNyZnpFSFJIRE1EUGpPNk5oR09hcFdVdHlROGh2SnZWa3U4X21ONVRfRHdxSUNxdE9FMUVxYmdnN1ZaaW1l?oc=5",
+     "lang": "ko",
+     "summary": "바이오테크 기업 모더나의 주가가 29일(현지시간) 장중 7%대 급등했다. 모더나가 정부 계약업체여서 연방법상 보호된다며, 코로나19 백신 특허 침해 합의와 관련해 아뷰투스 바이오파마와 로이반트 사이언스의 자회사 제네반트 사이언스에…"
     }
    ]
   },
@@ -183,44 +191,42 @@
    "market": "KR",
    "articles": [
     {
-     "title": "스마트폰 관련 기업 빅데이터 19.58% 급증…삼성전자 24% 상승",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-30T06:52:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LUVR3SDJmamxQV3pqTGxCUVkxTFpzVjJRQVY2UjBiNjVjazRRSFNrclZUS0lSSDNwdnJvWmdGLVBocTcta1lvek1rOWs5UkR6dnZZbGllcTdLMlU2SHZoQVk2THY0djRWUGprZDJDdXFETVk?oc=5",
+     "title": "폐장일 프리마켓 ‘파란불’…삼전 2.04%·SK하닉 2.5%대 급락",
+     "office": "디지털타임스",
+     "publishedAt": "2026-12-30T08:16:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/029/0003066959",
      "lang": "ko",
-     "summary": "삼성전자가 12월 스마트폰 관련 상장기업 브랜드평판에서 압도적인 1위를 차지했다. 삼성SDI와 대덕전자가 뒤를 이었다. 스마트폰 부품과 디스플레이, 카메라, 배터리 관련 기업을 포함한 전체 브랜드 빅데이터가 전월보다 20% 가까이 증가하면서 업종 전반에 대한 소비자 관심도도 높아졌다."
+     "summary": "올해 증시 폐장일인 30일 정규장 개장을 앞둔 프리마켓에서 삼성전자와 SK하이닉스 등 시가총액 상위 종목이 일제히 약세를 보이고 있다. 간밤 뉴욕증시가 미국 장기 국채금리 상승과 메모리 반도체 업황 둔화 우려로 하락한 여파다. ..."
     },
     {
-     "title": "마이크론 7일 연속 추락…삼성전자·SK하이닉스에 중국발 '경고등'",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-30T06:43:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTWlEcFJmVkJiRmNyS1dDOWtEVlhFVWJhSFNoVjhKZTVSR2p6Si1OTno5dlZkZTVtNDZXTDBRTTRqcFg3Y1F1dm5ZZ2dBOWd4a0twV1ozZTk2Uk5iNzhlcDZEeUt5V2pTelpCcG9UMlVGVGM?oc=5",
+     "title": "폐장일 프리마켓 '찬바람'…마이크론 급락에 삼전·SK하닉 2%대↓",
+     "office": "뉴스1",
+     "publishedAt": "2026-12-30T08:15:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/421/0009371635",
      "lang": "ko",
-     "summary": "미국 메모리 반도체 기업 마이크론의 주가가 7거래일 연속 하락하며 반도체 업종에 경고등이 켜졌다. 중국의 반도체 정책 변화와 메모리 시장 경쟁 심화 우려가 겹치면서 인공지능(AI) 열풍을 타고 상승했던 메모리주가 조정을 받고 있다. AI 수요가 여전히 견조하다는 평가에도 중국 업체의 공급 확대 가능성이 부각되면서 반도체 투자심리가 빠르게 얼어붙는 모습이다."
+     "summary": "올해 마지막 거래일인 30일 삼성전자와 SK하이닉스가 프리마켓에서 나란히 2%대 하락하고 있다. 간밤 미국 증시에서는 메모리 반도체 가격 상승세가 둔화할 것이란 전망에 마이크론이 4% 넘게 급락했다. 이날 오전 8시 2분 넥스트레이드(NXT)..."
     },
     {
-     "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
-     "office": "연합뉴스",
-     "publishedAt": "2026-12-30T06:20:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oSzhEaVVZZ3pkQU5BLVR2Z0JUOFBFLWdZQ2dTbW51SFc0N2NhbkM2cTlWQ0hrYzluMHRhamNZX2diYy1ya3Nvb3ZFWVp2WUpjdUVaX2xQRkZfcnPSAWBBVV95cUxPYklXY1BPU2NTN05wWUZnMkpOeU5KUUhfNGVpb2FiTTlXNUNZbWFycW1oLUpZRVBhSVNBVXF0dXJ4ZmMwaUxEaVN1WS15a0hyTzJtZGp1YmdpZ3NSRXhaTnI?oc=5",
-     "lang": "ko",
-     "summary": "(서울=연합뉴스) 박초롱 기자 = 올해 국내 대기업 전문경영인 가운데 노태문 삼성전자 사장과 곽노정 SK하이닉스 사장이 각각 100억원대 안팎의. .."
+     "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+     "office": "한국경제",
+     "publishedAt": "2026-12-30T08:13:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "옷안에 무릎 로봇 '계단도 척척'…삼성전자, 스타트업과 CES 출격",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-30T06:10:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zbFl3c0s2dl9ER2dJRTZVNEpNSUtSYWpveW9JMDMweUljdjE4NUZEMTNNeUk5cklYcWc2a1NYd0hla3lwQ0VjTG8wc3JBYllFa0JDdlNjQmxhc1pBTDBoVFJRZlBRY21ONkphX9IBckFVX3lxTE1JeUs5c21QU1BfZFJRZEUtdUZIVkl5WjVRZUttYW40dEpMdjZ0NXdicnRpV3k3VVNzMk9qeHJROW9Zb1BrbVhLVHI4cTgxMlRibWk5VjR6SjYxajNEdTJrT0R4Z0YySkJEYi1XUEdMUGhEUQ?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 내년 1월6일부터 9일(현지시간)까지 미국 라스베이거스에서 열리는 IT(정보기술)·가전 전시회 'CES 2027'에 C랩 전시관을 마련하고 C랩을 통해 육성한 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다."
+     "title": "삼성전자, CES서 C랩 스타트업 15곳 전시…AI 통역 등 공개 예정",
+     "office": "AI 매터스",
+     "publishedAt": "2026-12-30T08:08:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vYW9vRHBseGtQeXAxaTVPX3VpbWJSWmpDSGtwaWVjUlI3cHdQS3ktNUZRRjB6ekxLYWZ4TjZ1UEstU0JkSmdwZEJJYUlqYUJlNGpJdg?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "‘CES’서 C랩 전시관 마련하는 삼성전자..스타트업 글로벌 진출 지원",
-     "office": "데일리카",
-     "publishedAt": "2026-12-30T05:16:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sd2QySDFNRVVwd05oZWVUYjF5R3NJeFByQThZUTUtVkhDMVNHRjNSSHhxVzB6Y0Z1Rk10eHI5UmdhWFhBVS1IdFNlSkI2Q09QWlM2SENLV1ZFZGgzS1JMQnZnMWJ6eXhBV0RGMGh3TXNtLVV3WGc?oc=5",
+     "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+     "office": "뉴데일리 경제",
+     "publishedAt": "2026-12-30T08:03:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 내년 1월 6~9일 미국 라스베이거스에서 열리는 ‘CES 2027’에 C랩 전시관을 꾸리고 육성 스타트업의 해외 판로 개척에 나선다. 참여 기업은 총 15개사로 C랩 아웃사이드 10곳, 대구창조경제혁신센터 공동 육성 1곳, 삼성금융네트웍스 소속 4곳이 이름을 올렸다. AI·로봇·디지털헬스 등 미래 기술과 서비스를 앞세워 글로벌 바이어를."
+     "summary": "삼성전자와 SK하이닉스가 AI 투자 우려와 미 국채 금리 상승에 따른 미국 반도체주 약세 여파로 프리마켓에서 동반 하락하고 있다. 30일 넥스트레이드에 따르면 삼성전자는 오전 8시 기준 전일 대비 2.21% 하락한 17만7000원에 거래되고 있다. SK하이닉스는 2.94% 떨어진 112만4000원에서 거래 중이다."
     }
    ]
   },
@@ -230,43 +236,36 @@
    "market": "KR",
    "articles": [
     {
-     "title": "코스피 반등, 뉴욕증시 주춤.. 삼성전자·SK하이닉스 상승세 이어가나 > 뉴스",
-     "office": "지데일리",
-     "publishedAt": "2026-12-30T06:54:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aS0VsbEIweTV2blp2Ml9mek9SZmNOakp2NU81WjJMQW96SGwyOTNzaFBMWm9TcTZVb3c1UHA2eDNOSTU0OTZ5Zk9tUG50dTRNeGdYcnRYdGY5WnRQeENZNWxLZjNyR1lHZTBTYw?oc=5",
+     "title": "폐장일 프리마켓 ‘파란불’…삼전 2.04%·SK하닉 2.5%대 급락",
+     "office": "디지털타임스",
+     "publishedAt": "2026-12-30T08:16:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/029/0003066959",
      "lang": "ko",
-     "summary": "배당락·쿠바발 지정학적 불안에도 코스피 1.93% 반등하며 5200선 회복개인 5248억원 순매수 주도…삼성전자·SK하이닉스 동반 상승미 국채금리 5% 돌파에 뉴욕증시 이틀째 하락…반도체주 급락 확산중국 메모리 추격·AI 투자 수익성 우려…국내 반도체주도 경계감…"
+     "summary": "올해 증시 폐장일인 30일 정규장 개장을 앞둔 프리마켓에서 삼성전자와 SK하이닉스 등 시가총액 상위 종목이 일제히 약세를 보이고 있다. 간밤 뉴욕증시가 미국 장기 국채금리 상승과 메모리 반도체 업황 둔화 우려로 하락한 여파다. ..."
     },
     {
-     "title": "마이크론 7일 연속 추락…삼성전자·SK하이닉스에 중국발 '경고등'",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-30T06:43:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTWlEcFJmVkJiRmNyS1dDOWtEVlhFVWJhSFNoVjhKZTVSR2p6Si1OTno5dlZkZTVtNDZXTDBRTTRqcFg3Y1F1dm5ZZ2dBOWd4a0twV1ozZTk2Uk5iNzhlcDZEeUt5V2pTelpCcG9UMlVGVGM?oc=5",
+     "title": "폐장일 프리마켓 '찬바람'…마이크론 급락에 삼전·SK하닉 2%대↓",
+     "office": "뉴스1",
+     "publishedAt": "2026-12-30T08:15:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/421/0009371635",
      "lang": "ko",
-     "summary": "미국 메모리 반도체 기업 마이크론의 주가가 7거래일 연속 하락하며 반도체 업종에 경고등이 켜졌다. 중국의 반도체 정책 변화와 메모리 시장 경쟁 심화 우려가 겹치면서 인공지능(AI) 열풍을 타고 상승했던 메모리주가 조정을 받고 있다. AI 수요가 여전히 견조하다는 평가에도 중국 업체의 공급 확대 가능성이 부각되면서 반도체 투자심리가 빠르게 얼어붙는 모습이다."
+     "summary": "올해 마지막 거래일인 30일 삼성전자와 SK하이닉스가 프리마켓에서 나란히 2%대 하락하고 있다. 간밤 미국 증시에서는 메모리 반도체 가격 상승세가 둔화할 것이란 전망에 마이크론이 4% 넘게 급락했다. 이날 오전 8시 2분 넥스트레이드(NXT)..."
     },
     {
-     "title": "국채금리 급등에 AI주 흔들…삼성전자·SK하이닉스 향방은?",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-30T06:40:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vZnhld2RhLTU5alBDWDA4SzBSZjFDSndGRWQySVFzYjJDNDJvSFoxb1lwX0hvVTZ6LXBtcDhsVG9Pai1TX2hjZk9OZTdmU1MwcnZOU19XazVhOFNoZ2lCZ3BOS29oTHFlYzRXS3ViX0J6dWM?oc=5",
+     "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향...",
+     "office": "한국경제",
+     "publishedAt": "2026-12-30T08:06:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005371243",
      "lang": "ko",
-     "summary": "미국 뉴욕증시가 국채금리 상승과 기술주 약세에 밀려 이틀 연속 하락했다. 연말을 맞아 거래가 한산해진 가운데 미국 10년물 국채금리가 5%를 웃돌면서 성장주와 기술주를 중심으로 투자심리가 위축됐다. 연방준비제도(Fed)의 연방공개시장위원회(FOMC) 의사록 공개를 앞둔 경계감까지 더해지면서 투자자들은 위험자산 비중을 조절하는 모습이다."
+     "summary": "신한투자증권은 30일 SK하이닉스에 대해 \"중국 클라우드 서비스업체(CSP)들의 데이터센터 증설 차질 영향이 불가피할 것\"이라고 판단했다. 이에 메모리 출하량 예상치를 낮추면서 목표주가를 기존 300만원에서 190만원으로 하향 조정했다. ..."
     },
     {
-     "title": "CXL주 티엘비 6%대 강세…SK하이닉스 2%대, 엑시콘도 3%대 오름세",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-30T06:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QW5wdm1sYXFRbUJONG9OUlB5dUE1anhzR2F4SHZaOHpONTB0cFBLekRMWlh4UXhUX1F5VVNIMzVsNHZSdjZrYVVDYmZFR004b2Q0NVE5d1ROZHRELU9FYjFYLWVUQTFO?oc=5",
+     "title": "삼전·SK하닉, 프리마켓서 2%대 동반 하락…美반도체 약세 여파",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-30T08:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014413847",
      "lang": "ko",
-     "summary": "29일 CXL주는 티엘비가 6%대 상승으로 앞섰고 코리아써키트와 오픈엣지테크놀로지도 5%대 올랐다. SK하이닉스와 엑시콘도 각각 2%대와 3%대 오름세를 나타냈다. 티엘비(356860)는 45,300원으로 2,700원(6.34%) 오른 뒤 애프터마켓에서 45,150원으로 2,550원(5.99%) 상승하며 오름폭을 다소 줄였다."
-    },
-    {
-     "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
-     "office": "매일경제 마켓",
-     "publishedAt": "2026-12-30T06:20:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fZkgyRFlVaHFzcDk0WWRVdHBJQmRNZ1pILXBFYy1YWEJvVU5YRTVkX0NOd0RrZXhyeU9FRi1ES0FlSmxYVkVSVG9oT3dZRDBYalE?oc=5",
-     "lang": "ko"
+     "summary": "삼성전자와 SK하이닉스가 올해 증시 폐장일인 30일 프리마켓에서 동반 하락하고 있다. 미국 장기 국채금리 상승과 메모리 반도체 가격 상승세 둔화 우려에 뉴욕증시에서 반도체주가 일제히 하락한 영향으로 풀이된다. 넥스트레이드에 따르면."
     }
    ]
   },
@@ -371,8 +370,8 @@
     {
      "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
      "office": "한국경제",
-     "publishedAt": "2026-12-29T17:39:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005371066",
+     "publishedAt": "2026-12-29T17:38:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
      "lang": "ko",
      "summary": "삼성전기가 올해 사상 첫 연간 영업이익 ‘2조원 시대’를 연다. 인공지능(AI) 인프라 핵심 부품인 AI 반도체용 패키지 기판 플립칩 볼그리드어레이(FC-BGA)와 고성능 적층세라믹커패시터(MLCC) 수요가 폭발적으로 늘어난 덕분이다. 올해 체결한."
     },
