@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T02:50:10+09:00",
+ "updatedAt": "2026-12-30T03:50:06+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -59,7 +59,8 @@
      "office": "위키트리",
      "publishedAt": "2026-12-30T01:32:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGSzNWM2FvVFp6dTFwbm90eG9WN21Ra3dKY09zYVp6MkpibXRCV0d6THhENExESUlFdkVwSXpkcEhwVjRkem1fWjVORG9nc0pib3dnQnJB?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "앤트로픽, 클로드 기기 점검 시험 중단…12월 15~27일 계정 10% 미만 대상,모바일 앱에도 유사 코드 인정, 직원은 ‘괜찮지 않았다’며…"
     },
     {
      "title": "앤트로픽, 사이퍼와 10년 데이터센터 임대…약정 매출 7조원 추정",
@@ -99,10 +100,26 @@
    "market": "US",
    "articles": [
     {
+     "title": "KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계해 통합했다",
+     "office": "위키트리",
+     "publishedAt": "2026-12-30T03:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSERKaTQ1YjVKMjdVYVJGVW9Jb2hqckVMdW0wRUlQNzhUb2pDbkpaUFBZUmhfeTAxcFFJQzdiV0hyTnpnMzRKbC1qVzRZYTF6UFpvN25B?oc=5",
+     "lang": "ko",
+     "summary": "KAIST 자율주행 AI, 가상 주행 3만 번 넘게 학습해 엔비디아 공동 주관 대회 혁신상,영상 30만 개에서 위험 장면 1,400개 선별, 개발 5단계 직접 통합이…"
+    },
+    {
      "title": "스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승",
      "office": "블록미디어",
      "publishedAt": "2026-12-30T02:15:42+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTmwwUHhxd0Fwc3VCYXBqSW1qZEpZMHJRU19wQW1ieURVREtlN0FQZEQzM2dVdlJKNHNBMmlQbWFpenZRTU11dWw0UWI0NENaTWZSUk9wT2Y?oc=5",
+     "lang": "ko",
+     "summary": "머스크는 엔비디아의 스페이스X 대상 AI 반도체 가격 특혜 의혹을 부인했고, 스페이스X 주가는 장중 2% 이상 올랐다. NYT는 스페이스X가 대규모 리베이트와 낮은 공급가격 특혜를 받았다고 보도했으며, 스페이스X는 내년 약 2500억달러어치 구매를 계획하고 있다."
+    },
+    {
+     "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
+     "office": "BeInCrypto",
+     "publishedAt": "2026-12-30T02:07:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
      "lang": "ko"
     },
     {
@@ -120,22 +137,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdnJkQzdjS1k4YmdYWEt2QmJSNjM0cUpGQ1ZNSGJuUkxIZjg0S2J3ZlV2S0ZkMi1OMnV2TzNjOGV2c1pOdUhNSkZoN25McWVSLTQ3eU56bTNIYWxJRkxXa0FZaloyZlExcVZzSQ?oc=5",
      "lang": "ko",
      "summary": "두산로보틱스(454910)가 엔비디아와의 피지컬 AI(Physical AI) 기술 협업을 통해 산업용 로봇의 작업 지능 고도화에 나선다. 두산로보틱스는 내년…"
-    },
-    {
-     "title": "[속보] 뉴욕증시 주요종목은?…엔비디아·마이크론·AMD 약세",
-     "office": "CBC뉴스",
-     "publishedAt": "2026-12-30T00:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwbVZDRVlUZTV3UUZvZ0VMaVpRa29zcFV3TjdXUWtNX2FITWZnZVJVc2NrTVNaWjFFYnU0bXhqMk9FQy02bEZKMnpiUG5fcUJGdVFBRVFzVHZxRVJ2Zm52WGZ6cGhLUjhR?oc=5",
-     "lang": "ko",
-     "summary": "미국 뉴욕증시에서 다우존스30산업평균지수가 상승세를 나타내는 가운데 나스닥종합지수와 S&P500지수는 약세를 보이고 있다. 주요 반도체 종목들도 일제히 하락하고 있다. 한국시간 30일 오전 0시 4분 기준 다우존스지수는 전 거래일 대비 68.97포인트(0.14%) 상승한 50,550.89에 거래되고 있다."
-    },
-    {
-     "title": "\"젠슨 황도 엔비디아도 대체 가능해\"…美 경영학 석학의 일침",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-30T00:14:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZYy1pRnYzN3BrT09ldjBBNi13Y3dDUW9sVXJDUTJKSDZMZ29RVFdmZHY2cmQ4WlBYTkp1a0FucjdtME9sbjlDSmRtYWtCYmdmVko4LWVBeGs5NTBIOFhpUdIBeEFVX3lxTE5pbFBrS1BYOVRZWDdaNmJENEpEaFNKQ24zcDBwSDNKWkZ2bTZpQUVTa1o1dUs3LXEwV0xOOU1YbHNlb1p4NjZsTnIwRnB4eUtmZlRpTXRPUjJHZDlZUnFJRVh0TmIyVW9IOU9JRVAtTDhQczdFbW5DZQ?oc=5",
-     "lang": "ko",
-     "summary": "제프리 소넨펠드 예일대 경영대학원 교수 \"AI 반도체 독점 지위 흔들…쿠다 경쟁력도 약화\" \"특정 기업·경영자 의존보다 공정한 환경 중요\""
     }
    ]
   },
@@ -144,6 +145,13 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "모더나가 미국 항소심에서 승소함에 따라 아부투스 바이오파마, 6년 만에 최악의 하루 맞이할 전망",
+     "office": "로이터",
+     "publishedAt": "2026-12-30T02:55:30+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865191",
+     "lang": "ko"
+    },
     {
      "title": "미국 동부 표준시 기준 오후 12시경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
      "office": "로이터",
@@ -173,13 +181,6 @@
      "publishedAt": "2026-12-30T01:10:30+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865111",
      "lang": "ko"
-    },
-    {
-     "title": "모더나($MRNA), 백신 특허소송 13억달러 추가금 면제",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-30T01:08:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13bnBwNko1YlNFWmE3enJUaDBDb2I2TnVVaFFLUnpoZ0liRXFOa2NNa2xjRUZMTEpSSmF3UlRfNThDdUZUaGRiUUVIZWZlTnIwMUItTTR5MUrSAV5BVV95cUxPNGRPODRsWE9YSFhOMERaQzJlb1dxYV9qYkJvVG1NejdHUjM1d1ZCY1lscm5PRWdFQlBJMlQ4aDRDaDREWHBWQTVxZE5mQWJ0TGx3UEt6UHpLMUlLcmtR?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -189,11 +190,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "외국계 IB가 장악한 초대형 거래",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-30T03:42:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005461679",
+     "lang": "ko",
+     "summary": "SK하이닉스가 ADR(미국주식예탁증서) 발행으로 39조8905억원을 조달하고 삼성전자가 창사 이래 최대인 19조198억원에 미국 모덱서스솔루션스 인수계약을 했지만 두 거래에 참여한 국내 증권사는 한 곳도 없다. 주관과 자문은 JP모간 등 외국계 IB..."
+    },
+    {
      "title": "AI 인재 키우는 삼성 ‘SSAFY’… 취업자 1만명 넘었다",
      "office": "동아일보",
      "publishedAt": "2026-12-30T00:30:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtc2QzUTFMb0puekNJbHc1eU1SeHZsT1FKR0FDWXlXQkdwYUpjb3R6NlZ4N1JMNU0yMXhLM1pRUm80LTN4dU5NVWxFN294eWh1aHVYdUc0d3NVY0Q0UUtPUWxGUm95UlM0ckdPVl9LR2NwRDBmaXfSAWZBVV95cUxOTGN5LTVmemlZbWk2b0FUOUxMQjltT1FJcHFFdlZ6Q3NiWGxuaXN3T0t5dnd6cHRrTjBHYUxJWGxvUFIyV1JuMEZmVjdEaUZ3T2dfbm5VTnBaXzdIekgxVnZQZ0h6MGc?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "삼성의 청년 개발자 양성 프로그램 ‘삼성청년SW·AI아카데미(SSAFY·싸피)’가 2018년 12월 첫 교육을 시작한 지 8년 만에 1만 명이 넘는 취업자를 배출했다. 삼성은 이제 교육 시간의 약 60%를 인공지능(AI)에 배정하고 15기에 로봇 팔 실습까지 도입하는…"
     },
     {
      "title": "[CES 2027 프리뷰] 삼성전자, 스타트업 15곳과 동행…기술검증 넘어 사업화 모색",
@@ -218,14 +228,6 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tM0NXSjBjMUFNbUcxV2N6QmlTeTY0aHF5bGpxcFlsblU0OTgweUExeE9LQlFQclBwYW9zeEJGTUQyNGs0MmJ6TWp4VjBfQ0pFT09ZR0ZsWUhRTG5f?oc=5",
      "lang": "ko",
      "summary": "삼성전자의 청년 소프트웨어(SW)·인공지능(AI) 교육 프로그램인 '삼성청년SW·AI아카데미(SSAFY)'의 누적 취업자가 1만명을 넘어섰다. 삼성전자는 29일 서울 강남구 SSAFY 서울캠퍼스에서…"
-    },
-    {
-     "title": "조사방해 과태료·국민연금 반대 이력 박학규 사장…삼성전자 M&A 컨트롤타워에",
-     "office": "뉴스필드",
-     "publishedAt": "2026-12-29T21:58:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMlo2ay1zRTFVRUg5SnpxVzNjVTR5NlRBMG90V1d3WnRmSjV6Y3MzWnZoaVlHWWVJM1BFcExBYkwyZTFUQVNIVDVoNGp2OC1laURZci1pSzBfTktuTkdWM3p0SzI1NF9wRS1LMzh6RUt1V1dwbGQ3eERpeFl5TldwQVkwYjQ4Z1RWTzYyY1ZKZ2xvUUowRUVWLUxKdTZuY3ZUNzB3SmVZazBRNEhsUDlqTFlpNDBsT0NJRDlmeVZPMXk5QlVNMXRFNHZsODUtMTlWT3RrdU5sbF9aTzI2eThRd1BKR2JKdUI4dldfallENUwxblZnRjZiZmxjYmpTZmJlOEtVRlRBaGdNcGFaUTJfWVpOVjFjMV90NGl4ZTFJa1NRZWpmejJucGJraGhOa2UwcDZWTHdDQVNXdw?oc=5",
-     "lang": "ko",
-     "summary": "과거 공정거래위원회 조사 방해로 과태료 처분을 받고 국민연금의 사내이사 선임 반대에 직면했던 박학규 삼성전자 사업지원실장(사장)이 현재 삼성의 인수합병(M&A) 등 핵심 경영 현안을 조율하고 있다."
     }
    ]
   },
@@ -234,6 +236,14 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "외국계 IB가 장악한 초대형 거래",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-30T03:42:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005461679",
+     "lang": "ko",
+     "summary": "SK하이닉스가 ADR(미국주식예탁증서) 발행으로 39조8905억원을 조달하고 삼성전자가 창사 이래 최대인 19조198억원에 미국 모덱서스솔루션스 인수계약을 했지만 두 거래에 참여한 국내 증권사는 한 곳도 없다. 주관과 자문은 JP모간 등 외국계 IB..."
+    },
     {
      "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가 바꾼 AI 패권①",
      "office": "녹색경제신문",
@@ -263,14 +273,8 @@
      "office": "네이버 프리미엄콘텐츠",
      "publishedAt": "2026-12-29T17:55:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHJ5MUFlaWVwMnFzeUlyaW9GNjFkS01lb1RjeVgtbk5nLVljQlRyS3dsRXRzT2lMZW8xcUI4T3FMZFpBMjVmRm1RWTR6ZTJkZ3JxRnNELVRaMGJ6Y2syNERscGlVTVpLN09qT0xSNklGZ3ktUmhDcVl6Slc4UmJzNXN4YmpRZlFNOXc?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "피에스케이, SK하이닉스와 577억2030만원 규모 반도체 제조장비 공급계약",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-29T17:44:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UUNmQWJwc0o3YzAtVGM4aGN3dzZuX0F5blJvSm1ZeVFzYi1Db3ZpVXB5RnM5WlJWM2w0NW1aTG93RnR4SS1TcWZpVDlOVGVLbDk3bXdVTEdzWGFQVnNkbE5wSHYxa1J2N2RLbU80RVBNNGhmU09JUkNiTQ?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "오늘 국내 증시는 간밤 미국의 쿠바 아바나항 군사시설 공습 소식과 연말 배당락일이라는 부담 요인에도 불구하고, 어제 대주주 양도소득세 회피성 매도에 나섰던 개인 투자자가 증권시장에서 5,429억 원 순매수로 복귀하면서 강하게 반등했습니다. 코스피는 전 거래일 대비…"
     }
    ]
   },
