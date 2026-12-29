@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T20:20:06+09:00",
+ "updatedAt": "2026-12-29T21:19:58+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -66,7 +66,7 @@
      "title": "클로드, 스마트폰 정보도 수집했다…앤트로픽 \"삭제 중\"",
      "office": "머니투데이",
      "publishedAt": "2026-12-29T19:21:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QN1NaSXotQ0FRRWVVbm1DOGtWRHR5N1ZlNmxxYWlKQktuUS10eV9IVXluUUs5Ti1CZ2hUX0hlaWNPUWd6YTZEeTNkcG9aMnYwQjJEdXdqWFZkMjVIM1I2cHV6Q1pyaEnSAWxBVV95cUxNSnpRN3o0Q2FLQWhmc0dtZUFnT3EyZS1zTVpsQmR4NHNmVE4yZWhBRWlnNEI4TzF1dk1zNEJ5N3F2U0l2T0tBaWpvNmZTUHlBNFpRV2t4dTBRS3FkaDFxUEU4MWFGU3hKc0h6N3M?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QN1NaSXotQ0FRRWVVbm1DOGtWRHR5N1ZlNmxxYWlKQktuUS10eV9IVXluUUs5Ti1CZ2hUX0hlaWNPUWd6YTZEeTNkcG9aMnYwQjJEdXdqWFZkMjVIM1I2cHV6Q1pyaEk?oc=5",
      "lang": "ko",
      "summary": "29일 앤트로픽 공식 고객센터에 따르면 앤트로픽은 지난 15일부터 27일까지 계정 대량 생성과 이용권 재판매 등 부정 이용을 적발하기 위해 클로드 PC 앱에 기기 점검 기능을 적용했다."
     },
@@ -101,6 +101,21 @@
    "market": "US",
    "articles": [
     {
+     "title": "엔비디아, 프리마켓 약세…반도체 수출규제 불확실성 주목",
+     "office": "제민일보",
+     "publishedAt": "2026-12-29T21:01:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iRkNpczY0V3d3Ylh0NHZVY29sZEtIZm5yLXNWQWVKNXRyX3RXM0xwYXJic2pVbWNSdXpVTno1bHluZDR0MVdhcXBRZ2U2UTlHY1VQcmxkMXhZemM1TGdxUmw5OUgyZw?oc=5",
+     "lang": "ko",
+     "summary": "미국 인공지능 반도체 기업 엔비디아가 29일 뉴욕증시 프리마켓에서 약세를 나타냈다. 미국의 대중국 첨단 반도체 수출 제한 강화 움직임과 국채 수익률 상승이 기술주 투자심리를 압박하고 있다. 미국 동부시간 오전 6시 23분 기준 엔비디아는 141.48달러에 거래됐다."
+    },
+    {
+     "title": "Nvidia vs Anthropic: 2027년 AI 투자 승자는?",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-29T20:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FMlhVWGlIUUw1b0FidkVRWllGbXZDMkFQVGJkNkZoUDdaekJtclRuOU9IczdfbDNHN2ZXbGIzVm5kcThRRjNQSU1SUWhGSlFWamMwQzNrMnJIN3dyZ0FOVVNWMmdMUWswRjBEQ0VoZHc?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
      "office": "머니투데이",
      "publishedAt": "2026-12-29T20:05:11+09:00",
@@ -122,22 +137,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBETzlUUnNvd19YVGp2aGs3UjhfZXhWSmx6UFQ3M3llbWltOV9uR0NfaGI5RVdrdWNkaGhaYXpOUHRYd0Y1Z0JuNHBUS29BbDVvSFMzVUJ1ckxJbVBQZVRGMHp3SmNJUmM?oc=5",
      "lang": "ko",
      "summary": "미국 인공지능 반도체 기업 엔비디아가 중국 데이터센터용 연산 반도체 판매를 제외하고도 분기 매출 1,300억 달러를 달성할 것으로 전망했다. 미국의 대중국 기술 수출통제가 한층 강화되는 가운데 글로벌 인공지능 인프라 수요가 실적 성장의 핵심 동력으로 자리 잡고 있다. 29일 해외 금융매체 인베즈는 엔비디아가 2027회계연도 4분기 매출 전망에 중국 데이터센터용 연산 제품 판매 수익을 반영하지 않았다고 보도했다."
-    },
-    {
-     "title": "[리뷰] 엔비디아 슈퍼칩 기반 ‘진짜배기’ AI PC? 에이수스 프로아트 P14(H7407BA)",
-     "office": "동아일보",
-     "publishedAt": "2026-12-29T17:50:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ydktja2lFaGs4b3Q4Z3R1SVU3TkpYenJ6cTMyZlFyc25obUgySDJfZThPY1diV1dDaE5mOW16TXByQUE3aTdvdkF0VDh4QnNfVXk2V0pqU2FMem5HR3NIZ01GM0E2Q0RjZi1fTkRNVdIBZkFVX3lxTE5mdmJSU29pQkZtZlBTNG5wdDlqb3hyWU9lSUlUd1hzcEpNazFRTlMxaWJjWGROUTh5UENmTF96clhGMjhsbUFuUEx3aHFJc3FIQnJNNkZzYU1TQkkzVTlucndWT2x4dw?oc=5",
-     "lang": "ko",
-     "summary": "최근 PC 시장에는 ‘AI PC’를 내건 노트북이 적지 않게 출시되고 있다. 다만 실상을 들여다보면 기존과 크게 다르지 않은 구조의 프로세서 내부에 40~50 TOPS(초당 40조~50조 회 연산) 안팎의 NPU(신경망처리장치)를 내장한 수준에 머무는 경우가 적지 않…"
-    },
-    {
-     "title": "카네기멜런·스탠퍼드와 겨뤘다...KAIST, 엔비디아 자율주행 AI 대회서 혁신상",
-     "office": "생생비즈플러스",
-     "publishedAt": "2026-12-29T17:33:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZW56VndUTXRleUtKX0lIeEs2b3pzVHZDRFBqQk1VR2E1NERzRzRzc3h4Z21oSkdKd3ZVM0dHVHNpTnMzYnBVUUZIY1FiM2FRdXNfLWk5eXdnazZSeUdBcUdqTjhMVnlHa3otdg?oc=5",
-     "lang": "ko",
-     "summary": "한국과학기술원(KAIST) 연구팀이 엔비디아 자율주행 연구그룹 등이 연 국제 자율주행 인공지능(AI) 경진대회에서 혁신상을 받았다. 미국 카네기멜런대…"
     }
    ]
   },
@@ -193,10 +192,18 @@
    "market": "KR",
    "articles": [
     {
+     "title": "‘미운 오리’ 삼전우 몸값 다시 매겨질까",
+     "office": "매경이코노미",
+     "publishedAt": "2026-12-29T21:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/024/0000110677",
+     "lang": "ko",
+     "summary": "이재용도 반길 ‘우선주 소각’ 반도체 업황을 둘러싼 ‘피크아웃(정점 통과)’ 논쟁이 증시를 달구는 가운데 삼성전자 보통주보다 우선주 투자 매력에 주목하는 시각이 늘고 있다. 반도체 이익 증가세가 둔화하더라도 유례없는 호황기에. .."
+    },
+    {
      "title": "삼성전자 내년 전망 644조→591조 '뚝'…\"그래도 50만전자\" [분석+]",
      "office": "한국경제",
-     "publishedAt": "2026-12-29T20:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005371153",
+     "publishedAt": "2026-12-29T20:00:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQXg0QlBhUHoybEhJcHNwUk9SNnh0UTYta3VnQUlKYlBjcUJQV3BxMzJOV05CZEw2SHpKZ0RZVkV4WFNiakRBRG5ldFAwSVBwWU9NWU5UYUg1QQ?oc=5",
      "lang": "ko",
      "summary": "여의도 증권가의 삼성전자 목표주가 하향 흐름이 이어진 와중에도 '50만전자' 전망을 고수하는 분석이 나와 관심이 쏠린다. 교보증권은 29일 삼성전자의 내년 실적 전망치를 하향 조정하면서도 목표주가 50만원은 고수했다. 기업용."
     },
@@ -223,13 +230,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TM290bGc0QWJxelhrV216MTJfNzFaYnlWb0J4TW5NQ1R4eUtJQjd0N2lBbXEwS2h6eEEteXJxSy1ORjJUOHRsMUdhRURhYlpkVWZNZXBEcWxEYWtHaTNpRy01WFB6WHZZYk9QQ2RFMDlTQjAzTnfSAXZBVV95cUxQR1BtcmJrVDZ4ZV9wZ09fSk03Y2U3ZVZhSzVnOVV2NVNJQmxERkxtUUxuVTFEUDd1dHB3d1FkU1VpMlJUbXEyNlpiYUwwUjRVdTVnM05lTTBFMGxBVGxyeWc0dmVUTzdaVEtZUnVGWEpJaXdUTWpn?oc=5",
      "lang": "ko",
      "summary": "삼성전자에서 완제품을 담당하는 디바이스경험, DX부문이 이번달부터 자체 개발한 인공지능 에이전트, '스피카'를 업무에 도입했습니다. 삼성전자 DX부문은 지난 1일 임직원을 대상으로. .."
-    },
-    {
-     "title": "“일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스피카’ 도입",
-     "office": "Chosunbiz",
-     "publishedAt": "2026-12-29T18:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSllLYmVTTFhtdnNXaWgxMzc5c2VfOVB1Q0RzYUZlaVhWMGlNazdETlZvVklRYXhPcTdNWVpPQ3IzMzYteWlER244SU0zUllEczBkSk56S2NFRHlPUTEtZ1NSTW9fSi1kcnlhSVB2NnlUVTUzd01DOU9QcTJFZEkzeVl3?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -238,6 +238,22 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "목표주가 43% 깎였는데 \"지금 사라\"…SK스퀘어에 무슨 일이 [분석+]",
+     "office": "한국경제",
+     "publishedAt": "2026-12-29T21:14:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005371164",
+     "lang": "ko",
+     "summary": "NH투자증권이 SK스퀘어의 목표주가를 43% 낮췄다. 기업가치에서 가장 큰 비중을 차지하는 SK하이닉스 주가가 하락한 영향이다. 다만 주가 조정 폭이 과도한 데다 주주환원 확대에 따른 투자 매력이 커졌다는 판단에 투자의견 '매수'는 유지했다."
+    },
+    {
+     "title": "수도권 2% 성장할 때 비수도권 0.2%…코로나 이후 최대 격차",
+     "office": "경향신문",
+     "publishedAt": "2026-12-29T20:59:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/032/0003492048",
+     "lang": "ko",
+     "summary": "충북·울산 뺀 15개 시도 건설업 생산 급감…2000년 이후 최대 낙폭 11개 지역 정체·역성장…충북, 하이닉스 영향에 성장률 5.5% ‘최고’ 지난해 비수도권 경제성장률이 전년 대비 0.2%에 그치며 코로나19가 확산한 2020년 이후 최저치를. .."
+    },
     {
      "title": "코스피｜반토막 난 하이닉스…증권가 \"280만 다시 간다\"",
      "office": "OBC 뉴스",
@@ -261,21 +277,6 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHJ5MUFlaWVwMnFzeUlyaW9GNjFkS01lb1RjeVgtbk5nLVljQlRyS3dsRXRzT2lMZW8xcUI4T3FMZFpBMjVmRm1RWTR6ZTJkZ3JxRnNELVRaMGJ6Y2syNERscGlVTVpLN09qT0xSNklGZ3ktUmhDcVl6Slc4UmJzNXN4YmpRZlFNOXc?oc=5",
      "lang": "ko",
      "summary": "오늘 국내 증시는 간밤 미국의 쿠바 아바나항 군사시설 공습 소식과 연말 배당락일이라는 부담 요인에도 불구하고, 어제 대주주 양도소득세 회피성 매도에 나섰던 개인 투자자가 증권시장에서 5,429억 원 순매수로 복귀하면서 강하게 반등했습니다. 코스피는 전 거래일 대비…"
-    },
-    {
-     "title": "HBM 경쟁 판도 바뀐다…삼성·SK하이닉스, 속도 넘어 '용량 전쟁'",
-     "office": "Queen 이코노미퀸",
-     "publishedAt": "2026-12-29T17:52:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2N0phaDNqekZ2bm9MMUpackJkekdnVlBBR3h1bklIcng2bTJ5b3EybGx2OS1NX3JZUld4R2pzX3pVRVFPS0JUbkJSX1BCOHQyTVdkYlpVbXdpRU9RakdMdno5eFh6Z0RQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "피에스케이, SK하이닉스와 577억2030만원 규모 반도체 제조장비 공급계약",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-29T17:44:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UUNmQWJwc0o3YzAtVGM4aGN3dzZuX0F5blJvSm1ZeVFzYi1Db3ZpVXB5RnM5WlJWM2w0NW1aTG93RnR4SS1TcWZpVDlOVGVLbDk3bXdVTEdzWGFQVnNkbE5wSHYxa1J2N2RLbU80RVBNNGhmU09JUkNiTQ?oc=5",
-     "lang": "ko",
-     "summary": "[디지털투데이 윤선훈 에디터] 반도체 전공정 장비 업체 피에스케이(319660)가 SK하이닉스와 577억2030만원 규모의 반도체 제조장비 판매·공급계약을 체결했다고 29일 공시했다. 계약금액은 최근 매출액 4572억1315만원 대비 12.62%에 해당하는 규모로 기재됐다. 확정 계약금액과 계약금액 총액은 모두 577억2030만원이며 부가세를 제외한 금액으로 명시됐다."
     }
    ]
   },
@@ -356,20 +357,19 @@
      "summary": "엔키화이트햇은 29일 코스닥 시장에서 장중 12만5,600원까지 거래된 뒤 오후에는 10만원대 중반으로 내려왔다. 29일 오후…"
     },
     {
+     "title": "씽크풀 : 23일, 외국인 코스닥에서 엔키화이트햇(+13.23%), 알테오젠(-0.11%) 등 순매수",
+     "office": "ThinkPool",
+     "publishedAt": "2026-12-29T13:31:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ic2dtdWRtdnFCdWFvMlUxS21FQ2w5SVdieEhZeUxPYm15N3pVS0o0MzZFbW1CdDVMT19FTVQ5cVlMZkV0LWlNRVpfZEVFZFFnM0pBTzlLeDBWc2ltdEhKY1BiaU1FOWZB?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[투데이's 특징주] 엔키화이트햇, AI 해킹 우려에 장 초반 ‘강세’",
      "office": "투데이코리아",
      "publishedAt": "2026-12-29T11:31:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zenEzV3NMcUw2ZDhUOUVZVTJxVWNHMkp0LXljZEU3QXdwYlFzd2JwR1hPb0RWUi11Mzgtb0JXcE5yd3hVa2U3SXRBT1I4VGJsLS03ckRDWTRvZWtyRDBhOXMxNEpZNVVLdmY2WW9Ea28?oc=5",
      "lang": "ko",
      "summary": "투데이코리아=김지훈 기자 | 해킹 등 사이버 보안 사고가 잇달아 발생하면서 엔키화이트햇이 장 초반 강세를 이어가고 있다. 29일 오전 11시 28분 현재…"
-    },
-    {
-     "title": "엔키화이트햇, 독일 해킹 콘퍼런스서 DJI 드론 보안 연구 공개",
-     "office": "바이라인네트워크",
-     "publishedAt": "2026-12-29T10:54:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92dy1mb3A2Q2FMLXZuSXJCdW04ZURYNFNwRXVxTk9lcmRxN2llVFo4R3FzcEhCQUlXNVc2LXNlcFNBYm9KYmRFSkNKWnNXOWc?oc=5",
-     "lang": "ko",
-     "summary": "엔키화이트햇(대표 이성권)은 독일 함부르크에서 열린 제40회 카오스 커뮤니케이션 콩그레스(40C3)에서 DJI 드론의 보안 구조를 분석한 연구 결과를 발표했다고 29일 밝혔다. 40C3는 독일 카오스 컴퓨터 클럽(CCC)이 주최하는 해킹 콘퍼런스다. 올해 행사는 지난 27일부터 30일까지 함부르크 메세에서 진행한다."
     }
    ]
   },
@@ -395,14 +395,6 @@
      "summary": "삼성전기가 올해 사상 첫 연간 영업이익 ‘2조원 시대’를 연다. 인공지능(AI) 인프라 핵심 부품인 AI 반도체용 패키지 기판 플립칩 볼그리드어레이(FC-BGA)와 고성능 적층세라믹커패시터(MLCC) 수요가 폭발적으로 늘어난 덕분이다. 올해 체결한."
     },
     {
-     "title": "삼성전기 'AI서버 호황'…영업익 2조 시대 열었다",
-     "office": "한국경제",
-     "publishedAt": "2026-12-29T17:38:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
-     "lang": "ko",
-     "summary": "삼성전기가 올해 사상 첫 연간 영업이익 ‘2조원 시대’를 연다. 인공지능(AI) 인프라 핵심 부품인 AI 반도체용 패키지 기판 플립칩 볼그리드어레이(FC-BGA)와 고성능 적층세라믹커패시터(MLCC) 수요가 폭발적으로 늘어난 덕분이다. 올해 체결한."
-    },
-    {
      "title": "MLCC 이을 장덕현의 선택…삼성전기, 실리콘 커패시터 1.5조 공급 임박",
      "office": "이지경제",
      "publishedAt": "2026-12-29T17:30:00+09:00",
@@ -417,6 +409,13 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmRYdk1RdDFQVWJlVjNUalY0OVl2QUFla0NZZUJUeHgwVi1XMGdnZk9Lc0RzNVFSdzlvb2pBMDFtc2ZrdGJIWHVWbTBLcWVfUlBPRm94VHNteDlZSVFiZUpjM3RVd2xFSjloNGE5M1JzWlJVdzJqdGpKV2dwOFIzWg?oc=5",
      "lang": "ko",
      "summary": "지난해 국내 증시 주도주로 꼽혔던 조선·방산·원전(조방원) 대표주들이 1년 새 유가증권시장 시가총액 10위권에서 일제히 밀려났다. 조방원이 뒷걸음질 치는 사이 삼성전기와 SK스퀘어 등 반도체 관련주들은 시총 순위가 크게 올라. .."
+    },
+    {
+     "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
+     "office": "재경일보",
+     "publishedAt": "2026-12-29T16:15:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
+     "lang": "ko"
     }
    ]
   },
