@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T06:21:21+09:00",
- "count": 45,
+ "updatedAt": "2026-12-30T07:21:30+09:00",
+ "count": 47,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -55,6 +55,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "[서학개미 레이더] 앤트로픽 주가 ‘스파이웨어’ 논란에도 2% 반등",
+     "office": "코인리더스",
+     "publishedAt": "2026-12-30T07:03:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5haXFsSEFyQXNxRjZEZWhfQ3lobGtLVkdCYmZoQUdNLXVCcG15Um1BU2x4ZW40bkJtYV9kRFBtYkdheGpsNldiTkhB?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽 주가가 29일(현지시간) 미국 증시 오전 거래에서 2% 안팎 올라 전날 하락분 대부분을 만회했다. ‘스파이웨어’ 논란을 부른 사기 방지 테스트의 수집 데이터를 앤트로픽이 모두 지우겠다고 밝힌 날이다. 12월 29일(현지시간) 미국 경제방송 CNBC에 따르면, 이 테스트는 12월 15일부터 27일까지 클로드 데스크톱의 프리·프로·맥스·울트라 계정 중 10% 미만에서 돌아갔다."
+    },
+    {
      "title": "AI 개발 속도 늦춘다더니… 오픈AI·앤트로픽·구글, 올해 AI 모델 70개 이상 출시",
      "office": "Chosunbiz",
      "publishedAt": "2026-12-30T06:00:00+09:00",
@@ -83,14 +91,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ucldFU2FLVlFMR1JQZmY4MzFsMGVwWmxGejBrRFhrVE1FYnBock93VTY4NEVCdDNjQ3c2dzZsVXZNZ0VZLTVjTnhyRFN3dnJwenF6cllUUmw?oc=5",
      "lang": "ko",
      "summary": "앤트로픽은 클로드 iOS·안드로이드 앱에서 부정 이용 방지 실험용 코드로 기기정보를 수집한 사실을 인정하고 기능을 중단했다고 밝혔다. 데스크톱 실험은 15일부터 27일까지 개인 계정 10% 미만을 대상으로 진행됐으며, 하드웨어 일련번호와 보안 설정 등이 수집됐다."
-    },
-    {
-     "title": "클로드 사기 방지 시험, 12월 15~27일 계정 10% 미만 대상…팀·기업·API는 제외",
-     "office": "위키트리",
-     "publishedAt": "2026-12-30T01:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGSzNWM2FvVFp6dTFwbm90eG9WN21Ra3dKY09zYVp6MkpibXRCV0d6THhENExESUlFdkVwSXpkcEhwVjRkem1fWjVORG9nc0pib3dnQnJB?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽, 클로드 기기 점검 시험 중단…12월 15~27일 계정 10% 미만 대상,모바일 앱에도 유사 코드 인정, 직원은 ‘괜찮지 않았다’며…"
     }
    ]
   },
@@ -100,43 +100,43 @@
    "market": "US",
    "articles": [
     {
-     "title": "[AI 프리즘] 2027년 시험대에 오르는 엔비디아…최대 위협은 고객사와 미 정치권",
-     "office": "위키리크스한국",
-     "publishedAt": "2026-12-30T06:03:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lOHZqb2ZBbVVoYUcwdGtjMUJwWHl2d2lfODBsdTlXOWFqc3FON0R6a1RHUDF5M3Brcjd0RTJKWFluc2tfWG9fU0ZMNTJOSTNsY3pXUmNEbUpnSjlLaU4xeWZZaDN1YWRfbFBZcnJXajY?oc=5",
+     "title": "[속보] 마이크론·엔비디아 주가 동반 하락…뉴욕증시 반도체·AI 관련주 약세",
+     "office": "CBC뉴스",
+     "publishedAt": "2026-12-30T06:58:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbUhpZVFFRnltTzdmNVRJRkdaRVMzcTZwVzN6NDZhTFdtdEFpQ05HanVLdnlQOW5teDlJb1A2Z2VRQklFbGU5OGU1Wm9qOUVCOXNiN0hFdzhzbnR2Mm1Ib2haREllVGN6?oc=5",
      "lang": "ko",
-     "summary": "엔비디아는 사상 최대 분기 매출을 기록하고 차세대 AI 컴퓨팅 플랫폼을 선보였음에도 불구하고, 규제 당국의 감시가 점점 강화되고 있는 상황 속에서 2026년을 마무리하고 있다. 엔비디아는 지난달 첨단 AI 칩의 중국 유출 우려를 불러일으킨 스파이 의혹 스캔들로 CEO 젠슨 황이 사임했다가 복귀하는 리더십 위기를 겪었다."
+     "summary": "미국 뉴욕증시에서 반도체와 인공지능(AI) 관련 주요 종목들이 줄줄이 하락했다. 거래대금 상위 10개 종목 가운데 9개 종목이 하락하면서 기술주 전반의 약세가 두드러졌다. 29일(현지시간) 마이크론 테크놀로지(MU)는 전 거래일보다 4.54% 하락한 712.35달러에 거래를 마쳤다."
     },
     {
-     "title": "[AI 대격변 2026] 엔비디아 GPU 독주에 균열…AI 반도체 경쟁 본격화",
-     "office": "IT조선",
-     "publishedAt": "2026-12-30T05:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIdE0zeW5pQUppYWlfQWRaZjZXQjFKSG9UaFRTTjNfMU5ZT3ZMZng0R1RxZFNnZ2NzWmtpU2lid2YxMm9sZ3owN0lFbmRqcDhhUnFTckZpZzhkWC04Zmc1ZERUQlFVazFTOW9pLTlCVmjSAXRBVV95cUxQWWNLZTZ2SGxxT3dCY3VEVXo2TUdVaTQ1U3hpWHo1Q1hDRnEyc0V2b2hBdE9DTHBaMmxtVjJqMDItNjE1cUI4VU5sV1ZIbUhKSHJkRlZVM2pSa0FheUNQMnJNb1RnTUJfcG9WTHZhRWNXRFR1TA?oc=5",
+     "title": "뉴욕증시, 반도체주 약세에 이틀째 하락…엔비디아 1.23%↓",
+     "office": "더팩트",
+     "publishedAt": "2026-12-30T06:51:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJZHBHMjBydEZ3aGtmakx6d0lnVUpvZHFoVmFMSFV6YTRZUExST09Cd25OOUpVVnpObVNjb1VqdGhWRmxMUHUtY1lJRDF6bUgxb2ExUHNJa9IBUkFVX3lxTE90eThtSGk2cmpmcjZ3dERjSFM4TnpXcDdxRnJmSUw1NF83MlN3Y1NvQldIeVhmelRvaXE4Q0tNMDgtMWs2SGwtcW12VE1vd3FpLWc?oc=5",
+     "lang": "ko",
+     "summary": "美 국채금리 5.1% 돌파…AI 투자 부담 확대 마이크론 4.54%·SK하이닉스 ADR 3.42% 하락 뉴욕증시가 미국 국채금리 상승과 반도체주 약세에 이틀 연속 하락 마감했다. 29일(현지시간…"
+    },
+    {
+     "title": "엔비디아, AI 수익성 우려에 주가 약세…미국 국채금리 상승 부담",
+     "office": "제민일보",
+     "publishedAt": "2026-12-30T06:35:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1V1RXRnFLVFpnWjVReGdqTVlPc19CVjFqME03NHFzd05fRUh4Q2R3ZlBtNElIUGdpUnlPb2RYa2ZiRmptQTlkUXRqdFZXX2RfdkFQaGpobV8wMWdFUEFRMDVkQWhOOVk?oc=5",
+     "lang": "ko",
+     "summary": "미국 인공지능(AI) 반도체 기업 엔비디아가 기술주 전반의 투자심리 위축과 미국 국채 수익률 상승 여파로 하락했다. 연말 주가 반등에 대한 기대감이 약해지는 가운데 반도체 산업을 둘러싼 대외 불확실성도 확대되고 있다. 29일 뉴욕증시에서 엔비디아는 141.85달러에 거래를 시작한 뒤 장중 143.15달러까지 상승했으나 매도 압력이 확대되면서 139.33달러까지 밀렸다."
+    },
+    {
+     "title": "엔비디아, 경쟁 구도 변화 속 주가 하락…고객사들, 구글·AMD 칩 검토 확대",
+     "office": "마켓인",
+     "publishedAt": "2026-12-30T06:34:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vdXppOTNJTG4tbkJ5c2dxakhFTDIxYmxoRThxc3NWOXVaNUR4OU1oZWtibjJvV2poZlh3d1pkaVZIQl9ydEJOUW9BdlJxUV94cVF6em4tblp5WGtydXBKLUhCUnFCZkk1LVd2bFpWNnRYLTQ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[2026 中 AI] 막힌 길 위에 세운 국산 생태계…반도체 자립의 '절반의 성공'",
+     "title": "엔비디아 독주 흔들려도 구글과 HBM 수요 72% 차지할 듯…삼성·SK, 장기계약으로 증설 위험 낮춘다",
      "office": "글로벌이코노믹",
-     "publishedAt": "2026-12-30T05:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVXh0cjN5T0hsZzhldUc1MzVOSnloMGREeWhFelR1ZnNJMXRXcVFPdEI3a2hTaFp3T3VxSEQzSVZhLVB2TUhabmdkdG5pQmhKTXpOWG9sblc5RHdnWnVocVBTeUVtMEFUN3J1OVJiSEdxME04aE95RmlLaXBPNThtc05n?oc=5",
+     "publishedAt": "2026-12-30T06:28:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3VwWkl5NklEOVdsSzZoWVJReFkxLTdvdVBMa2dYNE1OYldPUF9IbU5hN0ZJbU1IZVhKZVBQT1V4VTlBWlF5Y2IyOE5HUDN3eC14ODQtR01jM0xkQXV0WWZ3Rlc1eXdnM0k5alNJRzFhdExZckxsYTZLbm9VZmloM2tsQTZDYUNr?oc=5",
      "lang": "ko",
-     "summary": "최근 홍콩 사우스차이나모닝포스트(SCMP) 보도에 따르면, 올해 중국의 가장 큰 이야기로 인공지능(AI)을 꼽았다. AI는 중국의 산업과 사회, 미국과의 경쟁 구도를 바꿔 놓았고, 그 중심에는 반도체가 있었다. 미국은 수출통제를 일부 풀고 엔비디아도 중국 시장을 다시 두드렸지만…"
-    },
-    {
-     "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-30T05:24:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5La1hobUhwd3dBbHZtT1gtMndHZU4zdEEyb1dDdnZBT0NObzJwUmhaMm1LMldiNW5DUjJNbE1OZHRmQk1XSS1PX3pDSndrb1lPUmR6YUVGLS0?oc=5",
-     "lang": "ko",
-     "summary": "엔비디아가 미국 정치권 조사와 경영진 논란 속에서 구글·AMD 등 경쟁사 제품 도입을 검토하는 주요 고객사들에 직면했다. 구글은 내년 AI 반도체 생산량이 엔비디아와 비슷한 수준에 이를 것으로 예상되며, 메타와 마이크로소프트도 공급망 다변화에 나섰다."
-    },
-    {
-     "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
-     "office": "블록미디어",
-     "publishedAt": "2026-12-30T04:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMlJNQU5hOEVVUDNTZnFMUlc5clp0T3A2NVNvR3c1azJ2Slg4V016d3AzZm4wWTFlQ2FVTUJDTHlPcTdJS0Y2VEx6cmVoMkhjdHhDUExENlg?oc=5",
-     "lang": "ko",
-     "summary": "골드만삭스는 글로벌 AI 투자 규모가 올해 1조1000억달러에서 내년 1조8000억달러로 약 64% 증가할 것으로 전망했다. 엔비디아는 2028회계연도 매출 성장률 전망치를 75%로 높였고, 목표주가는 모건스탠리 260달러와 골드만삭스 220달러로 제시됐다."
+     "summary": "2027년 세계 고대역폭메모리(HBM) 수요에서 엔비디아가 차지하는 비중이 절반 아래로 떨어질 전망이다. 구글이 자체 인공지능(AI) 칩으로 엔비디아를 추격하면서 두 회사의 수요 비중 격차는 2025년 61.3%포인트에서 2027년 5.3%포인트로 좁혀지지만, 두 회사가 설계한 칩에…"
     }
    ]
   },
@@ -183,27 +183,36 @@
    "market": "KR",
    "articles": [
     {
-     "title": "13배 가벼워진 ‘눈앞의 AI 비서’…삼성 글로벌 데뷔 vs 中 26g 초경량...",
-     "office": "서울경제",
-     "publishedAt": "2026-12-30T06:16:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004697801",
+     "title": "스마트폰 관련 기업 빅데이터 19.58% 급증…삼성전자 24% 상승",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-30T06:52:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LUVR3SDJmamxQV3pqTGxCUVkxTFpzVjJRQVY2UjBiNjVjazRRSFNrclZUS0lSSDNwdnJvWmdGLVBocTcta1lvek1rOWs5UkR6dnZZbGllcTdLMlU2SHZoQVk2THY0djRWUGprZDJDdXFETVk?oc=5",
      "lang": "ko",
-     "summary": "“눈앞에 보이는 신제품들을 차례로 설명해줘. ” 삼성전자(005930)의 첫 인공지능(AI) 안경 ‘인텔리전트 아이웨어’를 착용한 관람객들이 회사 전시부스를 둘러보며 명령한다. AI 에이전트(비서)는 전시품들의 특징을 짚어주고 현장 관계자의."
+     "summary": "삼성전자가 12월 스마트폰 관련 상장기업 브랜드평판에서 압도적인 1위를 차지했다. 삼성SDI와 대덕전자가 뒤를 이었다. 스마트폰 부품과 디스플레이, 카메라, 배터리 관련 기업을 포함한 전체 브랜드 빅데이터가 전월보다 20% 가까이 증가하면서 업종 전반에 대한 소비자 관심도도 높아졌다."
     },
     {
-     "title": "\"삼전 '5만원대' 매수했는데 불안하다\"…김구라 \"이런 마인드 고쳐야...",
-     "office": "이데일리",
-     "publishedAt": "2026-12-30T06:09:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006432528",
+     "title": "마이크론 7일 연속 추락…삼성전자·SK하이닉스에 중국발 '경고등'",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-30T06:43:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTWlEcFJmVkJiRmNyS1dDOWtEVlhFVWJhSFNoVjhKZTVSR2p6Si1OTno5dlZkZTVtNDZXTDBRTTRqcFg3Y1F1dm5ZZ2dBOWd4a0twV1ozZTk2Uk5iNzhlcDZEeUt5V2pTelpCcG9UMlVGVGM?oc=5",
      "lang": "ko",
-     "summary": "삼성전자 주가가 올해 고점 대비 반토막 난 가운데, 지난해 5만원대에 매수했다가 한때 2억원 가까운 평가이익을 냈던 투자자가 매도 시점을 두고 고민 중이라는 사연이 전해졌다. 사진=유튜브 채널 '그리구라' 30일 한국거래소에 따르면 전날. .."
+     "summary": "미국 메모리 반도체 기업 마이크론의 주가가 7거래일 연속 하락하며 반도체 업종에 경고등이 켜졌다. 중국의 반도체 정책 변화와 메모리 시장 경쟁 심화 우려가 겹치면서 인공지능(AI) 열풍을 타고 상승했던 메모리주가 조정을 받고 있다. AI 수요가 여전히 견조하다는 평가에도 중국 업체의 공급 확대 가능성이 부각되면서 반도체 투자심리가 빠르게 얼어붙는 모습이다."
     },
     {
-     "title": "삼성 연구원, 마지막 출근날 반도체 공장 도면 베껴… 새 직장 대표에 카톡 전송",
-     "office": "Chosunbiz",
-     "publishedAt": "2026-12-30T06:04:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2psVFBKSk9sRTZOUUpJeHdLY0V2dVpDWVBNazVzQW82QlpfMkYzc2k3NGFsWWUyYmhHNi1mRFRENlFvazkyV1EtOHhMY1RONXYtY2lPckNfQmdXTjhKMmdVREE3R2UzSDB1TjdkVXFCdVVpcGhBbnB1UnFnYXZnYlhETdIBlwFBVV95cUxOb3lkRXpraExoRlZZU1U4Z003Uk05ZHN5RmFhS2dTUmRpS0RTdURLRE1PQUpzMnA2Q0JSODdWdldDZURRTXZTUldaeHB1ZW9KSXNWc3Y4XzVjMnk5Ty1TMVpNTjNScFVueHpiVkx1QURiMWV6UGw4MkNLRWFFUk02bjhFeFlnZkl3T20xODJTQnZpTFRXcE84?oc=5",
-     "lang": "ko"
+     "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-30T06:20:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oSzhEaVVZZ3pkQU5BLVR2Z0JUOFBFLWdZQ2dTbW51SFc0N2NhbkM2cTlWQ0hrYzluMHRhamNZX2diYy1ya3Nvb3ZFWVp2WUpjdUVaX2xQRkZfcnPSAWBBVV95cUxPYklXY1BPU2NTN05wWUZnMkpOeU5KUUhfNGVpb2FiTTlXNUNZbWFycW1oLUpZRVBhSVNBVXF0dXJ4ZmMwaUxEaVN1WS15a0hyTzJtZGp1YmdpZ3NSRXhaTnI?oc=5",
+     "lang": "ko",
+     "summary": "(서울=연합뉴스) 박초롱 기자 = 올해 국내 대기업 전문경영인 가운데 노태문 삼성전자 사장과 곽노정 SK하이닉스 사장이 각각 100억원대 안팎의. .."
+    },
+    {
+     "title": "옷안에 무릎 로봇 '계단도 척척'…삼성전자, 스타트업과 CES 출격",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-30T06:10:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zbFl3c0s2dl9ER2dJRTZVNEpNSUtSYWpveW9JMDMweUljdjE4NUZEMTNNeUk5cklYcWc2a1NYd0hla3lwQ0VjTG8wc3JBYllFa0JDdlNjQmxhc1pBTDBoVFJRZlBRY21ONkphX9IBckFVX3lxTE1JeUs5c21QU1BfZFJRZEUtdUZIVkl5WjVRZUttYW40dEpMdjZ0NXdicnRpV3k3VVNzMk9qeHJROW9Zb1BrbVhLVHI4cTgxMlRibWk5VjR6SjYxajNEdTJrT0R4Z0YySkJEYi1XUEdMUGhEUQ?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 내년 1월6일부터 9일(현지시간)까지 미국 라스베이거스에서 열리는 IT(정보기술)·가전 전시회 'CES 2027'에 C랩 전시관을 마련하고 C랩을 통해 육성한 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다."
     },
     {
      "title": "‘CES’서 C랩 전시관 마련하는 삼성전자..스타트업 글로벌 진출 지원",
@@ -212,14 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sd2QySDFNRVVwd05oZWVUYjF5R3NJeFByQThZUTUtVkhDMVNHRjNSSHhxVzB6Y0Z1Rk10eHI5UmdhWFhBVS1IdFNlSkI2Q09QWlM2SENLV1ZFZGgzS1JMQnZnMWJ6eXhBV0RGMGh3TXNtLVV3WGc?oc=5",
      "lang": "ko",
      "summary": "삼성전자가 내년 1월 6~9일 미국 라스베이거스에서 열리는 ‘CES 2027’에 C랩 전시관을 꾸리고 육성 스타트업의 해외 판로 개척에 나선다. 참여 기업은 총 15개사로 C랩 아웃사이드 10곳, 대구창조경제혁신센터 공동 육성 1곳, 삼성금융네트웍스 소속 4곳이 이름을 올렸다. AI·로봇·디지털헬스 등 미래 기술과 서비스를 앞세워 글로벌 바이어를."
-    },
-    {
-     "title": "[이재용의 사장들-⑧최윤호] 삼성 '컨트롤타워' 중심축…'미래 실천' 경영",
-     "office": "신아일보",
-     "publishedAt": "2026-12-30T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ud0ZMOWhXQVA1M2ZNXzMwS29JcHBtRXlGMWk1M2ZSZDFuTHYzVHNsdjNEcngxeWp6elo5ZFdBMkJRRUJRclo0NGNSNUszRlVFaUlLX0tpXzFjbVg4RU1DT0t1dUJsZXkxUlZHWTZYVEE?oc=5",
-     "lang": "ko",
-     "summary": "이재용 회장 체제(2022년 10월) 5년차를 맞은 삼성의 경영 속도가 한층 빨라지고 있다. 이재용 회장의 '뉴삼성'에 맞춰 적기적소에 배치 받은 계열사…"
     }
    ]
   },
@@ -229,28 +230,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "‘12단 정공법’ vs ‘8단 속도전’… 7세대 HBM 주도권 싸움 팽팽",
-     "office": "세계일보",
-     "publishedAt": "2026-12-30T06:03:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004186798",
+     "title": "코스피 반등, 뉴욕증시 주춤.. 삼성전자·SK하이닉스 상승세 이어가나 > 뉴스",
+     "office": "지데일리",
+     "publishedAt": "2026-12-30T06:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aS0VsbEIweTV2blp2Ml9mek9SZmNOakp2NU81WjJMQW96SGwyOTNzaFBMWm9TcTZVb3c1UHA2eDNOSTU0OTZ5Zk9tUG50dTRNeGdYcnRYdGY5WnRQeENZNWxLZjNyR1lHZTBTYw?oc=5",
      "lang": "ko",
-     "summary": "삼성·SK 치열한 기술경쟁 선두주자 삼성, 고성능 12단 집중 SK, 8단 제품 빠른 양산으로 승부수 고객사 요구 맞춰 시장 대응 주목 비메모리 기술력·공정 갖춘 삼성 커스텀 제품 HBM 대응에도 유리 하이닉스는 TSMC 등과 협력 필수 인공지능(AI) 산업. .."
+     "summary": "배당락·쿠바발 지정학적 불안에도 코스피 1.93% 반등하며 5200선 회복개인 5248억원 순매수 주도…삼성전자·SK하이닉스 동반 상승미 국채금리 5% 돌파에 뉴욕증시 이틀째 하락…반도체주 급락 확산중국 메모리 추격·AI 투자 수익성 우려…국내 반도체주도 경계감…"
     },
     {
-     "title": "코스피 5,200선 회복 마감…코스닥 3%대 급등",
-     "office": "연합뉴스TV",
-     "publishedAt": "2026-12-30T05:20:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/422/0000941017",
+     "title": "마이크론 7일 연속 추락…삼성전자·SK하이닉스에 중국발 '경고등'",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-30T06:43:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTWlEcFJmVkJiRmNyS1dDOWtEVlhFVWJhSFNoVjhKZTVSR2p6Si1OTno5dlZkZTVtNDZXTDBRTTRqcFg3Y1F1dm5ZZ2dBOWd4a0twV1ozZTk2Uk5iNzhlcDZEeUt5V2pTelpCcG9UMlVGVGM?oc=5",
      "lang": "ko",
-     "summary": "어제(29일) 코스피가 5,230선에서 상승 마감했습니다. 지수는 전 거래일보다 1.93% 오른 5,238.44에 장을 마쳤습니다. 삼성전자는 1.34%올라 18만 원 근처에서 거래를 마쳤고, SK하이닉스는 2.03% 올라 115만 원 근처에서 거래를 마쳤습니다."
+     "summary": "미국 메모리 반도체 기업 마이크론의 주가가 7거래일 연속 하락하며 반도체 업종에 경고등이 켜졌다. 중국의 반도체 정책 변화와 메모리 시장 경쟁 심화 우려가 겹치면서 인공지능(AI) 열풍을 타고 상승했던 메모리주가 조정을 받고 있다. AI 수요가 여전히 견조하다는 평가에도 중국 업체의 공급 확대 가능성이 부각되면서 반도체 투자심리가 빠르게 얼어붙는 모습이다."
     },
     {
-     "title": "하이닉스가 바꾼 경제지도…꼴찌 충북, 1년 만에 전국 1위",
-     "office": "한국경제TV",
-     "publishedAt": "2026-12-30T05:16:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001277929",
+     "title": "국채금리 급등에 AI주 흔들…삼성전자·SK하이닉스 향방은?",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-30T06:40:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vZnhld2RhLTU5alBDWDA4SzBSZjFDSndGRWQySVFzYjJDNDJvSFoxb1lwX0hvVTZ6LXBtcDhsVG9Pai1TX2hjZk9OZTdmU1MwcnZOU19XazVhOFNoZ2lCZ3BOS29oTHFlYzRXS3ViX0J6dWM?oc=5",
      "lang": "ko",
-     "summary": "반도체 호황이 바꾼 경제 지도를 살펴보겠습니다. 지난해 전국 17개 시도의 경제성장률입니다. 6곳만 성장했고 9곳은 역성장했습니다."
+     "summary": "미국 뉴욕증시가 국채금리 상승과 기술주 약세에 밀려 이틀 연속 하락했다. 연말을 맞아 거래가 한산해진 가운데 미국 10년물 국채금리가 5%를 웃돌면서 성장주와 기술주를 중심으로 투자심리가 위축됐다. 연방준비제도(Fed)의 연방공개시장위원회(FOMC) 의사록 공개를 앞둔 경계감까지 더해지면서 투자자들은 위험자산 비중을 조절하는 모습이다."
+    },
+    {
+     "title": "CXL주 티엘비 6%대 강세…SK하이닉스 2%대, 엑시콘도 3%대 오름세",
+     "office": "CBC뉴스",
+     "publishedAt": "2026-12-30T06:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QW5wdm1sYXFRbUJONG9OUlB5dUE1anhzR2F4SHZaOHpONTB0cFBLekRMWlh4UXhUX1F5VVNIMzVsNHZSdjZrYVVDYmZFR004b2Q0NVE5d1ROZHRELU9FYjFYLWVUQTFO?oc=5",
+     "lang": "ko",
+     "summary": "29일 CXL주는 티엘비가 6%대 상승으로 앞섰고 코리아써키트와 오픈엣지테크놀로지도 5%대 올랐다. SK하이닉스와 엑시콘도 각각 2%대와 3%대 오름세를 나타냈다. 티엘비(356860)는 45,300원으로 2,700원(6.34%) 오른 뒤 애프터마켓에서 45,150원으로 2,550원(5.99%) 상승하며 오름폭을 다소 줄였다."
+    },
+    {
+     "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
+     "office": "매일경제 마켓",
+     "publishedAt": "2026-12-30T06:20:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fZkgyRFlVaHFzcDk0WWRVdHBJQmRNZ1pILXBFYy1YWEJvVU5YRTVkX0NOd0RrZXhyeU9FRi1ES0FlSmxYVkVSVG9oT3dZRDBYalE?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -338,6 +354,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전기, AI 부품 수주 5조원 넘어…내년 이익 4조9192억원 전망",
+     "office": "재경일보",
+     "publishedAt": "2026-12-30T06:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VaDhfVWpIVy1PeHlZT1FVM2lEcTYwZlZpQkUtR2gzLWNRZ3R5TUctSl9JZGl1ZnotRklOUDIyZUlEN3d4ZU9NRVhtaw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’",
      "office": "아시아투데이",
      "publishedAt": "2026-12-29T18:14:26+09:00",
@@ -367,14 +390,6 @@
      "publishedAt": "2026-12-29T15:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "AI 기판 납품에만 1년…삼성전기·LG이노텍, 10조 투자 승부수",
-     "office": "메트로신문",
-     "publishedAt": "2026-12-29T15:33:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzcW90SjJQZkh4S0dtbGItMTd6V3ZaN21aOUJKTnpycnBmSUJVMVROVVpKSWJnZHhFTXYxai1WUG5QWTAzUWFIczV0d2kwNFh0eGZ1ZjM5QkRjRVctUmlaSQ?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 반도체용 고성능 기판의 공급 부족이 장기화하면서 삼성전기와 LG이노텍의 기판사업 성장 기대감이 커지고 있다. 글로벌 기판업체들의 대규모 증설에도 공급난이 지속될 것으로 예상되는 가운데 양사는 약 10조원 규모의 투자를 통해 고부가 기판 시장 공략에…"
     }
    ]
   },
