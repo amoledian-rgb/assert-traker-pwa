@@ -381,3 +381,8 @@ sites_v94/
 test_v95.py
 shots_v95/
 sites_v95/
+
+# ⭐ 관심종목 최대 20개 확장 검증 (2026-12-30, v96 · watch-v4)
+test_v96.py
+shots_v96/
+sites_v96/
