@@ -1336,9 +1336,27 @@
     .sy-actions .btn small{display:inline; margin-left:6px; font-size:12.5px; opacity:.66}
   }
   .sy-panel{margin-top:12px; border-top:1px solid var(--line); padding-top:12px}
-  .sy-state{display:flex; align-items:center; gap:7px; font-size:16px; font-weight:800; color:#16233d; line-height:1.4}
+  .sy-state{display:flex; align-items:center; flex-wrap:wrap; gap:5px 7px; font-size:16px; font-weight:800; color:#16233d; line-height:1.4}
   .sy-state b{flex:0 1 auto; word-break:keep-all}
   .sy-timer{margin-left:auto; font-size:14px; font-weight:700; color:#6b7488; font-variant-numeric:tabular-nums; white-space:nowrap}
+  /* v94: 연결 단계 ICE 배지 · 한 줄 진단 · 해결 팁 */
+  .sy-ice{flex:0 0 auto; font-size:11.5px; font-weight:800; letter-spacing:.01em; padding:2px 7px; border-radius:999px;
+    background:#eef2f8; color:#5b6a82; border:1px solid #d9e2ee; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .sy-ice.ice-checking{background:#fff4df; color:#8a5a00; border-color:#f0d7a4}
+  .sy-ice.ice-connected{background:#eaf6ef; color:#1a7a52; border-color:#c9e5d5}
+  .sy-ice.ice-disconnected{background:#fff0e2; color:#9a4d00; border-color:#f1d2ae}
+  .sy-ice.ice-failed{background:#fdecea; color:#c02b30; border-color:#f2c4c0}
+  .sy-diag{margin-top:6px; font-size:12.5px; font-weight:700; color:#6b7488; line-height:1.45;
+    font-variant-numeric:tabular-nums; word-break:keep-all}
+  .sy-diag.err{color:#a03a30}
+  .sy-state .dotlive.sy-err{width:8px; height:8px; min-height:0; margin:0}   /* v94: .sy-err(안내문) 규칙과 겹쳐 점이 늘어나지 않게 */
+  .sy-tips{margin-top:8px; padding:9px 11px; border-radius:12px; background:#fff8ec; border:1px solid #f0dcb4;
+    color:#5a4a2a; font-size:13.5px; line-height:1.55; word-break:keep-all}
+  .sy-tips b.t{display:block; font-size:13.5px; color:#8a5a00; margin-bottom:2px}
+  .sy-tips .tip-l{display:flex; gap:6px; align-items:flex-start}
+  .sy-tips .tip-n{flex:0 0 auto; font-weight:800; color:#a4690a}
+  .sy-tips .tip-x{flex:1 1 auto; min-width:0}
+  .sy-tips .tip-x b{font-weight:800; color:#3f3218}
   .dotlive.sy-wait{background:#e0a12a; animation:syPulse 1.1s ease-in-out infinite}
   .dotlive.sy-off{background:#b9c1cf}
   .dotlive.sy-err{background:#d9483b}
@@ -3060,7 +3078,9 @@
         <button type="button" class="btn" id="sy-scan-btn">📷 QR로 연결하기<small>코드 붙여넣기 · 카메라</small></button>
       </div>
       <div class="sy-panel" id="sy-panel" hidden>
-        <div class="sy-state"><span class="dotlive" id="sy-dot"></span><b id="sy-status">—</b><span class="sy-timer" id="sy-timer"></span></div>
+        <div class="sy-state"><span class="dotlive" id="sy-dot"></span><b id="sy-status">—</b><span class="sy-ice" id="sy-ice" hidden>ICE —</span><span class="sy-timer" id="sy-timer"></span></div>
+        <div class="sy-diag" id="sy-diag" hidden></div>
+        <div class="sy-tips" id="sy-tips" role="status" hidden></div>
         <div class="sy-qrbox" id="sy-qrbox" hidden>
           <div class="sy-qr" id="sy-qr" aria-label="연결 QR 코드"></div>
           <div class="sy-qrside">
@@ -3170,7 +3190,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-29 · 가뛰삶 — 달러 종목별 매수 환율 추가 (v93)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-29 · 가뛰삶 — 동기화 연결 상태·오류 진단 강화 (v94)</span></div>
     </div>
     </div>
 
@@ -3206,7 +3226,7 @@
   <button data-tab="coins"><i>🪙</i>코인</button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v93" role="note" aria-label="가뛰삶 앱 버전 v93"><span>버전</span><b>v93</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v94" role="note" aria-label="가뛰삶 앱 버전 v94"><span>버전</span><b>v94</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -10392,7 +10412,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-12-29T21:49:38+09:00",
+ "updatedAt": "2026-12-29T23:19:24+09:00",
  "bizdate": "20261229",
  "sections": {
   "index": {
@@ -10441,11 +10461,11 @@ var MARKET_INLINE = {
     {
      "key": "NIGHT",
      "name": "야간선물",
-     "value": 795.45,
-     "change": -7,
-     "pct": -0.87,
+     "value": 794.55,
+     "change": -7.9,
+     "pct": -0.98,
      "tradingValue": null,
-     "asOf": "2026-12-29T21:48:38.720880+09:00",
+     "asOf": "2026-12-29T23:19:09.914892+09:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "야간장",
@@ -10456,11 +10476,11 @@ var MARKET_INLINE = {
     {
      "key": "NQ",
      "name": "미니나스닥",
-     "value": 28108.0,
-     "change": -76.75,
-     "pct": -0.27,
+     "value": 28141.75,
+     "change": -43.0,
+     "pct": -0.15,
      "tradingValue": null,
-     "asOf": "2026-12-29T07:38:59-05:00",
+     "asOf": "2026-12-29T09:08:48-05:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "장중",
@@ -10511,62 +10531,62 @@ var MARKET_INLINE = {
    }
   },
   "us": {
-   "asOf": "2026-12-28T16:36:55-05:00",
+   "asOf": "2026-12-29T09:19:19-05:00",
    "src": "네이버 증권 해외지수 · 야후 파이낸스(러셀 2000)",
    "rows": [
     {
      "key": "DJI",
      "name": "다우존스",
      "value": 50481.92,
-     "change": -57.23,
-     "pct": -0.11,
-     "asOf": "2026-12-28T16:36:55-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-29T09:19:19-05:00",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "INX",
      "name": "S&P 500",
      "value": 7418.97,
-     "change": -11.96,
-     "pct": -0.16,
-     "asOf": "2026-12-28T16:36:52-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-29T09:19:19-05:00",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "IXIC",
      "name": "나스닥 종합",
      "value": 25090.63,
-     "change": -96.52,
-     "pct": -0.38,
-     "asOf": "2026-12-28T17:15:59-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-29T09:19:20-05:00",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "NDX",
      "name": "나스닥 100",
      "value": 27924.64,
-     "change": -78.88,
-     "pct": -0.28,
-     "asOf": "2026-12-28T17:15:59-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-29T09:19:20-05:00",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
      "key": "SOX",
      "name": "필라델피아 반도체 지수",
      "value": 9825.07,
-     "change": 81.82,
-     "pct": 0.84,
-     "asOf": "2026-12-28T17:15:59-05:00",
-     "status": "CLOSE",
-     "statusText": "장마감",
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-29T09:19:20-05:00",
+     "status": "PREOPEN",
+     "statusText": "장 개시 전",
      "dec": 2
     },
     {
@@ -10717,49 +10737,49 @@ var MARKET_INLINE = {
     {
      "key": "JP",
      "name": "일본",
-     "y10": 2.815,
-     "c10": 0.035,
-     "y2": 1.951,
-     "c2": 0.032,
-     "y30": 4.137,
-     "c30": 0.055,
-     "asOf": "2026-12-29T19:44:48+09:00"
+     "y10": 2.809,
+     "c10": 0.029,
+     "y2": 1.941,
+     "c2": 0.022,
+     "y30": 4.128,
+     "c30": 0.046,
+     "asOf": "2026-12-29T21:14:42+09:00"
     },
     {
      "key": "US",
      "name": "미국",
-     "y10": 5.085,
-     "c10": 0.0486,
-     "y2": 4.891,
-     "c2": 0.026,
-     "y30": 5.486,
-     "c30": 0.0478,
-     "asOf": "2026-12-29T07:39:57-05:00"
+     "y10": 5.062,
+     "c10": 0.0262,
+     "y2": 4.87,
+     "c2": 0.0053,
+     "y30": 5.464,
+     "c30": 0.0262,
+     "asOf": "2026-12-29T09:09:57-05:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "market": {
-   "asOf": "2026-12-29T07:39:27-05:00",
+   "asOf": "2026-12-29T09:09:12-05:00",
    "src": "네이버 증권 · CNBC · 야후 파이낸스",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 106.44,
-     "change": 0.04,
-     "pct": 0.04,
-     "asOf": "2026-12-29T07:39:27-05:00",
+     "value": 106.4,
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-29T09:09:12-05:00",
      "unit": "pt"
     },
     {
      "key": "VIX",
      "name": "VIX",
-     "value": 15.9,
-     "change": 0.47,
-     "pct": 3.05,
-     "asOf": "2026-12-29T07:34:30-05:00",
+     "value": 15.73,
+     "change": 0.3,
+     "pct": 1.94,
+     "asOf": "2026-12-29T09:04:16-05:00",
      "unit": "pt"
     },
     {
@@ -10776,20 +10796,20 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3602.3,
-     "change": -0.8,
-     "pct": -0.02,
-     "asOf": "2026-12-29T07:39:09-05:00",
+     "value": 3600.6,
+     "change": -2.5,
+     "pct": -0.07,
+     "asOf": "2026-12-29T09:08:47-05:00",
      "unit": "USD/t.oz",
      "src": "야후 파이낸스"
     },
     {
      "key": "COPPER",
      "name": "구리",
-     "value": 5.4845,
-     "change": 0.031,
-     "pct": 0.57,
-     "asOf": "2026-12-29T07:34:42-05:00",
+     "value": 5.4785,
+     "change": 0.025,
+     "pct": 0.46,
+     "asOf": "2026-12-29T09:09:14-05:00",
      "unit": "USD/lb",
      "dec": 4,
      "src": "야후 파이낸스"
@@ -10799,35 +10819,35 @@ var MARKET_INLINE = {
    "note": null
   },
   "energy": {
-   "asOf": "2026-12-29T07:39:13-05:00",
+   "asOf": "2026-12-29T09:09:03-05:00",
    "src": "네이버 증권 · 야후 파이낸스",
    "rows": [
     {
      "key": "WTI",
      "name": "WTI",
-     "value": 79.93,
-     "change": 0.04,
-     "pct": 0.05,
-     "asOf": "2026-12-29T07:39:13-05:00",
+     "value": 80.01,
+     "change": 0.12,
+     "pct": 0.15,
+     "asOf": "2026-12-29T09:09:03-05:00",
      "unit": "USD/Bbl",
      "src": "야후 파이낸스"
     },
     {
      "key": "BRENT",
      "name": "브렌트",
-     "value": 88.03,
-     "change": 0.04,
-     "pct": 0.05,
-     "asOf": "2026-12-29T12:39:30Z",
+     "value": 88.09,
+     "change": 0.1,
+     "pct": 0.11,
+     "asOf": "2026-12-29T14:09:16Z",
      "unit": "USD/Bbl"
     },
     {
      "key": "HO",
      "name": "난방유",
-     "value": 3.1661,
-     "change": -0.0034,
-     "pct": -0.11,
-     "asOf": "2026-12-29T07:39:15-05:00",
+     "value": 3.1613,
+     "change": -0.0082,
+     "pct": -0.26,
+     "asOf": "2026-12-29T09:03:19-05:00",
      "unit": "USD/gal",
      "dec": 4,
      "src": "야후 파이낸스"
@@ -10837,71 +10857,71 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-12-29T21:41:19+09:00",
+   "asOf": "2026-12-29T23:18:12+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 48312.63,
-     "change": -710.35,
-     "pct": -1.45,
+     "value": 48267.37,
+     "change": -755.61,
+     "pct": -1.54,
      "unit": "USDT",
-     "asOf": "2026-12-29T21:41:19+09:00"
+     "asOf": "2026-12-29T23:18:12+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1559.1,
-     "change": -15.7,
-     "pct": -1.0,
+     "value": 1555.79,
+     "change": -19.01,
+     "pct": -1.21,
      "unit": "USDT",
-     "asOf": "2026-12-29T20:48:41+09:00"
+     "asOf": "2026-12-29T23:14:58+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 59.41,
-     "change": 0.84,
-     "pct": 1.43,
+     "value": 59.72,
+     "change": 1.15,
+     "pct": 1.96,
      "unit": "USDT",
-     "asOf": "2026-12-29T20:45:28+09:00"
+     "asOf": "2026-12-29T23:18:10+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-12-29T21:48:23+09:00",
+   "asOf": "2026-12-29T23:18:23+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1331.1,
-     "change": -8.9,
-     "pct": -0.66,
-     "asOf": "2026-12-29T21:48:23+09:00",
+     "value": 1331,
+     "change": -9,
+     "pct": -0.67,
+     "asOf": "2026-12-29T23:18:23+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 817.78,
-     "change": -5.67,
-     "pct": -0.69,
-     "asOf": "2026-12-29T21:48:23+09:00",
+     "value": 818.02,
+     "change": -5.43,
+     "pct": -0.66,
+     "asOf": "2026-12-29T23:18:23+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1419.62,
-     "change": -10.23,
-     "pct": -0.72,
-     "asOf": "2026-12-29T21:48:23+09:00",
+     "value": 1421.57,
+     "change": -8.28,
+     "pct": -0.58,
+     "asOf": "2026-12-29T23:18:23+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -10911,33 +10931,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-12-29T21:49:32+09:00",
+  "asOf": "2026-12-29T23:19:23+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1331.1,
+  "fx": 1331,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 65161000.0,
-    "usdt": 48389.29,
-    "pct24": 0.168,
-    "kimp": 1.16
+    "krw": 64967000.0,
+    "usdt": 48215.57,
+    "pct24": -0.627,
+    "kimp": 1.23
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2089000.0,
-    "usdt": 1550.44,
-    "pct24": 1.024,
-    "kimp": 1.22
+    "krw": 2084000.0,
+    "usdt": 1546.08,
+    "pct24": 0.398,
+    "kimp": 1.27
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 80200.0,
-    "usdt": 59.61,
-    "pct24": 1.378,
-    "kimp": 1.08
+    "krw": 80000.0,
+    "usdt": 59.39,
+    "pct24": 0.678,
+    "kimp": 1.2
    }
   ],
   "ready": true,
@@ -10947,7 +10967,7 @@ var MARKET_INLINE = {
 /* 빌드할 때 news.json 내용을 그대로 넣어 둔다 — 파일 하나로 열거나 오프라인일 때 마지막 관심종목 뉴스 (v68) */
 var NEWS_INLINE = {
  "version": 1,
- "updatedAt": "2026-12-29T21:19:58+09:00",
+ "updatedAt": "2026-12-29T22:50:13+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -11002,6 +11022,14 @@ var NEWS_INLINE = {
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 클로드 앱에 '기기 검사 코드' 숨겼다…들키자 삭제",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-29T22:19:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GR1M4cS1Uemt6TnByQkd1emRzM0IxTUl3N3NKNXppQUw4ekZUcTV1bHBNTFBYck9FelV4dHBHVU5aUVNYdEIzRHA4d1czOVJVaVZGZEx1eS1DcWtQZkl0UEFRenpwaGYwc1NDYXBNR0tPNEk?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽이 클로드 데스크톱 앱에 이용자 기기 정보를 수집하는 코드를 심었다가 외부 개발자에게 발각되자 뒤늦게 삭제했다. 28일(현지시간) IT매체 더넥스트웹(TNW)에 따르면, 앤트로픽은 '엄버 핀치(Umber Finch)'로 불리는 기기 검사 기능을 최신 버전에서 제거했다. 앤트로픽은 고객지원 페이지에서 이를 '사기 방지 테스트'로 규정했다."
+    },
+    {
      "title": "[美특징주]앤스로픽, 이용자 정보 수집 논란…주가는 ‘보합’",
      "office": "이데일리",
      "publishedAt": "2026-12-29T20:14:55+09:00",
@@ -11032,13 +11060,6 @@ var NEWS_INLINE = {
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMEtCdDJyMC1VcDd0VEhZcXhuX3R0Y3VuYU1FWER6QjczLXVrVU1NQmpDa0tiRm44XzBnWElrcWh3Ylk0N19FVjdmYk4tdmUwbklLV3g4Y3ZYY2xSczI5edIBeEFVX3lxTE5VbDdMZjlDTWhfWldPenJrR0JkM3RkWWp2R216NXAxMXp3QXl6SU10bUs0a3Y2TlZOTVVMbVlPbjIwcFU0WngwMnNzZ0g1TXhMQ09hTDlaZWJzald6ci1NV1MyQ242NGpPRnB5TDRVV2dkM1F4YVBaRw?oc=5",
      "lang": "ko",
      "summary": "'스파이웨어(정보를 몰래 수집하는 악성 프로그램)' 논란에 휩싸인 인공지능(AI) 서비스 클로드가 PC뿐 아니라 스마트폰에서도 기기 정보를 수집했다고 앤트로픽이…"
-    },
-    {
-     "title": "앤트로픽, 중국어 필수 지정학 분석가 연봉 29만5000달러",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-29T18:37:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtNTRyY0h2ZmFVMi10MDVidjBHZlQzNjJFUjF4UElCamZQekVSUEYxWVJaQkRKdk9LcE1lZXFIOVFDSDZjcGNxNXdsWjFYRkds0gFWQVVfeXFMTVJSejB6dHFLXy15U1dHeHV2eG9WWk0wSjlhZnFqTFZuYndfNlNWMHNJN0dIRFFVSnhjMUd1ZmdoNFhXV0c0MzdudUQ3bXR4TnVYU0lndEE?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -11048,6 +11069,14 @@ var NEWS_INLINE = {
    "market": "US",
    "articles": [
     {
+     "title": "40% 빠진 엔비디아·86% 뛴 앤스로픽…2027년 갈림길은 밸류에이션",
+     "office": "마켓인",
+     "publishedAt": "2026-12-29T21:40:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yS0hIU3hpMnRZRXNxd1lCTXQ4MVdUbHkweFBzQTBncW5LTVdXcmVfSDV0TUUyY3FaOC12S3JhR3F0M2pFUWZjbUpXenhDMTJTSDc1WW5HSHlPT0JtT3RiOUc0RG9xcGNERnFEQ1Mwb3RPc28?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아(NVDA)가 올해 상장한 앤스로픽(ANT) 엇갈린 한 해를 보낸 가운데 이 두 종목의 향방이 2027년 인공지능(AI) 투자의 방향성을 결정할 것이라는 게 월가의 분석이다. 29일(현지시간) 인베스팅닷컴에 따르면 엔비디아는 52주 최고가 대비 40% 넘게 ..."
+    },
+    {
      "title": "엔비디아, 프리마켓 약세…반도체 수출규제 불확실성 주목",
      "office": "제민일보",
      "publishedAt": "2026-12-29T21:01:52+09:00",
@@ -11056,7 +11085,7 @@ var NEWS_INLINE = {
      "summary": "미국 인공지능 반도체 기업 엔비디아가 29일 뉴욕증시 프리마켓에서 약세를 나타냈다. 미국의 대중국 첨단 반도체 수출 제한 강화 움직임과 국채 수익률 상승이 기술주 투자심리를 압박하고 있다. 미국 동부시간 오전 6시 23분 기준 엔비디아는 141.48달러에 거래됐다."
     },
     {
-     "title": "Nvidia vs Anthropic: 2027년 AI 투자 승자는?",
+     "title": "Nvidia vs Anthropic: 2027년 AI 투자에서 승자는?",
      "office": "Investing.com 한국어",
      "publishedAt": "2026-12-29T20:58:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FMlhVWGlIUUw1b0FidkVRWllGbXZDMkFQVGJkNkZoUDdaekJtclRuOU9IczdfbDNHN2ZXbGIzVm5kcThRRjNQSU1SUWhGSlFWamMwQzNrMnJIN3dyZ0FOVVNWMmdMUWswRjBEQ0VoZHc?oc=5",
@@ -11076,14 +11105,6 @@ var NEWS_INLINE = {
      "publishedAt": "2026-12-29T18:09:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByY2h3N05lRXo4c21GSTRpU1BIMF9taDlWYTNwN09zSFpWaEJGQnhocXdPeWVHMS1Uc251LW1ibTRjMkpzOEZFQVpYRTVWX3MxZkdaVTBsSlR1ajlvazZsZE1qM2JkSjRqa1BIZg?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔비디아, 중국 시장 변수에도 AI 성장 전략 지속…데이터센터 수요 주목",
-     "office": "제민일보",
-     "publishedAt": "2026-12-29T18:05:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBETzlUUnNvd19YVGp2aGs3UjhfZXhWSmx6UFQ3M3llbWltOV9uR0NfaGI5RVdrdWNkaGhaYXpOUHRYd0Y1Z0JuNHBUS29BbDVvSFMzVUJ1ckxJbVBQZVRGMHp3SmNJUmM?oc=5",
-     "lang": "ko",
-     "summary": "미국 인공지능 반도체 기업 엔비디아가 중국 데이터센터용 연산 반도체 판매를 제외하고도 분기 매출 1,300억 달러를 달성할 것으로 전망했다. 미국의 대중국 기술 수출통제가 한층 강화되는 가운데 글로벌 인공지능 인프라 수요가 실적 성장의 핵심 동력으로 자리 잡고 있다. 29일 해외 금융매체 인베즈는 엔비디아가 2027회계연도 4분기 매출 전망에 중국 데이터센터용 연산 제품 판매 수익을 반영하지 않았다고 보도했다."
     }
    ]
   },
@@ -11124,10 +11145,10 @@ var NEWS_INLINE = {
      "summary": "28일 국내 제약바이오 업계는 제약(2.75%)을 비롯해 생명과학(1.28%), 건강관리장비·서비스(1.20%) 등 주요 업종이 일제히 강세를 보였다. 소마젠 연구원이 유전체 ..."
     },
     {
-     "title": "[오후장특징주]모더나, 코인베이스, 허쉬",
-     "office": "이데일리",
+     "title": "모더나, 코인베이스, 허쉬",
+     "office": "마켓인",
      "publishedAt": "2026-12-29T05:57:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnlTTUp5QjFIVXdIbkZwOExfbjA0TmF0WDhWNXItSUFFSnVfNWhXdDBZWmtmZEdYenN3cjJmdXpKcmFHVW1xVlM4S0hKanhOUmJDWnk3MWtfZVdHa0pqXzBOOXFJVGxSd0xrOUxla0VweEg5SEhycFdfMG95aWRsVw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PTHFEU3ZKTjRnWmFNVnFXRGVkcU1CcUJTdDNEUGtBamp6NXVPVkFCVzllbDVVVVppRWFIYUwwaTlyLUhxTEZLUVVqZThvUFlTZ1hMSzhSMG9IVkh3bl9COUVtVXpodE9IX0NKOWloTnVRUVU?oc=5",
      "lang": "ko",
      "summary": "28일(현지시간) 오후장 특징주 바이오제약업체 모더나(MRNA)가 신장암 치료제 임상 결과 공개 시점에 대한 불확실성으로 급락세다. TD코웬은 모더나와 머크가 공동 개발 중인 맞춤형 항암 백신의 신장암 임상 데이터가 2028년 1월까지 공개되지 않을 가능성을 제기. .."
     }
@@ -11138,6 +11159,30 @@ var NEWS_INLINE = {
    "code": "005930",
    "market": "KR",
    "articles": [
+    {
+     "title": "삼성 SSAFY 누적 취업자 1만명 돌파…취업률 85%",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-29T22:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tM0NXSjBjMUFNbUcxV2N6QmlTeTY0aHF5bGpxcFlsblU0OTgweUExeE9LQlFQclBwYW9zeEJGTUQyNGs0MmJ6TWp4VjBfQ0pFT09ZR0ZsWUhRTG5f?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자의 청년 소프트웨어(SW)·인공지능(AI) 교육 프로그램인 '삼성청년SW·AI아카데미(SSAFY)'의 누적 취업자가 1만명을 넘어섰다. 삼성전자는 29일 서울 강남구 SSAFY 서울캠퍼스에서…"
+    },
+    {
+     "title": "조사방해 과태료·국민연금 반대 이력 박학규 사장…삼성전자 M&A 컨트롤타워에",
+     "office": "뉴스필드",
+     "publishedAt": "2026-12-29T21:58:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMlo2ay1zRTFVRUg5SnpxVzNjVTR5NlRBMG90V1d3WnRmSjV6Y3MzWnZoaVlHWWVJM1BFcExBYkwyZTFUQVNIVDVoNGp2OC1laURZci1pSzBfTktuTkdWM3p0SzI1NF9wRS1LMzh6RUt1V1dwbGQ3eERpeFl5TldwQVkwYjQ4Z1RWTzYyY1ZKZ2xvUUowRUVWLUxKdTZuY3ZUNzB3SmVZazBRNEhsUDlqTFlpNDBsT0NJRDlmeVZPMXk5QlVNMXRFNHZsODUtMTlWT3RrdU5sbF9aTzI2eThRd1BKR2JKdUI4dldfallENUwxblZnRjZiZmxjYmpTZmJlOEtVRlRBaGdNcGFaUTJfWVpOVjFjMV90NGl4ZTFJa1NRZWpmejJucGJraGhOa2UwcDZWTHdDQVNXdw?oc=5",
+     "lang": "ko",
+     "summary": "과거 공정거래위원회 조사 방해로 과태료 처분을 받고 국민연금의 사내이사 선임 반대에 직면했던 박학규 삼성전자 사업지원실장(사장)이 현재 삼성의 인수합병(M&A) 등 핵심 경영 현안을 조율하고 있다."
+    },
+    {
+     "title": "삼성전자, 첫 사무용 AI 에이전트 ‘스피카’ 도입…업무 자동화 확대",
+     "office": "매일일보",
+     "publishedAt": "2026-12-29T21:15:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yT18tbEVDR3RwLXlfZ2RPT1RWZ2RJV0dwZHd5WkFZWFZIdWRJOUpOc0FBZXFxM01CSDJ0RGR3ZzE2V0RYYm1WYUFZMHBxdHZQcWJpX0xiV3YtVTF0WmtlLVZibzE?oc=5",
+     "lang": "ko",
+     "summary": "매일일보 = 권소윤 기자 | 삼성전자가 자체 개발한 업무용 인공지능(AI) 에이전트를 사내에 도입했다. 업무 수행 과정 자체를 자동화하며 AI 전환(AX)에…"
+    },
     {
      "title": "‘미운 오리’ 삼전우 몸값 다시 매겨질까",
      "office": "매경이코노미",
@@ -11153,30 +11198,6 @@ var NEWS_INLINE = {
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQXg0QlBhUHoybEhJcHNwUk9SNnh0UTYta3VnQUlKYlBjcUJQV3BxMzJOV05CZEw2SHpKZ0RZVkV4WFNiakRBRG5ldFAwSVBwWU9NWU5UYUg1QQ?oc=5",
      "lang": "ko",
      "summary": "여의도 증권가의 삼성전자 목표주가 하향 흐름이 이어진 와중에도 '50만전자' 전망을 고수하는 분석이 나와 관심이 쏠린다. 교보증권은 29일 삼성전자의 내년 실적 전망치를 하향 조정하면서도 목표주가 50만원은 고수했다. 기업용."
-    },
-    {
-     "title": "론스타 DSG, 삼성전자 제소…갤럭시 사진 특허 4건 침해 주장",
-     "office": "센머니",
-     "publishedAt": "2026-12-29T19:06:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzenI3R0hFZUd4bXNDZ2ZRcUFnQ0F6TkxzczNHdl9veHZIZkR2ZVp6elhhZm51V3pWYlA0NWFKaUJQaDNPVVdVU3JTX1IxSVE?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 미국 법인 상대로 연방 특허법 위반 민사 소송 제기했으나 삼성 측 입장은 미확인. 론스타 DSG가 미국 법원에 삼성전자와 삼성전자 아메리카를 상대로 특허 침해 소송을 냈다. 론스타 DSG는 삼성전자가 갤럭시 기기에서 고명암비 사진 기술 특허를 침해했다고 주장했다."
-    },
-    {
-     "title": "삼성전자, 스타트업들과 CES 2027 간다…‘C랩 전시관’",
-     "office": "파이낸셜리뷰",
-     "publishedAt": "2026-12-29T18:49:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VUm5Ea3QtdU5veWh4YjNWLWNFTnNsY2NWakVqa09Wb25SbGNiXzNoNTRaaWJwZ2lNbHZKMnppWmdQdE50TjVBYy15M1hob0dCRXp5QTA3UjhHOXJhX2NzVFJMdXk0YV8wcW1KR19HcGxDdHd0Zmc?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 내년 1월6일부터 9일까지 미국 라스베이거스에서 열리는 IT·가전 전시회 CES 2027에 ‘C랩 전시관’을 마련하고 C랩을 통해 육성한 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다. 이번 C랩 전시관에 참가하는 기업은 15개로 ▲삼성전자가 직접 육성하는 ‘C랩 아웃사이드’ 스타트업 10개사 ▲삼성전자와 대구창조경제 혁신센터가 함께 육성한 스타트업 1개사 ▲삼성금융네트웍스의 ‘삼성금융 C랩 아웃사이드’ 스타트업 4개사다."
-    },
-    {
-     "title": "삼성전자 DX부문, 자체 개발 업무용 AI 에이전트 '스피카' 도입",
-     "office": "MBC 뉴스",
-     "publishedAt": "2026-12-29T18:48:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TM290bGc0QWJxelhrV216MTJfNzFaYnlWb0J4TW5NQ1R4eUtJQjd0N2lBbXEwS2h6eEEteXJxSy1ORjJUOHRsMUdhRURhYlpkVWZNZXBEcWxEYWtHaTNpRy01WFB6WHZZYk9QQ2RFMDlTQjAzTnfSAXZBVV95cUxQR1BtcmJrVDZ4ZV9wZ09fSk03Y2U3ZVZhSzVnOVV2NVNJQmxERkxtUUxuVTFEUDd1dHB3d1FkU1VpMlJUbXEyNlpiYUwwUjRVdTVnM05lTTBFMGxBVGxyeWc0dmVUTzdaVEtZUnVGWEpJaXdUTWpn?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자에서 완제품을 담당하는 디바이스경험, DX부문이 이번달부터 자체 개발한 인공지능 에이전트, '스피카'를 업무에 도입했습니다. 삼성전자 DX부문은 지난 1일 임직원을 대상으로. .."
     }
    ]
   },
@@ -11186,20 +11207,12 @@ var NEWS_INLINE = {
    "market": "KR",
    "articles": [
     {
-     "title": "목표주가 43% 깎였는데 \"지금 사라\"…SK스퀘어에 무슨 일이 [분석+]",
+     "title": "주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+...",
      "office": "한국경제",
      "publishedAt": "2026-12-29T21:14:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/015/0005371164",
      "lang": "ko",
      "summary": "NH투자증권이 SK스퀘어의 목표주가를 43% 낮췄다. 기업가치에서 가장 큰 비중을 차지하는 SK하이닉스 주가가 하락한 영향이다. 다만 주가 조정 폭이 과도한 데다 주주환원 확대에 따른 투자 매력이 커졌다는 판단에 투자의견 '매수'는 유지했다."
-    },
-    {
-     "title": "수도권 2% 성장할 때 비수도권 0.2%…코로나 이후 최대 격차",
-     "office": "경향신문",
-     "publishedAt": "2026-12-29T20:59:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/032/0003492048",
-     "lang": "ko",
-     "summary": "충북·울산 뺀 15개 시도 건설업 생산 급감…2000년 이후 최대 낙폭 11개 지역 정체·역성장…충북, 하이닉스 영향에 성장률 5.5% ‘최고’ 지난해 비수도권 경제성장률이 전년 대비 0.2%에 그치며 코로나19가 확산한 2020년 이후 최저치를. .."
     },
     {
      "title": "코스피｜반토막 난 하이닉스…증권가 \"280만 다시 간다\"",
@@ -11224,6 +11237,14 @@ var NEWS_INLINE = {
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHJ5MUFlaWVwMnFzeUlyaW9GNjFkS01lb1RjeVgtbk5nLVljQlRyS3dsRXRzT2lMZW8xcUI4T3FMZFpBMjVmRm1RWTR6ZTJkZ3JxRnNELVRaMGJ6Y2syNERscGlVTVpLN09qT0xSNklGZ3ktUmhDcVl6Slc4UmJzNXN4YmpRZlFNOXc?oc=5",
      "lang": "ko",
      "summary": "오늘 국내 증시는 간밤 미국의 쿠바 아바나항 군사시설 공습 소식과 연말 배당락일이라는 부담 요인에도 불구하고, 어제 대주주 양도소득세 회피성 매도에 나섰던 개인 투자자가 증권시장에서 5,429억 원 순매수로 복귀하면서 강하게 반등했습니다. 코스피는 전 거래일 대비…"
+    },
+    {
+     "title": "피에스케이, SK하이닉스와 577억2030만원 규모 반도체 제조장비 공급계약",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-29T17:44:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UUNmQWJwc0o3YzAtVGM4aGN3dzZuX0F5blJvSm1ZeVFzYi1Db3ZpVXB5RnM5WlJWM2w0NW1aTG93RnR4SS1TcWZpVDlOVGVLbDk3bXdVTEdzWGFQVnNkbE5wSHYxa1J2N2RLbU80RVBNNGhmU09JUkNiTQ?oc=5",
+     "lang": "ko",
+     "summary": "[디지털투데이 윤선훈 에디터] 반도체 전공정 장비 업체 피에스케이(319660)가 SK하이닉스와 577억2030만원 규모의 반도체 제조장비 판매·공급계약을 체결했다고 29일 공시했다. 계약금액은 최근 매출액 4572억1315만원 대비 12.62%에 해당하는 규모로 기재됐다. 확정 계약금액과 계약금액 총액은 모두 577억2030만원이며 부가세를 제외한 금액으로 명시됐다."
     }
    ]
   },
@@ -11360,7 +11381,7 @@ var NEWS_INLINE = {
     {
      "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
      "office": "재경일보",
-     "publishedAt": "2026-12-29T16:15:02+09:00",
+     "publishedAt": "2026-12-29T15:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
      "lang": "ko"
     }
@@ -11372,19 +11393,20 @@ var NEWS_INLINE = {
    "market": "KR",
    "articles": [
     {
+     "title": "셀트리온, 자가면역질환 신약 ‘CT-P77’ 韓美 임상 1상 IND 제출",
+     "office": "비즈트리뷴",
+     "publishedAt": "2026-12-29T22:10:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxNnBLdnlsOFJLc20tR1VpbHFyZ1BYLXg0T2hNTjFIeVFtdFlCMWlIcUNpTDlKbk0wc0t2a0tWNnAzejlxUmNRejVrY2RVNHZOblNzVG1kX3RCRlZreFpucjBfU0VYR2NEekJMZHgtamU?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온은 미국 식품의약국과 한국 식품의약품안전처에 자가면역질환 신약 후보물질 ‘CT-P77’의 1상 임상시험계획 제출을 완료했다고 29일 밝혔다. CT-P77은 미국 바이오텍 카이진에서 도입한 피하주사형 태아 Fc 수용체(FcRn) 억제제로, 전신성 중증근무력증 치료가 목표다. 향후 다양한 면역글로불린G(IgG) 매개 자가면역질환으로 치료 영역을 넓힐 잠재력도 갖췄다."
+    },
+    {
      "title": "셀트리온, 자가면역 신약 ‘CT-P77’ 한·미 임상 신청...신약 5종 진입 절차 착수",
      "office": "비즈월드",
      "publishedAt": "2026-12-29T19:51:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42VDAtM3AwcXpyYXhWb0RLVy1QaTViQVVZVnI1RkdtelFrSFQwNTYxTzZpV2V4dXN3Ul9GRnJHNWRpalhwUE5kV0R1QTAzcHM0dDczc2Q2TXNqOTk5RVh6NVVnR1pMQTdZR1E?oc=5",
      "lang": "ko",
      "summary": "셀트리온이 자가면역질환 신약 후보물질 ‘CT-P77’의 임상 1상 시험계획(IND)을 미국 식품의약국(FDA)과 한국 식품의약품안전처에 제출했다고 29일 밝혔다. CT-P77은 전신성 중증근무력증(gMG) 치료를 목표로 개발 중인 피하주사형 태아 Fc 수용체(FcRn) 억제제로, 셀트리온이 미국 바이오텍 카이진으로부터 도입했다고 한다. 개발 단계에 따라 전신성 중증근무력증뿐 아니라 혈중 면역글로불린G(IgG)가 매개하는 다른 자가면역질환으로도 치료 영역을 넓힐 잠재력이 있다는 설명이다."
-    },
-    {
-     "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
-     "office": "데일리팜",
-     "publishedAt": "2026-12-29T18:50:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
-     "lang": "ko"
     },
     {
      "title": "셀트리온, 자가면역질환 신약 ‘CT-P77’ 韓·美 임상 신청",
@@ -11415,11 +11437,11 @@ var NEWS_INLINE = {
  }
 };
 /* 빌드할 때 candles.json 내용을 그대로 넣어 둔다 — file://·오프라인에서도 관심종목 일봉 차트를 보여 주기 위해 (v69) */
-var CANDLES_INLINE = {"version":1,"updatedAt":"2026-12-29T21:20:12+09:00","count":10,"items":{"LAES.O":{"name":"실스크","code":"LAES.O","market":"US","bars":[["20261002",2.429,2.45,2.36,2.37,3806872,2.334,2.3365],["20261005",2.39,2.42,2.33,2.41,3135654,2.36,2.336],["20261006",2.44,2.5,2.42,2.42,4254129,2.38,2.3345],["20261007",2.36,2.37,2.33,2.34,2916231,2.38,2.3315],["20261008",2.31,2.315,2.2,2.25,3813798,2.358,2.325],["20261009",2.25,2.25,2.1,2.11,5136535,2.306,2.3115],["20261012",2.075,2.105,2.01,2.02,4397987,2.228,2.2965],["20261013",2,2,1.9,1.93,4841991,2.13,2.278],["20261014",1.84,1.98,1.83,1.84,7948067,2.03,2.2605],["20261015",1.81,1.93,1.77,1.93,5818946,1.966,2.242],["20261016",1.91,1.91,1.76,1.79,3907034,1.902,2.2195],["20261019",1.87,1.87,1.67,1.67,4346349,1.832,2.185],["20261020",1.61,1.71,1.56,1.66,7894159,1.778,2.1505],["20261021",1.7,1.71,1.63,1.64,3427740,1.738,2.1175],["20261022",1.57,1.64,1.52,1.55,3665158,1.662,2.079],["20261023",1.55,1.58,1.52,1.55,2588830,1.614,2.039],["20261026",1.57,1.5999,1.5,1.52,3799480,1.584,2.001],["20261027",1.57,1.645,1.555,1.63,4199168,1.578,1.9665],["20261028",1.66,1.66,1.585,1.62,3526926,1.574,1.9305],["20261029",1.6,1.61,1.54,1.57,4008718,1.578,1.891],["20261030",1.49,1.49,1.42,1.47,4465064,1.562,1.846],["20261102",1.49,1.49,1.35,1.36,4262314,1.53,1.7935],["20261103",1.4,1.42,1.36,1.37,3484559,1.478,1.741],["20261104",1.375,1.43,1.35,1.43,3749183,1.44,1.6955],["20261105",1.38,1.38,1.2,1.23,6516423,1.372,1.6445],["20261106",1.28,1.35,1.26,1.32,3739219,1.342,1.605],["20261109",1.325,1.47,1.3039,1.45,3830264,1.36,1.5765],["20261110",1.4,1.47,1.38,1.42,3555506,1.37,1.551],["20261111",1.52,1.6,1.4,1.42,5449941,1.368,1.53],["20261112",1.36,1.37,1.2734,1.32,5247574,1.386,1.4995],["20261113",1.33,1.335,1.24,1.25,2916842,1.372,1.4725],["20261116",1.2,1.21,1.12,1.145,4214531,1.311,1.4463],["20261117",1.18,1.18,1.01,1.085,5523213,1.244,1.4175],["20261118",1.13,1.24,1.12,1.2,5393238,1.2,1.3955],["20261119",1.25,1.26,1.12,1.12,3931060,1.16,1.374],["20261120",1.085,1.0999,0.955,0.962,12719427,1.1024,1.3446],["20261123",1.08,1.12,1.01,1.015,4883685,1.0764,1.3194],["20261124",0.9847,1.01,0.9542,0.974,5694018,1.0542,1.2866],["20261125",0.9233,1.07,0.8809,1.07,6053894,1.0282,1.2591],["20261127",1.16,1.38,1.11,1.37,15285266,1.0782,1.249],["20261130",1.815,2.06,1.67,1.74,119714546,1.2338,1.2626],["20261201",1.67,2.34,1.67,2.22,58109654,1.4748,1.3055],["20261202",2.175,3.06,2,3.01,92812554,1.882,1.3876],["20261203",3.955,4.29,3.23,3.53,187536836,2.374,1.4926],["20261204",3.39,3.76,3.2,3.37,56524578,2.774,1.5996],["20261207",3.615,3.98,3.4,3.72,67051423,3.17,1.7195],["20261208",3.565,3.58,2.68,2.93,57716646,3.312,1.7936],["20261209",2.885,3.1699,2.75,3.06,43934952,3.322,1.8756],["20261210",3.51,3.93,3.35,3.39,65347331,3.294,1.9741],["20261211",3.54,3.54,3.15,3.37,29292291,3.294,2.0766],["20261214",3.515,4.2,3.51,3.97,64282147,3.344,2.2125],["20261215",4.14,4.65,3.95,4.005,74483818,3.559,2.3556],["20261216",3.07,3.235,2.821,3,75633534,3.547,2.4513],["20261217",3.055,3.12,2.84,2.9,39704722,3.449,2.5363],["20261218",2.96,3.525,2.67,3.26,116961899,3.427,2.6433],["20261221",3.37,3.4,2.94,2.95,45181840,3.223,2.7427],["20261222",2.82,2.9,2.6,2.62,38118468,2.946,2.823],["20261223",2.64,2.71,2.38,2.43,37080366,2.832,2.8958],["20261224",2.39,2.46,2.33,2.36,19571446,2.724,2.9602],["20261228",2.21,2.28,2.17,2.19,23869829,2.51,3.0012]],"totalFetched":111},"ANT.O":{"name":"앤트로픽","code":"ANT.O","market":"US","bars":[["20261119",111.5,115.1,92.72,97.17,857312347,null,null],["20261120",89.86,92.56,83.05,88.91,400460284,null,null],["20261123",93.645,94.24,84.61,87.64,254101726,null,null],["20261124",83.4,83.49,75.61,81.905,313046176,null,null],["20261125",77.93,85.92,73.85,82.79,293740430,87.683,null],["20261127",84.99,93.39,84.51,91.88,143747654,86.625,null],["20261130",96.62,109,95.66,106.45,378657615,90.133,null],["20261201",104.89,113.163,101.4,110.76,180832915,94.757,null],["20261202",106.9,114.77,106.3106,111.78,131169035,100.732,null],["20261203",116.835,123.2,115.5,121.04,178704562,108.382,null],["20261204",120.52,128.27,111.52,126,189537306,115.206,null],["20261207",118.8,120.15,113.73,115.68,111396529,117.052,null],["20261208",114.595,120.24,110.48,116.8,99083619,118.26,null],["20261209",115.855,121.55,114.36,118.47,74623246,119.598,null],["20261210",120.18,124.29,115.05,116.2,83772696,118.63,null],["20261211",117.55,124,114.55,121.64,138306097,117.758,null],["20261214",117.55,131.18,117.25,123.21,153819188,119.264,null],["20261215",125.81,131.84,123.31,129.22,173356927,121.748,null],["20261216",132.76,134.57,125.36,131.4,143169517,124.334,null],["20261217",134.45,139.89,129.96,137.5,135701939,128.594,110.8223],["20261218",137.655,155.99,136.09,155.07,565757769,135.28,113.7172],["20261221",150.56,150.7094,136.66,148.5,231599807,140.338,116.6967],["20261222",143.515,146.5,135.12,137.85,168948501,142.064,119.2073],["20261223",140.515,153.07,140.38,152.91,155156456,146.366,122.7575],["20261224",154.895,161.87,154.52,157.05,104027107,150.276,126.4705],["20261228",157.685,157.79,152.41,154.16,96213263,150.094,129.5845]],"totalFetched":26,"note":"상장 이후 26거래일"},"NVDA.O":{"name":"엔비디아","code":"NVDA.O","market":"US","bars":[["20261002",236.055,237.88,233.6,233.95,135167817,229.852,223.786],["20261005",236.09,240.0983,235.15,238.9,127171519,231.86,224.213],["20261006",242.1,243.37,238.93,239.24,101701855,234.266,224.8885],["20261007",237.685,239.08,236.38,237.47,81772404,236.084,225.5785],["20261008",234.92,237.07,229.85,230.48,118697435,236.008,226.1845],["20261009",233.835,233.92,229.11,229.28,84645559,235.074,226.734],["20261012",228.73,228.86,224.9,226.32,70690254,232.558,227.502],["20261013",224.34,228.64,223.0602,228.52,84036941,230.414,228.3195],["20261014",225.53,226,219.64,221.3,118730083,227.18,228.6895],["20261015",215.3,218.4692,212.85,217.23,127087854,224.53,228.584],["20261016",216.56,218.676,213.32,214.13,121252522,221.5,228.177],["20261019",218.095,219.62,214.7,217.09,98684721,219.654,227.6625],["20261020",215.98,218.46,212.77,216.47,79609078,217.244,227.0425],["20261021",220.96,222.19,217.66,221.97,87085733,217.378,226.8655],["20261022",217.13,218.88,211.26,212.21,125407615,216.374,226.247],["20261023",210.99,213.85,210.18,210.96,80189765,215.74,225.5415],["20261026",213.105,217.75,212.61,216,90829293,215.522,224.8985],["20261027",218.31,219.19,215.53,217.94,84799695,215.816,224.435],["20261028",219.915,219.99,214.47,215.38,93030154,214.498,223.785],["20261029",214.36,215.33,212.08,213.66,77568070,214.788,222.925],["20261030",208.94,209.06,200.9199,204.64,168386423,213.524,221.4595],["20261102",207.53,209.9769,201.66,202.06,119272174,210.736,219.6175],["20261103",207.96,209.14,205.93,206.69,91943391,208.486,217.99],["20261104",203.5,206.79,199.68,200.13,149033316,205.436,216.123],["20261105",196.07,196.25,181.462,181.6,306127783,199.024,213.679],["20261106",191.1,194.895,185.22,186.64,180212285,195.424,211.547],["20261109",173.065,179.92,170.24,178.67,462719328,190.746,209.1645],["20261110",173.97,174.69,165.89,168.89,429273205,183.186,206.183],["20261111",172.8,177.54,170.77,173.73,339214801,177.906,203.8045],["20261112",151.005,167.14,148.8,166.19,747707648,174.824,201.2525],["20261113",169.905,170,158.39,162.85,365796552,170.066,198.6885],["20261116",159.015,163.2,155.01,156.14,333822062,165.56,195.641],["20261117",156.895,158.19,150.3301,155.46,406985086,162.874,192.5905],["20261118",159.19,159.7,150.4,150.96,349791392,158.32,189.04],["20261119",152.915,158.1301,145.71,145.98,322940099,154.278,185.7285],["20261120",143.52,143.725,124.5,125.53,633418432,146.814,181.457],["20261123",167.035,171.5,156.93,165.05,782593289,148.596,178.9095],["20261124",159.1,159.92,150.5,155.38,386223640,148.58,175.7815],["20261125",144.06,150.37,141.17,149.3,366571889,148.248,172.4775],["20261127",151.895,151.98,145.39,150.49,185759641,149.15,169.319],["20261130",147.32,153.467,146.875,152.55,282858205,154.554,166.7145],["20261201",157.035,159.98,155.5701,156.67,233019827,152.878,164.445],["20261202",153.1,153.43,149.22,151.72,206435675,152.146,161.6965],["20261203",146.17,152.33,146.1,150.57,265504113,152.4,159.2185],["20261204",140.05,141.18,136.51,138.81,345830899,150.064,157.079],["20261207",129.68,132.46,126.54,130.87,330566287,145.728,154.2905],["20261208",130.77,132.93,128.75,129.86,232232348,140.366,151.85],["20261209",129.96,134.39,128.76,132.82,274628607,136.586,150.0465],["20261210",130.735,132.89,125.08,125.57,269217179,131.586,147.6385],["20261211",125.345,128.92,123.88,127.53,273731713,129.33,145.7055],["20261214",127.31,129.67,123.54,123.62,213387707,127.88,143.744],["20261215",123.14,123.565,119.11,119.22,304348375,125.752,141.898],["20261216",121.57,124.44,118.25,123.28,313009179,123.844,140.289],["20261217",130.405,138.46,130.35,137.77,391140005,126.284,139.6295],["20261218",137.685,141.715,134.57,141.22,380979974,129.022,139.3915],["20261221",145.02,145.93,140.19,141.44,239768316,132.586,140.187],["20261222",134.895,136.45,133.89,134.93,206977735,135.728,138.681],["20261223",133.905,141.33,133.6065,140.81,200505583,139.234,137.9525],["20261224",140.02,143.5684,139.88,141.83,116821516,140.046,137.579],["20261228",138.655,142.29,137.71,141.85,141866690,140.172,137.147]],"totalFetched":111},"MRNA.O":{"name":"모더나","code":"MRNA.O","market":"US","bars":[["20261002",190.26,193.72,183.28,190.01,10289461,194.452,167.692],["20261005",191.41,205.77,185.9,203.21,19313307,195.638,170.575],["20261006",202.09,212.22,186.64,187.46,18794807,192.438,172.9315],["20261007",183.645,197.69,182.5,196.48,14640181,193.22,175.975],["20261008",197,199.92,192.71,197,37399978,194.832,178.994],["20261009",199,225,197.17,225,28947262,201.83,183.0455],["20261012",224.5,227.46,210.91,213.74,12873864,203.936,186.398],["20261013",207.63,218.48,204.7,216.25,13389287,209.694,190.022],["20261014",226.3,227.09,211.24,226.3,16625367,215.658,194.056],["20261015",225.48,242.29,217.0221,236.5,17313520,223.558,197.9775],["20261016",235,237.96,208.92,218.01,21403317,222.16,201.176],["20261019",217.27,236.7699,216,226.89,18788924,224.79,203.8735],["20261020",226.03,243.98,216.6512,242.08,16858882,229.956,206.8495],["20261021",242.2,254.48,239.5501,245.81,16009396,233.858,210.0345],["20261022",240.125,241.2642,180.8,202.63,49947211,227.084,210.425],["20261023",196.69,206.97,183,200.1,21566921,223.502,210.486],["20261026",186.904,203.82,181.65,198.85,17108669,217.894,210.5645],["20261027",192.23,208.87,179.53,207.97,17638151,211.072,210.79],["20261028",204,218.16,202.62,214.165,12038620,204.743,211.8698],["20261029",216.43,225,215.35,222.76,10834628,208.769,213.5608],["20261030",220.53,227.81,217.22,221.72,9009239,213.093,215.1463],["20261102",224.16,230.5199,217.62,220.83,8440799,217.489,216.0273],["20261103",222.015,235.5,220.23,228.44,9515743,221.583,218.0762],["20261104",234.995,258.72,230.21,258.38,14808313,230.426,221.1713],["20261105",258.01,261,237.65,241.46,12032003,234.166,223.3942],["20261106",245.4,267.5,237.8587,254.19,16329129,240.66,224.8537],["20261109",257.855,280.8,253.33,269,12357425,250.294,227.6167],["20261110",265.885,272.9999,250.49,250.83,11149939,254.772,229.3458],["20261111",252.78,254.86,243,248.69,7589229,252.834,230.4653],["20261112",237.88,245.37,229.69,231.35,7021334,250.812,230.2077],["20261113",224.9,231.35,221.7,223.37,8085638,244.648,230.4758],["20261116",216.74,220.5914,212.5,215.27,7023751,233.902,229.8948],["20261117",219.85,222.425,203.835,206.8,8277036,225.096,228.1307],["20261118",206.8,208.68,196.52,196.79,6986325,214.716,225.6798],["20261119",196.03,205.2199,189.98,199.33,8204149,208.312,225.5147],["20261120",200.07,210,191.4601,195,9687633,202.638,225.2597],["20261123",205.3,212.66,202.2905,212.08,8207966,202,225.9213],["20261124",213.2,230,212.08,227.38,9410788,206.116,226.8918],["20261125",222.77,228.69,212.55,220.84,6812887,210.926,227.2255],["20261127",224.75,229.3499,215.7209,228.64,4058066,216.788,227.5195],["20261130",239,249.62,231,243.8,37225421,226.548,228.6235],["20261201",242,251.71,237.87,238.53,7737051,231.838,229.5085],["20261202",238.5,259.73,238.03,252.67,9063623,236.896,230.72],["20261203",247.34,248.03,234.7787,245.96,8336367,241.92,230.099],["20261204",246.4,260,240.5,253.34,7780595,246.86,230.693],["20261207",248.25,258.75,245.79,258.39,5616614,249.778,230.903],["20261208",259.8,261.51,247.6003,256.68,5001705,253.408,230.287],["20261209",258.455,271.39,248.1,250.36,6307523,252.946,230.2635],["20261210",246.75,252.3,235.5,238.7,4654859,251.494,229.764],["20261211",240,245.2,233.06,235.11,10344225,247.848,229.952],["20261214",231.282,238.7,226.64,227.175,5640833,241.605,230.1423],["20261215",231.32,233.43,218.11,218.63,5642456,233.995,230.3102],["20261216",218.865,221.55,208.5101,220.83,6524088,228.089,231.0117],["20261217",262.2,282.5,239.25,242.05,37899127,228.759,233.2747],["20261218",241.88,247.88,226.3,240.76,22331492,229.889,235.3462],["20261221",243.47,250.25,232.51,245.66,8435432,233.586,237.8793],["20261222",247.82,257.61,242.65,249.31,9728284,239.722,239.7407],["20261223",248.43,252.43,239.25,252.12,5596220,245.98,240.9778],["20261224",254.81,255.08,244.43,250.86,4088934,247.742,242.4787],["20261228",242.25,242.255,228.25,234.82,8826187,246.554,242.7878]],"totalFetched":111},"005930":{"name":"삼성전자","code":"005930","market":"KR","bars":[["20261002",273500,277000,271500,276000,11501250,273000,265775],["20261006",278500,279000,270000,273000,12913819,273600,266925],["20261007",269500,279500,268000,269000,16395504,272400,267600],["20261008",269500,270000,262000,263000,21259056,271100,267250],["20261012",260000,262500,249000,251000,19771955,266400,266325],["20261013",241500,244000,228000,234000,26790913,258000,264550],["20261014",233500,241500,230000,234500,19009052,250300,262825],["20261015",216500,221500,204500,207500,34330565,238000,260225],["20261016",215000,222500,210500,217000,18908560,228800,258650],["20261019",207000,224000,206500,223500,17617415,223300,257300],["20261020",219500,219500,208000,209000,16561224,218300,255075],["20261021",217000,228000,217000,223500,17268762,216100,253450],["20261022",221500,226000,212000,214500,11469322,217500,251175],["20261023",206000,215500,203500,213500,16145972,216800,248100],["20261026",213500,216000,211500,213500,11376006,214800,244900],["20261027",222000,225500,220000,225000,14196879,218000,241825],["20261028",231000,247000,228000,245000,17840544,222300,240575],["20261029",241000,249000,226000,230500,24975596,225500,238350],["20261030",223500,229500,216500,220500,19668075,226900,235900],["20261102",219000,232000,217000,230000,14537981,230200,233675],["20261103",220500,223000,217000,222000,13391670,229600,230975],["20261104",226500,228000,208000,221500,22248738,224900,228400],["20261105",213000,213500,199800,201500,24657743,219100,225025],["20261106",180000,196500,179200,193500,35516270,213700,221550],["20261109",187200,195400,183800,187000,19855892,205100,218350],["20261110",199400,201500,196400,197300,15289184,200160,216515],["20261111",197100,208500,196300,208000,16238236,197460,215190],["20261112",208500,214000,206000,206500,19721557,198460,215140],["20261113",214000,216000,205000,209000,12829515,201560,214740],["20261116",206500,208000,194900,195000,16163286,203160,213315],["20261117",191400,195900,189200,189800,16773338,201660,212355],["20261118",196900,199950,188800,196400,17692254,199340,211000],["20261119",196000,197600,189800,197400,12836690,197520,210145],["20261120",188100,189300,180100,180900,17713847,191900,208515],["20261123",177600,181000,171500,180600,19587800,189020,206870],["20261124",193200,193700,182500,182900,17079045,187640,204765],["20261125",178500,179900,166000,166900,22046619,181740,200860],["20261126",172900,176700,170700,171500,13966982,176560,197910],["20261127",171200,179900,169000,179500,14441255,176280,195860],["20261130",182500,191700,181200,191100,24506445,178380,193915],["20261201",194100,198700,189200,194800,17916945,180760,192555],["20261202",197300,202500,191600,192000,16838236,185780,191080],["20261203",195500,202000,194500,200000,14065306,191480,191005],["20261204",207500,210500,188400,190900,26210588,193760,190875],["20261207",193000,193700,183100,186100,15903784,192760,190830],["20261208",180500,187600,180300,186200,12428867,191040,190275],["20261209",182800,184200,181200,182400,11748076,189120,188995],["20261210",190000,191700,184100,186700,25155133,186460,188005],["20261211",178300,179900,175900,179500,15840719,184180,186530],["20261214",179700,180300,174800,175200,15354220,182000,185540],["20261215",174500,176400,169400,172000,20942419,179160,184650],["20261216",167500,175100,166700,174800,16392468,177640,183570],["20261217",180700,181000,176200,180800,17556721,176460,182740],["20261218",179000,180900,175900,177800,19108020,176120,182585],["20261221",180500,187200,177300,186200,19890148,178320,182865],["20261222",183900,185600,177500,177600,14124846,179440,182600],["20261223",180600,185700,179100,182300,16117509,180940,183370],["20261224",184100,185000,181600,183900,12222643,181560,183990],["20261228",180800,182600,178500,179100,19618779,181820,183970],["20261229",179000,181800,178300,180400,14275270,180660,183435]],"totalFetched":109},"000660":{"name":"SK하이닉스","code":"000660","market":"KR","bars":[["20261002",1830000,1855000,1825000,1842000,2032332,1800800,1784700],["20261006",1835000,1837000,1771000,1784000,2811364,1805400,1794100],["20261007",1728000,1779000,1713000,1715000,2618253,1790400,1797500],["20261008",1722000,1759000,1680000,1686000,3203231,1771000,1792650],["20261012",1640000,1653000,1597000,1605000,3113644,1726400,1783250],["20261013",1538000,1554000,1425000,1456000,5455791,1649200,1763250],["20261014",1458000,1497000,1402000,1425000,3739813,1577400,1741850],["20261015",1304000,1332000,1237000,1238000,5898372,1482000,1713150],["20261016",1290000,1325000,1247000,1265000,4561066,1397800,1692250],["20261019",1212000,1309000,1208000,1304000,3737172,1337600,1671850],["20261020",1265000,1267000,1183000,1190000,3464412,1284400,1643500],["20261021",1260000,1329000,1254000,1288000,4228927,1257000,1619600],["20261022",1273000,1297000,1204000,1234000,2841149,1256200,1588850],["20261023",1200000,1284000,1171000,1263000,3941446,1255800,1558050],["20261026",1279000,1315000,1267000,1290000,2681007,1253000,1530500],["20261027",1346000,1381000,1336000,1374000,3136495,1289800,1506050],["20261028",1390000,1510000,1358000,1508000,4244800,1333800,1493400],["20261029",1511000,1587000,1479000,1516000,4549384,1390200,1479700],["20261030",1444000,1449000,1381000,1391000,3859903,1415800,1460100],["20261102",1402000,1498000,1389000,1480000,2594536,1453800,1442700],["20261103",1410000,1433000,1379000,1414000,2304051,1461800,1421300],["20261104",1458000,1476000,1303000,1420000,4591188,1444200,1403100],["20261105",1320000,1320000,1250000,1262000,4281006,1393400,1380450],["20261106",1089000,1217000,1089000,1176000,7907029,1350400,1354950],["20261109",1130000,1193000,1105000,1115000,4380339,1277400,1330450],["20261110",1214000,1242000,1190000,1198000,3419722,1234200,1317550],["20261111",1206000,1294000,1193000,1291000,3440919,1208400,1310850],["20261112",1280000,1310000,1240000,1241000,4238276,1204200,1311000],["20261113",1292000,1317000,1201000,1233000,3215511,1215600,1309400],["20261116",1216000,1222000,1113000,1118000,4189272,1216200,1300100],["20261117",1098000,1150000,1092000,1100000,3736935,1196600,1295600],["20261118",1154000,1173000,1108000,1164000,3547671,1171200,1289400],["20261119",1154000,1192000,1115000,1190000,2730075,1161000,1287200],["20261120",1117000,1124000,1092000,1100000,3310840,1134400,1279050],["20261123",1079000,1108000,1044000,1101000,3955250,1131000,1269600],["20261124",1212000,1212000,1108000,1113000,3611127,1133600,1256550],["20261125",1094000,1097000,1003000,1014000,3862104,1103600,1231850],["20261126",1053000,1098000,1041000,1055000,3529393,1076600,1208800],["20261127",1040000,1117000,1022000,1111000,3034278,1078800,1194800],["20261130",1165000,1250000,1153000,1249000,7200230,1108400,1183250],["20261201",1275000,1329000,1236000,1286000,5099314,1143000,1176850],["20261202",1304000,1332000,1260000,1265000,3753826,1193200,1169100],["20261203",1286000,1364000,1279000,1332000,3551085,1248600,1172600],["20261204",1387000,1431000,1245000,1268000,5719607,1280000,1177200],["20261207",1280000,1285000,1207000,1227000,3073966,1275600,1182800],["20261208",1190000,1273000,1185000,1261000,3214110,1270600,1185950],["20261209",1238000,1255000,1226000,1232000,2189951,1264000,1183000],["20261210",1298000,1312000,1250000,1253000,3310399,1248200,1183600],["20261211",1189000,1198000,1163000,1194000,3025740,1233400,1181650],["20261214",1202000,1223000,1184000,1187000,2566726,1225400,1185100],["20261215",1181000,1187000,1115000,1150000,3342893,1203200,1187600],["20261216",1110000,1199000,1101000,1179000,3627056,1192600,1188350],["20261217",1240000,1245000,1208000,1245000,2481166,1191000,1191100],["20261218",1229000,1267000,1194000,1224000,3786235,1197000,1197300],["20261221",1236000,1260000,1202000,1247000,2674815,1209000,1204600],["20261222",1228000,1242000,1170000,1170000,1764513,1213000,1207450],["20261223",1188000,1215000,1172000,1187000,1687026,1214600,1216100],["20261224",1201000,1208000,1171000,1175000,1819439,1200600,1222100],["20261228",1148000,1165000,1113000,1119000,2756098,1179600,1222500],["20261229",1154000,1183000,1151000,1156000,2160788,1161400,1217850]],"totalFetched":109},"466100":{"name":"클로봇","code":"466100","market":"KR","bars":[["20261002",23100,23950,22950,23800,234734,22890,23292.5],["20261006",23700,24450,23550,24350,299513,23240,23377.5],["20261007",23950,24050,23000,23150,150426,23380,23302.5],["20261008",23100,23400,22100,22550,258422,23410,23217.5],["20261012",22100,22350,20450,20700,327405,22910,23075],["20261013",19910,20500,19240,20350,273154,22220,22920],["20261014",20050,20900,19910,20250,194860,21400,22712.5],["20261015",19090,19360,18000,18010,305805,20372,22428],["20261016",18570,19840,18530,19360,212771,19734,22278.5],["20261019",18530,20250,18490,20200,146324,19634,22118.5],["20261020",20050,20500,19210,19230,191613,19410,21935],["20261021",19790,20050,19420,19930,118835,19346,21769],["20261022",19890,20150,19050,19120,146154,19568,21560],["20261023",18800,19050,18470,18890,139368,19474,21327],["20261026",18910,19490,18640,18790,140014,19192,21119],["20261027",19110,19490,18820,19040,157312,19154,20918.5],["20261028",19140,20350,19130,20100,261187,19188,20793.5],["20261029",20000,20050,18640,18870,179647,19138,20614.5],["20261030",18120,18490,17800,17840,195967,18928,20386.5],["20261102",17580,18680,17580,18620,87258,18894,20157.5],["20261103",18210,18340,17470,17710,130976,18628,19853],["20261104",18020,18340,17060,18190,209710,18246,19545],["20261105",18060,18420,17010,17150,177495,17902,19245],["20261106",15380,17340,15380,16980,257137,17730,18966.5],["20261109",16560,16890,15890,16070,158166,17220,18735],["20261110",16750,17100,16270,16560,138350,16990,18545.5],["20261111",16770,17420,16770,17410,192968,16834,18403.5],["20261112",17170,17450,16630,16750,132070,16754,18340.5],["20261113",17200,18190,17020,17370,205333,16832,18241],["20261116",17490,17830,16280,16300,113634,16878,18046],["20261117",15880,16050,15280,15290,156393,16624,17849],["20261118",15420,16710,15420,16710,226469,16484,17688],["20261119",16700,17590,16120,17580,156660,16650,17611],["20261120",17000,17140,16010,16060,119274,16388,17469.5],["20261123",15670,16720,15580,16170,267928,16362,17338.5],["20261124",16380,19630,16380,17900,833295,16884,17281.5],["20261125",18100,18450,17330,17750,291060,17092,17164],["20261126",18600,19180,18020,18860,315675,17348,17163.5],["20261127",19860,23650,19830,23650,3084687,18866,17454],["20261130",27300,27450,25000,25550,1343471,20742,17800.5],["20261201",24800,25600,24500,25550,675457,22272,18192.5],["20261202",26200,26600,24300,24350,689724,23592,18500.5],["20261203",24900,25800,24750,25800,493217,24980,18933],["20261204",25350,25350,22850,23300,720621,24910,19249],["20261207",23550,24650,22650,23100,400585,24420,19600.5],["20261208",23000,24650,22650,24400,494155,24190,19992.5],["20261209",26300,26750,25550,26000,1440164,24520,20422],["20261210",26400,27500,24600,26050,1232703,24570,20887],["20261211",24850,26150,24500,25750,537067,25060,21306],["20261214",26750,28400,25350,25900,983784,25620,21786],["20261215",26700,27150,25200,26850,676996,26110,22364],["20261216",26650,26750,24450,25300,606337,25970,22793.5],["20261217",25000,25750,24800,25700,343921,25900,23199.5],["20261218",26000,26150,24600,24950,405267,25740,23644],["20261221",24900,25950,24900,25950,448693,25750,24133],["20261222",25850,25950,25200,25350,292290,25450,24505.5],["20261223",25250,25300,23900,24400,326084,25270,24838],["20261224",24600,24950,24200,24350,191061,25000,25112.5],["20261228",25350,26200,24900,25400,570295,25090,25200],["20261229",25100,29800,25000,29750,2171592,25850,25410]],"totalFetched":109},"0091L0":{"name":"엔키화이트햇","code":"0091L0","market":"KR","bars":[["20261211",40150,56800,38000,55100,26571371,null,null],["20261214",55500,72800,54400,72800,6216277,null,null],["20261215",84400,89000,67800,73800,11403360,null,null],["20261216",75300,88400,62800,66200,13015624,null,null],["20261217",66000,84100,64800,81500,13782366,69880,null],["20261218",77000,87600,73700,77800,8278197,74420,null],["20261221",86300,97000,77900,84100,8578536,76680,null],["20261222",83500,90900,79100,86200,6526630,79160,null],["20261223",86500,101000,78400,96600,9909539,85240,null],["20261224",94500,111600,94000,99600,7386934,88860,null],["20261228",100000,108500,98000,106000,4889713,94500,null],["20261229",107000,125600,103500,112600,6855278,100200,null]],"totalFetched":12,"note":"상장 이후 12거래일"},"009150":{"name":"삼성전기","code":"009150","market":"KR","bars":[["20261002",1545000,1582000,1532000,1577000,497800,1537200,1432400],["20261006",1628000,1685000,1616000,1684000,784457,1575800,1449200],["20261007",1675000,1699000,1600000,1607000,597877,1587200,1459500],["20261008",1612000,1620000,1546000,1559000,554370,1596200,1464750],["20261012",1551000,1583000,1476000,1493000,630434,1584000,1470900],["20261013",1420000,1447000,1333000,1381000,963162,1544800,1469750],["20261014",1372000,1414000,1348000,1377000,559831,1483400,1468600],["20261015",1243000,1262000,1121000,1122000,1240985,1386400,1454700],["20261016",1218000,1222000,1154000,1184000,720703,1311400,1447800],["20261019",1110000,1220000,1100000,1220000,856321,1256800,1442300],["20261020",1168000,1206000,1123000,1125000,720965,1205600,1429950],["20261021",1182000,1215000,1155000,1184000,614026,1167000,1421600],["20261022",1182000,1234000,1135000,1146000,827483,1171800,1409500],["20261023",1095000,1122000,1048000,1111000,761075,1157200,1393450],["20261026",1097000,1142000,1092000,1118000,480073,1136800,1374900],["20261027",1167000,1234000,1167000,1226000,773323,1157000,1361150],["20261028",1242000,1338000,1208000,1315000,927570,1183200,1352350],["20261029",1310000,1324000,1210000,1282000,1154535,1210400,1338950],["20261030",1221000,1227000,1155000,1166000,877969,1221400,1321550],["20261102",1166000,1214000,1160000,1206000,597119,1239000,1304150],["20261103",1155000,1169000,1097000,1126000,622995,1219000,1281600],["20261104",1155000,1164000,1055000,1119000,873467,1179800,1253350],["20261105",1067000,1073000,934000,950000,1401373,1113400,1220500],["20261106",803000,907000,796000,894000,1584756,1059000,1187250],["20261109",847000,885000,811000,815000,907642,980800,1153350],["20261110",911000,918000,862000,870000,691261,929600,1127800],["20261111",877000,944000,858000,944000,654705,894600,1106150],["20261112",930000,960000,870000,873000,932603,879200,1093700],["20261113",913000,944000,846000,864000,798414,873200,1077700],["20261116",863000,867000,777000,779000,944328,866000,1055650],["20261117",761000,790000,742000,748000,708435,841600,1036800],["20261118",793000,820000,747000,820000,1068251,816800,1018600],["20261119",810000,885000,797000,883000,995396,818800,1005450],["20261120",821000,832000,763000,767000,1041890,799400,988250],["20261123",763000,799000,744000,797000,911747,803000,972200],["20261124",863000,885000,812000,820000,864961,817400,951900],["20261125",815000,816000,740000,748000,849712,803000,923550],["20261126",781000,818000,768000,785000,794205,783400,898700],["20261127",776000,827000,754000,823000,920881,794600,881550],["20261130",836000,920000,830000,914000,1277917,818000,866950],["20261201",929000,975000,903000,958000,1086767,845600,858550],["20261202",980000,1035500,964000,969000,1036537,889800,851050],["20261203",989000,1096000,986500,1069000,1139331,946600,857000],["20261204",1097000,1104000,959000,981000,1563435,978200,861350],["20261207",1003000,1009000,938000,958000,793360,987000,868500],["20261208",923000,970000,915000,964000,715331,988200,873200],["20261209",938000,974000,930000,945000,386450,983400,873250],["20261210",999000,1010000,950000,965000,737926,962600,877850],["20261211",910000,917000,891000,915000,548283,949400,880400],["20261214",916000,924000,904000,907000,282448,939200,886800],["20261215",907000,925000,873000,907000,514299,927800,894750],["20261216",879000,960000,868000,954000,659761,929600,901450],["20261217",996000,998000,964000,994000,483041,935400,907000],["20261218",976000,1019000,963000,980000,617711,948400,917650],["20261221",1002000,1004000,973000,1002000,437571,967400,927900],["20261222",988000,997000,930000,931000,365673,972200,933450],["20261223",943000,959000,916000,936000,454056,968600,942850],["20261224",948000,952000,927000,932000,243159,956200,950200],["20261228",910000,940000,897000,899000,491896,940000,954000],["20261229",925000,939000,904000,919000,465450,923400,954250]],"totalFetched":109},"068270":{"name":"셀트리온","code":"068270","market":"KR","bars":[["20261002",183000,183750,180600,182600,319980,180120,180960],["20261006",185200,186800,181100,182400,346310,181020,180725],["20261007",182800,184000,181200,182600,254258,181740,180450],["20261008",182000,182300,178900,179000,461849,181980,180085],["20261012",182000,184400,179700,180300,386216,181380,179945],["20261013",175700,179800,173700,177900,477972,180440,179685],["20261014",179900,185000,178300,180700,466550,180100,179680],["20261015",178700,183500,175200,181600,839518,179900,179850],["20261016",184500,195500,183800,193900,1112319,182880,180695],["20261019",193900,198400,189500,196300,701654,186080,181610],["20261020",195600,202000,195100,195300,705641,189560,182505],["20261021",200000,203500,196600,197000,601867,192820,183290],["20261022",195700,198400,191200,193500,520793,195200,183960],["20261023",192900,195300,190400,192600,454998,194940,184505],["20261026",192900,196900,188000,190000,431926,193680,185090],["20261027",190400,193300,187500,188900,433983,192400,185630],["20261028",189600,194200,189200,189900,418176,190980,186230],["20261029",190300,192800,187700,190600,372797,190400,186810],["20261030",191200,193500,188200,190200,522562,189920,187430],["20261102",190100,195400,189200,192900,331145,190500,187910],["20261103",191600,194000,189500,190500,310531,190820,188305],["20261104",190700,202500,187500,202000,1091653,193240,189285],["20261105",207500,216000,206000,215000,1999977,198120,190905],["20261106",205000,214500,203500,208500,1036846,201780,192380],["20261109",211500,215000,206500,211000,626672,205400,193915],["20261110",211000,213000,201500,204500,869506,208200,195245],["20261111",205500,216000,205000,206500,745716,209100,196535],["20261112",208500,213000,205000,210500,569041,208200,197980],["20261113",208500,215000,207000,213500,436767,209200,198960],["20261116",216000,219000,212500,214000,352775,209800,199845],["20261117",214000,216500,210500,211000,350466,211100,200630],["20261118",210000,213000,206500,207500,437448,211300,201155],["20261119",207500,215000,207000,214500,503358,212100,202205],["20261120",211000,216500,211000,212500,588339,211900,203200],["20261123",208500,209000,199000,202500,451754,209600,203825],["20261124",201500,211000,200000,207000,389387,208800,204730],["20261125",212000,217000,211000,215000,663222,210300,205985],["20261126",215500,220000,213000,216500,360695,210700,207280],["20261127",220000,223000,218000,221000,644519,212400,208820],["20261130",220500,223000,217000,222000,695916,216300,210275],["20261201",220000,226000,219000,222000,542695,219300,211850],["20261202",225000,225000,218500,222000,554745,220700,212850],["20261203",226500,227500,215500,218000,588104,221000,213000],["20261204",217000,220000,215500,217500,628438,220300,213450],["20261207",219000,221500,216000,217500,274729,219400,213775],["20261208",217500,220000,213000,219500,355321,218900,214525],["20261209",217000,223000,216000,222000,326755,218900,215300],["20261210",220000,223000,218500,222000,525914,219700,215875],["20261211",219000,222000,216500,218500,408809,219900,216125],["20261214",219000,227000,217000,226500,571250,221700,216750],["20261215",226000,226500,210500,214500,740300,220700,216925],["20261216",212000,215000,206000,212000,379793,218700,217150],["20261217",213000,214500,210500,213500,275069,217000,217100],["20261218",215500,217000,207500,211000,714825,215500,217025],["20261221",212000,213000,205000,207500,472052,211700,217275],["20261222",208500,214000,207000,213500,431976,211500,217600],["20261223",215500,216500,212000,215000,356907,212100,217600],["20261224",216000,216500,211500,212000,265520,211800,217375],["20261228",210000,224000,210000,219500,766118,213500,217300],["20261229",222500,224500,219000,224000,448321,216800,217400]],"totalFetched":109}}};
+var CANDLES_INLINE = {"version":1,"updatedAt":"2026-12-29T22:50:29+09:00","count":10,"items":{"LAES.O":{"name":"실스크","code":"LAES.O","market":"US","bars":[["20261002",2.429,2.45,2.36,2.37,3806872,2.334,2.3365],["20261005",2.39,2.42,2.33,2.41,3135654,2.36,2.336],["20261006",2.44,2.5,2.42,2.42,4254129,2.38,2.3345],["20261007",2.36,2.37,2.33,2.34,2916231,2.38,2.3315],["20261008",2.31,2.315,2.2,2.25,3813798,2.358,2.325],["20261009",2.25,2.25,2.1,2.11,5136535,2.306,2.3115],["20261012",2.075,2.105,2.01,2.02,4397987,2.228,2.2965],["20261013",2,2,1.9,1.93,4841991,2.13,2.278],["20261014",1.84,1.98,1.83,1.84,7948067,2.03,2.2605],["20261015",1.81,1.93,1.77,1.93,5818946,1.966,2.242],["20261016",1.91,1.91,1.76,1.79,3907034,1.902,2.2195],["20261019",1.87,1.87,1.67,1.67,4346349,1.832,2.185],["20261020",1.61,1.71,1.56,1.66,7894159,1.778,2.1505],["20261021",1.7,1.71,1.63,1.64,3427740,1.738,2.1175],["20261022",1.57,1.64,1.52,1.55,3665158,1.662,2.079],["20261023",1.55,1.58,1.52,1.55,2588830,1.614,2.039],["20261026",1.57,1.5999,1.5,1.52,3799480,1.584,2.001],["20261027",1.57,1.645,1.555,1.63,4199168,1.578,1.9665],["20261028",1.66,1.66,1.585,1.62,3526926,1.574,1.9305],["20261029",1.6,1.61,1.54,1.57,4008718,1.578,1.891],["20261030",1.49,1.49,1.42,1.47,4465064,1.562,1.846],["20261102",1.49,1.49,1.35,1.36,4262314,1.53,1.7935],["20261103",1.4,1.42,1.36,1.37,3484559,1.478,1.741],["20261104",1.375,1.43,1.35,1.43,3749183,1.44,1.6955],["20261105",1.38,1.38,1.2,1.23,6516423,1.372,1.6445],["20261106",1.28,1.35,1.26,1.32,3739219,1.342,1.605],["20261109",1.325,1.47,1.3039,1.45,3830264,1.36,1.5765],["20261110",1.4,1.47,1.38,1.42,3555506,1.37,1.551],["20261111",1.52,1.6,1.4,1.42,5449941,1.368,1.53],["20261112",1.36,1.37,1.2734,1.32,5247574,1.386,1.4995],["20261113",1.33,1.335,1.24,1.25,2916842,1.372,1.4725],["20261116",1.2,1.21,1.12,1.145,4214531,1.311,1.4463],["20261117",1.18,1.18,1.01,1.085,5523213,1.244,1.4175],["20261118",1.13,1.24,1.12,1.2,5393238,1.2,1.3955],["20261119",1.25,1.26,1.12,1.12,3931060,1.16,1.374],["20261120",1.085,1.0999,0.955,0.962,12719427,1.1024,1.3446],["20261123",1.08,1.12,1.01,1.015,4883685,1.0764,1.3194],["20261124",0.9847,1.01,0.9542,0.974,5694018,1.0542,1.2866],["20261125",0.9233,1.07,0.8809,1.07,6053894,1.0282,1.2591],["20261127",1.16,1.38,1.11,1.37,15285266,1.0782,1.249],["20261130",1.815,2.06,1.67,1.74,119714546,1.2338,1.2626],["20261201",1.67,2.34,1.67,2.22,58109654,1.4748,1.3055],["20261202",2.175,3.06,2,3.01,92812554,1.882,1.3876],["20261203",3.955,4.29,3.23,3.53,187536836,2.374,1.4926],["20261204",3.39,3.76,3.2,3.37,56524578,2.774,1.5996],["20261207",3.615,3.98,3.4,3.72,67051423,3.17,1.7195],["20261208",3.565,3.58,2.68,2.93,57716646,3.312,1.7936],["20261209",2.885,3.1699,2.75,3.06,43934952,3.322,1.8756],["20261210",3.51,3.93,3.35,3.39,65347331,3.294,1.9741],["20261211",3.54,3.54,3.15,3.37,29292291,3.294,2.0766],["20261214",3.515,4.2,3.51,3.97,64282147,3.344,2.2125],["20261215",4.14,4.65,3.95,4.005,74483818,3.559,2.3556],["20261216",3.07,3.235,2.821,3,75633534,3.547,2.4513],["20261217",3.055,3.12,2.84,2.9,39704722,3.449,2.5363],["20261218",2.96,3.525,2.67,3.26,116961899,3.427,2.6433],["20261221",3.37,3.4,2.94,2.95,45181840,3.223,2.7427],["20261222",2.82,2.9,2.6,2.62,38118468,2.946,2.823],["20261223",2.64,2.71,2.38,2.43,37080366,2.832,2.8958],["20261224",2.39,2.46,2.33,2.36,19571446,2.724,2.9602],["20261228",2.21,2.28,2.17,2.19,23869829,2.51,3.0012]],"totalFetched":111},"ANT.O":{"name":"앤트로픽","code":"ANT.O","market":"US","bars":[["20261119",111.5,115.1,92.72,97.17,857312347,null,null],["20261120",89.86,92.56,83.05,88.91,400460284,null,null],["20261123",93.645,94.24,84.61,87.64,254101726,null,null],["20261124",83.4,83.49,75.61,81.905,313046176,null,null],["20261125",77.93,85.92,73.85,82.79,293740430,87.683,null],["20261127",84.99,93.39,84.51,91.88,143747654,86.625,null],["20261130",96.62,109,95.66,106.45,378657615,90.133,null],["20261201",104.89,113.163,101.4,110.76,180832915,94.757,null],["20261202",106.9,114.77,106.3106,111.78,131169035,100.732,null],["20261203",116.835,123.2,115.5,121.04,178704562,108.382,null],["20261204",120.52,128.27,111.52,126,189537306,115.206,null],["20261207",118.8,120.15,113.73,115.68,111396529,117.052,null],["20261208",114.595,120.24,110.48,116.8,99083619,118.26,null],["20261209",115.855,121.55,114.36,118.47,74623246,119.598,null],["20261210",120.18,124.29,115.05,116.2,83772696,118.63,null],["20261211",117.55,124,114.55,121.64,138306097,117.758,null],["20261214",117.55,131.18,117.25,123.21,153819188,119.264,null],["20261215",125.81,131.84,123.31,129.22,173356927,121.748,null],["20261216",132.76,134.57,125.36,131.4,143169517,124.334,null],["20261217",134.45,139.89,129.96,137.5,135701939,128.594,110.8223],["20261218",137.655,155.99,136.09,155.07,565757769,135.28,113.7172],["20261221",150.56,150.7094,136.66,148.5,231599807,140.338,116.6967],["20261222",143.515,146.5,135.12,137.85,168948501,142.064,119.2073],["20261223",140.515,153.07,140.38,152.91,155156456,146.366,122.7575],["20261224",154.895,161.87,154.52,157.05,104027107,150.276,126.4705],["20261228",157.685,157.79,152.41,154.16,96213263,150.094,129.5845]],"totalFetched":26,"note":"상장 이후 26거래일"},"NVDA.O":{"name":"엔비디아","code":"NVDA.O","market":"US","bars":[["20261002",236.055,237.88,233.6,233.95,135167817,229.852,223.786],["20261005",236.09,240.0983,235.15,238.9,127171519,231.86,224.213],["20261006",242.1,243.37,238.93,239.24,101701855,234.266,224.8885],["20261007",237.685,239.08,236.38,237.47,81772404,236.084,225.5785],["20261008",234.92,237.07,229.85,230.48,118697435,236.008,226.1845],["20261009",233.835,233.92,229.11,229.28,84645559,235.074,226.734],["20261012",228.73,228.86,224.9,226.32,70690254,232.558,227.502],["20261013",224.34,228.64,223.0602,228.52,84036941,230.414,228.3195],["20261014",225.53,226,219.64,221.3,118730083,227.18,228.6895],["20261015",215.3,218.4692,212.85,217.23,127087854,224.53,228.584],["20261016",216.56,218.676,213.32,214.13,121252522,221.5,228.177],["20261019",218.095,219.62,214.7,217.09,98684721,219.654,227.6625],["20261020",215.98,218.46,212.77,216.47,79609078,217.244,227.0425],["20261021",220.96,222.19,217.66,221.97,87085733,217.378,226.8655],["20261022",217.13,218.88,211.26,212.21,125407615,216.374,226.247],["20261023",210.99,213.85,210.18,210.96,80189765,215.74,225.5415],["20261026",213.105,217.75,212.61,216,90829293,215.522,224.8985],["20261027",218.31,219.19,215.53,217.94,84799695,215.816,224.435],["20261028",219.915,219.99,214.47,215.38,93030154,214.498,223.785],["20261029",214.36,215.33,212.08,213.66,77568070,214.788,222.925],["20261030",208.94,209.06,200.9199,204.64,168386423,213.524,221.4595],["20261102",207.53,209.9769,201.66,202.06,119272174,210.736,219.6175],["20261103",207.96,209.14,205.93,206.69,91943391,208.486,217.99],["20261104",203.5,206.79,199.68,200.13,149033316,205.436,216.123],["20261105",196.07,196.25,181.462,181.6,306127783,199.024,213.679],["20261106",191.1,194.895,185.22,186.64,180212285,195.424,211.547],["20261109",173.065,179.92,170.24,178.67,462719328,190.746,209.1645],["20261110",173.97,174.69,165.89,168.89,429273205,183.186,206.183],["20261111",172.8,177.54,170.77,173.73,339214801,177.906,203.8045],["20261112",151.005,167.14,148.8,166.19,747707648,174.824,201.2525],["20261113",169.905,170,158.39,162.85,365796552,170.066,198.6885],["20261116",159.015,163.2,155.01,156.14,333822062,165.56,195.641],["20261117",156.895,158.19,150.3301,155.46,406985086,162.874,192.5905],["20261118",159.19,159.7,150.4,150.96,349791392,158.32,189.04],["20261119",152.915,158.1301,145.71,145.98,322940099,154.278,185.7285],["20261120",143.52,143.725,124.5,125.53,633418432,146.814,181.457],["20261123",167.035,171.5,156.93,165.05,782593289,148.596,178.9095],["20261124",159.1,159.92,150.5,155.38,386223640,148.58,175.7815],["20261125",144.06,150.37,141.17,149.3,366571889,148.248,172.4775],["20261127",151.895,151.98,145.39,150.49,185759641,149.15,169.319],["20261130",147.32,153.467,146.875,152.55,282858205,154.554,166.7145],["20261201",157.035,159.98,155.5701,156.67,233019827,152.878,164.445],["20261202",153.1,153.43,149.22,151.72,206435675,152.146,161.6965],["20261203",146.17,152.33,146.1,150.57,265504113,152.4,159.2185],["20261204",140.05,141.18,136.51,138.81,345830899,150.064,157.079],["20261207",129.68,132.46,126.54,130.87,330566287,145.728,154.2905],["20261208",130.77,132.93,128.75,129.86,232232348,140.366,151.85],["20261209",129.96,134.39,128.76,132.82,274628607,136.586,150.0465],["20261210",130.735,132.89,125.08,125.57,269217179,131.586,147.6385],["20261211",125.345,128.92,123.88,127.53,273731713,129.33,145.7055],["20261214",127.31,129.67,123.54,123.62,213387707,127.88,143.744],["20261215",123.14,123.565,119.11,119.22,304348375,125.752,141.898],["20261216",121.57,124.44,118.25,123.28,313009179,123.844,140.289],["20261217",130.405,138.46,130.35,137.77,391140005,126.284,139.6295],["20261218",137.685,141.715,134.57,141.22,380979974,129.022,139.3915],["20261221",145.02,145.93,140.19,141.44,239768316,132.586,140.187],["20261222",134.895,136.45,133.89,134.93,206977735,135.728,138.681],["20261223",133.905,141.33,133.6065,140.81,200505583,139.234,137.9525],["20261224",140.02,143.5684,139.88,141.83,116821516,140.046,137.579],["20261228",138.655,142.29,137.71,141.85,141866690,140.172,137.147]],"totalFetched":111},"MRNA.O":{"name":"모더나","code":"MRNA.O","market":"US","bars":[["20261002",190.26,193.72,183.28,190.01,10289461,194.452,167.692],["20261005",191.41,205.77,185.9,203.21,19313307,195.638,170.575],["20261006",202.09,212.22,186.64,187.46,18794807,192.438,172.9315],["20261007",183.645,197.69,182.5,196.48,14640181,193.22,175.975],["20261008",197,199.92,192.71,197,37399978,194.832,178.994],["20261009",199,225,197.17,225,28947262,201.83,183.0455],["20261012",224.5,227.46,210.91,213.74,12873864,203.936,186.398],["20261013",207.63,218.48,204.7,216.25,13389287,209.694,190.022],["20261014",226.3,227.09,211.24,226.3,16625367,215.658,194.056],["20261015",225.48,242.29,217.0221,236.5,17313520,223.558,197.9775],["20261016",235,237.96,208.92,218.01,21403317,222.16,201.176],["20261019",217.27,236.7699,216,226.89,18788924,224.79,203.8735],["20261020",226.03,243.98,216.6512,242.08,16858882,229.956,206.8495],["20261021",242.2,254.48,239.5501,245.81,16009396,233.858,210.0345],["20261022",240.125,241.2642,180.8,202.63,49947211,227.084,210.425],["20261023",196.69,206.97,183,200.1,21566921,223.502,210.486],["20261026",186.904,203.82,181.65,198.85,17108669,217.894,210.5645],["20261027",192.23,208.87,179.53,207.97,17638151,211.072,210.79],["20261028",204,218.16,202.62,214.165,12038620,204.743,211.8698],["20261029",216.43,225,215.35,222.76,10834628,208.769,213.5608],["20261030",220.53,227.81,217.22,221.72,9009239,213.093,215.1463],["20261102",224.16,230.5199,217.62,220.83,8440799,217.489,216.0273],["20261103",222.015,235.5,220.23,228.44,9515743,221.583,218.0762],["20261104",234.995,258.72,230.21,258.38,14808313,230.426,221.1713],["20261105",258.01,261,237.65,241.46,12032003,234.166,223.3942],["20261106",245.4,267.5,237.8587,254.19,16329129,240.66,224.8537],["20261109",257.855,280.8,253.33,269,12357425,250.294,227.6167],["20261110",265.885,272.9999,250.49,250.83,11149939,254.772,229.3458],["20261111",252.78,254.86,243,248.69,7589229,252.834,230.4653],["20261112",237.88,245.37,229.69,231.35,7021334,250.812,230.2077],["20261113",224.9,231.35,221.7,223.37,8085638,244.648,230.4758],["20261116",216.74,220.5914,212.5,215.27,7023751,233.902,229.8948],["20261117",219.85,222.425,203.835,206.8,8277036,225.096,228.1307],["20261118",206.8,208.68,196.52,196.79,6986325,214.716,225.6798],["20261119",196.03,205.2199,189.98,199.33,8204149,208.312,225.5147],["20261120",200.07,210,191.4601,195,9687633,202.638,225.2597],["20261123",205.3,212.66,202.2905,212.08,8207966,202,225.9213],["20261124",213.2,230,212.08,227.38,9410788,206.116,226.8918],["20261125",222.77,228.69,212.55,220.84,6812887,210.926,227.2255],["20261127",224.75,229.3499,215.7209,228.64,4058066,216.788,227.5195],["20261130",239,249.62,231,243.8,37225421,226.548,228.6235],["20261201",242,251.71,237.87,238.53,7737051,231.838,229.5085],["20261202",238.5,259.73,238.03,252.67,9063623,236.896,230.72],["20261203",247.34,248.03,234.7787,245.96,8336367,241.92,230.099],["20261204",246.4,260,240.5,253.34,7780595,246.86,230.693],["20261207",248.25,258.75,245.79,258.39,5616614,249.778,230.903],["20261208",259.8,261.51,247.6003,256.68,5001705,253.408,230.287],["20261209",258.455,271.39,248.1,250.36,6307523,252.946,230.2635],["20261210",246.75,252.3,235.5,238.7,4654859,251.494,229.764],["20261211",240,245.2,233.06,235.11,10344225,247.848,229.952],["20261214",231.282,238.7,226.64,227.175,5640833,241.605,230.1423],["20261215",231.32,233.43,218.11,218.63,5642456,233.995,230.3102],["20261216",218.865,221.55,208.5101,220.83,6524088,228.089,231.0117],["20261217",262.2,282.5,239.25,242.05,37899127,228.759,233.2747],["20261218",241.88,247.88,226.3,240.76,22331492,229.889,235.3462],["20261221",243.47,250.25,232.51,245.66,8435432,233.586,237.8793],["20261222",247.82,257.61,242.65,249.31,9728284,239.722,239.7407],["20261223",248.43,252.43,239.25,252.12,5596220,245.98,240.9778],["20261224",254.81,255.08,244.43,250.86,4088934,247.742,242.4787],["20261228",242.25,242.255,228.25,234.82,8826187,246.554,242.7878]],"totalFetched":111},"005930":{"name":"삼성전자","code":"005930","market":"KR","bars":[["20261002",273500,277000,271500,276000,11501250,273000,265775],["20261006",278500,279000,270000,273000,12913819,273600,266925],["20261007",269500,279500,268000,269000,16395504,272400,267600],["20261008",269500,270000,262000,263000,21259056,271100,267250],["20261012",260000,262500,249000,251000,19771955,266400,266325],["20261013",241500,244000,228000,234000,26790913,258000,264550],["20261014",233500,241500,230000,234500,19009052,250300,262825],["20261015",216500,221500,204500,207500,34330565,238000,260225],["20261016",215000,222500,210500,217000,18908560,228800,258650],["20261019",207000,224000,206500,223500,17617415,223300,257300],["20261020",219500,219500,208000,209000,16561224,218300,255075],["20261021",217000,228000,217000,223500,17268762,216100,253450],["20261022",221500,226000,212000,214500,11469322,217500,251175],["20261023",206000,215500,203500,213500,16145972,216800,248100],["20261026",213500,216000,211500,213500,11376006,214800,244900],["20261027",222000,225500,220000,225000,14196879,218000,241825],["20261028",231000,247000,228000,245000,17840544,222300,240575],["20261029",241000,249000,226000,230500,24975596,225500,238350],["20261030",223500,229500,216500,220500,19668075,226900,235900],["20261102",219000,232000,217000,230000,14537981,230200,233675],["20261103",220500,223000,217000,222000,13391670,229600,230975],["20261104",226500,228000,208000,221500,22248738,224900,228400],["20261105",213000,213500,199800,201500,24657743,219100,225025],["20261106",180000,196500,179200,193500,35516270,213700,221550],["20261109",187200,195400,183800,187000,19855892,205100,218350],["20261110",199400,201500,196400,197300,15289184,200160,216515],["20261111",197100,208500,196300,208000,16238236,197460,215190],["20261112",208500,214000,206000,206500,19721557,198460,215140],["20261113",214000,216000,205000,209000,12829515,201560,214740],["20261116",206500,208000,194900,195000,16163286,203160,213315],["20261117",191400,195900,189200,189800,16773338,201660,212355],["20261118",196900,199950,188800,196400,17692254,199340,211000],["20261119",196000,197600,189800,197400,12836690,197520,210145],["20261120",188100,189300,180100,180900,17713847,191900,208515],["20261123",177600,181000,171500,180600,19587800,189020,206870],["20261124",193200,193700,182500,182900,17079045,187640,204765],["20261125",178500,179900,166000,166900,22046619,181740,200860],["20261126",172900,176700,170700,171500,13966982,176560,197910],["20261127",171200,179900,169000,179500,14441255,176280,195860],["20261130",182500,191700,181200,191100,24506445,178380,193915],["20261201",194100,198700,189200,194800,17916945,180760,192555],["20261202",197300,202500,191600,192000,16838236,185780,191080],["20261203",195500,202000,194500,200000,14065306,191480,191005],["20261204",207500,210500,188400,190900,26210588,193760,190875],["20261207",193000,193700,183100,186100,15903784,192760,190830],["20261208",180500,187600,180300,186200,12428867,191040,190275],["20261209",182800,184200,181200,182400,11748076,189120,188995],["20261210",190000,191700,184100,186700,25155133,186460,188005],["20261211",178300,179900,175900,179500,15840719,184180,186530],["20261214",179700,180300,174800,175200,15354220,182000,185540],["20261215",174500,176400,169400,172000,20942419,179160,184650],["20261216",167500,175100,166700,174800,16392468,177640,183570],["20261217",180700,181000,176200,180800,17556721,176460,182740],["20261218",179000,180900,175900,177800,19108020,176120,182585],["20261221",180500,187200,177300,186200,19890148,178320,182865],["20261222",183900,185600,177500,177600,14124846,179440,182600],["20261223",180600,185700,179100,182300,16117509,180940,183370],["20261224",184100,185000,181600,183900,12222643,181560,183990],["20261228",180800,182600,178500,179100,19618779,181820,183970],["20261229",179000,181800,178300,180400,14275270,180660,183435]],"totalFetched":109},"000660":{"name":"SK하이닉스","code":"000660","market":"KR","bars":[["20261002",1830000,1855000,1825000,1842000,2032332,1800800,1784700],["20261006",1835000,1837000,1771000,1784000,2811364,1805400,1794100],["20261007",1728000,1779000,1713000,1715000,2618253,1790400,1797500],["20261008",1722000,1759000,1680000,1686000,3203231,1771000,1792650],["20261012",1640000,1653000,1597000,1605000,3113644,1726400,1783250],["20261013",1538000,1554000,1425000,1456000,5455791,1649200,1763250],["20261014",1458000,1497000,1402000,1425000,3739813,1577400,1741850],["20261015",1304000,1332000,1237000,1238000,5898372,1482000,1713150],["20261016",1290000,1325000,1247000,1265000,4561066,1397800,1692250],["20261019",1212000,1309000,1208000,1304000,3737172,1337600,1671850],["20261020",1265000,1267000,1183000,1190000,3464412,1284400,1643500],["20261021",1260000,1329000,1254000,1288000,4228927,1257000,1619600],["20261022",1273000,1297000,1204000,1234000,2841149,1256200,1588850],["20261023",1200000,1284000,1171000,1263000,3941446,1255800,1558050],["20261026",1279000,1315000,1267000,1290000,2681007,1253000,1530500],["20261027",1346000,1381000,1336000,1374000,3136495,1289800,1506050],["20261028",1390000,1510000,1358000,1508000,4244800,1333800,1493400],["20261029",1511000,1587000,1479000,1516000,4549384,1390200,1479700],["20261030",1444000,1449000,1381000,1391000,3859903,1415800,1460100],["20261102",1402000,1498000,1389000,1480000,2594536,1453800,1442700],["20261103",1410000,1433000,1379000,1414000,2304051,1461800,1421300],["20261104",1458000,1476000,1303000,1420000,4591188,1444200,1403100],["20261105",1320000,1320000,1250000,1262000,4281006,1393400,1380450],["20261106",1089000,1217000,1089000,1176000,7907029,1350400,1354950],["20261109",1130000,1193000,1105000,1115000,4380339,1277400,1330450],["20261110",1214000,1242000,1190000,1198000,3419722,1234200,1317550],["20261111",1206000,1294000,1193000,1291000,3440919,1208400,1310850],["20261112",1280000,1310000,1240000,1241000,4238276,1204200,1311000],["20261113",1292000,1317000,1201000,1233000,3215511,1215600,1309400],["20261116",1216000,1222000,1113000,1118000,4189272,1216200,1300100],["20261117",1098000,1150000,1092000,1100000,3736935,1196600,1295600],["20261118",1154000,1173000,1108000,1164000,3547671,1171200,1289400],["20261119",1154000,1192000,1115000,1190000,2730075,1161000,1287200],["20261120",1117000,1124000,1092000,1100000,3310840,1134400,1279050],["20261123",1079000,1108000,1044000,1101000,3955250,1131000,1269600],["20261124",1212000,1212000,1108000,1113000,3611127,1133600,1256550],["20261125",1094000,1097000,1003000,1014000,3862104,1103600,1231850],["20261126",1053000,1098000,1041000,1055000,3529393,1076600,1208800],["20261127",1040000,1117000,1022000,1111000,3034278,1078800,1194800],["20261130",1165000,1250000,1153000,1249000,7200230,1108400,1183250],["20261201",1275000,1329000,1236000,1286000,5099314,1143000,1176850],["20261202",1304000,1332000,1260000,1265000,3753826,1193200,1169100],["20261203",1286000,1364000,1279000,1332000,3551085,1248600,1172600],["20261204",1387000,1431000,1245000,1268000,5719607,1280000,1177200],["20261207",1280000,1285000,1207000,1227000,3073966,1275600,1182800],["20261208",1190000,1273000,1185000,1261000,3214110,1270600,1185950],["20261209",1238000,1255000,1226000,1232000,2189951,1264000,1183000],["20261210",1298000,1312000,1250000,1253000,3310399,1248200,1183600],["20261211",1189000,1198000,1163000,1194000,3025740,1233400,1181650],["20261214",1202000,1223000,1184000,1187000,2566726,1225400,1185100],["20261215",1181000,1187000,1115000,1150000,3342893,1203200,1187600],["20261216",1110000,1199000,1101000,1179000,3627056,1192600,1188350],["20261217",1240000,1245000,1208000,1245000,2481166,1191000,1191100],["20261218",1229000,1267000,1194000,1224000,3786235,1197000,1197300],["20261221",1236000,1260000,1202000,1247000,2674815,1209000,1204600],["20261222",1228000,1242000,1170000,1170000,1764513,1213000,1207450],["20261223",1188000,1215000,1172000,1187000,1687026,1214600,1216100],["20261224",1201000,1208000,1171000,1175000,1819439,1200600,1222100],["20261228",1148000,1165000,1113000,1119000,2756098,1179600,1222500],["20261229",1154000,1183000,1151000,1156000,2160788,1161400,1217850]],"totalFetched":109},"466100":{"name":"클로봇","code":"466100","market":"KR","bars":[["20261002",23100,23950,22950,23800,234734,22890,23292.5],["20261006",23700,24450,23550,24350,299513,23240,23377.5],["20261007",23950,24050,23000,23150,150426,23380,23302.5],["20261008",23100,23400,22100,22550,258422,23410,23217.5],["20261012",22100,22350,20450,20700,327405,22910,23075],["20261013",19910,20500,19240,20350,273154,22220,22920],["20261014",20050,20900,19910,20250,194860,21400,22712.5],["20261015",19090,19360,18000,18010,305805,20372,22428],["20261016",18570,19840,18530,19360,212771,19734,22278.5],["20261019",18530,20250,18490,20200,146324,19634,22118.5],["20261020",20050,20500,19210,19230,191613,19410,21935],["20261021",19790,20050,19420,19930,118835,19346,21769],["20261022",19890,20150,19050,19120,146154,19568,21560],["20261023",18800,19050,18470,18890,139368,19474,21327],["20261026",18910,19490,18640,18790,140014,19192,21119],["20261027",19110,19490,18820,19040,157312,19154,20918.5],["20261028",19140,20350,19130,20100,261187,19188,20793.5],["20261029",20000,20050,18640,18870,179647,19138,20614.5],["20261030",18120,18490,17800,17840,195967,18928,20386.5],["20261102",17580,18680,17580,18620,87258,18894,20157.5],["20261103",18210,18340,17470,17710,130976,18628,19853],["20261104",18020,18340,17060,18190,209710,18246,19545],["20261105",18060,18420,17010,17150,177495,17902,19245],["20261106",15380,17340,15380,16980,257137,17730,18966.5],["20261109",16560,16890,15890,16070,158166,17220,18735],["20261110",16750,17100,16270,16560,138350,16990,18545.5],["20261111",16770,17420,16770,17410,192968,16834,18403.5],["20261112",17170,17450,16630,16750,132070,16754,18340.5],["20261113",17200,18190,17020,17370,205333,16832,18241],["20261116",17490,17830,16280,16300,113634,16878,18046],["20261117",15880,16050,15280,15290,156393,16624,17849],["20261118",15420,16710,15420,16710,226469,16484,17688],["20261119",16700,17590,16120,17580,156660,16650,17611],["20261120",17000,17140,16010,16060,119274,16388,17469.5],["20261123",15670,16720,15580,16170,267928,16362,17338.5],["20261124",16380,19630,16380,17900,833295,16884,17281.5],["20261125",18100,18450,17330,17750,291060,17092,17164],["20261126",18600,19180,18020,18860,315675,17348,17163.5],["20261127",19860,23650,19830,23650,3084687,18866,17454],["20261130",27300,27450,25000,25550,1343471,20742,17800.5],["20261201",24800,25600,24500,25550,675457,22272,18192.5],["20261202",26200,26600,24300,24350,689724,23592,18500.5],["20261203",24900,25800,24750,25800,493217,24980,18933],["20261204",25350,25350,22850,23300,720621,24910,19249],["20261207",23550,24650,22650,23100,400585,24420,19600.5],["20261208",23000,24650,22650,24400,494155,24190,19992.5],["20261209",26300,26750,25550,26000,1440164,24520,20422],["20261210",26400,27500,24600,26050,1232703,24570,20887],["20261211",24850,26150,24500,25750,537067,25060,21306],["20261214",26750,28400,25350,25900,983784,25620,21786],["20261215",26700,27150,25200,26850,676996,26110,22364],["20261216",26650,26750,24450,25300,606337,25970,22793.5],["20261217",25000,25750,24800,25700,343921,25900,23199.5],["20261218",26000,26150,24600,24950,405267,25740,23644],["20261221",24900,25950,24900,25950,448693,25750,24133],["20261222",25850,25950,25200,25350,292290,25450,24505.5],["20261223",25250,25300,23900,24400,326084,25270,24838],["20261224",24600,24950,24200,24350,191061,25000,25112.5],["20261228",25350,26200,24900,25400,570295,25090,25200],["20261229",25100,29800,25000,29750,2171592,25850,25410]],"totalFetched":109},"0091L0":{"name":"엔키화이트햇","code":"0091L0","market":"KR","bars":[["20261211",40150,56800,38000,55100,26571371,null,null],["20261214",55500,72800,54400,72800,6216277,null,null],["20261215",84400,89000,67800,73800,11403360,null,null],["20261216",75300,88400,62800,66200,13015624,null,null],["20261217",66000,84100,64800,81500,13782366,69880,null],["20261218",77000,87600,73700,77800,8278197,74420,null],["20261221",86300,97000,77900,84100,8578536,76680,null],["20261222",83500,90900,79100,86200,6526630,79160,null],["20261223",86500,101000,78400,96600,9909539,85240,null],["20261224",94500,111600,94000,99600,7386934,88860,null],["20261228",100000,108500,98000,106000,4889713,94500,null],["20261229",107000,125600,103500,112600,6855278,100200,null]],"totalFetched":12,"note":"상장 이후 12거래일"},"009150":{"name":"삼성전기","code":"009150","market":"KR","bars":[["20261002",1545000,1582000,1532000,1577000,497800,1537200,1432400],["20261006",1628000,1685000,1616000,1684000,784457,1575800,1449200],["20261007",1675000,1699000,1600000,1607000,597877,1587200,1459500],["20261008",1612000,1620000,1546000,1559000,554370,1596200,1464750],["20261012",1551000,1583000,1476000,1493000,630434,1584000,1470900],["20261013",1420000,1447000,1333000,1381000,963162,1544800,1469750],["20261014",1372000,1414000,1348000,1377000,559831,1483400,1468600],["20261015",1243000,1262000,1121000,1122000,1240985,1386400,1454700],["20261016",1218000,1222000,1154000,1184000,720703,1311400,1447800],["20261019",1110000,1220000,1100000,1220000,856321,1256800,1442300],["20261020",1168000,1206000,1123000,1125000,720965,1205600,1429950],["20261021",1182000,1215000,1155000,1184000,614026,1167000,1421600],["20261022",1182000,1234000,1135000,1146000,827483,1171800,1409500],["20261023",1095000,1122000,1048000,1111000,761075,1157200,1393450],["20261026",1097000,1142000,1092000,1118000,480073,1136800,1374900],["20261027",1167000,1234000,1167000,1226000,773323,1157000,1361150],["20261028",1242000,1338000,1208000,1315000,927570,1183200,1352350],["20261029",1310000,1324000,1210000,1282000,1154535,1210400,1338950],["20261030",1221000,1227000,1155000,1166000,877969,1221400,1321550],["20261102",1166000,1214000,1160000,1206000,597119,1239000,1304150],["20261103",1155000,1169000,1097000,1126000,622995,1219000,1281600],["20261104",1155000,1164000,1055000,1119000,873467,1179800,1253350],["20261105",1067000,1073000,934000,950000,1401373,1113400,1220500],["20261106",803000,907000,796000,894000,1584756,1059000,1187250],["20261109",847000,885000,811000,815000,907642,980800,1153350],["20261110",911000,918000,862000,870000,691261,929600,1127800],["20261111",877000,944000,858000,944000,654705,894600,1106150],["20261112",930000,960000,870000,873000,932603,879200,1093700],["20261113",913000,944000,846000,864000,798414,873200,1077700],["20261116",863000,867000,777000,779000,944328,866000,1055650],["20261117",761000,790000,742000,748000,708435,841600,1036800],["20261118",793000,820000,747000,820000,1068251,816800,1018600],["20261119",810000,885000,797000,883000,995396,818800,1005450],["20261120",821000,832000,763000,767000,1041890,799400,988250],["20261123",763000,799000,744000,797000,911747,803000,972200],["20261124",863000,885000,812000,820000,864961,817400,951900],["20261125",815000,816000,740000,748000,849712,803000,923550],["20261126",781000,818000,768000,785000,794205,783400,898700],["20261127",776000,827000,754000,823000,920881,794600,881550],["20261130",836000,920000,830000,914000,1277917,818000,866950],["20261201",929000,975000,903000,958000,1086767,845600,858550],["20261202",980000,1035500,964000,969000,1036537,889800,851050],["20261203",989000,1096000,986500,1069000,1139331,946600,857000],["20261204",1097000,1104000,959000,981000,1563435,978200,861350],["20261207",1003000,1009000,938000,958000,793360,987000,868500],["20261208",923000,970000,915000,964000,715331,988200,873200],["20261209",938000,974000,930000,945000,386450,983400,873250],["20261210",999000,1010000,950000,965000,737926,962600,877850],["20261211",910000,917000,891000,915000,548283,949400,880400],["20261214",916000,924000,904000,907000,282448,939200,886800],["20261215",907000,925000,873000,907000,514299,927800,894750],["20261216",879000,960000,868000,954000,659761,929600,901450],["20261217",996000,998000,964000,994000,483041,935400,907000],["20261218",976000,1019000,963000,980000,617711,948400,917650],["20261221",1002000,1004000,973000,1002000,437571,967400,927900],["20261222",988000,997000,930000,931000,365673,972200,933450],["20261223",943000,959000,916000,936000,454056,968600,942850],["20261224",948000,952000,927000,932000,243159,956200,950200],["20261228",910000,940000,897000,899000,491896,940000,954000],["20261229",925000,939000,904000,919000,465450,923400,954250]],"totalFetched":109},"068270":{"name":"셀트리온","code":"068270","market":"KR","bars":[["20261002",183000,183750,180600,182600,319980,180120,180960],["20261006",185200,186800,181100,182400,346310,181020,180725],["20261007",182800,184000,181200,182600,254258,181740,180450],["20261008",182000,182300,178900,179000,461849,181980,180085],["20261012",182000,184400,179700,180300,386216,181380,179945],["20261013",175700,179800,173700,177900,477972,180440,179685],["20261014",179900,185000,178300,180700,466550,180100,179680],["20261015",178700,183500,175200,181600,839518,179900,179850],["20261016",184500,195500,183800,193900,1112319,182880,180695],["20261019",193900,198400,189500,196300,701654,186080,181610],["20261020",195600,202000,195100,195300,705641,189560,182505],["20261021",200000,203500,196600,197000,601867,192820,183290],["20261022",195700,198400,191200,193500,520793,195200,183960],["20261023",192900,195300,190400,192600,454998,194940,184505],["20261026",192900,196900,188000,190000,431926,193680,185090],["20261027",190400,193300,187500,188900,433983,192400,185630],["20261028",189600,194200,189200,189900,418176,190980,186230],["20261029",190300,192800,187700,190600,372797,190400,186810],["20261030",191200,193500,188200,190200,522562,189920,187430],["20261102",190100,195400,189200,192900,331145,190500,187910],["20261103",191600,194000,189500,190500,310531,190820,188305],["20261104",190700,202500,187500,202000,1091653,193240,189285],["20261105",207500,216000,206000,215000,1999977,198120,190905],["20261106",205000,214500,203500,208500,1036846,201780,192380],["20261109",211500,215000,206500,211000,626672,205400,193915],["20261110",211000,213000,201500,204500,869506,208200,195245],["20261111",205500,216000,205000,206500,745716,209100,196535],["20261112",208500,213000,205000,210500,569041,208200,197980],["20261113",208500,215000,207000,213500,436767,209200,198960],["20261116",216000,219000,212500,214000,352775,209800,199845],["20261117",214000,216500,210500,211000,350466,211100,200630],["20261118",210000,213000,206500,207500,437448,211300,201155],["20261119",207500,215000,207000,214500,503358,212100,202205],["20261120",211000,216500,211000,212500,588339,211900,203200],["20261123",208500,209000,199000,202500,451754,209600,203825],["20261124",201500,211000,200000,207000,389387,208800,204730],["20261125",212000,217000,211000,215000,663222,210300,205985],["20261126",215500,220000,213000,216500,360695,210700,207280],["20261127",220000,223000,218000,221000,644519,212400,208820],["20261130",220500,223000,217000,222000,695916,216300,210275],["20261201",220000,226000,219000,222000,542695,219300,211850],["20261202",225000,225000,218500,222000,554745,220700,212850],["20261203",226500,227500,215500,218000,588104,221000,213000],["20261204",217000,220000,215500,217500,628438,220300,213450],["20261207",219000,221500,216000,217500,274729,219400,213775],["20261208",217500,220000,213000,219500,355321,218900,214525],["20261209",217000,223000,216000,222000,326755,218900,215300],["20261210",220000,223000,218500,222000,525914,219700,215875],["20261211",219000,222000,216500,218500,408809,219900,216125],["20261214",219000,227000,217000,226500,571250,221700,216750],["20261215",226000,226500,210500,214500,740300,220700,216925],["20261216",212000,215000,206000,212000,379793,218700,217150],["20261217",213000,214500,210500,213500,275069,217000,217100],["20261218",215500,217000,207500,211000,714825,215500,217025],["20261221",212000,213000,205000,207500,472052,211700,217275],["20261222",208500,214000,207000,213500,431976,211500,217600],["20261223",215500,216500,212000,215000,356907,212100,217600],["20261224",216000,216500,211500,212000,265520,211800,217375],["20261228",210000,224000,210000,219500,766118,213500,217300],["20261229",222500,224500,219000,224000,448321,216800,217400]],"totalFetched":109}}};
 /* 빌드할 때 disclosures.json 내용을 그대로 넣어 둔다 — file://·오프라인에서도 관심종목 전자공시를 보여 주기 위해 (v82) */
 var DISCLOSURES_INLINE = {
  "version": 1,
- "updatedAt": "2026-12-29T21:20:09+09:00",
+ "updatedAt": "2026-12-29T22:50:25+09:00",
  "count": 76,
  "stockCount": 10,
  "items": {
@@ -13902,13 +13924,16 @@ var SY_ROLL_KEY = 'asset_tracker_sync_rollback_v1';
 var SY_LIVE_URL = 'https://amoledian-rgb.github.io/assert-traker-pwa/';
 var SY_CHUNK = 16384;             /* 16KB 조각 — DataChannel 한 메시지 크기 제한(16~64KB) 안쪽 */
 var SY_WAIT_MS = 5 * 60 * 1000;   /* QR 대기 유효 시간 5분 */
+var SY_SRV_TIMEOUT_MS = 15000;    /* 연결 서버(시그널링) 접속 15초 제한 (v94) */
+var SY_WEBRTC_TIMEOUT_MS = 15000; /* 직접 연결(WebRTC) 시도 15초 제한 (v94) */
 var SY_ICE = { iceServers: [ { urls: 'stun:stun.l.google.com:19302' }, { urls: 'stun:stun1.l.google.com:19302' } ] };
 var SY = {
   role: '', room: '', code: '', state: 'idle',
   transport: null, timerT: null, expiresAt: 0,
   sending: null, rx: null, lastSent: null, lastError: '',
   incomingPayload: null, incomingMeta: null, prevOverflow: '',
-  camStream: null, camTimer: null, booted: false
+  camStream: null, camTimer: null, booted: false,
+  step: 0, phaseT0: 0, iceState: '', diagT: null, failDiag: ''   /* v94: 단계·ICE·진단 */
 };
 
 function syRandHex(n){
@@ -13981,6 +14006,31 @@ function sySyncUI(){
   var linkEl = document.getElementById('sy-link');
   if(linkEl){ linkEl.hidden = !showQr; if(showQr) linkEl.textContent = syJoinUrl(SY.room); }
   var conn = document.getElementById('sy-conn'); if(conn) conn.hidden = (st !== 'connected');
+  /* v94: ICE 상태 배지 · 한 줄 진단 · 해결 팁 */
+  var iceEl = document.getElementById('sy-ice');
+  if(iceEl){
+    var showIce = !!SY.iceState && (st === 'opening' || st === 'waiting' || st === 'connecting' || st === 'connected');
+    iceEl.hidden = !showIce;
+    if(showIce){ iceEl.textContent = 'ICE ' + SY.iceState; iceEl.className = 'sy-ice ice-' + SY.iceState; }
+  }
+  var diagEl = document.getElementById('sy-diag');
+  if(diagEl){
+    var showDiag = (st === 'opening' || st === 'waiting' || st === 'connecting' || st === 'error');
+    diagEl.hidden = !showDiag;
+    if(showDiag){
+      diagEl.textContent = (st === 'error') ? (SY.failDiag || '연결 실패') : syDiagText();
+      diagEl.className = 'sy-diag' + (st === 'error' ? ' err' : '');
+    }
+  }
+  var tipsEl = document.getElementById('sy-tips');
+  if(tipsEl){
+    var grp = syTipGroup();
+    if(!grp){ tipsEl.hidden = true; tipsEl.innerHTML = ''; tipsEl.removeAttribute('data-grp'); }
+    else {
+      tipsEl.hidden = false;
+      if(tipsEl.getAttribute('data-grp') !== grp){ tipsEl.innerHTML = syTipsHTML(grp); tipsEl.setAttribute('data-grp', grp); }
+    }
+  }
   var busy = !!(SY.sending || SY.rx);
   var sendB = document.getElementById('sy-send'), pullB = document.getElementById('sy-pull');
   if(sendB){
@@ -13999,42 +14049,152 @@ function sySyncUI(){
 }
 
 /* ---------- 전송로 (PeerJS 또는 검증용 모의 전송로) ---------- */
+/* ---------- v94: 연결 단계 · ICE · 진단 · 해결 팁 ---------- */
+function syErrCode(text){
+  var m = /\[([a-z][a-z-]*)\]/.exec(String(text || ''));
+  return m ? m[1] : '';
+}
+function syTipGroup(){
+  var st = SY.state;
+  if(st !== 'error' && st !== 'ended') return '';
+  var code = syErrCode(SY.lastError);
+  if(code === 'network' || code === 'socket-error' || code === 'socket-closed' || code === 'server-error' || code === 'server-timeout') return 'server';
+  if(code === 'webrtc' || code === 'webrtc-timeout' || code === 'ice-failed') return 'p2p';
+  if(code === 'peer-unavailable' || code === 'unavailable-id') return 'room';
+  if(code === 'browser-incompatible') return 'browser';
+  return st === 'ended' ? 'room' : 'p2p';
+}
+var SY_TIPS = {
+  server: [
+    '폰 <b>Wi‑Fi를 끄고 5G/LTE</b>로 다시 시도',
+    '안드로이드 <b>프라이빗 DNS</b> 잠시 ‘사용 안 함’',
+    '급하면 아래 <b>파일로 내보내기</b> → 카톡/메일 전달'
+  ],
+  p2p: [
+    '폰 <b>Wi‑Fi ↔ 5G/LTE</b> 전환 (공유기 AP 격리·대역 차이 회피)',
+    '양쪽 기기 <b>2.4GHz/5GHz · 게스트망</b> 여부 확인',
+    '안드로이드 <b>프라이빗 DNS</b> 잠시 ‘사용 안 함’',
+    '급하면 <b>파일로 내보내기</b> → 불러오기'
+  ],
+  room: [
+    'PC 화면이 <b>대기 중</b>인지 확인',
+    'PC에서 <b>새 QR 만들기</b> 후 다시 스캔'
+  ],
+  browser: [
+    '최신 <b>Chrome·Edge</b>에서 열어 보기',
+    '급하면 <b>파일로 내보내기</b> → 불러오기'
+  ]
+};
+function syTipsHTML(g){
+  var items = SY_TIPS[g] || SY_TIPS.p2p, nums = ['①', '②', '③', '④'];
+  var html = '<b class="t">해결 방법</b>';
+  for(var i = 0; i < items.length; i++){
+    html += '<div class="tip-l"><span class="tip-n">' + nums[i] + '</span><span class="tip-x">' + items[i] + '</span></div>';
+  }
+  return html;
+}
+function syDiagText(){
+  var st = SY.state, step = (SY.step || 1) + '/3';
+  var sig = '서버 연결 중';
+  if(st === 'waiting' || st === 'connecting' || st === 'connected') sig = '서버 연결됨';
+  else if(st === 'error' && /^\[(network|socket-error|socket-closed|server-error|server-timeout)\]/.test(SY.lastError || '')) sig = '서버 연결 실패';
+  var ice = SY.iceState ? ('ICE ' + SY.iceState) : 'ICE —';
+  var el = Math.max(0, Math.round((Date.now() - (SY.phaseT0 || Date.now())) / 1000));
+  return step + ' · ' + sig + ' · ' + ice + ' · ' + el + '초';
+}
+function syDiagStart(){ if(!SY.diagT) SY.diagT = setInterval(syDiagTick, 250); }
+function syDiagStop(){ if(SY.diagT){ clearInterval(SY.diagT); SY.diagT = null; } }
+function syDiagTick(){
+  if(SY.state === 'opening'){
+    if(Date.now() - SY.phaseT0 >= SY_SRV_TIMEOUT_MS){
+      syFail('server-timeout', '연결 서버에 15초 안에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요'); return;
+    }
+  }else if(SY.state === 'connecting'){
+    if(Date.now() - SY.phaseT0 >= SY_WEBRTC_TIMEOUT_MS){
+      syFail('webrtc-timeout', '직접 연결(WebRTC)을 15초 안에 맺지 못했습니다 (ICE: ' + (SY.iceState || 'new') + ') — Wi‑Fi ↔ 5G/LTE 전환 후 다시 시도해 보세요'); return;
+    }
+  }else if(SY.state !== 'waiting'){ syDiagStop(); return; }
+  var d = document.getElementById('sy-diag');
+  if(d && !d.hidden) d.textContent = syDiagText();
+}
+function syFail(code, text){
+  if(SY.state === 'idle' || SY.state === 'ended' || SY.state === 'error' || SY.state === 'ending') return;
+  syOnError('[' + code + '] ' + text);
+}
+
 function syMakeTransport(role, room){
-  var h = { onReady: syOnReady, onOpen: syOnOpen, onData: syOnData, onClose: syOnClose, onError: syOnError };
+  var h = { onReady: syOnReady, onOpen: syOnOpen, onData: syOnData, onClose: syOnClose, onError: syOnError,
+            onAttempt: syOnAttempt, onRequest: syOnRequest, onIce: syOnIce };
   if(typeof window.__SYNC_TRANSPORT_FACTORY === 'function') return window.__SYNC_TRANSPORT_FACTORY(role, room, h);
   return syPeerTransport(role, room, h);
+}
+function syPeerIceState(pc){
+  try{
+    var ice = String(pc.iceConnectionState || ''), cs = String(pc.connectionState || '');
+    if(ice === 'failed' || cs === 'failed') return 'failed';
+    if(ice === 'disconnected' || cs === 'disconnected') return 'disconnected';
+    if(ice === 'closed' || cs === 'closed') return 'closed';
+    if(ice === 'connected' || ice === 'completed' || cs === 'connected') return 'connected';
+    if(ice === 'checking' || cs === 'connecting') return 'checking';
+    if(ice === 'new' || cs === 'new') return 'new';
+    return ice || cs || '';
+  }catch(e){ return ''; }
+}
+function syWatchPeerConn(c, h){
+  try{
+    var pc = c && c.peerConnection;
+    if(!pc || pc.__syWatched) return;
+    pc.__syWatched = true;
+    var onCh = function(){ var st = syPeerIceState(pc); if(st && h && h.onIce) h.onIce(st); };
+    try{ if(pc.addEventListener) pc.addEventListener('iceconnectionstatechange', onCh); }catch(e){}
+    try{ if(pc.addEventListener) pc.addEventListener('connectionstatechange', onCh); }catch(e){}
+    onCh();
+  }catch(e){}
 }
 function syBindConn(t, c, h){
   if(t.c && t.c.open){ try{ c.close(); }catch(e){} return; }   /* 이미 연결된 상대 — 새 연결은 무시 */
   t.c = c;
   SY.connAttempts = (SY.connAttempts || 0) + 1;                /* 시그널링으로 상대 연결이 들어온 횟수 (검증용) */
   var opened = false;
-  c.on('open', function(){ opened = true; h.onOpen(); });
+  syWatchPeerConn(c, h);                                       /* v94: ICE 상태 감시 */
+  c.on('open', function(){ opened = true; syWatchPeerConn(c, h); h.onOpen(); });
   c.on('data', function(d){ h.onData(d); });
   c.on('close', function(){ if(opened) h.onClose(); });
-  c.on('error', function(e){ h.onError('연결 오류: ' + (e && e.message || e)); });
+  c.on('error', function(e){ h.onError(syErrText(e)); });
 }
 function syErrText(err){
   var ty = (err && err.type) || '';
-  if(ty === 'peer-unavailable') return 'PC 화면의 연결을 찾지 못했습니다 — QR을 새로 만들어 주세요';
-  if(ty === 'unavailable-id') return '연결 코드가 이미 쓰이고 있습니다 — 다시 만들어 주세요';
-  if(ty === 'network' || ty === 'server-error' || ty === 'socket-error' || ty === 'socket-closed') return '연결 서버에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요';
-  if(ty === 'browser-incompatible') return '이 브라우저는 WebRTC 직접 연결을 지원하지 않습니다';
-  if(ty === 'webrtc') return '두 기기 사이 직접 연결을 맺지 못했습니다 — 같은 Wi‑Fi에서 다시 시도해 보세요';
-  return '연결 오류: ' + ((err && (err.message || err.type)) || '알 수 없음');
+  if(ty === 'peer-unavailable') return '[peer-unavailable] PC 화면의 연결을 찾지 못했습니다 — PC에서 새 QR을 만들어 주세요';
+  if(ty === 'unavailable-id') return '[unavailable-id] 연결 코드가 이미 쓰이고 있습니다 — 다시 만들어 주세요';
+  if(ty === 'network') return '[network] 연결 서버에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요';
+  if(ty === 'server-error') return '[server-error] 연결 서버에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요';
+  if(ty === 'socket-error') return '[socket-error] 연결 서버에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요';
+  if(ty === 'socket-closed') return '[socket-closed] 연결 서버에 닿지 못했습니다 — 인터넷 연결을 확인해 주세요';
+  if(ty === 'browser-incompatible') return '[browser-incompatible] 이 브라우저는 WebRTC 직접 연결을 지원하지 않습니다';
+  if(ty === 'webrtc') return '[webrtc] 두 기기 사이 직접 연결을 맺지 못했습니다 — Wi‑Fi ↔ 5G/LTE 전환 후 다시 시도해 보세요';
+  return '[unknown] 연결 오류: ' + ((err && (err.message || err.type)) || '알 수 없음');
 }
 function syPeerTransport(role, room, h){
   var t = { c: null, peer: null };
-  if(typeof Peer !== 'function'){ setTimeout(function(){ h.onError('WebRTC 라이브러리를 불러오지 못했습니다 — 인터넷 연결을 확인해 주세요'); }, 0); return t; }
+  if(typeof Peer !== 'function'){ setTimeout(function(){ h.onError('[webrtc] WebRTC 라이브러리를 불러오지 못했습니다 — 인터넷 연결을 확인해 주세요'); }, 0); return t; }
   try{
     t.peer = (role === 'host') ? new Peer(room, { config: SY_ICE, debug: 0 }) : new Peer({ config: SY_ICE, debug: 0 });
-  }catch(e){ setTimeout(function(){ h.onError('연결을 시작하지 못했습니다: ' + (e && e.message || e)); }, 0); return t; }
+  }catch(e){ setTimeout(function(){ h.onError('[webrtc] 연결을 시작하지 못했습니다: ' + (e && e.message || e)); }, 0); return t; }
   t.peer.on('open', function(){
     if(role === 'host'){ h.onReady(); return; }
-    try{ syBindConn(t, t.peer.connect(room, { reliable: true }), h); }
-    catch(e){ h.onError('연결에 실패했습니다'); }
+    try{
+      var c = t.peer.connect(room, { reliable: true });
+      if(h.onRequest) h.onRequest();                             /* guest: 2/3 방 연결 요청 중… */
+      syBindConn(t, c, h);
+    }
+    catch(e){ h.onError('[webrtc] 연결에 실패했습니다'); }
   });
-  t.peer.on('connection', function(c){ if(role === 'host') syBindConn(t, c, h); });
+  t.peer.on('connection', function(c){
+    if(role !== 'host') return;
+    if(t.c && t.c.open){ try{ c.close(); }catch(e){} return; }
+    if(h.onAttempt) h.onAttempt();                               /* host: 3/3 직접 연결(WebRTC) 시도 중… */
+    syBindConn(t, c, h);
+  });
   t.peer.on('error', function(err){ h.onError(syErrText(err)); });
   /* v90: 시그널링이 끊기거나 Peer 가 닫히면 자동 재연결(peer.reconnect)을 하지 않는다 — 즉시 종료, 다시 연결은 새 QR 로만 */
   t.peer.on('disconnected', function(){ h.onClose(); });
@@ -14046,13 +14206,52 @@ function syPeerTransport(role, room, h){
 }
 
 /* ---------- 연결 흐름 ---------- */
-function syOnReady(){                       /* host: 시그널링 서버에 방 등록 완료 */
+function syOnReady(){                       /* host: 시그널링 서버에 방 등록 완료 — 2/3 */
   if(SY.state !== 'opening') return;
   SY.expiresAt = Date.now() + SY_WAIT_MS;
-  sySetState('waiting', '대기 중 — 폰으로 QR을 찍으세요', 'sy-wait');
+  SY.phaseT0 = Date.now();
+  SY.step = 2;
+  sySetState('waiting', '2/3 방 등록 완료 — 폰으로 QR을 찍으세요', 'sy-wait');
   clearInterval(SY.timerT);
   SY.timerT = setInterval(syTickTimer, 500);
   syTickTimer();
+  syDiagStart();
+  syDiagTick();
+}
+function syOnRequest(){                     /* guest: 시그널링 서버 접속 완료 → 방 연결 요청 — 2/3 */
+  if(SY.role !== 'guest' || SY.state !== 'opening') return;
+  SY.step = 2;
+  SY.phaseT0 = Date.now();
+  sySetState('connecting', '2/3 방 연결 요청 중…', 'sy-wait');
+  syDiagTick();
+}
+function syOnAttempt(){                     /* host: 폰 연결 요청(상대 connection) 수신 → WebRTC 시도 — 3/3 */
+  if(SY.role !== 'host' || SY.state !== 'waiting') return;
+  clearInterval(SY.timerT); SY.timerT = null;
+  var tm = document.getElementById('sy-timer'); if(tm) tm.textContent = '';
+  SY.step = 3;
+  SY.phaseT0 = Date.now();
+  sySetState('connecting', '3/3 직접 연결(WebRTC) 시도 중…', 'sy-wait');
+  syDiagTick();
+}
+function syOnIce(state){
+  var st = String(state || '').toLowerCase();
+  if(!st) return;
+  if(st === 'completed') st = 'connected';
+  if(st === 'connecting') st = 'checking';
+  if(['new', 'checking', 'connected', 'disconnected', 'failed', 'closed'].indexOf(st) < 0) return;
+  if(SY.state === 'idle' || SY.state === 'ended' || SY.state === 'ending' || SY.state === 'error') return;
+  SY.iceState = st;
+  if(st === 'failed'){
+    syOnError('[ice-failed] 기기 사이 직접 연결(WebRTC)에 실패했습니다 (ICE: failed) — Wi‑Fi ↔ 5G/LTE 전환 후 다시 시도해 보세요');
+    return;
+  }
+  if(st === 'checking' && SY.state === 'connecting' && SY.step < 3){
+    SY.step = 3;
+    setTxt('sy-status', '3/3 직접 연결(WebRTC) 시도 중…');
+  }
+  sySyncUI();
+  syDiagTick();
 }
 function syTickTimer(){
   if(SY.state !== 'waiting'){ clearInterval(SY.timerT); SY.timerT = null; return; }
@@ -14064,14 +14263,17 @@ function syTickTimer(){
   }
 }
 function syOnOpen(){                        /* DataChannel 열림 — 여기부터 두 기기 직접 통신 */
-  if(SY.state === 'connected') return;
+  if(SY.state === 'connected' || SY.state === 'ending' || SY.state === 'ended' || SY.state === 'error') return;
+  SY.iceState = 'connected';
+  SY.step = 3;
   if(SY.role === 'host'){
-    sySetState('connecting', '폰이 연결됐어요 — 확인 중…', 'sy-wait');
     SY.transport.send({ t: 'hello', v: 1, role: 'host' });
     SY.transport.send({ t: 'code', v: 1, code: SY.code });
+    syConnected();                          /* 확인 코드는 PC 가 만든 것 — 바로 연결됨 */
   }else{
-    sySetState('connecting', 'PC와 연결됐어요 — 확인 중…', 'sy-wait');
+    setTxt('sy-status', '3/3 직접 연결됨 — 확인 코드 확인 중…');
     SY.transport.send({ t: 'hello', v: 1, role: 'guest' });
+    sySyncUI();
   }
 }
 var SY_END_TEXT = '연결이 종료됐습니다 — 다시 연결하려면 새 QR을 만들어 주세요';
@@ -14080,6 +14282,7 @@ function syClearSyncUrl(){                    /* 주소창의 1회용 ?sync= 제
 }
 function syClearRoomState(){                  /* 이전 방 ID·코드·확인 코드 초기화 — 다음 연결은 새 QR 로만 (v90) */
   SY.room = ''; SY.code = '';
+  SY.iceState = ''; SY.step = 0;               /* v94: ICE 상태·단계 초기화 */
   var qrEl = document.getElementById('sy-qr'); if(qrEl) qrEl.innerHTML = '';
   var cEl = document.getElementById('sy-code'); if(cEl) cEl.textContent = '—';
   var lEl = document.getElementById('sy-link'); if(lEl) lEl.textContent = '';
@@ -14088,7 +14291,10 @@ function syClearRoomState(){                  /* 이전 방 ID·코드·확인 �
 function syConnected(){
   if(SY.state === 'connected') return;
   clearInterval(SY.timerT); SY.timerT = null;
-  sySetState('connected', '연결됨 — 확인 코드가 양쪽 화면에 같은지 보세요', 'sy-on');
+  syDiagStop();
+  SY.step = 3;
+  SY.iceState = SY.iceState || 'connected';
+  sySetState('connected', '연결됨 — 확인 코드 ' + (SY.code || '----'), 'sy-on');
   var vc = document.getElementById('sy-vcode'); if(vc) vc.textContent = SY.code || '----';
   toast('🟢 기기 연결됨 — 확인 코드 ' + SY.code, 2600);
   /* 연결되면 주소창의 1회용 ?sync= 를 지운다 — 새로고침해도 다시 붙지 않게 */
@@ -14096,6 +14302,7 @@ function syConnected(){
 }
 function syTeardown(){
   clearInterval(SY.timerT); SY.timerT = null;
+  syDiagStop();
   var tr = SY.transport; SY.transport = null;
   if(tr){ try{ tr.close(); }catch(e){} }
   SY.sending = null; SY.rx = null;
@@ -14106,6 +14313,7 @@ function syEnd(text, toastText){
   if(SY.state === 'ending') return;
   SY.state = 'ending';                        /* teardown 중 close 이벤트가 되돌아와도 한 번만 */
   clearInterval(SY.timerT); SY.timerT = null;
+  syDiagStop();
   var tr = SY.transport; SY.transport = null;
   if(tr){ try{ tr.close(); }catch(e){} }
   SY.sending = null; SY.rx = null;
@@ -14123,6 +14331,7 @@ function syClose(silent){
        새 QR 주소(?sync=…)로 이동하는 중이면 그 주소의 쿼리를 지워 버리기 때문 (v90) */
     SY.state = 'ending';
     clearInterval(SY.timerT); SY.timerT = null;
+    syDiagStop();
     var tr = SY.transport; SY.transport = null;
     if(tr){ try{ tr.close(); }catch(e){} }
     SY.sending = null; SY.rx = null;
@@ -14134,12 +14343,15 @@ function syClose(silent){
   }
 }
 function syOnClose(){
-  if(SY.state === 'ended' || SY.state === 'idle' || SY.state === 'ending') return;
+  if(SY.state === 'ended' || SY.state === 'idle' || SY.state === 'ending' || SY.state === 'error') return;
   syEnd(SY_END_TEXT, '기기 연결이 종료됐습니다 — 다시 연결하려면 새 QR을 만들어 주세요');
 }
 function syOnError(text){
-  SY.lastError = text || '';
+  text = text || '';
+  if(SY.state === 'error' || SY.state === 'ending') return;
+  SY.lastError = text;
   if(SY.state === 'connected'){ syEnd(SY_END_TEXT, text || '기기 연결이 종료됐습니다 — 다시 연결하려면 새 QR을 만들어 주세요'); return; }
+  SY.failDiag = syDiagText();                 /* v94: 실패 직전 단계·ICE·경과 초 고정 */
   syTeardown();
   syClearRoomState();
   syClearSyncUrl();
@@ -14152,12 +14364,17 @@ function syStartHost(){
   SY.room = syRoomId();
   SY.code = syCode4();
   SY.lastError = '';
+  SY.failDiag = '';
+  SY.iceState = '';
+  SY.step = 1;
+  SY.phaseT0 = Date.now();
   var qrEl = document.getElementById('sy-qr');
   if(qrEl) qrEl.innerHTML = syQrSvg(syJoinUrl(SY.room));
   setTxt('sy-code', SY.room);
-  sySetState('opening', '연결 준비 중…', 'sy-wait');
+  sySetState('opening', '1/3 연결 서버 접속 중…', 'sy-wait');
+  syDiagStart();
   try{ SY.transport = syMakeTransport('host', SY.room); }
-  catch(e){ syOnError('연결을 시작하지 못했습니다'); }
+  catch(e){ syOnError('[webrtc] 연결을 시작하지 못했습니다'); }
   sySyncUI();
   return SY.room;
 }
@@ -14169,12 +14386,17 @@ function syStartGuest(room){
   SY.room = room;
   SY.code = '';
   SY.lastError = '';
+  SY.failDiag = '';
+  SY.iceState = '';
+  SY.step = 1;
+  SY.phaseT0 = Date.now();
   syClearSyncUrl();                          /* ?sync= 로 열렸으면 바로 주소를 정리 — 새로고침해도 옛 방으로 다시 붙지 않게 (v90) */
   var qrEl = document.getElementById('sy-qr'); if(qrEl) qrEl.innerHTML = '';
   setTxt('sy-code', room);
-  sySetState('connecting', 'PC와 연결 중…', 'sy-wait');
+  sySetState('opening', '1/3 연결 서버 접속 중…', 'sy-wait');
+  syDiagStart();
   try{ SY.transport = syMakeTransport('guest', room); }
-  catch(e){ syOnError('연결을 시작하지 못했습니다'); return false; }
+  catch(e){ syOnError('[webrtc] 연결을 시작하지 못했습니다'); return false; }
   sySyncUI();
   return true;
 }
@@ -14565,6 +14787,9 @@ window.__sync = {
   get sending(){ return !!SY.sending; }, get rx(){ return !!SY.rx; },
   get lastSent(){ return SY.lastSent; }, get incoming(){ return SY.incomingPayload ? SY.incomingMeta : null; },
   get attempts(){ return SY.connAttempts || 0; },
+  get step(){ return SY.step; }, get ice(){ return SY.iceState; },
+  get diagText(){ return syDiagText(); }, get tipGroup(){ return syTipGroup(); },
+  errText: syErrText, tipsHTML: syTipsHTML,
   startHost: syStartHost, startGuest: syStartGuest, send: sySendMine, close: syClose, deliver: function(s){ syOnData(s); },
   overwrite: syApplyOverwrite, merge: syApplyMerge, cancelModal: syCloseModal, rollback: syRollback,
   qrSvg: syQrSvg, joinUrl: syJoinUrl, parseJoin: syParseJoin, chunkSize: SY_CHUNK
