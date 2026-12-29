@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T03:50:06+09:00",
+ "updatedAt": "2026-12-30T04:50:24+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -55,6 +55,29 @@
    "market": "US",
    "articles": [
     {
+     "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-30T04:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMlJNQU5hOEVVUDNTZnFMUlc5clp0T3A2NVNvR3c1azJ2Slg4V016d3AzZm4wWTFlQ2FVTUJDTHlPcTdJS0Y2VEx6cmVoMkhjdHhDUExENlg?oc=5",
+     "lang": "ko",
+     "summary": "골드만삭스는 글로벌 AI 투자 규모가 올해 1조1000억달러에서 내년 1조8000억달러로 약 64% 증가할 것으로 전망했다. 엔비디아는 2028회계연도 매출 성장률 전망치를 75%로 높였고, 목표주가는 모건스탠리 260달러와 골드만삭스 220달러로 제시됐다."
+    },
+    {
+     "title": "앤트로픽, 클로드 기기 점검 종료…구독 취소 보도",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-30T03:52:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtanU4RzR1dnNFTWFVdHNZcjEwY2FCbDcxWGtDcUcxZDBZRVVXbTEwcExTR3YzRkdnTlJYVEJaM2cyMnJDT2hGS1NNLTREaXU10gFWQVVfeXFMTUpUMTB2Rm5yX3JnZV9hTlYyc0RFMWlNZmNmQVBwdUliaTZnM2stYjUxeTZSSXVOME1pOUozcXlWbTl2dWtsLW13WEV0dERBYlQzS0dTOUE?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "클로드 ‘스파이웨어’ 논란, PC 넘어 스마트폰까지(종합)",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-30T03:48:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ucldFU2FLVlFMR1JQZmY4MzFsMGVwWmxGejBrRFhrVE1FYnBock93VTY4NEVCdDNjQ3c2dzZsVXZNZ0VZLTVjTnhyRFN3dnJwenF6cllUUmw?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽은 클로드 iOS·안드로이드 앱에서 부정 이용 방지 실험용 코드로 기기정보를 수집한 사실을 인정하고 기능을 중단했다고 밝혔다. 데스크톱 실험은 15일부터 27일까지 개인 계정 10% 미만을 대상으로 진행됐으며, 하드웨어 일련번호와 보안 설정 등이 수집됐다."
+    },
+    {
      "title": "클로드 사기 방지 시험, 12월 15~27일 계정 10% 미만 대상…팀·기업·API는 제외",
      "office": "위키트리",
      "publishedAt": "2026-12-30T01:32:00+09:00",
@@ -68,29 +91,6 @@
      "publishedAt": "2026-12-30T01:19:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOTHNOelA0MGdfdDFRUlUtNWpnelBldExvNGNGd3FlRGlSV2VjMElGcGpqMXViX0FlWExncjA3QVhKSS1SeTl5R0lfNHNoWXVJUi1jRmMxbXrSAV5BVV95cUxNNVlCQk9GakdjQy1hRzJMQngwdHBCZ2hWWHgxWEJyWmpwWWZqMFhDTGoyYU9BQnVGT3pDVVFTQks5ZGNRRjdWRWRXcFk5cFlBWDl5LUFlZzBYUHo3N1d3?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "클로드 유저, 취소 중…앤트로픽 투자자 매도 안 한다",
-     "office": "BeInCrypto",
-     "publishedAt": "2026-12-29T23:12:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uakhSUlFBVklkX3o2TWVOTEg5dDVaZmhoZTVwQXVRVDZiNUNrVVVySXFKQ084dlJSWWNJYzJ6RFp1dkRTcGxUdG1BaTFtbXZnR25ZaHVVcjdwN2JDVzFBOW1WeVpqMEtzN0ZjdDlTSVdJZ1ZfZkFEOGd4Yw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 클로드 앱에 '기기 검사 코드' 숨겼다…들키자 삭제",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-29T22:19:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GR1M4cS1Uemt6TnByQkd1emRzM0IxTUl3N3NKNXppQUw4ekZUcTV1bHBNTFBYck9FelV4dHBHVU5aUVNYdEIzRHA4d1czOVJVaVZGZEx1eS1DcWtQZkl0UEFRenpwaGYwc1NDYXBNR0tPNEk?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽이 클로드 데스크톱 앱에 이용자 기기 정보를 수집하는 코드를 심었다가 외부 개발자에게 발각되자 뒤늦게 삭제했다. 28일(현지시간) IT매체 더넥스트웹(TNW)에 따르면, 앤트로픽은 '엄버 핀치(Umber Finch)'로 불리는 기기 검사 기능을 최신 버전에서 제거했다. 앤트로픽은 고객지원 페이지에서 이를 '사기 방지 테스트'로 규정했다."
-    },
-    {
-     "title": "앤트로픽, 2027년 성장성 검증 시험대…매출 확대와 AI 안전성 동시 과제",
-     "office": "제민일보",
-     "publishedAt": "2026-12-29T22:10:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KeGRzVHBDWF9GdlhGWjBwdGROaWdFU3RabjUwN3pmWHRtT3hXc2J4VEdLRFRBdTgtMGRVVUtGdzBNWDFiMnVDS1h3RXIxWkdvVFEwQjlRWnFSNFkxZUdFX2tVWTAwV0E?oc=5",
-     "lang": "ko",
-     "summary": "인공지능 서비스 클로드를 개발한 미국 기업 앤트로픽이 2027년 사업 성장성과 기술 안전성을 동시에 입증해야 하는 과제를 안고 있다. 생성형 인공지능 산업의 경쟁이 심화하면서 기술 개발 능력뿐 아니라 지속적인 매출 확보와 재무적 안정성의 중요성도 커지고 있다. 앤트로픽은 대규모 언어모델을 기반으로 문서 분석과 소프트웨어 개발, 기업 업무 자동화 등 다양한 분야에서 인공지능 서비스를 제공하고 있다."
     }
    ]
   },
@@ -99,6 +99,14 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
+     "office": "블록미디어",
+     "publishedAt": "2026-12-30T04:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMlJNQU5hOEVVUDNTZnFMUlc5clp0T3A2NVNvR3c1azJ2Slg4V016d3AzZm4wWTFlQ2FVTUJDTHlPcTdJS0Y2VEx6cmVoMkhjdHhDUExENlg?oc=5",
+     "lang": "ko",
+     "summary": "골드만삭스는 글로벌 AI 투자 규모가 올해 1조1000억달러에서 내년 1조8000억달러로 약 64% 증가할 것으로 전망했다. 엔비디아는 2028회계연도 매출 성장률 전망치를 75%로 높였고, 목표주가는 모건스탠리 260달러와 골드만삭스 220달러로 제시됐다."
+    },
     {
      "title": "KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계해 통합했다",
      "office": "위키트리",
@@ -129,14 +137,6 @@
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865155",
      "lang": "ko",
      "summary": "샌프란시스코, 12월 29일 (로이터) - 젠슨 황이 갑작스럽게 CEO직에서 물러난 지 한 달이 지난 가운데, 이 반도체 제조사는 워싱턴에서 정치적 난관에 직면한 오랜 리더의 상황과 맞물려 주요 고객사들로부터 점점 더 치열해지는 경쟁에 직면해 있다. 황 씨가 1월에 열리는 연례 CES 기술 박람회에서 무대에 오를 준비를 하는 가운데, 엔비디아 고객사들. .."
-    },
-    {
-     "title": "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 CES 2027서 공개",
-     "office": "로봇신문",
-     "publishedAt": "2026-12-30T00:34:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdnJkQzdjS1k4YmdYWEt2QmJSNjM0cUpGQ1ZNSGJuUkxIZjg0S2J3ZlV2S0ZkMi1OMnV2TzNjOGV2c1pOdUhNSkZoN25McWVSLTQ3eU56bTNIYWxJRkxXa0FZaloyZlExcVZzSQ?oc=5",
-     "lang": "ko",
-     "summary": "두산로보틱스(454910)가 엔비디아와의 피지컬 AI(Physical AI) 기술 협업을 통해 산업용 로봇의 작업 지능 고도화에 나선다. 두산로보틱스는 내년…"
     }
    ]
   },
@@ -145,6 +145,14 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "모더나, 코로나 백신 특허소송 항소심 승소…13억 달러 추가 지급 피해",
+     "office": "제민일보",
+     "publishedAt": "2026-12-30T04:23:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04ak9vOU1aakxzVGNfQTRfV0VRRm84eldDMzVyVm0wdk82QXAzWkh2VnZOUGtSMktOVm1IWW0tMTl4UjJRTmozRTJHLUpRMG8xdnowQjM5VTFIVUh5YkV5NUFpT3BYQjA?oc=5",
+     "lang": "ko",
+     "summary": "미국 연방순회항소법원이 12월 29일(현지시간) 코로나19 백신 특허소송에서 모더나에 정부 조달업체 면책을 인정하면서, 이 회사가 아버투스 바이오파마·제네반트와의 합의로 지게 됐던 13억 달러 추가 지급 의무를 피하게 됐다고 로이터가 보도했다. 이번 판결로 모더나는 2022년부터 이어진 특허 분쟁에서 한 고비를 넘기게 됐다. 항소법원은 델라웨어 연방지법원이 면책 규정(28 U.S."
+    },
     {
      "title": "모더나가 미국 항소심에서 승소함에 따라 아부투스 바이오파마, 6년 만에 최악의 하루 맞이할 전망",
      "office": "로이터",
@@ -174,13 +182,6 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UaURVTHVQX29DNlhNT0tiT09VczdCOGF5QTBZNWhCQ2RLVzVRZlc4ZkpKcENIUWQ4aklNSmpyOVF3LWo0WGRYbzN2UktwWmxYNzdab29rN19ibFFQTVVNTnlTbXZFdEJ4S3NheVk2bjFfc2M?oc=5",
      "lang": "ko",
      "summary": "모더나(MRNA) 주가가 상승 중이다. 코로나19 백신 관련 특허 침해 소송에서 추가 합의금 지급 부담을 피하게 됐다는 점이 호재로 작용하는 모습이다. 29일(현지시간) 오전 11시22분 현재 모더나는 전 거래일 대비 6.01%(14.11달러) 오른 248.93달러."
-    },
-    {
-     "title": "모더나가 13억 달러 규모의 특허 배상금 지급을 피하면서 아부투스 주가 급락",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T01:10:30+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865111",
-     "lang": "ko"
     }
    ]
   },
@@ -196,14 +197,6 @@
      "url": "https://n.news.naver.com/mnews/article/008/0005461679",
      "lang": "ko",
      "summary": "SK하이닉스가 ADR(미국주식예탁증서) 발행으로 39조8905억원을 조달하고 삼성전자가 창사 이래 최대인 19조198억원에 미국 모덱서스솔루션스 인수계약을 했지만 두 거래에 참여한 국내 증권사는 한 곳도 없다. 주관과 자문은 JP모간 등 외국계 IB..."
-    },
-    {
-     "title": "AI 인재 키우는 삼성 ‘SSAFY’… 취업자 1만명 넘었다",
-     "office": "동아일보",
-     "publishedAt": "2026-12-30T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtc2QzUTFMb0puekNJbHc1eU1SeHZsT1FKR0FDWXlXQkdwYUpjb3R6NlZ4N1JMNU0yMXhLM1pRUm80LTN4dU5NVWxFN294eWh1aHVYdUc0d3NVY0Q0UUtPUWxGUm95UlM0ckdPVl9LR2NwRDBmaXfSAWZBVV95cUxOTGN5LTVmemlZbWk2b0FUOUxMQjltT1FJcHFFdlZ6Q3NiWGxuaXN3T0t5dnd6cHRrTjBHYUxJWGxvUFIyV1JuMEZmVjdEaUZ3T2dfbm5VTnBaXzdIekgxVnZQZ0h6MGc?oc=5",
-     "lang": "ko",
-     "summary": "삼성의 청년 개발자 양성 프로그램 ‘삼성청년SW·AI아카데미(SSAFY·싸피)’가 2018년 12월 첫 교육을 시작한 지 8년 만에 1만 명이 넘는 취업자를 배출했다. 삼성은 이제 교육 시간의 약 60%를 인공지능(AI)에 배정하고 15기에 로봇 팔 실습까지 도입하는…"
     },
     {
      "title": "[CES 2027 프리뷰] 삼성전자, 스타트업 15곳과 동행…기술검증 넘어 사업화 모색",
@@ -228,6 +221,14 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tM0NXSjBjMUFNbUcxV2N6QmlTeTY0aHF5bGpxcFlsblU0OTgweUExeE9LQlFQclBwYW9zeEJGTUQyNGs0MmJ6TWp4VjBfQ0pFT09ZR0ZsWUhRTG5f?oc=5",
      "lang": "ko",
      "summary": "삼성전자의 청년 소프트웨어(SW)·인공지능(AI) 교육 프로그램인 '삼성청년SW·AI아카데미(SSAFY)'의 누적 취업자가 1만명을 넘어섰다. 삼성전자는 29일 서울 강남구 SSAFY 서울캠퍼스에서…"
+    },
+    {
+     "title": "조사방해 과태료·국민연금 반대 이력 박학규 사장…삼성전자 M&A 컨트롤타워에",
+     "office": "뉴스필드",
+     "publishedAt": "2026-12-29T21:58:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMlo2ay1zRTFVRUg5SnpxVzNjVTR5NlRBMG90V1d3WnRmSjV6Y3MzWnZoaVlHWWVJM1BFcExBYkwyZTFUQVNIVDVoNGp2OC1laURZci1pSzBfTktuTkdWM3p0SzI1NF9wRS1LMzh6RUt1V1dwbGQ3eERpeFl5TldwQVkwYjQ4Z1RWTzYyY1ZKZ2xvUUowRUVWLUxKdTZuY3ZUNzB3SmVZazBRNEhsUDlqTFlpNDBsT0NJRDlmeVZPMXk5QlVNMXRFNHZsODUtMTlWT3RrdU5sbF9aTzI2eThRd1BKR2JKdUI4dldfallENUwxblZnRjZiZmxjYmpTZmJlOEtVRlRBaGdNcGFaUTJfWVpOVjFjMV90NGl4ZTFJa1NRZWpmejJucGJraGhOa2UwcDZWTHdDQVNXdw?oc=5",
+     "lang": "ko",
+     "summary": "과거 공정거래위원회 조사 방해로 과태료 처분을 받고 국민연금의 사내이사 선임 반대에 직면했던 박학규 삼성전자 사업지원실장(사장)이 현재 삼성의 인수합병(M&A) 등 핵심 경영 현안을 조율하고 있다."
     }
    ]
   },
@@ -401,19 +402,19 @@
      "summary": "삼성전기가 내년부터 1조5000억원 규모의 실리콘 커패시터 공급에 나서면서 AI 부품 사업 다각화에 속도를 낸다. 기존 주력 제품인 적층세라믹커패시터(MLCC)에 이어 고성능 반도체에 탑재되는 실리콘 커패시터를 새로운 성장동력으로 육성한다는 구상이다. AI…"
     },
     {
-     "title": "포스트반도체라더니…코스피 톱10, '조·방·원' 동반 이탈",
-     "office": "이데일리",
-     "publishedAt": "2026-12-29T16:24:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmRYdk1RdDFQVWJlVjNUalY0OVl2QUFla0NZZUJUeHgwVi1XMGdnZk9Lc0RzNVFSdzlvb2pBMDFtc2ZrdGJIWHVWbTBLcWVfUlBPRm94VHNteDlZSVFiZUpjM3RVd2xFSjloNGE5M1JzWlJVdzJqdGpKV2dwOFIzWg?oc=5",
-     "lang": "ko",
-     "summary": "지난해 국내 증시 주도주로 꼽혔던 조선·방산·원전(조방원) 대표주들이 1년 새 유가증권시장 시가총액 10위권에서 일제히 밀려났다. 조방원이 뒷걸음질 치는 사이 삼성전기와 SK스퀘어 등 반도체 관련주들은 시총 순위가 크게 올라. .."
-    },
-    {
      "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
      "office": "재경일보",
      "publishedAt": "2026-12-29T15:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "AI 기판 납품에만 1년…삼성전기·LG이노텍, 10조 투자 승부수",
+     "office": "메트로신문",
+     "publishedAt": "2026-12-29T15:33:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzcW90SjJQZkh4S0dtbGItMTd6V3ZaN21aOUJKTnpycnBmSUJVMVROVVpKSWJnZHhFTXYxai1WUG5QWTAzUWFIczV0d2kwNFh0eGZ1ZjM5QkRjRVctUmlaSQ?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 반도체용 고성능 기판의 공급 부족이 장기화하면서 삼성전기와 LG이노텍의 기판사업 성장 기대감이 커지고 있다. 글로벌 기판업체들의 대규모 증설에도 공급난이 지속될 것으로 예상되는 가운데 양사는 약 10조원 규모의 투자를 통해 고부가 기판 시장 공략에…"
     }
    ]
   },
