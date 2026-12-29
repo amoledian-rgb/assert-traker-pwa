@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T18:19:57+09:00",
- "count": 43,
+ "updatedAt": "2026-12-29T19:19:57+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -55,42 +55,42 @@
    "market": "US",
    "articles": [
     {
-     "title": "클로드 구독 취소·환불 얘기까지…앤트로픽에 무슨 일이",
-     "office": "데일리팝",
-     "publishedAt": "2026-12-29T17:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fdFdxVUFMZ0NobjZsbkVIcGt0Zjd6Ul9KY1pmcHZYdHdCTURNaWQ3Uk1kbm96QWxReTgwM1VpM1Uxazl2eTlJT3B5cERzbTF3NUdJdjRKQjRIbTBZb1dDWk1CR0NWVGgz?oc=5",
+     "title": "PC 고유번호부터 백신·VPN까지...클로드, 사생활 감시 논란에 정보 수집 중단",
+     "office": "월요신문",
+     "publishedAt": "2026-12-29T18:49:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdnNSZVR5UUhsR09LYUYxY0RFaFQ0Zmx1VXhQa0VvZGw1QXFCRS1BSTRER2hDNHJHajV1N0VQNHVqQUlKMmRpdmd3YXZfZ1FwbGd0OGZIdm1ySGc0Ym5MbTlhZWlGWHZxM3c?oc=5",
+     "lang": "ko",
+     "summary": "생성형 인공지능(AI) ‘클로드(Claude)’ 개발사 앤트로픽이 이용자 컴퓨터의 고유 식별정보는 물론 보안 설정과 네트워크 환경까지 수집한 사실이 드러나…"
+    },
+    {
+     "title": "'스파이웨어' 뭇매 맞은 클로드…모바일서도 기기 정보 빼갔다",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-29T18:39:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMEtCdDJyMC1VcDd0VEhZcXhuX3R0Y3VuYU1FWER6QjczLXVrVU1NQmpDa0tiRm44XzBnWElrcWh3Ylk0N19FVjdmYk4tdmUwbklLV3g4Y3ZYY2xSczI5edIBeEFVX3lxTE5VbDdMZjlDTWhfWldPenJrR0JkM3RkWWp2R216NXAxMXp3QXl6SU10bUs0a3Y2TlZOTVVMbVlPbjIwcFU0WngwMnNzZ0g1TXhMQ09hTDlaZWJzald6ci1NV1MyQ242NGpPRnB5TDRVV2dkM1F4YVBaRw?oc=5",
+     "lang": "ko",
+     "summary": "'스파이웨어(정보를 몰래 수집하는 악성 프로그램)' 논란에 휩싸인 인공지능(AI) 서비스 클로드가 PC뿐 아니라 스마트폰에서도 기기 정보를 수집했다고 앤트로픽이…"
+    },
+    {
+     "title": "앤트로픽, 중국어 필수 지정학 분석가 연봉 29만5000달러",
+     "office": "토큰포스트",
+     "publishedAt": "2026-12-29T18:37:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtNTRyY0h2ZmFVMi10MDVidjBHZlQzNjJFUjF4UElCamZQekVSUEYxWVJaQkRKdk9LcE1lZXFIOVFDSDZjcGNxNXdsWjFYRkds0gFWQVVfeXFMTVJSejB6dHFLXy15U1dHeHV2eG9WWk0wSjlhZnFqTFZuYndfNlNWMHNJN0dIRFFVSnhjMUd1ZmdoNFhXV0c0MzdudUQ3bXR4TnVYU0lndEE?oc=5",
      "lang": "ko"
     },
     {
-     "title": "[2026년 IT 10대 뉴스⑤]앤트로픽 813억달러 조달",
-     "office": "ER 이코노믹리뷰",
-     "publishedAt": "2026-12-29T17:47:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTkQtY1IxSVdoRzRMdi1OemVyUnlMam5NUjNXVmxSdU55N0RhelpybHd3ZWhmWjZtY2gxSlhERlJ0Qkg3aXVwQ0pnSk1OU1NxNm5JXy1Bbk82VURNM2thWEg4dTI3Ql82SHgtdA?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 모델 ‘클로드’를 개발한 앤트로픽이 11월 19일(현지시간) 미국 나스닥에 상장하며 기업공개(IPO) 역사를 새로 썼다. 6월 스페이스X가 세운 최대 공모 기록은 다섯 달 만에 깨졌다. 앤트로픽은 공모가를 주당 83달러로 정했다."
-    },
-    {
-     "title": "[윤성임 AI에이전트] 앤트로픽 내부 AI 에이전트 5만 팀… METR 감사가 찾은 사람의 승인선",
-     "office": "파이낸스투데이",
-     "publishedAt": "2026-12-29T17:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPREVzQ3FpbVRqaW1wWkhoUzc5QVlMWmRNTDFlZ2NrZFQwT3JVWWltT08zY01OUWMxR203clp4c2hEd0xhdUE1aExONUlWRkJmQkZvRTJ3WG56bWdTekEteHNXWS0yellucnBoXw?oc=5",
-     "lang": "ko",
-     "summary": "12월 22일 독립 안전 평가 기관 METR이 앤트로픽 내부를 들여다본 보고서 두 편을 내놨습니다. 통제와 모니터링 평가, 정렬 위험 평가입니다. 숫자부터 읽었습니다."
-    },
-    {
-     "title": "클로드, 내 PC·폰 몰래 훑었다…앤트로픽 ‘기기 수집’ 시인",
-     "office": "채널A",
-     "publishedAt": "2026-12-29T17:42:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16LWtkbzN5N1lBa1NyQTkwVXVXSDFqZWFSM2NZMDNZMXBMVWQtZXBYbWl1bzl3VUs3S2pFMExZb050NUR5TUNGeVA5V1dnVE5GaEliTWQ1OUZWT1JYZWfSAWNBVV95cUxOSkFRZFZXMXRpMVc1RVJrNWhiekd5QkRtc0ZWenNkdzYtMWljZFRNblpBRzl5dGh2UkVMcDlNejhpY3ZaRTlHeHBuXzI0VnhkNndneVlvMklRelUwZWVsRUdNekE?oc=5",
-     "lang": "ko",
-     "summary": "컴퓨터 화면에 앤트로픽의 웹사이트와 회사 로고가 표시돼 있다. 사진=AP/뉴시스 인공지능(AI) 서비스 ’클로드’ 개발사 앤트로픽이 이용자 동의나 별도 거부 절차 없이 기기 정보를 수집하는 코드를 데스크톱과 모바일 앱에 포함했던 사실. .."
-    },
-    {
-     "title": "오픈AI에 맞선 엔비디아, 내년 초대형 AI 출시",
+     "title": "\"위험하다\" 경고했더니 승진 누락…AI 개발사의 민낯",
      "office": "한국경제",
-     "publishedAt": "2026-12-29T17:25:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqT0hlQk0zamFBRzZ5TzViTDVfV0pGblQtdlExNkN6d3d1ZFBZckxaMUhOTUwtVEVZdS1SNnpaYWlJSGJCbm5iY25tZ2F5WG9qSlBkWFhfZGZjdw?oc=5",
+     "publishedAt": "2026-12-29T18:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JeGs4enFjMkM0aXlqUkNoWUpRaU0xUWxndlFkRWVKQmtQVE1odXNvRmVRWFdCOFAxZDhFZDY3RHJkMDQ0bFpuLUpFTG5PbmU5SEYwTFlhel9UUQ?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-29T18:28:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aUhPbG1PN0loYTJYU3FGV2l3SWZjb0lOY0Q1OFlLc3RkUTNneU5lWmRQanl3MnVBbS1HWnZPYkpla1duM3ZUV3lQQ190b01oSTlhYUxTc0pxQmVTSkJ6dkNGVEkzb0FiZVE?oc=5",
+     "lang": "ko",
+     "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해…"
     }
    ]
   },
@@ -145,6 +145,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "모더나 주가 6.4% 하락…올해 696% 올랐는데 암 백신 승인은 언제?",
+     "office": "EBC Financial Group",
+     "publishedAt": "2026-12-29T18:13:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Wjl4MURtdlZKX2h5cUFXcllFU3JNVTlRMUtxZk5ubnJ1b0JJdnlmaXNjaVV5Q0E2dGZhZ3Z6cF9TMjVsaG8wSGs1VVNmMzJMRkFVa29GMFJYR1lGdEFWY3ZCblNSLThqWU0zYlEwdFhaemc?oc=5",
+     "lang": "ko",
+     "summary": "모더나 주가가 12월 28일 6.39% 하락했습니다. 올해 696% 급등을 이끈 암 백신 임상 성과와 FDA 승인 심사 일정, 2027년 실적 전망 및 고평가 부담을 분석합니다."
+    },
+    {
      "title": "모더나, 월요일 주가 6% 이상 떨어진 이유는?",
      "office": "Benzinga",
      "publishedAt": "2026-12-29T11:15:20+09:00",
@@ -174,14 +182,6 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnlTTUp5QjFIVXdIbkZwOExfbjA0TmF0WDhWNXItSUFFSnVfNWhXdDBZWmtmZEdYenN3cjJmdXpKcmFHVW1xVlM4S0hKanhOUmJDWnk3MWtfZVdHa0pqXzBOOXFJVGxSd0xrOUxla0VweEg5SEhycFdfMG95aWRsVw?oc=5",
      "lang": "ko",
      "summary": "28일(현지시간) 오후장 특징주 바이오제약업체 모더나(MRNA)가 신장암 치료제 임상 결과 공개 시점에 대한 불확실성으로 급락세다. TD코웬은 모더나와 머크가 공동 개발 중인 맞춤형 항암 백신의 신장암 임상 데이터가 2028년 1월까지 공개되지 않을 가능성을 제기. .."
-    },
-    {
-     "title": "미국 동부 표준시 기준 오후 3시 30분경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
-     "office": "로이터",
-     "publishedAt": "2026-12-29T05:30:07+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2864129",
-     "lang": "ko",
-     "summary": "S&P 500 최우수 선수들 변동률 달러 트리(Dollar Tree Inc) +4.8% 달러 제너럴 코퍼레이션 +3.9% 허쉬 컴퍼니 +3.8% 램 리서치 코퍼레이션 +3.2% 타겟 코퍼레이션 +2.8% 성적이 가장 저조한 팀들 변동률 모더나(Moderna, Inc.) -7.1% 익스팬드 에너지 코퍼레이션 -4.4% Dell Technologies I..."
     }
    ]
   },
@@ -191,42 +191,42 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자 DX, 사내 업무용 AI 에이전트 도입",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-29T18:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005626195",
+     "title": "론스타 DSG, 삼성전자 제소…갤럭시 사진 특허 4건 침해 주장",
+     "office": "센머니",
+     "publishedAt": "2026-12-29T19:06:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzenI3R0hFZUd4bXNDZ2ZRcUFnQ0F6TkxzczNHdl9veHZIZkR2ZVp6elhhZm51V3pWYlA0NWFKaUJQaDNPVVdVU3JTX1IxSVE?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 사내 첫 업무용 인공지능(AI) 에이전트를 도입하며 임직원 업무 방식 혁신에 나섰다. 29일 업계에 따르면 삼성전자 디바이스경험(DX)부문은 지난 1일 임직원을 대상으로 업무용 AI 에이전트 스피카를 배포했다. 삼성전자가 일반 사무."
+     "summary": "삼성전자와 미국 법인 상대로 연방 특허법 위반 민사 소송 제기했으나 삼성 측 입장은 미확인. 론스타 DSG가 미국 법원에 삼성전자와 삼성전자 아메리카를 상대로 특허 침해 소송을 냈다. 론스타 DSG는 삼성전자가 갤럭시 기기에서 고명암비 사진 기술 특허를 침해했다고 주장했다."
     },
     {
-     "title": "삼성전자, CES 스타트업 전시관 지원",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-29T18:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005626191",
+     "title": "[기업] 삼성 청년 SW·AI 아카데미...8년 만에 취업자 만 명",
+     "office": "YTN",
+     "publishedAt": "2026-12-29T18:54:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/052/0002453629",
      "lang": "ko",
-     "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에 C랩 전시관을 마련하고 국내 스타트업의 글로벌 시장 진출을 지원한다. 삼성전자는 내년 1월 6일부터 9일까지 열리는 CES 2027에서 스타트업. .."
+     "summary": "지난 8년 동안 삼성 청년 소프트웨어·AI 아카데미에서 교육을 받고 취업한 인원이 1만 명을 넘어섰습니다. 삼성전자는 과거 회차 수료생 가운데 85%가 취업했고, 이번에 수료를 마친 15기 조기 취업자까지 포함한 누적 취업자는 만 6백 명이라고. .."
     },
     {
-     "title": "삼성전자, CES 2027에 'C랩 전시관' 마련…15개 스타트업 '해외 진출' 지원",
-     "office": "뉴스워치",
-     "publishedAt": "2026-12-29T18:09:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FQ3FkRFYxME80S1ZlNlRRZ2xCejFEb2Y2RWZpY0NTbV9CdkVFcWljcnhKeUppMUZjTGw0Y0ZNbXhhQXY0am9NdUlPdkl3aDNOQ0RhN25hT3AxSWFvcnE5ZmhiY2h1SVRn?oc=5",
+     "title": "삼성전자, 업무용 AI 에이전트 '스피카' 첫 도입",
+     "office": "YTN",
+     "publishedAt": "2026-12-29T18:54:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/052/0002453627",
      "lang": "ko",
-     "summary": "삼성전자가 내년 1월 6~9일 미국 라스베이거스에서 열리는 IT·가전 전시회 ‘CES 2027’에 ‘C랩 전시관’을 마련하고, 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다. 이번 C랩 전시관에 참가하는 기업은 총 15개로 ▲삼성전자가 직접 육성하는 ‘C랩 아웃사이드’ 스타트업 10개사 ▲삼성전자와 대구창조경제혁신센터가 함께 육성한 스타트업 1개사 ▲삼성금융네트웍스의 ‘삼성금융 C랩 아웃사이드’ 스타트업 4개사다."
+     "summary": "삼성전자가 업무용 인공지능 에이전트 '스피카'를 처음으로 도입했습니다. 삼성전자 완제품 사업을 맡는 DX 부문에선 이번 달부터 사내 업무용 AI 에이전트를 사용하고 있습니다. 스피카는 PC에서 단순 반복 업무를 자동으로 처리하는 데스크톱용과."
     },
     {
-     "title": "삼성전자 DX 부문, 사내 업무용 AI 에이전트 '스피카' 도입",
-     "office": "월요신문",
-     "publishedAt": "2026-12-29T18:07:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hMzQ1OFMyNUZKcmZXUExOSDNPWFgzTWNuTVpoQ09zaGtkSVotUXR3VmU2bXAyUjlEdkNNTWtZLTFCOTlfRHE2NnFOVVpDeTU5TDhjRkdMRVNGNUg0Tm1JMUNheTJWTHdYVHc?oc=5",
+     "title": "삼성전자 DX부문, 자체 개발 업무용 AI 에이전트 '스피카' 도입",
+     "office": "MBC 뉴스",
+     "publishedAt": "2026-12-29T18:48:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TM290bGc0QWJxelhrV216MTJfNzFaYnlWb0J4TW5NQ1R4eUtJQjd0N2lBbXEwS2h6eEEteXJxSy1ORjJUOHRsMUdhRURhYlpkVWZNZXBEcWxEYWtHaTNpRy01WFB6WHZZYk9QQ2RFMDlTQjAzTnfSAXZBVV95cUxQR1BtcmJrVDZ4ZV9wZ09fSk03Y2U3ZVZhSzVnOVV2NVNJQmxERkxtUUxuVTFEUDd1dHB3d1FkU1VpMlJUbXEyNlpiYUwwUjRVdTVnM05lTTBFMGxBVGxyeWc0dmVUTzdaVEtZUnVGWEpJaXdUTWpn?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 사내 업무용 인공지능(AI) 에이전트를 처음 도입했다. 29일 업계에 따르면 삼성전자는 이달부터 디바이스경험(DX) 부문에서 업무용 AI 에이전트…"
+     "summary": "삼성전자에서 완제품을 담당하는 디바이스경험, DX부문이 이번달부터 자체 개발한 인공지능 에이전트, '스피카'를 업무에 도입했습니다. 삼성전자 DX부문은 지난 1일 임직원을 대상으로. .."
     },
     {
-     "title": "삼성 SSAFY 15기 수료…누적 취업자 1만명 돌파",
-     "office": "한국경제",
-     "publishedAt": "2026-12-29T17:51:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5USmp0NVhFRUVEVzRSbnZiRS04RmpCY3lUZkRQYm9CYm13Y1R1WHJTYjkzOTJhQXJjeDFjWlRSYWJDT1hmd1lpVW5Bb1RWQzRjRWdlSnZuWXpMQQ?oc=5",
+     "title": "“일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스피카’ 도입",
+     "office": "Chosunbiz",
+     "publishedAt": "2026-12-29T18:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSllLYmVTTFhtdnNXaWgxMzc5c2VfOVB1Q0RzYUZlaVhWMGlNazdETlZvVklRYXhPcTdNWVpPQ3IzMzYteWlER244SU0zUllEczBkSk56S2NFRHlPUTEtZ1NSTW9fSi1kcnlhSVB2NnlUVTUzd01DOU9QcTJFZEkzeVl3?oc=5",
      "lang": "ko"
     }
    ]
@@ -237,12 +237,12 @@
    "market": "KR",
    "articles": [
     {
-     "title": "피에스케이, 577억 규모 반도체 제조장비 공급 계약",
-     "office": "이데일리",
-     "publishedAt": "2026-12-29T18:03:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006432435",
+     "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다",
+     "office": "녹색경제신문",
+     "publishedAt": "2026-12-29T18:20:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FbFZwdmJhM3UxWmExQ0ZLYmJfcnh6WGdCcllOOUtoVmRzVmx0ckxKLWJ2ZWJoWk92MXJFSnNWNlZ2NUN1ZjZNWlhicHgxVTdCSkhMS1lyU3M0eWREYU9DLWtKcU5tVy1T?oc=5",
      "lang": "ko",
-     "summary": "피에스케이(319660)는 SK하이닉스(000660)와 577억 2030만원 규모의 반도체 제조장비 공급 계약을 체결했다고 29일 공시했다. 계약금액은 최근 매출액 대비 12.62% 수준이다."
+     "summary": "올해 국내 증시 폐장을 하루 앞두고 코스피가 5200선을 회복했지만 외국인은 삼성전자와 SK하이닉스를 7000억원 넘게 팔았다. 성탄절 연휴 직후인 28일 두 종목을 6000억원 이상 순매수했던 외국인의 수급 방향이 하루 만에 뒤집혔다. 미국의 대중국 반도체 수출통제 강화법을 둘러싼 갈등이 이어지는 가운데 중국 최대 D램 제조업체인 창신메모리테크놀로지(CXMT)가 미국 국방부의 중국 군사기업 명단에서 제외됐다."
     },
     {
      "title": "하루 만에 삼성전자 & SK하이닉스 8,156억 다시 던진 외국인! 빠져나간 자금이 집중 유입된 3개 업종은? (12.29)",
@@ -264,7 +264,8 @@
      "office": "디지털투데이",
      "publishedAt": "2026-12-29T17:44:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UUNmQWJwc0o3YzAtVGM4aGN3dzZuX0F5blJvSm1ZeVFzYi1Db3ZpVXB5RnM5WlJWM2w0NW1aTG93RnR4SS1TcWZpVDlOVGVLbDk3bXdVTEdzWGFQVnNkbE5wSHYxa1J2N2RLbU80RVBNNGhmU09JUkNiTQ?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "[디지털투데이 윤선훈 에디터] 반도체 전공정 장비 업체 피에스케이(319660)가 SK하이닉스와 577억2030만원 규모의 반도체 제조장비 판매·공급계약을 체결했다고 29일 공시했다. 계약금액은 최근 매출액 4572억1315만원 대비 12.62%에 해당하는 규모로 기재됐다. 확정 계약금액과 계약금액 총액은 모두 577억2030만원이며 부가세를 제외한 금액으로 명시됐다."
     },
     {
      "title": "넷리스트 \"삼성·마이크론서 15억佛 특허료 수입\"",
@@ -280,6 +281,14 @@
    "code": "466100",
    "market": "KR",
    "articles": [
+    {
+     "title": "코스닥 '급등'...알테오젠·삼천당제약·펩트론·클로봇 '점프'",
+     "office": "초이스경제",
+     "publishedAt": "2026-12-29T16:26:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04QnMyV2R4WXJOUU82bmNqQWlTZjB0akVad05hdlJ6RFFzazVwY3QtZ1pMUlA4ZkM1NVpCVkV0S2p2ZTd0UHNiT1d4MmZYTmVHYlpIU3pmZmN0enBrSDEtcnJKaW5NNV9BQU5rU1Y2X1HSAXNBVV95cUxQWXY2Z0VURWhxbVRLOU5rNjVCTUlfLVFLZ201RC1NTmQ4eGdhOWoxRG9ELTRhUGF2NWFnSWpORUY1c29FZnpRZUEzamJOYXB6ekZYY29Ra0pZOFhHdEVDYVdlTXhMX05fa0tXUWpFcFIwRmRz?oc=5",
+     "lang": "ko",
+     "summary": "12월 결산법인 배당락일인 29일 코스닥 지수가 외국인과 기관의 순매수에 힘입어 전일 대비 3.27% 뛰어오른 761선에서 마감했다. 28일(현지시간) 뉴욕증시에서 미국의 쿠바 공습, 트럼프 대통령의 대중 반도체 수출규제법안 발효 용인, 미국 국방부의 중국 CXMT(창신메모리) 군사기업 명단 제외에 따른 경쟁 심화 우려 등으로 3대 지수 모두 하락했지만 필라델피아 반도체지수는 하루 만에 반등해 국내증시 투자심리 회복을 뒷받침했다."
+    },
     {
      "title": "클로봇 13.02% 상승…스팟 통합 인증 2년 연속",
      "office": "잡포스트",
@@ -311,14 +320,6 @@
      "url": "https://n.news.naver.com/mnews/article/092/0002451164",
      "lang": "ko",
      "summary": "지능형 로봇 서비스 기업 클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟' 공인 시스템 통합 파트너(Certified Integrator) 자격을 갱신했다. 클로봇은 지난해에 이어 2년 연속 파트너 인증을 획득했다고 28일 밝혔다. 양사는 2027년에도 기술, 사업."
-    },
-    {
-     "title": "클로봇, 보스턴다이내믹스 ‘스팟’ 공인 시스템 통합 파트너 자격 갱신",
-     "office": "데이터넷",
-     "publishedAt": "2026-12-28T15:19:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeWhmRDJpd1E0WVJkOVppelMyczVudlRCQ1ZnbUFjVTM1TzBKNmZMTjRZcDNUQTBmcUtmbGUwTnlmdEtZTXN1NW1CS1dzcGFhWjI1dWVBbF9rX3I5WFdsN2VIOWhpd2pBbG9ESw?oc=5",
-     "lang": "ko",
-     "summary": "지능형 로봇 서비스 전문기업 클로봇은 보스턴다이내믹스의 사족보행 로봇 ‘스팟(Spot)’에 대한 공인 시스템 통합 파트너 자격을 갱신했다고 밝혔다."
     }
    ]
   },
@@ -328,12 +329,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "\"화이트해커 기술로 불법 드론 차단\"…엔키화이트햇, 안티드론 개발 ...",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-29T09:57:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014411490",
+     "title": "[마감영상] 12/30(수) 관심종목 12선 — 엔키화이트햇 10만원 5일선 지지 확인",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-29T19:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzNPOU9LYWdfSzcxNzZWWFZzOHF0akNyX0hnbzY3S2dTZ3FsRmZhaUpLYmNWYy1tMnpPbHp2VWc3Wk1XRkp3ZTBKcG1EMFNMX1FyT3FFMlNRXzdBTHZHUGhjeGxrbTk4NHFpUGhOODBnR1JIcXZLSjFmWEJyTzVfZm1jTmJkZEFvYjZ5b3ZqWDg?oc=5",
      "lang": "ko",
-     "summary": "국내 사이버 보안 기업 엔키화이트햇이 화이트해커의 취약점 분석 기술을 활용한 안티드론 솔루션 개발에 속도를 낸다. 엔키화이트햇은 독일 함부르크에서 열린 제40회 카오스 커뮤니케이션 콩그레스(40C3)에서 중국 DJI 드론의 보안 구조를 분석한. .."
+     "summary": "12/30(수) 관심종목 영상 12/29(화) 장 마감 후 정리한 관심종목 브리핑입니다. 12개 종목을 차트와 수급 근거로 같이 짚었습니다. ⏱ 챕터 0:00 시작 06:12 엔키화이트햇 — 10만원 5일선 지지 확인 08:43 아주IB투자 — 거래대금 1000억…"
+    },
+    {
+     "title": "엔키화이트햇, 드론 보안 분석 기반 안티드론 개발 속도",
+     "office": "정보통신신문",
+     "publishedAt": "2026-12-29T16:41:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xVkZLRlFuRi1NZU5DVl9EZ05yektYeGgybUhJbnRmQUZodXZDNlB1WXN0TEd3NFhka0Y3dlhpZmQ1UHNfczFhTVBPdW55cE1rRDlmcEd3RWxaMzVheW5KLU1KWE4wM2Ix0gFsQVVfeXFMT1pEdHZ4elN1ak9JdlozOUVXN0tDdUZoX0x2dWFVV0l3bGMwUFRjR2paQTZIYjdzNDZxQTA3R3NlZjVVNU80NWplN05kQmtCdDY0QXBSQTg0WklXYWNrenpoaG5MT0ZZWjdUMy1x?oc=5",
+     "lang": "ko",
+     "summary": "화이트해커의 취약점 분석 기술이 무선통신 기반 드론 보안 영역으로 확장되고 있다. 엔키화이트햇이 세계적으로 널리 사용되는 DJI…"
+    },
+    {
+     "title": "엔키화이트햇 10만6,500원…장중 고점서 상승 폭 축소",
+     "office": "잡포스트",
+     "publishedAt": "2026-12-29T15:02:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSQUxXRGlBVUhFU1F4aS1OR1lJNWM2Z191VFh4ZHowenpSQkt4MUk5ZFJ3QzdmX3hPUXJ3QV9CelZWalFMS3RyNkFSMFlrbzJERzN6UkxiMW1nQnlucnpPLW5ZME1iOXk2VFRiTmJR0gFyQVVfeXFMTUpUMkh0TTE1WUFDUjZWZFl1ZzZ5RnJ0TUVLSGlIX3l5MkthcVdQUGlDT0RjMVh5WnVOSHZLTFdrRTZhaU5ISEhRUE9jLXRhSmxIOVlIcGU3YWFFRThEVWtpOVZLZ3FfeUxVSTIwdDE0NnVn?oc=5",
+     "lang": "ko",
+     "summary": "엔키화이트햇은 29일 코스닥 시장에서 장중 12만5,600원까지 거래된 뒤 오후에는 10만원대 중반으로 내려왔다. 29일 오후…"
+    },
+    {
+     "title": "[투데이's 특징주] 엔키화이트햇, AI 해킹 우려에 장 초반 ‘강세’",
+     "office": "투데이코리아",
+     "publishedAt": "2026-12-29T11:31:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zenEzV3NMcUw2ZDhUOUVZVTJxVWNHMkp0LXljZEU3QXdwYlFzd2JwR1hPb0RWUi11Mzgtb0JXcE5yd3hVa2U3SXRBT1I4VGJsLS03ckRDWTRvZWtyRDBhOXMxNEpZNVVLdmY2WW9Ea28?oc=5",
+     "lang": "ko",
+     "summary": "투데이코리아=김지훈 기자 | 해킹 등 사이버 보안 사고가 잇달아 발생하면서 엔키화이트햇이 장 초반 강세를 이어가고 있다. 29일 오전 11시 28분 현재…"
+    },
+    {
+     "title": "엔키화이트햇, 독일 해킹 콘퍼런스서 DJI 드론 보안 연구 공개",
+     "office": "바이라인네트워크",
+     "publishedAt": "2026-12-29T10:54:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92dy1mb3A2Q2FMLXZuSXJCdW04ZURYNFNwRXVxTk9lcmRxN2llVFo4R3FzcEhCQUlXNVc2LXNlcFNBYm9KYmRFSkNKWnNXOWc?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -343,6 +375,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’",
+     "office": "아시아투데이",
+     "publishedAt": "2026-12-29T18:14:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sQkFySy10aWNXSUNTX05fd3pzTUVEZTNyZ0xFWFZPeFZFalpUOU9aRFdPUm1yN2VhTkxXc2o2UUFhcDh6T3h4ZEVCdHR0T1NLajFWTzRSRTB6VUEwamlBS1R5TTJITHJjZUV4RQ?oc=5",
+     "lang": "ko",
+     "summary": "코스피 1만 돌파 기대감에 증시 고점에서 뒤늦게 주식을 사들인 개미들이 급락장에 직격탄을 맞았다. 올해 개인투자자들이 유가증권시장에서 110조원 가까이 순매수한 9개 종목의 주가. ."
+    },
+    {
      "title": "삼성전기 'AI서버 호황'…영업익 2조 시대 열었다",
      "office": "한국경제",
      "publishedAt": "2026-12-29T17:39:00+09:00",
@@ -351,12 +391,27 @@
      "summary": "삼성전기가 올해 사상 첫 연간 영업이익 ‘2조원 시대’를 연다. 인공지능(AI) 인프라 핵심 부품인 AI 반도체용 패키지 기판 플립칩 볼그리드어레이(FC-BGA)와 고성능 적층세라믹커패시터(MLCC) 수요가 폭발적으로 늘어난 덕분이다. 올해 체결한."
     },
     {
+     "title": "MLCC 이을 장덕현의 선택…삼성전기, 실리콘 커패시터 1.5조 공급 임박",
+     "office": "이지경제",
+     "publishedAt": "2026-12-29T17:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6clBiOE9RVFpwQnNYX1VIX0x3eGl4VE05YTd4eGhBbzY5WVY1Wnplc0pxRzhIOUxZOV9UZmRzWWRLRGFqY0hSbjdXeTZfVnh3TTA0V0xRS2E2U0RfQXlvdl9WQVE4ZkcxT0pRbUVB?oc=5",
+     "lang": "ko",
+     "summary": "삼성전기가 내년부터 1조5000억원 규모의 실리콘 커패시터 공급에 나서면서 AI 부품 사업 다각화에 속도를 낸다. 기존 주력 제품인 적층세라믹커패시터(MLCC)에 이어 고성능 반도체에 탑재되는 실리콘 커패시터를 새로운 성장동력으로 육성한다는 구상이다. AI…"
+    },
+    {
      "title": "포스트반도체라더니…코스피 톱10, '조·방·원' 동반 이탈",
      "office": "이데일리",
-     "publishedAt": "2026-12-29T16:26:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006432362",
+     "publishedAt": "2026-12-29T16:24:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmRYdk1RdDFQVWJlVjNUalY0OVl2QUFla0NZZUJUeHgwVi1XMGdnZk9Lc0RzNVFSdzlvb2pBMDFtc2ZrdGJIWHVWbTBLcWVfUlBPRm94VHNteDlZSVFiZUpjM3RVd2xFSjloNGE5M1JzWlJVdzJqdGpKV2dwOFIzWg?oc=5",
      "lang": "ko",
      "summary": "지난해 국내 증시 주도주로 꼽혔던 조선·방산·원전(조방원) 대표주들이 1년 새 유가증권시장 시가총액 10위권에서 일제히 밀려났다. 조방원이 뒷걸음질 치는 사이 삼성전기와 SK스퀘어 등 반도체 관련주들은 시총 순위가 크게 올라. .."
+    },
+    {
+     "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
+     "office": "재경일보",
+     "publishedAt": "2026-12-29T16:15:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -365,6 +420,29 @@
    "code": "068270",
    "market": "KR",
    "articles": [
+    {
+     "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
+     "office": "데일리팜",
+     "publishedAt": "2026-12-29T18:50:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "셀트리온, 자가면역질환 신약 ‘CT-P77’ 韓·美 임상 신청",
+     "office": "ER 이코노믹리뷰",
+     "publishedAt": "2026-12-29T18:26:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zRWo3ZVZBU1pRWkFSc2NIcFItemVjdFJaSzFPd1R2Q3dULUh6OFFkNFBzNWJSdXRiTkZHejJVbG53Q21LVVp1YXpIM1lXQnpRRWRjaTlBVkdHYTFzNnE5UWJuVFVPd01lY3pucQ?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온의 자가면역질환 치료제 포트폴리오가 더욱 탄탄해질 전망이다. 새로운 후보물질의 개발을 본격화한 만큼 향후 경쟁력 또한 대폭 강화될 것으로 기대된다. 셀트리온은 미국 식품의약국(FDA)과 한국 식품의약품안전처에 자가면역질환 신약 후보물질 ‘CT-P77’의 1상 임상시험계획(IND) 제출을 완료했다고 29일 밝혔다."
+    },
+    {
+     "title": "셀트리온, 자가면역 신약 美·韓 임상 신청",
+     "office": "한국경제",
+     "publishedAt": "2026-12-29T18:26:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005371129",
+     "lang": "ko",
+     "summary": "셀트리온은 미국 식품의약국(FDA)과 한국 식품의약품안전처에 자가면역질환 신약 후보물질 ‘CT-P77’의 임상 1상 시험계획(IND)을 제출했다고 29일 밝혔다. CT-P77은 미국 바이오기업 카이진에서 도입한 신약 후보물질이다. 우리 몸의 정상 조직을."
+    },
     {
      "title": "내년 유망주는…증권사, 삼전·셀트리온 '픽' [2027 증시 전망]",
      "office": "한국경제TV",
@@ -376,34 +454,10 @@
     {
      "title": "셀트리온, 자가면역질환 신약 'CT-P77' 한·미 임상 1상 신청",
      "office": "조세일보",
-     "publishedAt": "2026-12-29T16:49:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/123/0002397127",
+     "publishedAt": "2026-12-29T16:48:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80VE5VY2tRcjVYbmRvSnpsZ1J0bXdvaDZwUXJvRENOc3FlVmhyaF8wS2ZjSEVfSnpFejlDcEpIVUc0T1lwZlctMzBJaWs4ZjJSNURIY2s3VGZka3IwRTJyWV8wTEJMeVdYalBKenl5X3hQU1dF?oc=5",
      "lang": "ko",
      "summary": "셀트리온이 자가면역질환 신약 후보물질의 한국과 미국 임상 1상을 신청하며 항암제 중심의 신약개발 영역을 확대하고 있다. 29일 셀트리온은 미국 식품의약국(FDA)과 한국 식품의약품안전처에 자가면역질환 신약 후보물질 ‘CT-P77’의 임상…"
-    },
-    {
-     "title": "셀트리온 중증근무력증 신약 후보 ‘CT-P77’, 韓·美서 임상 1상 신청",
-     "office": "인더스트리뉴스",
-     "publishedAt": "2026-12-29T16:48:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZlM3SkVjUW1kWm1VcktGeXFmUDlMOXNsM2RtN1AtaXZjeGUzY1VuaGNIalpVcHo5YXIwTHBXRzdCa1VaY0xkejIxTEVDdTlfdVdyTkxWaUFmUFBvSFEtUVVmcTBRQlh2VzRLdk13UkI4Zw?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온이 전신성 중증근무력증 치료제 후보물질 ‘CT-P77’의 임상 1상 시험계획(IND)을 미국 식품의약국(FDA)과 한국…"
-    },
-    {
-     "title": "셀트리온, 자가면역질환 신약 개발 확대…CT-P77 한·미 임상 1상 IND 제출",
-     "office": "핀포인트뉴스",
-     "publishedAt": "2026-12-29T16:44:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOUtqQ0NQUm1qYW9FS3pqSDdFWnFNSWZTaXFVR0ZmWW9SNXI5RUVMUHdSMGtTb1JLbU81X2ZRbl8xNmdwWHN2YlFEUXFYTTNhUzZBc0NuazhnTjRxYlZTalBKVUUzZ2pyYXMzZHFVMi1HNk0?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온이 항암 중심으로 전개해 온 신약 개발 포트폴리오를 자가면역질환으로 확대하며 중장기 신약 성장동력 확보에 나섰다. 셀트리온은 미국 식품의약국(FDA)과 한국 식품의약품안전처에 자가면역질환 신약 후보물질 'CT-P77'의 임상 1상 시험계획(IND)을 제출했다고 29일 밝혔다. CT-P77은 미국 바이오텍 카이진(Kaigene)으로부터 도입한 피하주사형 태아 Fc 수용체(FcRn) 억제제다."
-    },
-    {
-     "title": "셀트리온, 日 항암제 잇단 흥행···후발주자 트룩시마도 통할까",
-     "office": "뉴스웨이",
-     "publishedAt": "2026-12-29T16:37:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sQ29MY1RoUXM4aWp0ekZmZ25DaU5fLU15bFdKckR4LTZ6d0ppdFd5aDlHYnBJdjNfaE1RZUZ1TUxUMTBnWTJXajBwb1ZaZHloZWNKSnNUWFZ4WGRMZmtDcDZTNjZ0bEpXaVE?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온이 일본에서 허쥬마와 베그젤마에 이어 '트룩시마'로 혈액암 치료제 시장에 진출한다. 일본 후생노동성에서 품목허가를 받은 트룩시마는 CD20 양성 B세포성 비호지킨 림프종 등 주요 적응증으로 승인되었다. 그러나 이미 바이오시밀러가 시장의 80% 이상을 차지하고 있어 산도스와 화이자와의 경쟁이 불가피하다."
     }
    ]
   }
