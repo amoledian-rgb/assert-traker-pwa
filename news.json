@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T22:19:57+09:00",
+ "updatedAt": "2026-12-29T22:50:13+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -55,6 +55,22 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 클로드 앱에 '기기 검사 코드' 숨겼다…들키자 삭제",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-29T22:19:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GR1M4cS1Uemt6TnByQkd1emRzM0IxTUl3N3NKNXppQUw4ekZUcTV1bHBNTFBYck9FelV4dHBHVU5aUVNYdEIzRHA4d1czOVJVaVZGZEx1eS1DcWtQZkl0UEFRenpwaGYwc1NDYXBNR0tPNEk?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽이 클로드 데스크톱 앱에 이용자 기기 정보를 수집하는 코드를 심었다가 외부 개발자에게 발각되자 뒤늦게 삭제했다. 28일(현지시간) IT매체 더넥스트웹(TNW)에 따르면, 앤트로픽은 '엄버 핀치(Umber Finch)'로 불리는 기기 검사 기능을 최신 버전에서 제거했다. 앤트로픽은 고객지원 페이지에서 이를 '사기 방지 테스트'로 규정했다."
+    },
+    {
+     "title": "[美특징주]앤스로픽, 이용자 정보 수집 논란…주가는 ‘보합’",
+     "office": "이데일리",
+     "publishedAt": "2026-12-29T20:14:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObk15Uzd1SDBUUWR6dHFDOXZUSUlsaDhEUmlKZGJpSjdKdEhDanhXdjJaVTJPYmZ2X2M5UHVyVDFSNW5tZ05hTnR1c2tPOHR0UFoyLTdQTmpuUVhCN0IwaS1ERHBITG94MDJzcmxsaWh6ekpFZEctRUdtZGctdzY2VA?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 기업 앤스로픽(ANT)이 이용자의 컴퓨터 정보를 수집할 수 있는 검사 프로그램을 클로드 데스크톱에 내장한 사실이 드러나면서 개인정보 침해 논란에 휩싸였다. 인베스팅닷컴은 29일(현지 시간) 이번 논란은 소프트웨어 개발자들이 클로드 데스크톱의 네트워크 통. .."
+    },
+    {
      "title": "클로드, 스마트폰 정보도 수집했다…앤트로픽 \"삭제 중\"",
      "office": "머니투데이",
      "publishedAt": "2026-12-29T19:21:31+09:00",
@@ -77,21 +93,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMEtCdDJyMC1VcDd0VEhZcXhuX3R0Y3VuYU1FWER6QjczLXVrVU1NQmpDa0tiRm44XzBnWElrcWh3Ylk0N19FVjdmYk4tdmUwbklLV3g4Y3ZYY2xSczI5edIBeEFVX3lxTE5VbDdMZjlDTWhfWldPenJrR0JkM3RkWWp2R216NXAxMXp3QXl6SU10bUs0a3Y2TlZOTVVMbVlPbjIwcFU0WngwMnNzZ0g1TXhMQ09hTDlaZWJzald6ci1NV1MyQ242NGpPRnB5TDRVV2dkM1F4YVBaRw?oc=5",
      "lang": "ko",
      "summary": "'스파이웨어(정보를 몰래 수집하는 악성 프로그램)' 논란에 휩싸인 인공지능(AI) 서비스 클로드가 PC뿐 아니라 스마트폰에서도 기기 정보를 수집했다고 앤트로픽이…"
-    },
-    {
-     "title": "앤트로픽, 중국어 필수 지정학 분석가 연봉 29만5000달러",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-29T18:37:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtNTRyY0h2ZmFVMi10MDVidjBHZlQzNjJFUjF4UElCamZQekVSUEYxWVJaQkRKdk9LcE1lZXFIOVFDSDZjcGNxNXdsWjFYRkds0gFWQVVfeXFMTVJSejB6dHFLXy15U1dHeHV2eG9WWk0wSjlhZnFqTFZuYndfNlNWMHNJN0dIRFFVSnhjMUd1ZmdoNFhXV0c0MzdudUQ3bXR4TnVYU0lndEE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-29T18:28:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aUhPbG1PN0loYTJYU3FGV2l3SWZjb0lOY0Q1OFlLc3RkUTNneU5lWmRQanl3MnVBbS1HWnZPYkpla1duM3ZUV3lQQ190b01oSTlhYUxTc0pxQmVTSkJ6dkNGVEkzb0FiZVE?oc=5",
-     "lang": "ko",
-     "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해…"
     }
    ]
   },
@@ -101,10 +102,10 @@
    "market": "US",
    "articles": [
     {
-     "title": "[TODAY엔비디아]40% 빠진 엔비디아·86% 뛴 앤스로픽…2027년 갈림길은 밸류에이션",
-     "office": "이데일리",
+     "title": "40% 빠진 엔비디아·86% 뛴 앤스로픽…2027년 갈림길은 밸류에이션",
+     "office": "마켓인",
      "publishedAt": "2026-12-29T21:40:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGxVOXpreE16SE1xeEZVcXpKQThpZTZ6N3k2ZUxVX0t1UEhhamhSMUVNb3lhWjFOWldWSDBOcDRwbXdtcGJ2V2xwMXZvZkJTQkJzOXNlQmNhZXhDcGg3MmJIdVpMQUJCQ0E4VHc1Uk5NX1FPbUlaSy1VcDlqcU9ndQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yS0hIU3hpMnRZRXNxd1lCTXQ4MVdUbHkweFBzQTBncW5LTVdXcmVfSDV0TUUyY3FaOC12S3JhR3F0M2pFUWZjbUpXenhDMTJTSDc1WW5HSHlPT0JtT3RiOUc0RG9xcGNERnFEQ1Mwb3RPc28?oc=5",
      "lang": "ko",
      "summary": "엔비디아(NVDA)가 올해 상장한 앤스로픽(ANT) 엇갈린 한 해를 보낸 가운데 이 두 종목의 향방이 2027년 인공지능(AI) 투자의 방향성을 결정할 것이라는 게 월가의 분석이다. 29일(현지시간) 인베스팅닷컴에 따르면 엔비디아는 52주 최고가 대비 40% 넘게 ..."
     },
@@ -177,10 +178,10 @@
      "summary": "28일 국내 제약바이오 업계는 제약(2.75%)을 비롯해 생명과학(1.28%), 건강관리장비·서비스(1.20%) 등 주요 업종이 일제히 강세를 보였다. 소마젠 연구원이 유전체 ..."
     },
     {
-     "title": "[오후장특징주]모더나, 코인베이스, 허쉬",
-     "office": "이데일리",
+     "title": "모더나, 코인베이스, 허쉬",
+     "office": "마켓인",
      "publishedAt": "2026-12-29T05:57:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnlTTUp5QjFIVXdIbkZwOExfbjA0TmF0WDhWNXItSUFFSnVfNWhXdDBZWmtmZEdYenN3cjJmdXpKcmFHVW1xVlM4S0hKanhOUmJDWnk3MWtfZVdHa0pqXzBOOXFJVGxSd0xrOUxla0VweEg5SEhycFdfMG95aWRsVw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PTHFEU3ZKTjRnWmFNVnFXRGVkcU1CcUJTdDNEUGtBamp6NXVPVkFCVzllbDVVVVppRWFIYUwwaTlyLUhxTEZLUVVqZThvUFlTZ1hMSzhSMG9IVkh3bl9COUVtVXpodE9IX0NKOWloTnVRUVU?oc=5",
      "lang": "ko",
      "summary": "28일(현지시간) 오후장 특징주 바이오제약업체 모더나(MRNA)가 신장암 치료제 임상 결과 공개 시점에 대한 불확실성으로 급락세다. TD코웬은 모더나와 머크가 공동 개발 중인 맞춤형 항암 백신의 신장암 임상 데이터가 2028년 1월까지 공개되지 않을 가능성을 제기. .."
     }
@@ -192,11 +193,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성 SSAFY 누적 취업자 1만명 돌파…취업률 85%",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-29T22:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tM0NXSjBjMUFNbUcxV2N6QmlTeTY0aHF5bGpxcFlsblU0OTgweUExeE9LQlFQclBwYW9zeEJGTUQyNGs0MmJ6TWp4VjBfQ0pFT09ZR0ZsWUhRTG5f?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자의 청년 소프트웨어(SW)·인공지능(AI) 교육 프로그램인 '삼성청년SW·AI아카데미(SSAFY)'의 누적 취업자가 1만명을 넘어섰다. 삼성전자는 29일 서울 강남구 SSAFY 서울캠퍼스에서…"
+    },
+    {
      "title": "조사방해 과태료·국민연금 반대 이력 박학규 사장…삼성전자 M&A 컨트롤타워에",
      "office": "뉴스필드",
      "publishedAt": "2026-12-29T21:58:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMlo2ay1zRTFVRUg5SnpxVzNjVTR5NlRBMG90V1d3WnRmSjV6Y3MzWnZoaVlHWWVJM1BFcExBYkwyZTFUQVNIVDVoNGp2OC1laURZci1pSzBfTktuTkdWM3p0SzI1NF9wRS1LMzh6RUt1V1dwbGQ3eERpeFl5TldwQVkwYjQ4Z1RWTzYyY1ZKZ2xvUUowRUVWLUxKdTZuY3ZUNzB3SmVZazBRNEhsUDlqTFlpNDBsT0NJRDlmeVZPMXk5QlVNMXRFNHZsODUtMTlWT3RrdU5sbF9aTzI2eThRd1BKR2JKdUI4dldfallENUwxblZnRjZiZmxjYmpTZmJlOEtVRlRBaGdNcGFaUTJfWVpOVjFjMV90NGl4ZTFJa1NRZWpmejJucGJraGhOa2UwcDZWTHdDQVNXdw?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "과거 공정거래위원회 조사 방해로 과태료 처분을 받고 국민연금의 사내이사 선임 반대에 직면했던 박학규 삼성전자 사업지원실장(사장)이 현재 삼성의 인수합병(M&A) 등 핵심 경영 현안을 조율하고 있다."
     },
     {
      "title": "삼성전자, 첫 사무용 AI 에이전트 ‘스피카’ 도입…업무 자동화 확대",
@@ -221,14 +231,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQXg0QlBhUHoybEhJcHNwUk9SNnh0UTYta3VnQUlKYlBjcUJQV3BxMzJOV05CZEw2SHpKZ0RZVkV4WFNiakRBRG5ldFAwSVBwWU9NWU5UYUg1QQ?oc=5",
      "lang": "ko",
      "summary": "여의도 증권가의 삼성전자 목표주가 하향 흐름이 이어진 와중에도 '50만전자' 전망을 고수하는 분석이 나와 관심이 쏠린다. 교보증권은 29일 삼성전자의 내년 실적 전망치를 하향 조정하면서도 목표주가 50만원은 고수했다. 기업용."
-    },
-    {
-     "title": "론스타 DSG, 삼성전자 제소…갤럭시 사진 특허 4건 침해 주장",
-     "office": "센머니",
-     "publishedAt": "2026-12-29T19:06:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzenI3R0hFZUd4bXNDZ2ZRcUFnQ0F6TkxzczNHdl9veHZIZkR2ZVp6elhhZm51V3pWYlA0NWFKaUJQaDNPVVdVU3JTX1IxSVE?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 미국 법인 상대로 연방 특허법 위반 민사 소송 제기했으나 삼성 측 입장은 미확인. 론스타 DSG가 미국 법원에 삼성전자와 삼성전자 아메리카를 상대로 특허 침해 소송을 냈다. 론스타 DSG는 삼성전자가 갤럭시 기기에서 고명암비 사진 기술 특허를 침해했다고 주장했다."
     }
    ]
   },
@@ -244,14 +246,6 @@
      "url": "https://n.news.naver.com/mnews/article/015/0005371164",
      "lang": "ko",
      "summary": "NH투자증권이 SK스퀘어의 목표주가를 43% 낮췄다. 기업가치에서 가장 큰 비중을 차지하는 SK하이닉스 주가가 하락한 영향이다. 다만 주가 조정 폭이 과도한 데다 주주환원 확대에 따른 투자 매력이 커졌다는 판단에 투자의견 '매수'는 유지했다."
-    },
-    {
-     "title": "수도권 2% 성장할 때 비수도권 0.2%…코로나 이후 최대 격차",
-     "office": "경향신문",
-     "publishedAt": "2026-12-29T20:59:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/032/0003492048",
-     "lang": "ko",
-     "summary": "충북·울산 뺀 15개 시도 건설업 생산 급감…2000년 이후 최대 낙폭 11개 지역 정체·역성장…충북, 하이닉스 영향에 성장률 5.5% ‘최고’ 지난해 비수도권 경제성장률이 전년 대비 0.2%에 그치며 코로나19가 확산한 2020년 이후 최저치를. .."
     },
     {
      "title": "코스피｜반토막 난 하이닉스…증권가 \"280만 다시 간다\"",
@@ -276,6 +270,14 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHJ5MUFlaWVwMnFzeUlyaW9GNjFkS01lb1RjeVgtbk5nLVljQlRyS3dsRXRzT2lMZW8xcUI4T3FMZFpBMjVmRm1RWTR6ZTJkZ3JxRnNELVRaMGJ6Y2syNERscGlVTVpLN09qT0xSNklGZ3ktUmhDcVl6Slc4UmJzNXN4YmpRZlFNOXc?oc=5",
      "lang": "ko",
      "summary": "오늘 국내 증시는 간밤 미국의 쿠바 아바나항 군사시설 공습 소식과 연말 배당락일이라는 부담 요인에도 불구하고, 어제 대주주 양도소득세 회피성 매도에 나섰던 개인 투자자가 증권시장에서 5,429억 원 순매수로 복귀하면서 강하게 반등했습니다. 코스피는 전 거래일 대비…"
+    },
+    {
+     "title": "피에스케이, SK하이닉스와 577억2030만원 규모 반도체 제조장비 공급계약",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-29T17:44:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UUNmQWJwc0o3YzAtVGM4aGN3dzZuX0F5blJvSm1ZeVFzYi1Db3ZpVXB5RnM5WlJWM2w0NW1aTG93RnR4SS1TcWZpVDlOVGVLbDk3bXdVTEdzWGFQVnNkbE5wSHYxa1J2N2RLbU80RVBNNGhmU09JUkNiTQ?oc=5",
+     "lang": "ko",
+     "summary": "[디지털투데이 윤선훈 에디터] 반도체 전공정 장비 업체 피에스케이(319660)가 SK하이닉스와 577억2030만원 규모의 반도체 제조장비 판매·공급계약을 체결했다고 29일 공시했다. 계약금액은 최근 매출액 4572억1315만원 대비 12.62%에 해당하는 규모로 기재됐다. 확정 계약금액과 계약금액 총액은 모두 577억2030만원이며 부가세를 제외한 금액으로 명시됐다."
     }
    ]
   },
@@ -356,20 +358,19 @@
      "summary": "엔키화이트햇은 29일 코스닥 시장에서 장중 12만5,600원까지 거래된 뒤 오후에는 10만원대 중반으로 내려왔다. 29일 오후…"
     },
     {
+     "title": "씽크풀 : 23일, 외국인 코스닥에서 엔키화이트햇(+13.23%), 알테오젠(-0.11%) 등 순매수",
+     "office": "ThinkPool",
+     "publishedAt": "2026-12-29T13:31:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ic2dtdWRtdnFCdWFvMlUxS21FQ2w5SVdieEhZeUxPYm15N3pVS0o0MzZFbW1CdDVMT19FTVQ5cVlMZkV0LWlNRVpfZEVFZFFnM0pBTzlLeDBWc2ltdEhKY1BiaU1FOWZB?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[투데이's 특징주] 엔키화이트햇, AI 해킹 우려에 장 초반 ‘강세’",
      "office": "투데이코리아",
      "publishedAt": "2026-12-29T11:31:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zenEzV3NMcUw2ZDhUOUVZVTJxVWNHMkp0LXljZEU3QXdwYlFzd2JwR1hPb0RWUi11Mzgtb0JXcE5yd3hVa2U3SXRBT1I4VGJsLS03ckRDWTRvZWtyRDBhOXMxNEpZNVVLdmY2WW9Ea28?oc=5",
      "lang": "ko",
      "summary": "투데이코리아=김지훈 기자 | 해킹 등 사이버 보안 사고가 잇달아 발생하면서 엔키화이트햇이 장 초반 강세를 이어가고 있다. 29일 오전 11시 28분 현재…"
-    },
-    {
-     "title": "엔키화이트햇, 독일 해킹 콘퍼런스서 DJI 드론 보안 연구 공개",
-     "office": "바이라인네트워크",
-     "publishedAt": "2026-12-29T10:54:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92dy1mb3A2Q2FMLXZuSXJCdW04ZURYNFNwRXVxTk9lcmRxN2llVFo4R3FzcEhCQUlXNVc2LXNlcFNBYm9KYmRFSkNKWnNXOWc?oc=5",
-     "lang": "ko",
-     "summary": "엔키화이트햇(대표 이성권)은 독일 함부르크에서 열린 제40회 카오스 커뮤니케이션 콩그레스(40C3)에서 DJI 드론의 보안 구조를 분석한 연구 결과를 발표했다고 29일 밝혔다. 40C3는 독일 카오스 컴퓨터 클럽(CCC)이 주최하는 해킹 콘퍼런스다. 올해 행사는 지난 27일부터 30일까지 함부르크 메세에서 진행한다."
     }
    ]
   },
@@ -413,7 +414,7 @@
     {
      "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
      "office": "재경일보",
-     "publishedAt": "2026-12-29T16:15:02+09:00",
+     "publishedAt": "2026-12-29T15:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
      "lang": "ko"
     }
