@@ -376,3 +376,8 @@ sites_v93/
 test_v94.py
 shots_v94/
 sites_v94/
+
+# 💵 평균 매수환율 강조 · 📌 추이 다중 포인트 핀 · 🪙 PC 코인 줄 맞춤 검증 (2026-12-30, v95 · fxavg-v1 / trpin-v1 / coin-align-v1)
+test_v95.py
+shots_v95/
+sites_v95/
