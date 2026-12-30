@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:50:36+09:00",
+ "updatedAt": "2026-12-30T15:20:55+09:00",
  "count": 121,
  "dates": {
   "2026-07-14": {
@@ -42784,97 +42784,97 @@
    }
   },
   "2026-12-30": {
-   "fx": 1333.3,
+   "fx": 1332,
    "prices": {
     "삼성전자": {
      "code": "005930",
      "cur": "KRW",
-     "price": 175600
+     "price": 176900
     },
     "삼성전자우": {
      "code": "005935",
      "cur": "KRW",
-     "price": 145300
+     "price": 146100
     },
     "KODEX 반도체레버리지": {
      "code": "494310",
      "cur": "KRW",
-     "price": 29315
+     "price": 29765
     },
     "SK하이닉스": {
      "code": "000660",
      "cur": "KRW",
-     "price": 1117000
+     "price": 1131000
     },
     "TIGER 반도체TOP10레버리지": {
      "code": "488080",
      "cur": "KRW",
-     "price": 12850
+     "price": 13050
     },
     "ACE KRX금현물": {
      "code": "411060",
      "cur": "KRW",
-     "price": 21365
+     "price": 21340
     },
     "ACE 미국30년국채액티브": {
      "code": "476760",
      "cur": "KRW",
-     "price": 8340
+     "price": 8330
     },
     "TIGER 기술이전바이오": {
      "code": "0168K0",
      "cur": "KRW",
-     "price": 6105
+     "price": 6085
     },
     "TIGER 200건설": {
      "code": "139220",
      "cur": "KRW",
-     "price": 7225
+     "price": 7235
     },
     "KODEX 로봇액티브": {
      "code": "445290",
      "cur": "KRW",
-     "price": 30015
+     "price": 30045
     },
     "SOL AI반도체TOP2플러스": {
      "code": "0167A0",
      "cur": "KRW",
-     "price": 11750
+     "price": 11865
     },
     "KODEX 200커버드콜액티브": {
      "code": "0219E0",
      "cur": "KRW",
-     "price": 5625
+     "price": 5650
     },
     "삼성전기": {
      "code": "009150",
      "cur": "KRW",
-     "price": 880500
+     "price": 888000
     },
     "NVDA": {
      "code": "NVDA.O",
      "cur": "USD",
-     "price": 140.45
+     "price": 141.03
     },
     "AAPL": {
      "code": "AAPL.O",
      "cur": "USD",
-     "price": 343.29
+     "price": 343.44
     },
     "SOXL": {
      "code": "SOXL.K",
      "cur": "USD",
-     "price": 38.17
+     "price": 38.36
     },
     "SGOV": {
      "code": "SGOV.K",
      "cur": "USD",
-     "price": 100.43
+     "price": 100.4
     },
     "BOXX": {
      "code": "BOXX.K",
      "cur": "USD",
-     "price": 119.65
+     "price": 119.63
     },
     "실스크": {
      "code": "LAES.O",
@@ -42884,27 +42884,27 @@
     "KODEX 반도체": {
      "code": "091160",
      "cur": "KRW",
-     "price": 86520
+     "price": 87275
     },
     "RISE 삼성전자SK하이닉스채권혼합50": {
      "code": "0162Z0",
      "cur": "KRW",
-     "price": 11265
+     "price": 11320
     },
     "TIGER 반도체TOP10": {
      "code": "396500",
      "cur": "KRW",
-     "price": 24480
+     "price": 24690
     },
     "TLT": {
      "code": "TLT.O",
      "cur": "USD",
-     "price": 79.41
+     "price": 79.42
     },
     "엔키화이트햇": {
      "code": "0091L0",
      "cur": "KRW",
-     "price": 112600
+     "price": 115500
     },
     "제논": {
      "code": "0158J0",
