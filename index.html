@@ -145,7 +145,7 @@
   .sec>span{margin-left:auto}
   .sec .secright{margin-left:auto}
   .card{background:var(--card); border-radius:16px; margin:0 12px 10px; padding:13px 14px; box-shadow:0 1px 2px rgba(20,27,43,.05), 0 6px 16px -12px rgba(20,27,43,.18)}
-  /* ---------- 입력·예수금 탭: 종목·계좌 카드 사이 진한 구분선 (divider-v2) ---------- */
+  /* ---------- 보유·예수금 탭: 종목·계좌 카드 사이 진한 구분선 (divider-v2) ---------- */
   #holds-krw > .card, #holds-usd > .card, #accs-cash > .card{border:1px solid #d5dde9}
   #holds-krw > .card + .card, #holds-usd > .card + .card,
   #accs-cash > .card + .card{position:relative; margin-top:28px}
@@ -154,7 +154,7 @@
     content:""; position:absolute; left:0; right:0; top:-15px; height:2px;
     background:#1e293b; border-radius:2px;
   }
-  /* ---------- 입력 탭: 원화·달러 종목 전환 탭 (curtab-v1 · 2026-12-01 v60) ----------
+  /* ---------- 보유 탭: 원화·달러 종목 전환 탭 (curtab-v1 · 2026-12-01 v60) ----------
      원화 구역과 달러 구역을 한 화면에 위아래로 늘어놓지 않고, 예전처럼 통화 탭으로 나눠 본다.
      고른 탭의 구역만 보이고 다른 통화 구역은 hidden 으로 감춘다(칩·묶음·소계는 각 구역 안에서 그대로). */
   .ictabs{display:flex; gap:8px; margin:6px 12px 12px}
@@ -173,7 +173,7 @@
   .ictab.on .t .bd{background:rgba(255,255,255,.18); color:#fff}
   .ictab.on .n{color:#a9b8d6}
   .ictab:active{filter:brightness(.97)}
-  /* ---------- 입력 탭: 전체 보기에서 계좌별 종목 묶음 머리글 (acctgroup-v1 · 2026-12-01) ----------
+  /* ---------- 보유 탭: 전체 보기에서 계좌별 종목 묶음 머리글 (acctgroup-v1 · 2026-12-01) ----------
      메리츠증권·나무증권처럼 계좌가 여럿일 때 어디서 계좌가 바뀌는지 한눈에 보이게 한다. */
   .agrp{margin:18px 12px 8px; padding:8px 11px 9px 12px; border-radius:12px; background:#eef2f8;
     border:1px solid #dbe3ee; border-left:4px solid var(--navy); scroll-margin-top:var(--agrp-sm, 156px);
@@ -193,7 +193,7 @@
   .agrp .agrp-sub .sum{margin-left:auto; text-align:right; word-break:keep-all}
   .agrp .agrp-sub b{color:#5C354C; font-size:15.75px; margin-left:2px}
   .agrp .agrp-sub .won{color:#8b93a4; font-weight:600}
-  /* 입력·예수금 탭의 합계 줄 — 원화·달러를 한 카드 안에서 같이 본다 */
+  /* 보유·예수금 탭의 합계 줄 — 원화·달러를 한 카드 안에서 같이 본다 */
   .kv .cur-tag{display:inline-block; font-size:13.5px; font-weight:800; letter-spacing:.02em;
     padding:1px 5px; border-radius:5px; background:#eef1f6; color:#5b6577; margin-right:6px; vertical-align:1px}
   /* 예수금 탭: 한 계좌의 원화·달러 예수금을 위아래로 바로 넣는 칸 */
@@ -775,8 +775,8 @@
   .chead{display:flex; align-items:flex-start; gap:8px}
   .chead>div{flex:1 1 auto; min-width:0}
   .chead .px-btn{flex:0 0 auto; margin-top:3px}
-  #tab-coins .hero-num{font-size:29px; letter-spacing:-.03em; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  #tab-coins .hero-num em{font-size:17.25px}
+  #insec-coin .hero-num{font-size:29px; letter-spacing:-.03em; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  #insec-coin .hero-num em{font-size:17.25px}
   /* 김프 컴팩트 안내 상자 — 기준 환율·시세 출처·기준 시각을 두 줄로 */
   .ckimp{margin-top:10px; padding:8px 10px; background:#f8fafc; border:1px solid #eef1f6; border-radius:10px}
   .ckimp .k{display:flex; align-items:baseline; flex-wrap:wrap; gap:0 6px; font-size:15.75px; color:#5b6577; font-variant-numeric:tabular-nums}
@@ -820,7 +820,7 @@
   nav button i{font-style:normal; font-size:19px; line-height:1.15; filter:grayscale(1); opacity:.55}
   nav.nav8 button{padding:7px 0 8px; gap:2px; font-size:12.5px; letter-spacing:-.055em}
   nav.nav8 button i{font-size:17px}
-  /* 10개 탭 (v100 히트맵): 390px·360px 폭에서 10칸이 한 줄에 잘리지 않게 (nav-v13 · 2026-12-30) */
+  /* 9개 탭 (v103 코인 통합): 390px·360px 폭에서 9칸이 한 줄에 잘리지 않게 (nav-v13 · 2026-12-30) */
   nav.nav10 button{padding:7px 0 8px; gap:2px; font-size:11px; letter-spacing:-.07em}
   nav.nav10 button i{font-size:15.5px}
   nav button.on{color:var(--navy)}
@@ -1738,9 +1738,9 @@
     #w-cards > .wcard{margin:0; height:100%}
     #w-cards > .wcard.wucard, #w-cards > .card.empty{grid-column:1/-1}
 
-    /* ================= 🪙 코인 ================= */
-    #tab-coins .csum{grid-template-columns:repeat(4,1fr)}
-    #tab-coins .grid2{max-width:620px}
+    /* ================= 🪙 보유 · 코인 (v103 통합) ================= */
+    #insec-coin .csum{grid-template-columns:repeat(4,1fr)}
+    #insec-coin .grid2{max-width:620px}
     #c-cards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; align-items:stretch}
     #c-cards .ccard{border-bottom:0; border-left:1px solid var(--line); padding:2px 20px 4px}
     #c-cards .ccard:first-child{border-left:0; padding-left:0}
@@ -1813,7 +1813,7 @@
       box-shadow:0 2px 10px rgba(15,23,42,.055), 0 1px 2px rgba(15,23,42,.03);
       padding:18px 20px;
     }
-    /* 입력·예수금 카드 사이 두꺼운 구분선은 PC 에서는 카드 간격·테두리로 대신한다 */
+    /* 보유·예수금 카드 사이 두꺼운 구분선은 PC 에서는 카드 간격·테두리로 대신한다 */
     #holds-krw > .card + .card, #holds-usd > .card + .card, #accs-cash > .card + .card{margin-top:0}
     #holds-krw > .card + .card::before, #holds-usd > .card + .card::before, #accs-cash > .card + .card::before{display:none}
     #holds-krw > .card, #holds-usd > .card, #accs-cash > .card{border-color:#d5deea}
@@ -1887,7 +1887,7 @@
        1024px 이상 PC 전용. 모바일(<=1023px)은 한 픽셀도 건드리지 않는다. 📷 캡처 무대(.cap-stage)에도 같은 규칙을 쓴다.
        · 캔버스(본문·캡처 무대) #dbe3ef ↔ 순백 블록(#fff) · 1.5px #bcc9db 테두리 · 입체 그림자 · 14px 둥근 모서리
        · 블록 1개 = 박스 1개: 셀(.mkcell/.smcell/.bkcell/.wcell)이 외곽 카드, 그 안의 .sec 는 상단 틴트 헤더 바
-       · .sec + .card 가 형제인 탭(입력·예수금·종목·코인·추이)은 헤더 바 + 본문 박스를 이어 붙여 같은 모양으로 통일
+       · .sec + .card 가 형제인 탭(보유·예수금·종목·코인·추이)은 헤더 바 + 본문 박스를 이어 붙여 같은 모양으로 통일
        · 블록 간격 22px · 서브 타일 1px 테두리 · 계좌별 요약/비교는 여유 있는 미니 카드로 구획 */
     body{background:#dbe3ef}
     .cap-stage{background:#dbe3ef !important}
@@ -1964,24 +1964,30 @@
     :is(#main, .cap-stage) #w-cards > .wcard{margin:0}
 
     /* ===== 3) 래퍼 없는 탭 — .sec 를 헤더 바로 만들어 아래 .card 와 이어 붙인다 ===== */
-    :is(#main, .cap-stage) .tab > .sec{
+    :is(#main, .cap-stage) .tab > .sec,
+    :is(#main, .cap-stage) #insec-coin > .sec{
       margin:26px 0 0; padding:12px 18px; min-height:48px; box-sizing:border-box;
       display:flex; align-items:center; justify-content:space-between; flex-wrap:nowrap; gap:8px 10px;
       background:#f1f5fb; border:1.5px solid #bcc9db; border-bottom:1px solid #d5dfed;
       border-radius:14px 14px 0 0;
       font-size:14.5px; font-weight:800; letter-spacing:.005em; color:#162447; line-height:1.35;
     }
-    :is(#main, .cap-stage) .tab > .sec:first-child{margin-top:0}
+    :is(#main, .cap-stage) .tab > .sec:first-child,
+    :is(#main, .cap-stage) #insec-coin > .sec:first-child{margin-top:0}
     :is(#main, .cap-stage) .tab > .sec > span:not(.secright):not(.tr-sright):not(#w-sec2-lbl),
-    :is(#main, .cap-stage) .tab > .sec .secright > span{
+    :is(#main, .cap-stage) #insec-coin > .sec > span:not(.secright):not(.tr-sright),
+    :is(#main, .cap-stage) .tab > .sec .secright > span,
+    :is(#main, .cap-stage) #insec-coin > .sec .secright > span{
       margin-left:auto; flex:0 1 auto; min-width:0; padding:3px 11px; border-radius:999px;
       background:#fff; border:1px solid #d2dcec; color:#4a5a73;
       font-size:12.5px; font-weight:700; line-height:1.45; text-align:right; word-break:keep-all;
     }
     :is(#main, .cap-stage) #w-sec2-lbl{font-size:inherit; font-weight:inherit; color:inherit}
-    :is(#main, .cap-stage) .tab > .sec .secright{gap:8px}
+    :is(#main, .cap-stage) .tab > .sec .secright,
+    :is(#main, .cap-stage) #insec-coin > .sec .secright{gap:8px}
     :is(#main, .cap-stage) .tab > .sec .tr-sright{gap:8px}
-    :is(#main, .cap-stage) .tab > .sec + .card{
+    :is(#main, .cap-stage) .tab > .sec + .card,
+    :is(#main, .cap-stage) #insec-coin > .sec + .card{
       margin:0; border-top:0; border-radius:0 0 14px 14px;
     }
     :is(#main, .cap-stage) .tab > .sec + .note{
@@ -2063,6 +2069,7 @@
 
     /* --- 탭 맨 아래 안내문 --- */
     :is(#main, .cap-stage) .tab > .hint,
+    :is(#main, .cap-stage) #insec-coin > .hint,
     :is(#main, .cap-stage) .pane > .hint{margin:2px 2px 0 !important; padding:0 4px; font-size:13px; line-height:1.6; color:#56657e}
 
     /* --- 버튼·입력 호버 디테일 (v89 유지 + 캡처 무대 포함) --- */
@@ -2260,7 +2267,16 @@
     box-shadow:0 6px 14px -10px rgba(92,53,76,.75)}
   .ictab .t .bd{background:#FDE7F0; color:#C2335F}
   .ictab.usd .t .bd{background:#fbf3dc; color:#8a6c12}
+  .ictab.coin .t .bd{background:#E7F1FD; color:#3E6FA6}
+  .ictab.coin.on .t .bd{background:rgba(255,255,255,.18); color:#fff}
   .ictab.on .n{color:#EAD2DF}
+  /* v103: 보유 탭 서브탭이 3개(원화·달러·코인) — 390px·360px 폭에서도 한 줄에 잘리지 않게 */
+  @media (max-width:430px){
+    .ictab{padding:8px 8px 9px}
+    .ictab .t{font-size:15px; gap:4px}
+    .ictab .t .bd{font-size:12px; padding:2px 5px}
+    .ictab .n{font-size:13px}
+  }
   .toast{background:rgba(92,53,76,.94)}
   .pk-bd{background:rgba(92,53,76,.45)}
   .pk-panel{box-shadow:0 -14px 32px -18px rgba(92,53,76,.7)}
@@ -2380,11 +2396,14 @@
     :is(#main, .cap-stage) .wcell > .sec > span{
       background:#fff; border:1px solid #F2D2E0; color:#8C5F75;
     }
-    :is(#main, .cap-stage) .tab > .sec{
+    :is(#main, .cap-stage) .tab > .sec,
+    :is(#main, .cap-stage) #insec-coin > .sec{
       background:#FDEFF5; border:1.5px solid #F2D6E3; border-bottom:1px solid #F6D6E3; color:#5C354C;
     }
     :is(#main, .cap-stage) .tab > .sec > span:not(.secright):not(.tr-sright):not(#w-sec2-lbl),
-    :is(#main, .cap-stage) .tab > .sec .secright > span{
+    :is(#main, .cap-stage) #insec-coin > .sec > span:not(.secright):not(.tr-sright),
+    :is(#main, .cap-stage) .tab > .sec .secright > span,
+    :is(#main, .cap-stage) #insec-coin > .sec .secright > span{
       background:#fff; border:1px solid #F2D2E0; color:#8C5F75;
     }
     :is(#main, .cap-stage) .tab > .sec + .note{border:0; border-top:0; border-left:1.5px solid #F2D6E3; border-radius:0 0 14px 14px}
@@ -2434,6 +2453,7 @@
     :is(#main, .cap-stage) #stocks .wrow{border-bottom-color:#F5E0EA}
     :is(#main, .cap-stage) #tab-backup .lk-row{border-bottom-color:#F5E0EA}
     :is(#main, .cap-stage) .tab > .hint,
+    :is(#main, .cap-stage) #insec-coin > .hint,
     :is(#main, .cap-stage) .pane > .hint{color:#8C6B7C}
     :is(#main, .cap-stage) .btn:hover, :is(#main, .cap-stage) .px-btn:hover, :is(#main, .cap-stage) .mk-btn:hover,
     :is(#main, .cap-stage) .cmpall:hover, :is(#main, .cap-stage) .tr-add:hover, :is(#main, .cap-stage) .agrp-add:hover{
@@ -3372,8 +3392,8 @@
     </div>
   </section>
 
-  <!-- ============ 입력 (원화·달러 종목) ============ -->
-  <section class="tab" id="tab-input">
+  <!-- ============ 보유 (v103 — 입력 → 보유 · 원화/달러 종목 + 코인 통합) ============ -->
+  <section class="tab" id="tab-input" aria-label="보유">
     <div class="sec">기준일 · 자산 합계 <span class="secright"><button class="px-btn" type="button" data-prices="1">🔄 종가 새로고침</button><span id="k-share">0.0%</span></span></div>
     <div class="card">
       <label class="f"><span>평가 기준일</span><input class="t txt" id="in-date" type="date"></label>
@@ -3381,19 +3401,24 @@
         <div><span><i class="cur-tag" style="background:#e8f0ff;color:#2f56c8">KRW</i>원화 주식</span><b id="k-stock">0원</b></div>
         <div><span><i class="cur-tag" style="background:#fbf3dc;color:#8a6c12">USD</i>달러 주식</span><b id="u-stock">$0.00</b><em id="u-stockkrw">0원</em></div>
         <div class="full"><span>주식 합계 (원화 환산)</span><b id="i-stockall">0원</b></div>
+        <div class="full"><span><i class="cur-tag" style="background:#E7F1FD;color:#3E6FA6">COIN</i>코인 (평가액 + 예수금)</span><b id="i-coinall">0원</b></div>
       </div>
-      <p class="hint" id="in-hint">종목명이나 <b>티커(예: 005930)</b>를 넣고 <b>💾 저장하기</b>를 누르면 종목마다 <b>최신 현재가</b>로 맞춰 저장합니다. 아래 <b>원화 종목 / 달러 종목</b> 탭을 골라 그 통화 종목을 넣고, 예수금은 <b>💵 예수금 탭</b>에서 넣습니다.</p>
+      <p class="hint" id="in-hint">종목명이나 <b>티커(예: 005930)</b>를 넣고 <b>💾 저장하기</b>를 누르면 종목마다 <b>최신 현재가</b>로 맞춰 저장합니다. 아래 <b>원화 / 달러 / 코인</b> 탭을 골라 그 구역의 보유를 넣고, 예수금은 <b>💵 예수금 탭</b>에서 넣습니다.</p>
     </div>
 
-    <!-- 원화·달러 종목 전환 탭 (curtab-v1 · v60) — 고른 통화의 구역만 보인다 -->
-    <div class="ictabs" id="input-curtabs" role="tablist" aria-label="입력 통화">
-      <button type="button" class="ictab on" data-ictab="KRW" role="tab" aria-selected="true">
-        <span class="t"><i class="bd">KRW</i>원화 종목</span>
+    <!-- 보유 구역 전환 탭 (curtab-v1 · v60 → v103: 코인 추가 — 원화·달러·코인 3구역 중 고른 구역만 보인다) -->
+    <div class="ictabs" id="input-curtabs" role="tablist" aria-label="보유 통화·코인">
+      <button type="button" class="ictab on" data-ictab="KRW" role="tab" aria-selected="true" aria-controls="insec-krw">
+        <span class="t"><i class="bd">KRW</i>원화</span>
         <span class="n" id="k-holdn">0건</span>
       </button>
-      <button type="button" class="ictab usd" data-ictab="USD" role="tab" aria-selected="false">
-        <span class="t"><i class="bd">USD</i>달러 종목</span>
+      <button type="button" class="ictab usd" data-ictab="USD" role="tab" aria-selected="false" aria-controls="insec-usd">
+        <span class="t"><i class="bd">USD</i>달러</span>
         <span class="n" id="u-holdn">0건</span>
+      </button>
+      <button type="button" class="ictab coin" data-ictab="COIN" role="tab" aria-selected="false" aria-controls="insec-coin">
+        <span class="t"><i class="bd">COIN</i>코인</span>
+        <span class="n" id="c-tabn">3종</span>
       </button>
     </div>
 
@@ -3411,6 +3436,39 @@
       </div>
       <div id="holds-usd"></div>
       <button class="addbtn" id="addh-usd" type="button">＋ 달러 종목 추가</button>
+    </div>
+
+    <!-- v103: 코인 탭을 보유 탭 안으로 통합 — ictab 코인 선택 시에만 보인다 (coins-v2 그대로) -->
+    <div class="insec" id="insec-coin" hidden>
+      <div class="sec">코인 자산 <span id="c-stat">업비트 원화 기준</span></div>
+      <div class="card">
+        <div class="chead">
+          <div>
+            <div class="hero-num" id="c-total">0<em>원</em></div>
+            <div class="hero-pnl" id="c-pnl"><span>0원</span><span class="chiprate">0.0%</span><span class="flat">평가손익</span></div>
+          </div>
+          <button class="px-btn sm" type="button" id="c-refresh">🔄 새로고침</button>
+        </div>
+        <div class="csum">
+          <div><span>코인 평가액</span><b id="c-eval">0원</b><em id="c-evaln">0종 보유</em></div>
+          <div><span>코인 예수금</span><b id="c-cash">0원</b><em>원화 대기금</em></div>
+          <div><span>총 매입금액</span><b id="c-cost">0원</b><em id="c-costn">매입단가 입력분</em></div>
+          <div><span>총자산에 더해짐</span><b id="c-sum">0원</b><em id="c-sumpct">총자산의 0.0%</em></div>
+        </div>
+        <div class="grid2" style="margin-top:10px">
+          <label class="f"><span>코인 예수금 <u>원</u></span><input class="t" id="c-cash-in" inputmode="numeric" placeholder="0"></label>
+          <label class="f"><span>기준 환율 <u>₩/$</u></span><input class="t" id="c-fx-in" value="—" readonly tabindex="-1" style="background:#f2f4f8;color:#5b6577"></label>
+        </div>
+        <div class="ckimp">
+          <div class="k"><span>김프</span><b id="c-kimp-btc">—</b><span class="sep">·</span><span>3종 평균</span><b id="c-kimp-avg">—</b></div>
+          <div class="src"><span id="c-kimpwhen">—</span> · <span id="c-src">—</span></div>
+          <div class="src">김프 = 업비트 원화가 ÷ (해외 USDT가 × <span id="c-kimpfx">기준 환율</span>) − 1</div>
+        </div>
+      </div>
+
+      <div class="sec">BTC · ETH · SOL <span id="c-holdn">3종 전용</span></div>
+      <div class="card" id="c-cards"></div>
+      <p class="hint" style="margin:0 16px 18px">코인은 <b>비트코인(BTC) · 이더리움(ETH) · 솔라나(SOL)</b> 세 종만 모읍니다. 카드마다 시세와 내 적립 현황을 함께 보고 수량·매입단가를 바로 넣습니다. 수량·매입단가·예수금은 이 폰에만 저장되고 <b>💾 저장하기</b>를 눌렀을 때만 남습니다(그때 요약·추이 총자산과 그날 기록에 합산).</p>
     </div>
     <div style="height:6px"></div>
   </section>
@@ -3432,7 +3490,7 @@
         <div class="fxline" id="in-fxline">기준(매입) 환율을 넣으면 환차익을 계산합니다</div>
       </div>
       <div class="fxsrc" id="in-fxsrc"><i></i>환율 출처 확인 중…</div>
-      <div class="fxhint" id="in-fxbase-hint">기준(매입) 환율은 <b>미입력 USD 종목과 달러 예수금</b>에 기본 적용됩니다. 종목별 환율은 <b>입력 탭 USD 종목</b> 카드에서 따로 넣을 수 있습니다.</div>
+      <div class="fxhint" id="in-fxbase-hint">기준(매입) 환율은 <b>미입력 USD 종목과 달러 예수금</b>에 기본 적용됩니다. 종목별 환율은 <b>보유 탭의 달러 구역</b> 카드에서 따로 넣을 수 있습니다.</div>
       </div>
       <div class="ct-r">
       <div class="kv" style="margin-top:10px">
@@ -3554,39 +3612,6 @@
     </div>
     <div id="w-cards"></div>
     <p class="hint" style="margin:0 16px 18px">관심종목 목록은 이 폰(브라우저)에만 저장됩니다. 뉴스는 네이버 증권과 구글 뉴스의 공개 결과를 <b>news.json</b>으로, 전자공시는 국내(KRX·KOSCOM)를 네이버 증권에서 미국(SEC EDGAR)을 SEC 공시에서 <b>disclosures.json</b>으로, 60일 일봉 차트(5·20일선)는 네이버 증권 일별 시세를 <b>candles.json</b>으로 모아 둡니다. 앱에서 새로 추가한 종목은 다음 자동 수집(시세 갱신) 때부터 붙습니다. <b>안 읽은 기사·공시</b>는 로즈 배경·NEW 태그로 선명하게, <b>읽은 기사·공시</b>는 옅은 회색으로 보이며, 상단 <b>안 읽음 N건</b>과 하단 <b>관심</b> 탭 숫자 배지, <b>안 읽음</b> 필터로 모든 종목의 안 읽은 뉴스만 모아 볼 수 있습니다. 기사·공시를 열거나 <b>모두 읽음</b>을 누르면 읽음으로 바뀌고, 안 읽은 공시가 있는 종목은 카드의 <b>공시</b> 버튼에 작은 숫자로 표시됩니다. <b>뉴스 기사</b>를 누르면 광고 많은 언론사 페이지로 바로 나가지 않고 <b>핵심 요약</b> 팝업이 먼저 열리며, 팝업 아래 <b>원문 보기 ↗</b>로 언론사 원문을 엽니다. 요약은 언론사가 공개한 기사 정보에서 2~3문장만 짧게 정리합니다 — <b>전문은 저장하지 않습니다</b>. 제목 오른쪽 <b>✕</b>로 그 기사만 지우거나, 헤더 <b>☐ 선택 삭제</b>로 제목을 눌러 여러 기사를 골라 한 번에 지울 수 있고, 지운 뉴스는 <b>↩ 삭제 복원</b>으로 되돌릴 수 있습니다. <b>발행 48시간이 지난 뉴스는 자동으로 지워집니다.</b> 읽은 기록·삭제 기록은 이 폰에만 저장됩니다.</p>
-  </section>
-
-  <!-- ============ 코인 (coins-v2) — BTC·ETH·SOL 3종 전용. 보유 수량·매입단가·예수금은 이 폰에만 ============ -->
-  <section class="tab" id="tab-coins">
-    <div class="sec">코인 자산 <span id="c-stat">업비트 원화 기준</span></div>
-    <div class="card">
-      <div class="chead">
-        <div>
-          <div class="hero-num" id="c-total">0<em>원</em></div>
-          <div class="hero-pnl" id="c-pnl"><span>0원</span><span class="chiprate">0.0%</span><span class="flat">평가손익</span></div>
-        </div>
-        <button class="px-btn sm" type="button" id="c-refresh">🔄 새로고침</button>
-      </div>
-      <div class="csum">
-        <div><span>코인 평가액</span><b id="c-eval">0원</b><em id="c-evaln">0종 보유</em></div>
-        <div><span>코인 예수금</span><b id="c-cash">0원</b><em>원화 대기금</em></div>
-        <div><span>총 매입금액</span><b id="c-cost">0원</b><em id="c-costn">매입단가 입력분</em></div>
-        <div><span>총자산에 더해짐</span><b id="c-sum">0원</b><em id="c-sumpct">총자산의 0.0%</em></div>
-      </div>
-      <div class="grid2" style="margin-top:10px">
-        <label class="f"><span>코인 예수금 <u>원</u></span><input class="t" id="c-cash-in" inputmode="numeric" placeholder="0"></label>
-        <label class="f"><span>기준 환율 <u>₩/$</u></span><input class="t" id="c-fx-in" value="—" readonly tabindex="-1" style="background:#f2f4f8;color:#5b6577"></label>
-      </div>
-      <div class="ckimp">
-        <div class="k"><span>김프</span><b id="c-kimp-btc">—</b><span class="sep">·</span><span>3종 평균</span><b id="c-kimp-avg">—</b></div>
-        <div class="src"><span id="c-kimpwhen">—</span> · <span id="c-src">—</span></div>
-        <div class="src">김프 = 업비트 원화가 ÷ (해외 USDT가 × <span id="c-kimpfx">기준 환율</span>) − 1</div>
-      </div>
-    </div>
-
-    <div class="sec">BTC · ETH · SOL <span id="c-holdn">3종 전용</span></div>
-    <div class="card" id="c-cards"></div>
-    <p class="hint" style="margin:0 16px 18px">코인은 <b>비트코인(BTC) · 이더리움(ETH) · 솔라나(SOL)</b> 세 종만 모읍니다. 카드마다 시세와 내 적립 현황을 함께 보고 수량·매입단가를 바로 넣습니다. 수량·매입단가·예수금은 이 폰에만 저장되고 <b>💾 저장하기</b>를 눌렀을 때만 남습니다(그때 요약·추이 총자산과 그날 기록에 합산).</p>
   </section>
 
   <!-- ============ 추이 ============ -->
@@ -3754,7 +3779,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-30 · 가뛰삶 — 🌸 봄꽃 파스텔 테마·손글씨 배지·옵션/달러선물 삭제 (v102)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-30 · 가뛰삶 — 입력→보유 탭 변경·코인 탭 통합 (v103)</span></div>
     </div>
     </div>
 
@@ -3784,14 +3809,13 @@
   <button class="on" data-tab="market"><i>🌐</i>시장</button>
   <button data-tab="heatmap"><i>🗺</i>히트맵</button>
   <button data-tab="summary"><i>📊</i>요약</button>
-  <button data-tab="input"><i>✏️</i>입력</button>
+  <button data-tab="input"><i>💼</i>보유</button>
   <button data-tab="cash"><i>💵</i>예수금</button>
   <button data-tab="stocks"><i>📈</i>종목</button>
   <button data-tab="watch"><i>⭐</i>관심<span class="navbadge" id="nav-news-badge" aria-label="새 뉴스" style="display:none"></span></button>
-  <button data-tab="coins"><i>🪙</i>코인</button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v102" role="note" aria-label="가뛰삶 앱 버전 v102"><span>버전</span><b>v102</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v103" role="note" aria-label="가뛰삶 앱 버전 v103"><span>버전</span><b>v103</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -4362,7 +4386,7 @@ function setViewing(date){
     var t = document.getElementById('vb-text');
     if(t) t.innerHTML = '📅 ' + date + ' 기록<span class="vb-sub">고쳐서 저장할 수 있습니다</span>';
   }
-  /* 입력 탭 안내도 그 날짜 기록용으로 바꾼다 — 과거 저장은 오늘 시세로 덮어쓰지 않는다 (edit-past-v1) */
+  /* 보유 탭 안내도 그 날짜 기록용으로 바꾼다 — 과거 저장은 오늘 시세로 덮어쓰지 않는다 (edit-past-v1) */
   var h = document.getElementById('in-hint');
   if(h){
     if(inHintHtml == null) inHintHtml = h.innerHTML;
@@ -5531,7 +5555,7 @@ function trXTicks(series, range, L, iw, fontOpt){
 }
 function trendChart(series, range){
   if(!series.length){
-    return '<div class="tr-empty">아직 저장된 기록이 없습니다.<br>입력·예수금 탭에서 <b>💾 저장하기</b>를 누르면 그날 기록이 여기에 쌓입니다.</div>';
+    return '<div class="tr-empty">아직 저장된 기록이 없습니다.<br>보유·예수금 탭에서 <b>💾 저장하기</b>를 누르면 그날 기록이 여기에 쌓입니다.</div>';
   }
   /* 켜진 요소만 그린다 — 꺼진 요소의 선·점은 아예 빠진다 (trend-toggle-v1) */
   var showT = trOn('total'), showP = trOn('principal'), showK = trOn('kospi'), showN = trOn('ndx');
@@ -5898,7 +5922,7 @@ function renderTrendList(rows){
 }
 
 /* ---------- 저장 바: 수동 저장 (manual-save-v1) ----------
-   · 입력·예수금 탭에서 값을 바꾸면 state(메모리)만 바뀐다 — 요약·종목 탭에서 바로 보인다.
+   · 보유·예수금 탭에서 값을 바꾸면 state(메모리)만 바뀐다 — 요약·종목 탭에서 바로 보인다.
    · localStorage 에는 💾 저장하기 를 눌렀을 때만 쓴다.
    · 마지막 저장 내용과 달라졌으면 dirty = true → 저장 바에 '저장 안 된 변경 있음' 표시 + ↩️ 되돌리기 활성. */
 function markChanged(){
@@ -5934,12 +5958,12 @@ function renderSavebar(){
     stamp.innerHTML = '마지막 저장<b>' + (lastSaved ? clockOf(lastSaved) : '—') + '</b>';
   }
 }
-/* 저장 바를 보일지 정한다: 입력·예수금 탭이면 늘, 다른 탭에서는 저장 안 된 변경이 있을 때만. */
+/* 저장 바를 보일지 정한다: 보유·예수금 탭이면 늘, 다른 탭에서는 저장 안 된 변경이 있을 때만. */
 var barShown = null, barDirty = null;
 function syncBar(){
   var bar = document.getElementById('savebar');
   if(!bar) return;
-  var want = viewingDate ? (activeTab !== 'market') : (activeTab === 'input' || activeTab === 'cash' || activeTab === 'coins' || dirty);
+  var want = viewingDate ? (activeTab !== 'market') : (activeTab === 'input' || activeTab === 'cash' || dirty);   /* v103: 보유 탭은 코인 구역 포함 늘 저장 바 */
   if(bar.classList.contains('on') !== want) bar.classList.toggle('on', want);
   if(want !== barShown || dirty !== barDirty){ barShown = want; barDirty = dirty; fitFrame(); }
 }
@@ -6033,7 +6057,7 @@ function saveNow(){
         /* 이미 알린 종목만 남아 있었다 — 카드 안내만으로 충분하다 */
         toast('저장되었습니다 ✓ — 미등록 ' + missed.length + '종목은 현재가 0입니다', 3000, 'warn');
       }else if(mism.length){
-        toast('달러·원화 통화가 다른 종목이에요 — 입력 탭의 그 통화 구역에서 넣어 주세요' + (changed ? ' (최신 현재가 ' + changed + '종목 반영)' : ''), 4200, 'warn');
+        toast('달러·원화 통화가 다른 종목이에요 — 보유 탭의 그 통화 구역에서 넣어 주세요' + (changed ? ' (최신 현재가 ' + changed + '종목 반영)' : ''), 4200, 'warn');
       }else if(changed){
         /* 직접 넣은 미등록·통화불일치 가격은 조용히 지키고, 확인 문구만 짧게 */
         toast(head + '저장되었습니다 ✓', 3000);
@@ -6331,7 +6355,7 @@ function renderFxGain(m){
     }
   }
 }
-/* ---------- 입력 탭 USD 종목 카드: 종목별 매수 환율 한 줄 (buyfx-v1 · v93) ---------- */
+/* ---------- 보유 탭 USD 종목 카드: 종목별 매수 환율 한 줄 (buyfx-v1 · v93) ---------- */
 function buyFxPlaceholder(fxBase){
   return (fxBase != null && num(fxBase) > 0) ? ('기준 대체: ' + fmtFx(fxBase)) : '예: 1,350.00';
 }
@@ -6747,7 +6771,7 @@ function renderSummaryCmp(m){
 /* ---------- 요약 ---------- */
 /* 업비트(코인) 계좌 한 행 — 주식 계좌 행(.acc-row)과 같은 모양으로 '계좌별 요약' 끝에 붙인다 (upbit-acct-v1 · v66)
    코인 보유·예수금이 0원이어도 항상 보여 준다(사용자가 추가를 직접 요청).
-   m.accounts·m.subs 는 건드리지 않고 요약 탭 표시에만 더한다 — 입력·예수금 탭 계좌 목록에 '업비트'가 끼지 않게. */
+   m.accounts·m.subs 는 건드리지 않고 요약 탭 표시에만 더한다 — 보유·예수금 탭 계좌 목록에 '업비트'가 끼지 않게. */
 function upbitAccRow(m){
   var sub = pct(m.totalAssets ? m.coinAll / m.totalAssets : 0) + ' · 예수금 ' + pct(m.coinAll ? m.coinCash / m.coinAll : 0);
   var pnl = m.coin.hasCost
@@ -6806,7 +6830,7 @@ function renderSummary(m){
   renderSummaryCmp(m);   /* 계좌별 전날 비교 (cmp-v1 · v64) */
 }
 
-/* ---------- 입력·예수금: 상단 합계 ---------- */
+/* ---------- 보유·예수금: 상단 합계 ---------- */
 function renderCurSummary(cur, m){
   m = m || compute();
   if(cur === 'KRW'){
@@ -6820,7 +6844,8 @@ function renderCurSummary(cur, m){
     setTxt('u-cashkrw', won(m.cashUsd * m.fx));
     setTxt('u-fxlabel', '1$ = ' + fmtFx(m.fx) + '원');
   }
-  setTxt('i-stockall', won(m.stockSum));      /* 입력 탭: 원화·달러 주식 합계 */
+  setTxt('i-stockall', won(m.stockSum));      /* 보유 탭: 원화·달러 주식 합계 */
+  setTxt('i-coinall', won(m.coinAll));        /* 보유 탭: 코인 합계 (v103) */
   setTxt('i-cashtotal', won(m.cashAll));      /* 예수금 탭: 원화·달러 예수금 합계 */
 }
 
@@ -7034,7 +7059,7 @@ function renderAccTotals(m){
   });
 }
 
-/* ---------- 입력·예수금: 계좌 ---------- */
+/* ---------- 보유·예수금: 계좌 ---------- */
 /* acc-add-v1: 계좌 추가·이름/구분 수정·삭제 — 예수금 탭 한 곳에서 */
 var accEdit = null;          /* 이름·구분을 고치는 중인 계좌 이름 (없으면 null) */
 function accHoldCount(name, cur){
@@ -7082,13 +7107,19 @@ function renderAccs(m){
     return '<div class="card" data-acc="' + esc(a.name) + '">' + head + money + '</div>';
   }).join('');
 }
-/* 입력 탭: 원화·달러 종목 전환 탭 (curtab-v1 · 2026-12-01 v60)
-   · 한 화면에 두 통화를 위아래로 늘어놓지 않고, 예전처럼 통화 탭으로 나눠 본다.
-   · 고른 탭의 구역(insec-*)만 보이고 다른 쪽은 hidden 으로 감춘다.
+/* 보유 탭: 원화·달러·코인 구역 전환 탭 (curtab-v1 · 2026-12-01 v60 → v103: 코인 통합)
+   · 한 화면에 세 구역을 위아래로 늘어놓지 않고, 구역 탭으로 나눠 본다.
+   · 고른 탭의 구역(insec-*)만 보이고 다른 구역은 hidden 으로 감춘다.
    · 고른 탭은 이 화면에서만 기억한다(자산 데이터·localStorage 에는 저장하지 않음). */
-var inputCurTab = 'KRW';
+var inputCurTab = 'KRW';   /* 'KRW' | 'USD' | 'COIN' */
+function normInputCurTab(cur){
+  cur = String(cur == null ? '' : cur).toUpperCase();
+  if(cur === 'USD') return 'USD';
+  if(cur === 'COIN' || cur === 'COINS') return 'COIN';
+  return 'KRW';
+}
 function setInputCurTab(cur, opts){
-  inputCurTab = (cur === 'USD') ? 'USD' : 'KRW';
+  inputCurTab = normInputCurTab(cur);
   var bar = document.getElementById('input-curtabs');
   if(bar){
     Array.prototype.forEach.call(bar.querySelectorAll('.ictab'), function(b){
@@ -7097,11 +7128,16 @@ function setInputCurTab(cur, opts){
       b.setAttribute('aria-selected', on ? 'true' : 'false');
     });
   }
-  var k = document.getElementById('insec-krw'), u = document.getElementById('insec-usd');
-  if(k) k.hidden = (inputCurTab !== 'KRW');
-  if(u) u.hidden = (inputCurTab !== 'USD');
-  saveTabSession();   /* 원화/달러 선택도 새로고침 뒤에 그대로 (v60) */
-  if(!(opts && opts.silent)){ renderChips(inputCurTab); renderHolds(inputCurTab); updateInputCalcs(); }
+  var insecs = { KRW:'insec-krw', USD:'insec-usd', COIN:'insec-coin' };
+  Object.keys(insecs).forEach(function(k){
+    var el = document.getElementById(insecs[k]);
+    if(el) el.hidden = (inputCurTab !== k);
+  });
+  saveTabSession();   /* 원화/달러/코인 선택도 새로고침 뒤에 그대로 (v60 → v103) */
+  if(!(opts && opts.silent)){
+    if(inputCurTab === 'COIN'){ coinMaybeLoad(); }   /* 코인 구역: 카드 그리고 실시간 시세 */
+    else { renderChips(inputCurTab); renderHolds(inputCurTab); updateInputCalcs(); }
+  }
 }
 /* 통화 탭을 바꿀 때 그 구역 처음이 화면에 오게 — 이미 위에 있으면 스크롤하지 않는다 */
 function showInputCurTop(){
@@ -7113,15 +7149,16 @@ function showInputCurTop(){
   var y = r.top + window.pageYOffset - ((hd ? hd.offsetHeight : 0) + 8);
   try{ window.scrollTo({top: y, behavior:'smooth'}); }catch(e){ window.scrollTo(0, y); }
 }
-/* 입력 탭 전체를 다시 그린다 — 원화·달러 두 구역을 함께 */
+/* 보유 탭 전체를 다시 그린다 — 원화·달러 두 구역(+고른 코인 구역)을 함께 */
 function renderInputTab(m){
   m = m || compute();
-  setInputCurTab(inputCurTab, {silent:true});   /* 고른 통화 탭의 구역만 보이게 (v60) */
+  setInputCurTab(inputCurTab, {silent:true});   /* 고른 구역만 보이게 (v60 → v103) */
   renderChips('KRW'); renderHolds('KRW');
   renderChips('USD'); renderHolds('USD');
   renderCurSummary('KRW', m);
   renderCurSummary('USD', m);
   updateInputCalcs(m);
+  if(inputCurTab === 'COIN') renderCoins(m);
 }
 /* 예수금 탭 전체를 다시 그린다 */
 function renderCashTab(m){
@@ -7174,7 +7211,7 @@ function renderHoldings(m){
     : (m.stocks.length + '종목 · 주식 ' + won(m.stockSum)));
   var box = document.getElementById('stocks');
   if(!items.length){
-    box.innerHTML = '<div style="text-align:center;color:#8b93a4;font-size:16px;line-height:1.55;padding:18px 0">보유 종목이 없습니다.<br>입력 탭에서 종목을 넣으면 여기에 보유 내역과 비중이 나옵니다.</div>';
+    box.innerHTML = '<div style="text-align:center;color:#8b93a4;font-size:16px;line-height:1.55;padding:18px 0">보유 종목이 없습니다.<br>보유 탭에서 종목을 넣으면 여기에 보유 내역과 비중이 나옵니다.</div>';
   }else{
     /* 같은 종목의 계좌별 수량·매입단가 — compute() 의 종목 묶음 키(이름|통화)와 같게 묶는다 */
     var byAcct = {};
@@ -7299,7 +7336,7 @@ function coinWrowHtml(r, rank, total, coinEval){
    · 관심종목 목록(최대 20개 · v96)은 이 폰 localStorage['asset_tracker_watch_v1'] 에만 저장한다.
      저장소(news_watchlist.json)와 뉴스(news.json)·전자공시(disclosures.json)·일봉(candles.json) 파일에는
      종목명·티커·시장·공개 시세·뉴스·공시만 있다(개인 자산 없음).
-   · 검색은 입력 탭 자동완성(acFind)을 그대로 재사용한다 — prices.json 1만 7천여 종목.
+   · 검색은 보유 탭 자동완성(acFind)을 그대로 재사용한다 — prices.json 1만 7천여 종목.
    · 뉴스는 news.json 에서 종목코드별 최신 5건을 읽어 링크로 보여 준다. 아직 없는 종목은
      '다음 자동 수집 전이에요' 안내와 네이버 증권·구글 뉴스 바로가기를 띄운다.
    · v69: 카드마다 '뉴스 | 일봉 차트(60일)' 세그먼트로 전환. candles.json 의 최근 60거래일 OHLCV 와
@@ -8860,7 +8897,7 @@ function renderBackup(m){
   }else if(dirty){
     dot.className = 'dotlive mem';
     st.textContent = '저장 안 된 변경 있음';
-    hint.innerHTML = '<b>아직 저장하지 않은 변경이 있습니다.</b> 입력·예수금 탭 아래 <b>💾 저장하기</b>를 눌러야 이 폰에 남습니다. 앱을 닫으면 마지막으로 저장한 상태로 돌아갑니다.';
+    hint.innerHTML = '<b>아직 저장하지 않은 변경이 있습니다.</b> 보유·예수금 탭 아래 <b>💾 저장하기</b>를 눌러야 이 폰에 남습니다. 앱을 닫으면 마지막으로 저장한 상태로 돌아갑니다.';
   }else{
     dot.className = 'dotlive';
     st.textContent = '수동 저장' + (lastSaved ? ' · 마지막 저장 ' + clockOf(lastSaved) : '');
@@ -8910,9 +8947,8 @@ function renderAll(){
   else if(activeTab === 'watch') renderWatch();
   else if(activeTab === 'trend') renderTrend(m);
   else if(activeTab === 'backup') renderBackup(m);
-  else if(activeTab === 'input') renderInputTab(m);
+  else if(activeTab === 'input') renderInputTab(m);   /* v103: 원화·달러·코인 구역 포함 */
   else if(activeTab === 'cash') renderCashTab(m);
-  else if(activeTab === 'coins') renderCoins(m);
 }
 function afterChange(opts){
   markChanged();   /* state(메모리)만 갱신 — localStorage 저장은 💾 저장하기 에서만 */
@@ -8924,19 +8960,20 @@ function afterChange(opts){
   else if(activeTab === 'trend') renderTrend(m);
   else if(activeTab === 'backup') renderBackup(m);
   else if(activeTab === 'input'){
-    if(opts && opts.rebuild){
-      renderChips('KRW'); renderHolds('KRW');
-      renderChips('USD'); renderHolds('USD');
+    if(inputCurTab === 'COIN'){   /* v103: 보유 탭 코인 구역 */
+      if(opts && opts.rebuild) renderCoinCards();
+      updateCoinRows(m); updateCoinCalcs(m);
+    }else{
+      if(opts && opts.rebuild){
+        renderChips('KRW'); renderHolds('KRW');
+        renderChips('USD'); renderHolds('USD');
+      }
+      updateInputCalcs(m);
     }
-    updateInputCalcs(m);
   }
   else if(activeTab === 'cash'){
     if(opts && opts.rebuild) renderAccs(m);
     updateInputCalcs(m);
-  }
-  else if(activeTab === 'coins'){
-    if(opts && opts.rebuild) renderCoinCards();
-    updateCoinRows(m); updateCoinCalcs(m);
   }
 }
 /* ---------- 보던 탭 기억 (tabresume-v1 · 2026-12-01 v60) ----------
@@ -8955,7 +8992,7 @@ function readTabSession(){
 }
 function saveTabSession(){
   try{
-    var o = { tab: activeTab, cur: (inputCurTab === 'USD' ? 'USD' : 'KRW') };
+    var o = { tab: activeTab, cur: inputCurTab };   /* v103: 'KRW' · 'USD' · 'COIN' */
     var s = JSON.stringify(o);
     if(s === tabSessAt) return;
     tabSessAt = s;
@@ -8967,23 +9004,37 @@ function paintTabChrome(t){
   Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(e){ e.classList.toggle('active', e.id === 'tab-' + t); });
   Array.prototype.forEach.call(document.querySelectorAll('nav button'), function(b){ b.classList.toggle('on', b.getAttribute('data-tab') === t); });
 }
+/* v103: 예전 '코인' 탭(coins · coin)과 '보유' 탭 별칭을 보유 탭(input)으로 안전 폴백.
+   예전 코드·딥링크·저장된 탭 값이 'coin'/'coins' 면 보유 탭을 열면서 코인 구역(inputCurTab='COIN')을 고른다. */
+function tabAliasCur(t){
+  var s = String(t == null ? '' : t);
+  return (s === 'coin' || s === 'coins') ? 'COIN' : null;
+}
+function normTab(t){
+  var s = String(t == null ? '' : t);
+  if(s === 'coin' || s === 'coins') return 'input';
+  if(s === 'hold' || s === 'holds' || s === 'holding') return 'input';
+  return s;
+}
 function switchTab(t){
+  var aliasCur = tabAliasCur(t);   /* 'coin'/'coins' → 보유 탭의 코인 구역 */
+  t = normTab(t);
+  if(aliasCur) inputCurTab = aliasCur;
   activeTab = t;
   acClose();   /* 탭을 옮기면 종목 자동완성 목록도 닫는다 (v61) */
   paintTabChrome(t);
-  saveTabSession();   /* 새로고침해도 이 탭에 머물게 (v60) */
-  syncBar();          /* 입력·예수금 탭이거나 저장 안 된 변경이 있으면 저장 바를 보인다 */
+  saveTabSession();   /* 새로고침해도 이 탭(과 보유 구역)에 머물게 (v60 → v103) */
+  syncBar();          /* 보유·예수금 탭이거나 저장 안 된 변경이 있으면 저장 바를 보인다 */
   renderSavebar();
   fitFrame();
   var m = compute();
   if(t === 'market'){ renderMarket(); if(!marketData) loadMarketFile(); liveMarket(false); }
   if(t === 'heatmap'){ renderHeatmap(); if(!heatmapData && !heatmapBusy) loadHeatmap(); }
   if(t === 'summary') renderSummary(m);
-  if(t === 'input') renderInputTab(m);
+  if(t === 'input'){ renderInputTab(m); if(inputCurTab === 'COIN') coinMaybeLoad(); }
   if(t === 'cash') renderCashTab(m);
   if(t === 'stocks') renderHoldings(m);
   if(t === 'watch'){ renderWatch(); if(!newsData && !newsBusy) loadNews(); if(!candlesData && !candlesBusy) loadCandles(); if(!disclosuresData && !disclosuresBusy) loadDisclosures(); }
-  if(t === 'coins'){ renderCoins(m); coinMaybeLoad(); }
   if(t === 'trend') renderTrend(m);
   if(t === 'backup') renderBackup(m);
   window.scrollTo(0,0);
@@ -9334,7 +9385,7 @@ function loadPrices(opts){
        var res = applyPrices(data, !!opts.manual);
        if(!res.matched && !res.fx){
          var why = res.mismatch && res.mismatch.length
-           ? '통화가 다른 종목만 있습니다 — 달러 종목은 입력 탭 달러 구역에서 채워집니다'
+           ? '통화가 다른 종목만 있습니다 — 달러 종목은 보유 탭 달러 구역에서 채워집니다'
            : '지금 종목과 맞는 종가가 파일에 없습니다';
          done({ok:false, why:why, mismatch:!!(res.mismatch && res.mismatch.length)});
          return;
@@ -9669,7 +9720,7 @@ document.querySelector('nav').addEventListener('click', function(e){
 });
 
 /* ---------- 탭 좌우 스와이프 (2026-11-24) — 왼쪽으로 밀면 다음 탭, 오른쪽으로 밀면 이전 탭 ---------- */
-var TAB_ORDER = ['market', 'heatmap', 'summary', 'input', 'cash', 'stocks', 'watch', 'coins', 'trend', 'backup'];
+var TAB_ORDER = ['market', 'heatmap', 'summary', 'input', 'cash', 'stocks', 'watch', 'trend', 'backup'];   /* v103: 9탭 (코인 → 보유 통합) */
 var swipeStart = null;
 
 /* 입력 칸·선택 상자·텍스트영역, 가로로 스크롤되는 표·영역, 하단 탭바 위에서 시작한 터치는 건너뜁니다
@@ -10057,7 +10108,7 @@ bindChips('KRW'); bindChips('USD');
   });
 })();
 
-/* 입력 탭: 원화·달러 종목 전환 탭 (v60) */
+/* 보유 탭: 원화·달러 종목 전환 탭 (v60) */
 (function(){
   var bar = document.getElementById('input-curtabs');
   if(!bar) return;
@@ -10280,7 +10331,7 @@ function autoFillOnType(h, card, opts){
 }
 
 /* ---------- 종목명·티커 자동완성 (autocomplete-v1 · 2026-12-09 v61) ----------
-   입력 탭 종목 카드의 '종목명'·'티커' 칸에서 prices.json 의 국내·미국 전 종목(1만 7천여 건)을
+   보유 탭 종목 카드의 '종목명'·'티커' 칸에서 prices.json 의 국내·미국 전 종목(1만 7천여 건)을
    한글 이름·영문명·티커로 찾아 준다.
    · 검색용 정규화 문자열은 처음 한 번만 만들어 둔다 (acWarm — 시세 파일을 읽은 뒤 미리).
    · 목록은 body 에 fixed 로 붙인다 — 카드가 다시 그려지거나 들여다보는 중에 목록을
@@ -14380,6 +14431,8 @@ function updateCoinCalcs(m){
   setTxt('c-sum', won(m.coinAll));
   setTxt('c-sumpct', '총자산의 ' + pct(m.totalAssets ? m.coinAll / m.totalAssets : 0));
   setTxt('c-holdn', m.coin.n ? (m.coin.n + '종 보유') : '3종 전용');
+  setTxt('c-tabn', m.coin.n ? (m.coin.n + '종 보유') : '3종');   /* v103: 보유 탭 코인 서브탭 숫자 */
+  setTxt('i-coinall', won(m.coinAll));                            /* v103: 보유 탭 상단 합계의 코인 줄 */
   var fxIn = document.getElementById('c-fx-in');
   if(fxIn) fxIn.value = m.fx > 0 ? fmtFx(m.fx) + '원' : '—';
   var ci = document.getElementById('c-cash-in');
@@ -14405,17 +14458,20 @@ function kimpCls(v){ return v == null ? '' : cls(v); }
 function paintCoins(m){ m = m || compute(); updateCoinRows(m); updateCoinCalcs(m); coinRepaint(m); }
 /* 코인 시세가 갱신되면 상단 총자산(#h-total)과 **지금 보고 있는 탭**의 총자산도 바로 다시 칠한다 (v57)
    — 코인 탭을 열지 않고 시장·요약 탭만 보고 있어도 총자산이 새 코인 가격으로 바뀐다.
-   · 입력·예수금 탭은 입력칸을 갈아 끼우지 않고 계산 숫자만 다시 칠한다(updateInputCalcs) — 초점·커서 유지
+   · 보유·예수금 탭은 입력칸을 갈아 끼우지 않고 계산 숫자만 다시 칠한다(updateInputCalcs) — 초점·커서 유지
    · 코인 탭은 입력칸을 새로 만들지 않고 값만 다시 칠한다(updateCoinRows) */
 function coinRepaint(m){
   m = m || compute();
   renderHeader(m);
-  if(activeTab === 'coins'){ updateCoinRows(m); updateCoinCalcs(m); return; }
+  if(activeTab === 'input'){   /* v103: 보유 탭 코인 구역은 코인 숫자만, 원화·달러 구역은 입력 계산만 다시 칠한다 */
+    if(inputCurTab === 'COIN'){ updateCoinRows(m); updateCoinCalcs(m); return; }
+    updateInputCalcs(m); return;
+  }
   if(activeTab === 'summary'){ renderSummary(m); return; }
   if(activeTab === 'stocks'){ renderHoldings(m); return; }
   if(activeTab === 'trend'){ renderTrend(m); return; }
   if(activeTab === 'backup'){ renderBackup(m); return; }
-  if(activeTab === 'input' || activeTab === 'cash'){ updateInputCalcs(m); return; }
+  if(activeTab === 'cash'){ updateInputCalcs(m); return; }
   /* 시장 탭 — 시장 카드는 코인과 무관하지만 헤더는 위에서 이미 다시 칠했다 */
 }
 function renderCoins(m){
@@ -14663,7 +14719,8 @@ coinCacheLoad();
    · 캡처용 무대(stage)는 화면 밖 왼쪽에 잠깐 만들어 둔다 — 복제한 헤더(고정 해제·캡처 버튼 제외) + 활성 탭의
      전체 섹션 + 워터마크 바만 담는다. 하단 네비·토스트·잠금 화면·미리보기 모달은 들어가지 않는다.
    · PNG 는 이 폰 안에서만 만들어지고 어디로도 보내지 않는다(사용자가 공유를 눌렀을 때만 Web Share). */
-var CAP_TAB_LABEL = { market:'시장', summary:'요약', input:'입력', cash:'예수금', stocks:'종목', watch:'관심', coins:'코인', trend:'추이', backup:'백업' };
+var CAP_TAB_LABEL = { market:'시장', summary:'요약', input:'보유', cash:'예수금', stocks:'종목', watch:'관심', trend:'추이', backup:'백업' };   /* v103: 입력→보유 · 코인 통합 */
+function capTabLabel(tab){ return (tab === 'input' && inputCurTab === 'COIN') ? '보유-코인' : (CAP_TAB_LABEL[tab] || tab); }
 var CAP_MAX_SIDE = 16000, CAP_MAX_AREA = 16000000;   /* 캔버스 메모리 초과 방지(변 최대 16000px · 1600만 픽셀) */
 var capBusy = false, capUrl = null, capFile = null, capName = '', capLabel = '', capPrevOverflow = '';
 
@@ -14673,7 +14730,7 @@ function capNowParts(){
 }
 function capFileName(tab){
   var k = capNowParts();
-  return '가뛰삶_' + (CAP_TAB_LABEL[tab] || tab) + '_' + k.date + '_' + k.hh + k.mm + '.png';
+  return '가뛰삶_' + capTabLabel(tab) + '_' + k.date + '_' + k.hh + k.mm + '.png';
 }
 /* 복제한 서브트리에 지금 화면의 입력값(value·checked — 속성에는 안 들어가는 값)을 그대로 옮긴다 */
 function capSyncInputs(orig, clone){
@@ -14761,7 +14818,7 @@ function capBuildStage(){
   var k = capNowParts();
   var ft = document.createElement('div');
   ft.className = 'cap-foot';
-  ft.innerHTML = '<span><b>가뛰삶</b> · ' + (CAP_TAB_LABEL[tab] || tab) + ' 탭</span><span>' + k.date + ' ' + k.hh + ':' + k.mm + ' 캡처</span>';
+  ft.innerHTML = '<span><b>가뛰삶</b> · ' + capTabLabel(tab) + ' 탭</span><span>' + k.date + ' ' + k.hh + ':' + k.mm + ' 캡처</span>';
   stage.appendChild(ft);
   return { stage: stage, tab: tab, width: W };
 }
@@ -14831,7 +14888,7 @@ function capShoot(built, btn){
   });
 }
 function capDone(blob, tab, pxW, pxH){
-  capLabel = CAP_TAB_LABEL[tab] || tab;
+  capLabel = capTabLabel(tab);
   var name = capFileName(tab);
   capRevoke();
   capUrl = URL.createObjectURL(blob);
@@ -16377,11 +16434,25 @@ function boot(){
   /* 보던 탭 복원 (tabresume-v1 · v60) — 새로고침해도 🌐 시장 탭으로 되돌아가지 않는다.
      sessionStorage 가 비어 있으면(앱을 완전히 새로 열었으면) 기존처럼 시장 탭부터. */
   var rt = readTabSession();
-  if(rt && TAB_ORDER.indexOf(rt.tab) >= 0 && rt.tab !== 'market'){
-    activeTab = rt.tab;
-    if(rt.cur === 'USD' || rt.cur === 'KRW') inputCurTab = rt.cur;
-    paintTabChrome(activeTab);
-    syncBar();          /* 입력·예수금 탭이었으면 저장 바도 그대로 */
+  if(rt){
+    /* v103: 저장된 탭이 예전 'coins'/'coin' 이면 보유 탭의 코인 구역으로 연다 */
+    var rtAlias = tabAliasCur(rt.tab);
+    var rtab = normTab(rt.tab);
+    if(rtAlias) inputCurTab = rtAlias;
+    else if(rtab === 'input' && rt.cur != null && rt.cur !== '') inputCurTab = normInputCurTab(rt.cur);
+    if(TAB_ORDER.indexOf(rtab) >= 0 && rtab !== 'market'){
+      activeTab = rtab;
+      paintTabChrome(activeTab);
+      syncBar();        /* 보유·예수금 탭이었으면 저장 바도 그대로 */
+    }
+  }
+  /* v103: #coin · #coins · ?tab=coin 딥링크 폴백 — 보유 탭의 코인 구역으로 연다 */
+  var hsh = String(location.hash || '').replace(/^#/, '').toLowerCase();
+  var qtab = '';
+  try{ qtab = String(new URLSearchParams(location.search).get('tab') || '').toLowerCase(); }catch(e){}
+  if(hsh === 'coin' || hsh === 'coins' || qtab === 'coin' || qtab === 'coins'){
+    activeTab = 'input'; inputCurTab = 'COIN';
+    paintTabChrome(activeTab); syncBar();
   }
   renderAll();
   renderSavebar();
@@ -16395,7 +16466,8 @@ function boot(){
                      setFilter:function(c, f){ filters[c] = f; }, save:saveNow,
                      undo:undoAll, get dirty(){ return dirty; }, get baseline(){ return baselineText; },
                      get memoryOnly(){ return memoryOnly; }, get lastSaved(){ return lastSaved; },
-                     get tab(){ return activeTab; }, loadPrices:loadPrices,
+                     get tab(){ return activeTab; }, get cur(){ return inputCurTab; }, setCur:function(c){ setInputCurTab(c); }, normTab:normTab,
+                     loadPrices:loadPrices,
                      get pricesAppliedAt(){ return state.pricesAppliedAt; },
                      get pricesInfo(){ return pricesInfo; },
                      get fxLive(){ return state.fxLive || null; }, loadLiveFx:loadLiveFx, refreshAll:refreshAll,
