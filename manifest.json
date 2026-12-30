@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "가뛰삶",
-  "short_name": "가뛰삶",
-  "description": "가슴 뛰는 삶을 살자",
+  "name": "써니투자",
+  "short_name": "써니투자",
+  "description": "써니투자 — 가슴 뛰는 삶을 살자. 이 폰에만 저장되는 개인 자산 기록",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
