@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T13:20:57+09:00",
- "count": 43,
+ "updatedAt": "2026-12-30T14:21:11+09:00",
+ "count": 46,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -55,44 +55,43 @@
    "market": "US",
    "articles": [
     {
+     "title": "업무용 PC도 정보 수집 대상…앤트로픽 논란에 기업 ‘AI 보안’ 도마 위",
+     "office": "테크월드",
+     "publishedAt": "2026-12-30T14:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vTDFQSmJaNjVzTVNPTkp5T00tTGt2SnZWRFlQNHhvQ0pmc08xeTl5OUgyYjNJTGZ0TU1pc04wZHUxb0I5aHhDcmFSZkxqcjZ4a3Y2dUhITlU4ZmhKQVU5bUREMXN2NS1C?oc=5",
+     "lang": "ko",
+     "summary": "미국 인공지능(AI) 기업 앤트로픽이 최근 클로드(Claude) 이용자의 PC와 스마트폰 정보를 수집해 논란이 일자 개발진이 사과하고…"
+    },
+    {
+     "title": "클로드 유저, 취소 중…앤트로픽 투자자 매도 안 한다",
+     "office": "BeInCrypto",
+     "publishedAt": "2026-12-30T13:28:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uakhSUlFBVklkX3o2TWVOTEg5dDVaZmhoZTVwQXVRVDZiNUNrVVVySXFKQ084dlJSWWNJYzJ6RFp1dkRTcGxUdG1BaTFtbXZnR25ZaHVVcjdwN2JDVzFBOW1WeVpqMEtzN0ZjdDlTSVdJZ1ZfZkFEOGd4Yw?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "아서 헤이즈 \"오픈AI·앤트로픽 사업성 의문…비트코인·금 선호\"",
+     "office": "블루밍비트",
+     "publishedAt": "2026-12-30T13:25:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZjloLUJSTU1tRDl3WVRQbE1hb2hqaGVPNUZUcXA5aGtyUHVBeVlSRDN3bkgyZDM5Sm9VYmMtVUp6UlFkVGYzMXVLblNTM1dM?oc=5",
+     "lang": "ko",
+     "summary": "글로벌 디지털자산 투자사 메일스트롬의 공동창업자 아서 헤이즈가 주요 인공지능(AI) 기업의 사업 모델을 비판하며 AI 산업의 위험을 헤지할 수단으로 비트코인(BTC)과 금을 제시했다. 30일(현지시간) 비인크립토에 따르면 헤이즈는 팟캐스트 진행자 스콧 멜커와의…"
+    },
+    {
+     "title": "[지디넷 선정 보안 10대 뉴스] 1위 미토스 공개...사이버 팬데믹 원년",
+     "office": "지디넷코리아",
+     "publishedAt": "2026-12-30T12:49:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JVFhLenJ6M2FWQWRuR3dfWDkwdUQzSGRQMkNJak95cXpWNWs3UGMxcDdlVGtzUGlITVgwRHVpbk9ZTVNjZFdwOWt2SWdKT1V4WkxKbjFn?oc=5",
+     "lang": "ko",
+     "summary": "2026년은 인공지능(AI)이 해커의 손에서 '가장 날카로운 창'으로 자리 잡으며 사이버 안보의 공식 자체가 바뀐 한 해로 평가된다. 올 4월 미국 앤트로픽이 내놓은 고성능 범용AI '미토스'는 AI는 물론 보안 판도를 완전히 바꿔 놓았다. 미토."
+    },
+    {
      "title": "오픈AI·앤트로픽, 출시 일정 맞추려 AI 안전 기준 완화 의혹",
      "office": "지디넷코리아",
      "publishedAt": "2026-12-30T11:14:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaGVra2kzSmNLMmZVTEw5RXR6WkczWTlEanNZcmUwaWNTZExkaWNZNzF3Yk94UVBQS1JaYVhwd3lJV2ZyY1BNc0lJWFFWcmMyb2F1bVlR?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI) 위험성을 경고하며 안전한 기술 개발을 강조해 온 오픈AI와 앤트로픽이 신제품 출시 일정을 맞추기 위해 내부 안전 기준을 완화했다는 의혹이 제기됐다. AI 개발사가 사업적 필요에 따라 안전 기준과 검증 절차를 변경했다는 내부 증언이 나오면서 자체 안전성 검증 체계의 신뢰성과 자. .."
-    },
-    {
-     "title": "[AI스토리] AI 악용 막겠다며 이용자 PC 들여다본 클로드…앤트로픽 결국 사과",
-     "office": "이코노미트리뷴",
-     "publishedAt": "2026-12-30T10:28:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Wb0VWQmdHUTE2S043LW1kWTFfdWQydHBYVWlId0hON2NCajhtTzIwNkI1bVFtNmtBSE52M0UyVnNENlZvNTg5c3R3Q0dUQkxQel9JNlBzYWVnQTRRWkJLelduZF9wS3N4WldlVkNIWkZXR1pYUFdj?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 서비스 클로드(Claude)를 운영하는 앤트로픽이 이용자에게 별도로 알리지 않고 컴퓨터 내부 정보를 수집한…"
-    },
-    {
-     "title": "삼성자산운용, 'KODEX 미국AI에이전트액티브' 2주 수익률 1위",
-     "office": "일간투데이",
-     "publishedAt": "2026-12-30T10:12:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01S3BjRXh2ZUJCVlNyVXZpcWVMT2VFWXItdU1KVjVzTHdvLVZ2LVMxSXdvczNEZnFXU2xwc2xDUmZYbEc3c0dqQURpTGViQ3FKMnBhV1RiVS1kTUtyZE1RdDBEbmhmcDNBZkVB?oc=5",
-     "lang": "ko",
-     "summary": "삼성자산운용이 'KODEX 미국AI에이전트액티브' ETF가 최근 2주간(지난 16~29일) 13.44% 상승해 국내 상장 전체 액티브 ETF 중 수익률 1위를 기록했다고 30일 밝혔다. 최근 1개월 수익률도 31.31%로 집계됐다. AI…"
-    },
-    {
-     "title": "中기업·대학, 앤트로픽 데이터 접근 차단",
-     "office": "kmjournal",
-     "publishedAt": "2026-12-30T09:45:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83ekl4RHF3dklzdFJhWFVtaFdJMkE1UXhxRVFJU1JCa1ExTlVveXFWZzFvelo2T0tXMDByQS14c3dUeEZVTXJjRnk5cFpDMEZVZ21XM3UyYW5mc2dWakN2N2RPbVRFT0hpQTA0?oc=5",
-     "lang": "ko",
-     "summary": "중국 AI(인공지능) 기업과 대학 연구진이 미국 앤트로픽의 데이터와 연구 성과 이용을 잇따라 차단하고 나섰다. 앤트로픽이 지난 18일 중국을 겨냥해 차세대 모델 클로드 오퍼스를 활용한 대규모언어모델(LLM) 사전학습 연구를 막겠다고 밝힌 데 대한 반발이다."
-    },
-    {
-     "title": "앤트로픽은 개인정보 보호 문제로 사용자 데이터 수집 시범 운영을 중단했습니다.",
-     "office": "Vietnam.vn",
-     "publishedAt": "2026-12-30T09:41:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYVk2UThXRzBYSGM0cUFkVjVPSzV2eEczLXdPS3hZemQ4UVVDR1gyMjUwMGF6dWtfS21BN1lXTlgzY0xvY2lYYjBrOGF4SUVvSzBmZVZiV2o1YXIza2o5bzFMMWVkVW9rdno0MmMtUVpQbUQwTW9Dc0ZWWUxkNnVhajdVVjRmbmhMX2NSUFVocnl4OTJKOTRMdzlLaVdDU01LZEZKZGdTWHo?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽이 AI 모델의 무단 사용을 방지하기 위해 기울이는 노력은 사용자 개인정보 침해 가능성에 대한 우려를 불러일으키고 있습니다."
     }
    ]
   },
@@ -102,41 +101,42 @@
    "market": "US",
    "articles": [
     {
-     "title": "NVIDIA Faces Another Formidable Rival! OpenAI Plans to Sell Custom Jalapeno Chips Externally",
-     "office": "Moomoo",
-     "publishedAt": "2026-12-30T12:44:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmlxd3h5R3JYd1pic0Z5bDdfQjFVTWlTS3l0U0lBSE9tZGt5RGVhdWNsWjRySC1DNEdYV0N6Z181clpxb3NpQ1dJc0diMERUeUtWYlgwMWNTd1V4TTJkdTNmR0J0NWl5dkFhcUNTT09kVXBIS2tGVWZ2OS1oSFRja0VhWlc1LUNOdGZZTWN2QVF6SXhhTlhkc3JDZXdOazJZTHluc2E5N2JlOF96NGc?oc=5",
-     "lang": "en"
+     "title": "[단독 인터뷰] “엔비디아만 찾던 시대 끝나나”···AI 고객사들, 대체 칩으로 눈 돌린다",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-30T14:11:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOaExkbmtvaHdfdF9HaHZ2aEZKMGFGZloxNEl5dVlibnVFLUY4d3FRWjRrQ2RhU21TeWY4VWdrMEFVSW85WGthNWtwQ0N4VWFBeDVKYURJaUtKNnVsY3ZlVkRZWXpiMzRXRGhqc0JnQkp4YzRQNS1NY1I5R1R1M1pYQWhZajZFR1JKZjlPaEx2d3lnM1JEdnVEdUhrMC1Va3dsdUo4RUV3V0tleGQ0V0tUZHJfc2dqV0ljNkFORHFnUTZBOENuMXc0NElPRzFGQXpaVDlubjBlRWphdFF3WkJzYTB3a3RwNmV1VFdPTElqN3dsUG1iMGhPMW11RFpKTjZtZktjT1dxY3ZKSjh3ZjBsclgtN2xhUnZSYjBZdWxvN2xZNThUbHlIeFln?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "2026 in Business & Tech | AI data centers, gas prices, Nvidia scandal",
-     "office": "cbs8.com",
-     "publishedAt": "2026-12-30T12:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa01qQ2dXdjdxNWlsUzNhMzgyWVQyMzZzeGwzM2dwRUhwRmtZY2ZYU3ptVUJINHQwMjdkeXBZSG4zeWNaSTY0dlFBdjV4dTBkb0dTWHFRUi1YMGRKTkZyVm9uMk5NV2hEYWpyNG54dEswdVFqZl9qb0FEOElSWEVFaU5yQVZfZGtNbnFweDg3Z0w5WUtjMlEyS3ZFbV9hdk92X24xV2Y1VDBGNktmWUsxUGZkbDMyNFhEMFhURGFWRWUtVVJBUWRucXd3T2NvZFc5dUE?oc=5",
-     "lang": "en"
+     "title": "엔비디아·구글, 2027년 AI 메모리 수요 75% 차지 전망···마이크론 HBM 물량 완판",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-30T14:11:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNYWFVUzBfeVk4dWpPcGFRb1ZQbUVrcFVwRk04SGtEYnZ4WEJtVldIWExnd245bW41djFTOU9VVFpMdXJKSFpTN3E3U1lEa2dmcTBqTTFVUE5sTUZlRkVxMTg5eXh0YUhMeGxiVWZwLWhYLVdVVEhuWVRIRHBZTTRBbkZ3ZWhTSjVlMXVDekE4VUxsMHc5em1CZ1BubW9Ndk0xZmR3ZFBZOEFxZ05jNGZYSGg4UTN3S09VaHVUQVo4WGw0TUlDWHJZczZVZTkydThSb1JxY3hIMGUxLW81cGJaMHRMQWxRakdQaXBCTGhxd0RaOTc5TFl2N2M0VTN6OGEtOEpQRm94bEJzd3VIN2liWEw5R2p2UWhmempxX2VFRktpZFlmd1NnRktVS1JRVkozWGNj?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-     "office": "Yahoo Finance",
-     "publishedAt": "2026-12-30T12:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVIb3FVRTYzNjhSSWNHQW1OYzVBblpSMjhvZWtBUzBzdXBGTjBXRTVCRUtWY2pBU3diV2RXME5mX0VZdmx3Sk9RMUEzUkVEeWdOLVdkRldxWWI0bHRGT2Znb09CN0MxZGhPbXFIWXY5OG4tdmsyWm9DMzdVN2JVR0tjUUs0OUhMOUdDdEk5LWViUzRTb0VSUkZR?oc=5",
-     "lang": "en",
-     "summary": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027."
+     "title": "젠슨 황 사생활 논란+美 정치권 압박 겹친 엔비디아…AI칩 시장 판도 바뀌나",
+     "office": "아주경제",
+     "publishedAt": "2026-12-30T14:06:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qdHZya2t4aUdMbXFUVXlGX1lneDV3WE9rYmpGWVFtdkU4Y3E5ZFFFNk1SdEljQ1JJbVYxazBqVFBWRTBtT3BnOHA5QjQ1YV8wQmxTamlVZVN1UQ?oc=5",
+     "lang": "ko",
+     "summary": "젠슨 황 최고경영자(CEO)의 사생활 논란과 미국 정치권의 압박이 이어지는 가운데 엔비디아의 인공지능(AI) 칩 시장 장악력이 흔들리고 있다는 보도가 나왔다. 구. .."
     },
     {
-     "title": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA)",
-     "office": "Seeking Alpha",
-     "publishedAt": "2026-12-30T12:23:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2FhclZfaE9fdi1tTV9WTHJia1o5YUZ4bl9yUzRtNGZweGd1VDBFODdvcjZER3NvanlnRE54NzgxU2lVZWV6N3EydnVLOGJ4WnVQYUJQOUpHQU8zaEJhUGo1RXZLZ3VLY0R0LW9RUm4xYlNCUlRQZmFpNmZOLWlnSHZoVTFyTTNTbFBiUVJn?oc=5",
-     "lang": "en",
-     "summary": "Nvidia stock faces risks from the Export Controls Modernization Act, while GPU leasing raises concerns about capital intensity."
+     "title": "엔비디아 로봇 파트너 '1X', 가정용 휴머노이드 고객 인도 시작…내년 양산 시작",
+     "office": "더구루",
+     "publishedAt": "2026-12-30T14:02:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03bmpGYUJCTXExRXlIMkUweHBWREpfTnFrUktFX1dYYlMtX29heDQ5TzlKT3JfREd4cDhmaEZVNDV4WXNweVVDS1o4eEdRald6QWdKVDF5Q0JuZU94U0E?oc=5",
+     "lang": "ko",
+     "summary": "노르웨이 로봇 스타트업 '1X 테크놀로지스(1X Technologies)'가 가정용 휴머노이드 로봇의 고객 인도를 시작했다. 내년부터 본격적인 양산에 돌입할 예정이다. 1X는 29일(현지시간) \"미국 샌프란시스코 지역의 회사 임직원 가족 및 지인을 대상으로 가정용 휴머노이드 로봇 '네오'를 1차…"
     },
     {
-     "title": "Nvidia Pressured by Skeptical Lawmakers, Leery AI Investors",
-     "office": "Bloomberg.com",
-     "publishedAt": "2026-12-30T12:03:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2lCdDFmYkY0aFRUNURzUWo2dTFTVHAyeTdKOUd0Q3pWSFpUOXZpYmV1MG1YeVBUTlRCRnFhX1I4eFRPSUJlRlZYeDM4ZXRTM2NXOUdwcGwySFlESUwzWkxEalpKNjVqS1U2QXN4Q0pjZzVOTHpSa2VBckdjV1djTDEtYWhreUFFQkdBWF9YOGt1RWhERDNiSTJaWUJDYWl6ZjRWWTVfWXg4b3V4MVVSTGc1RWpIUHlsMDdVTW9HQm42VHBFUEE?oc=5",
-     "lang": "en"
+     "title": "엔비디아, AI 반도체 독주 흔들리나… “내년 구글과 생산량 비슷해질 듯”",
+     "office": "Chosunbiz",
+     "publishedAt": "2026-12-30T13:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm5TM040TnVhckFXYkdqY0xHMGxVMVNSc05iSXppRVZELW5DUGtWUjNCeFhDZWhINExDMm4wRFVpdGF6VWdleG9zd3hpR0RYNm44TmpYVkxXLTl3M24weGo4dGo5OEg3VGdVQmtMY3NkbUdYeGoyelhiaUZUNFNVZ0t30gGWAUFVX3lxTE90bEpEYzFDa2tfaF9SaU5ia0Q5YWoxRnVNa09mRmdPT1ZnOTFRNGZBNFJaQmZrcjdxVFdLNGR5MWVlRktkd3NycEt3YXVrUmZfb0hSR2h4LU0yV3JLeDJ1ZFg4X3VuWE5VN3BSRldnUHc5eGlweTV5bnowZlp1VlFZZGFBclZGTmRfZF9pblgzc3NaeGx5QQ?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아, AI 반도체 독주 흔들리나 내년 구글과 생산량 비슷해질 듯 엔비디아·구글 HBM 수요 비중 격차…"
     }
    ]
   },
@@ -146,34 +146,43 @@
    "market": "US",
    "articles": [
     {
-     "title": "미국 동부 표준시 기준 오후 3시 30분경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T05:30:07+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865304",
+     "title": "아부투스, 모더나 특허 소송 항소심서 \"정부 책임\" 판결에 불복",
+     "office": "데이터투자",
+     "publishedAt": "2026-12-30T14:10:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Q0tUSmdrWGdFM2s3Sm5MbGl4NlZHWGhLMFR2VTBXMzZDUTZtaG5yZDFyRzY4TnBhMVF2ellmNHlYdGh4SGJfSzBYTTdKN2xyeHBiM0pROHpKNDlNTzd0Sl9XYVlrcHBnNWlsMm52MW9GLUE?oc=5",
      "lang": "ko",
-     "summary": "S&P 500 최우수 선수들 변동률 모더나(Moderna, Inc.) +7.5% Okta, Inc. +4.9% 아카마이 테크놀로지스(주) +4.1% 발레로 에너지 코퍼레이션 +3.0% 필립스 66 +3.0% 성적이 가장 저조한 팀들 변동률 마이크론 테크놀로지(주) -4.6% 레딧(Reddit, Inc.) -4.0% 테라다인(Teradyne, Inc) ..."
+     "summary": "연방항소법원, 모더나 백신 일부 공급분 침해 책임 정부에 있다고 판결아부투스, 전원합의체 재심리 및 대법원 상고 등 모든 법적 수단 검토지난 7월 모더나가 지급한 9억 5000만 달러 합의금에는 영향 없어아부투스 바이오파마와 로이반트 사이언스의 자회사 제네반트 사이언스는…"
     },
     {
-     "title": "모더나가 미국 항소심에서 승소함에 따라 아부투스 바이오파마, 6년 만에 최악의 하루 맞이할 전망",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T02:55:30+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865191",
+     "title": "코로나 백신은 끝났다, '암 잡는 mRNA'로… 소마젠 26% 폭등의 진짜 불씨는?",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-30T12:45:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iclJPdEMxb1ZXYTI4SjVWN2FpWTY3RU8wNi1lSS1PMzF0N3dneXFlXzN4OTBOU1JsS1d1QkVvLWhMZURhS1dNeTR2dXQyQWRKS2VJNFZKMm51bTE0QVF0UUJ2Ym5wb05jS2RBZmdPYmNqb0k?oc=5",
+     "lang": "ko",
+     "summary": "모더나 테마주가 30일 강세를 보이고 있다. 미국 머크(MSD)와 공동 개발 중인 맞춤형 mRNA 암 백신의 규제 심사 기대감에 백신 관련 이슈와 바이오 업종 순환매가 더해지면서 관련 종목으로 매수세가 유입되는 모습이다. 테마 내에서는 소마젠의 상승 폭이 두드러진다."
+    },
+    {
+     "title": "모더나, 화요일 주가 7% 가까이 급등한 이유는?",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-30T10:50:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZXhsOHc5amoyWFdCalhFTHpDaExzd3ROVFlDMG1ZQ2ppOGlLb1hKQ3FDaW1xM21FLWtmNDduMFVCMUFzMTdCcmt0RjJqVFVBaGlISGR6T25pU1l3NDNUSFdEX3VxbjFuR1hhcG5Vc0xqT1FOaWg4cW9HaVhlYzdlT21XUDl3b0VTYTctc0JkZ0tocDZPRHdNa0VsYk0yTFlxd1JfNFhvYjVoLUVHLVh2OXJ4Z282bzJUVlJpeUxlWHVYdlBKR21fWHFCVHdTa2VndDlHVmhLc0VKWnJicVlzb0c5VWR5djFYaFhldEMybnNqb2tzUWxGUDA0eEVzbnpOdWNEZTZCdUV6MXI3ajMySFM4aVdDSTI1aUdIc0hGb2NiWjJINi1VSDRR?oc=5",
      "lang": "ko"
     },
     {
-     "title": "미국 동부 표준시 기준 오후 12시경 S&P 500 지수 내 상승률 및 하락률이 가장 높은 종목들",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T02:00:06+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865154",
+     "title": "모더나 백신특허소송 승소에 관련주 '질주'…소마젠 25%↑",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-30T10:46:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGWFp6aWZ5amhhZzJxb3lqZE1veTIxa2VuV1gzdHBvQ1gzTTdTVzVUMEsxR193REtIMnVVQ01nTWFTNnJVWW1wbjZNRVctelVaYy1mZXlmbFFmaVlQcjJodtIBeEFVX3lxTFBFV2xxc01XVjJzcUZxTzhnbFAwOGlieWlPNGdsaFYxTllUbWkyemVBYUtMRXI0VmhfcFUxVVNTNUVvSTRHamJEZUI1ZzV3YlZtQUtRdmszS3JPZmV3RkpxWm01eFB3aEY2cnA3RWhEVzAwbWJ3NDFmUQ?oc=5",
      "lang": "ko",
-     "summary": "S&P 500 최우수 선수들 변동률 모더나(Moderna, Inc.) +6.9% Okta, Inc. +4% 아카마이 테크놀로지스(주) +2.8% Fortinet, Inc. +2.6% 발레로 에너지 코퍼레이션 +2.4% 성적이 가장 저조한 팀들 변동률 테라다인(Teradyne, Inc) -3.1% 레딧(Reddit, Inc.) -2.9% 스카이댄스 코퍼."
+     "summary": "미국 제약사 모더나가 코로나19 백신 특허소송 항소심에서 승소했다는 소식에 국내 증시에서 관련주들이 동반 강세를 나타내고 있다."
     },
     {
-     "title": "모더나가 13억 달러 규모의 특허 배상금 지급을 피하면서 아부투스 주가 급락",
-     "office": "로이터",
-     "publishedAt": "2026-12-30T01:10:30+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865111",
-     "lang": "ko"
+     "title": "[특징주] 소마젠, 모더나 암백신·AI 신약개발 수혜 부각⋯3거래일간 107% 급등",
+     "office": "브릿지경제",
+     "publishedAt": "2026-12-30T10:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTS1fLXNlUnJrMW5IYnJ2UjZHckVndlN1dVdfckstVVNtVFBxeFNnam9EUHJxczdKS1l0RkZRWXdTSDl5M1BtaFVDeWQ3OU05SUxENGs1Zm5odw?oc=5",
+     "lang": "ko",
+     "summary": "소마젠이 미국 모더나의 맞춤형 암백신 상용화 추진과 글로벌 인공지능(AI) 신약개발 시장 확대에 따른 수혜주로 부각되며 3거래일 만에 주가가 두 배 넘게 올랐다. 30일 한국거래소에 따르면 이날 오전 10시 30분 기준 소마젠은 전 거래일보다 1880원(27.93%)"
     }
    ]
   },
@@ -183,20 +192,28 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자, 오디세이 게이밍 모니터 6종 공개…최대 720Hz",
-     "office": "더팩트",
-     "publishedAt": "2026-12-30T13:16:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/629/0000566558",
+     "title": "'야수의 심장' 서학개미, '반도체3X'만 500억 달러",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-30T14:13:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277997",
      "lang": "ko",
-     "summary": "게임 장르별 해상도·주사율 전환 지원 5세대 QD-OLED 적용…밝기 20% 향상 삼성전자가 게임 장르와 이용자 취향에 따라 해상도와 주사율을 조절할 수 있는 2027년형 오디세이 게이밍 모니터 신제품을 선보인다. 삼성전자는 다음 달 4일. .."
+     "summary": "올해 마지막 거래일까지 국내외 증시는 반도체에 휘둘리는 한 해를 보냈습니다. 오늘도 삼성전자와 SK하이닉스는 3% 안팎으로 급락하며 코스피 발목을 붙잡고 있는데요. 서학개미들은 미국 증시에서 AI 대전환의 최대 수혜주로 꼽히는 반도체를."
     },
     {
-     "title": "중국 D램은 군사기업 낙인 뗐다…삼성·SK 공장 '운명의 하루'",
+     "title": "삼전 -29%·닉스 -37% '이제 팔아야 하나' 했는데…\"반등 여력 충분\" 이...",
      "office": "한국경제TV",
-     "publishedAt": "2026-12-30T13:08:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001277981",
+     "publishedAt": "2026-12-30T14:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277996",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 중국 공장에 대한 미국산 반도체 장비·부품 반입 허가가 하루 뒤면 만료된다. 최근 미국이 중국 최대 D램 업체인 창신메모리테크놀로지(CXMT)를 절차상 문제로 군사 기업 명단에서 뺐지만, 대중 반도체 수출 통제 기조는. .."
+     "summary": "국내 반도체 대장주인 삼성전자와 SK하이닉스의 목표주가가 일제히 내려갔다. 중국 클라우드 업체들의 재고 조정과 소비자용 메모리 수요 둔화로 내년 실적에 대한 눈높이를 낮출 필요가 있다는 의견에서다. 30일 금융투자업계에 따르면."
+    },
+    {
+     "title": "삼성전자 게이밍 모니터 신제품 6종, 라스베이거스에서 공개된다",
+     "office": "노컷뉴스",
+     "publishedAt": "2026-12-30T14:07:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/079/0004225268",
+     "lang": "ko",
+     "summary": "삼성전자가 최신 게임에 최적화된 2027년형 '오디세이 게이밍 모니터' 신제품 라인업을 다음 달 공개한다. 삼성전자는 세계 최대 IT·가전 전시회 'CES 2027'가 열리는 미국 라스베이거스 현지에서 다음달 4일(현지시간) 신제품 공개 행사. .."
     }
    ]
   },
@@ -206,20 +223,28 @@
    "market": "KR",
    "articles": [
     {
-     "title": "중국 D램은 군사기업 낙인 뗐다…삼성·SK 공장 '운명의 하루'",
+     "title": "'야수의 심장' 서학개미, '반도체3X'만 500억 달러",
      "office": "한국경제TV",
-     "publishedAt": "2026-12-30T13:08:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001277981",
+     "publishedAt": "2026-12-30T14:13:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277997",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 중국 공장에 대한 미국산 반도체 장비·부품 반입 허가가 하루 뒤면 만료된다. 최근 미국이 중국 최대 D램 업체인 창신메모리테크놀로지(CXMT)를 절차상 문제로 군사 기업 명단에서 뺐지만, 대중 반도체 수출 통제 기조는. .."
+     "summary": "올해 마지막 거래일까지 국내외 증시는 반도체에 휘둘리는 한 해를 보냈습니다. 오늘도 삼성전자와 SK하이닉스는 3% 안팎으로 급락하며 코스피 발목을 붙잡고 있는데요. 서학개미들은 미국 증시에서 AI 대전환의 최대 수혜주로 꼽히는 반도체를."
     },
     {
-     "title": "“중학생도 하이닉스 얘기할 때 알아챘어야”…애널리스트의 반성문...",
-     "office": "서울경제",
-     "publishedAt": "2026-12-30T13:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004697973",
+     "title": "삼전 -29%·닉스 -37% '이제 팔아야 하나' 했는데…\"반등 여력 충분\" 이...",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-30T14:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001277996",
      "lang": "ko",
-     "summary": "코스피가 9000선을 돌파했다가 5000선대로 밀려나는 등 극심한 변동성을 보인 올해 증권가 전문가들이 시장 전망 실패를 돌아보는 반성문을 내놓았다. 중학생들 사이에서도 SK하이닉스 주식이 화제에 오를 정도로 투자 열기가 뜨거웠지만 수급 과열의. .."
+     "summary": "국내 반도체 대장주인 삼성전자와 SK하이닉스의 목표주가가 일제히 내려갔다. 중국 클라우드 업체들의 재고 조정과 소비자용 메모리 수요 둔화로 내년 실적에 대한 눈높이를 낮출 필요가 있다는 의견에서다. 30일 금융투자업계에 따르면."
+    },
+    {
+     "title": "“중학생이 점심시간에 하이닉스 이야기를…그때 알았어야” 증권사...",
+     "office": "서울신문",
+     "publishedAt": "2026-12-30T13:56:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/081/0003713511",
+     "lang": "ko",
+     "summary": "코스피가 사상 처음으로 ‘9000피’를 돌파한 뒤 고꾸라져 사실상 반토막 수준으로 주저앉은 가운데, 한 증권사가 ‘삼전닉스’ 주가의 과열 국면에서도 지나치게 낙관론을 유지했다는 반성문을 써냈다. 30일 증권가에 따르면 신영증권은 이날 소속. .."
     }
    ]
   },
@@ -321,6 +346,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전기, 반도체 기판에 통 큰 베팅…6개월 새 투자 21배",
+     "office": "www.ebn.co.kr",
+     "publishedAt": "2026-12-30T14:01:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IbTNoNTY4b1Z0Q0ptLUdqRXd6MEhrNmI4dmxJalJMWTBJM3Z3VHdXVlE4dll0MUd6NExMdzVYQVNxb2tGdlJCVkZ6T1lfVDduNHR6dDNaU0s0M0hlNUVkdm1DczE4TDQy?oc=5",
+     "lang": "ko",
+     "summary": "삼성전기가 인공지능(AI) 반도체 시장을 겨냥해 반도체 패키지기판 시설투자를 6개월 새 21배로 늘렸다. 올해 초만 해도 전체 시설투자금의 10%에 불과했던…"
+    },
+    {
      "title": "MLCC, AI 수요에 연말에도 몸값 상승…삼성전기 성장세 탄력",
      "office": "지디넷코리아",
      "publishedAt": "2026-12-30T11:04:00+09:00",
@@ -334,14 +367,6 @@
      "publishedAt": "2026-12-30T10:21:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92Tm12ajlFdmFMdUlRNmVvbktyTC1MRDlYYTFocGVWMDNINmdFNzA2STZEWm9iamVkc3dLcHBwVDBDbGtkMFZxbHhzSQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전기, 기판·콘덴서 동시 수주 5조..내년 영업이익 5조 눈앞",
-     "office": "한국정경신문",
-     "publishedAt": "2026-12-30T10:06:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ESXZ2emZlSkhnQnVLeEdyblh5V2lPY1poWHRTaVk3VkFIZDBVdC0weUtBVy1Fb1dIZXhFUzFFa2tiSDFnVTZuWlhuMGhTT2wxa0E?oc=5",
-     "lang": "ko",
-     "summary": "삼성전기가 올해 5조원 넘는 장기 수주로 내년 영업이익 5조원 시대를 앞뒀다. 일본 양강이 나눈 인공지능 시장에서 일괄 납품으로 점유율을 넓힌다. 30일 업계에 따르면 삼성전기는 설비 증설에 역대 최대 6조7800억원을 쏟는다."
     },
     {
      "title": "반도체만 호황이라고?...AI 시대, 진짜 돈 버는 곳은 따로 있었네",
