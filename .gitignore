@@ -395,3 +395,8 @@ sites_v97/
 sites_v97_smoke/
 smoke_v97.py
 dbg_v97_tip.py
+
+# 💵 달러 종목 현재가 소수점 4자리 표시 검증 (2026-12-30, v98 · usd4-px-v1)
+test_v98.py
+shots_v98/
+sites_v98/
