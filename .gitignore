@@ -411,3 +411,8 @@ fetch_heatmap.py
 test_v100.py
 shots_v100/
 sites_v100/
+
+# ⚖️ 써니투자 v105 — 시장 탭 자금 6종 재배치·글자크기 밸런싱·등락종목 블록화·상승비율/베이시스·타일 가시성 검증 (2026-12-31)
+test_v105.py
+shots_v105/
+sites_v105/
