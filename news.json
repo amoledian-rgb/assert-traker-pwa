@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T16:20:56+09:00",
- "count": 39,
+ "updatedAt": "2026-12-30T17:21:06+09:00",
+ "count": 45,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -55,13 +55,6 @@
    "market": "US",
    "articles": [
     {
-     "title": "OpenAI Loses Ground to Anthropic as Altman Replacement Talk Emerges",
-     "office": "조선일보",
-     "publishedAt": "2026-12-30T15:18:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG13c1U0RGptNG12bFc5bHhEWmRvNFdzaEhUSWdXeUFQNndiaFFYWlBHdXhSSzhGWlJPU3YwN3l3dGZCT2d0UUQ5VFJJSkF5U2hVaHhESHJScmQzcUFKUE05dnJDVkFNbXdEVmVuT3lzbjh2TDJuU3lZTklzV0RDZVVmUk5xWlpx?oc=5",
-     "lang": "en"
-    },
-    {
      "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
      "office": "Yahoo Finance",
      "publishedAt": "2026-12-30T15:00:00+09:00",
@@ -82,7 +75,8 @@
      "office": "CyberSecurityNews",
      "publishedAt": "2026-12-30T14:51:49+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
-     "lang": "en"
+     "lang": "en",
+     "summary": "Anthropic disabled a Claude Desktop device check that could inspect hardware IDs, Windows security settings, network details, and input activity."
     },
     {
      "title": "Anthropic ends zero data retention for Opus 5.6, drawing customer backlash",
@@ -90,6 +84,14 @@
      "publishedAt": "2026-12-30T14:28:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU4wdG5YZjhqc254UFB2YjF6MXlyZldGWjBRNzVPdTViVDNxbjFuSEZ0MnlpTG9rdDVKdGtJQ1ZlcjhUdjRKSTJlbGtKZHhjQmdSMDR5SGZVUm4wTnQ1dzVMZUNHMmpCVUxsT0FvQ1Zvd2hqY0pYcHliVUI2c2VZbzRWTHVBN1h0QWdocFBiYXRNLUZuTnpKZ0pSYTdWU09DaWhPUldZdHdSQVU?oc=5",
      "lang": "en"
+    },
+    {
+     "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government",
+     "office": "Stocktwits",
+     "publishedAt": "2026-12-30T14:08:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+     "lang": "en",
+     "summary": "Anthropic (ANT) faces backlash over its Claude tracking practices, with tech analyst Patrick Moorhead warning that the controversy does not reflect the company's positioning around AI safety. He said undisclosed monitoring could invite lawsuits, trigger…"
     }
    ]
   },
@@ -98,6 +100,29 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[이혜선의 차이나는 테크] 엔비디아 의존 줄이는 중국…AI 반도체 자립 속도",
+     "office": "www.dt.co.kr",
+     "publishedAt": "2026-12-30T16:38:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YQkh4ZzhpWjlzLVY0N0xsOEtjaWRqRUlXaXktU1hBaXJKZ3JnQURObmZIUnc1TUc1MmUwamJmMjk2QWx1clZfTjRmWWdwQQ?oc=5",
+     "lang": "ko",
+     "summary": "중국이 인공지능(AI) 반도체 자립에 속도를 내고 있다. 미국의 수출 규제 속 자국 업체들이 기술력을 끌어올리면서 엔비디아가 주도하던 시장에도 변화가 나타나고 있다. 30일 중국 경제매체 차이신 등에 따르면 중국 반도체 기업 무어스레드는 전날 베이징에서 열린…"
+    },
+    {
+     "title": "\"엔비디아 ‘AI 독점’ 균열 조짐…CEO 리스크·공급망 다변화탓\"",
+     "office": "자유일보",
+     "publishedAt": "2026-12-30T16:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TT25UNDhmZHNWVjUtbjkzMUxha0JKZHlyUDJvQUlhaUZ2dk5DVHZuOFlHY0VRRmJrb0pBS2dLVHJydmM0OGFYcm5qS0k1ckprdTJRbWNVVXpGQzRyYlVyY2VDbXVRa3ZKU0tZ?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아의 독점적 ‘인공지능(AI) 패권’에 균열 조짐이 나타나고 있다. 29일(현지시간) 로이터통신은 구글을 비롯한 주요 거대 기술기업이 엔비디아 칩을 대신할 자체 칩을 도입하거나 경쟁사 칩을 선택하는 행보를 가속하고 있다고 보도했다. 그간 엔비디아는 AI 연산 시장의 독점적 지위를 바탕으로 고객사들에 절대적인 영향력을 행사해왔다."
+    },
+    {
+     "title": "“엔비디아는 안 산다”···댄 나일스가 대신 주목한 종목은?",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-30T16:20:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNZzhRMzc3UFRkM1U4eXNvM1pjaVV1RUt6S1pYYldVM3FKV25KYUZlT0JYQXBHSm43eS1sbVR5T2FzNVE0UTJFODVsWHNyeVhCcFRndS1ybzI1VkJ6cHFnenNHN2JaNGRkaTAxLUhrcmpqVTdpTHNRa1ZwOFhiVktRbV9BUjZTLWp6M2ltTFF6YnpnX1o2aVh0RWVTbkNpUUlhWGpoaG10b0RtQTUtazVNbjBYYU13UmVTWHEwVUJmNXYxWFpsXzV0SXJtdGp2ZlVQX3dBT04wUEYweTFwTWNKS1Z5aF9id1gyWjZQcVJ4cVJVMFJtZG5fRmZJb0dFTnFycGtWSGpTZzFxZ09pWGpMWHFjTTdPb0dYQ1UzMzR2Zk1FbkEzQUc0?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "메가스피드, 엔비디아 칩 탑재 서버 US$161.8 million 불법 이전 혐의로 기소",
      "office": "IDNFinancials",
@@ -111,29 +136,8 @@
      "office": "동아일보",
      "publishedAt": "2026-12-30T15:56:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQWladVNVTHd6NnpHbU9DWmltS2xWcmF3ZUhVQTh3cXBHajBqdjhqeDFKTDdiSmpyQmhtOGZtVjNVcTNlczVpdDcyeDZ5TTRzSnpPZ1Z6WnhMVlRpenczdzdmNjM1SUg1SUFwNUl5UWx6MUNrV0HSAWZBVV95cUxPTk5fdWZLdjU5Y1VpSjM0bHlyVHk1R2hPNlFwbWJuYnhnZHRLc3VUeE5FOHkxdFRldlVlUXZMeDc2OGdMY0diemhWa19SZDNvVTUxVXFzMm9kc1VmMkJFZm9mbHdzNlE?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "가상도로 3만번 달린 자율주행 AI…KAIST 연구진, 엔비디아 국제대회 혁신상",
-     "office": "AI타임스",
-     "publishedAt": "2026-12-30T15:54:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYThWMFBrUk9UelR3ZVRPLThXTHYyVTZSOTdGdEhSODlUNHN1VlhWbmJubDlINkRUMUVrQndSVlFuWmVqRWcyaW90cWU4UW5uTFRkMlRCYU5Rb1EyNldSVWI3U0RScmptT1E?oc=5",
      "lang": "ko",
-     "summary": "국내 연구진이 실제 운전자의 주행 기록을 학습한 뒤 가상도로에서 3만회 이상 주행하며 운전 능력을 높이도록 설계한 자율주행 AI 기술로 국제대회에서 혁신상을…"
-    },
-    {
-     "title": "엔비디아 로봇 협업 AI, 작업 성공률 86.8%…기존 기술은 37.7%",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-30T15:50:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iZXJHNUNCSmZWd0RZU2pkblRZTkRzWjFzbFVFMklMbjRyNm50QTBxNkdRRXdqcFJKR2c2U19jUHJVR0FsU1VpVlJxdFFKcmUwd0lUUA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "구글, 내년 AI 칩 생산량 엔비디아 수준 예상…고객사는 대안 검토",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-30T15:49:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSUgzZHktZkMyTjVaazY4THE2Q2ZJWFNCVUFFRi1vTHNlMDRmWnVyUUtPMU90ZXREVG1TU3hHRmFwcHhiXzhKbEhwR1Q2MGx6d0hRTw?oc=5",
-     "lang": "ko"
+     "summary": "젠슨 황 최고경영자(CEO) 사임·복귀 사태와 맞물려 엔비디아의 인공지능(AI) 칩의 시장 지배력에 ‘균열’이 나타나고 있다. 그간 ‘탈(脫)엔비디아’를 준비해 온 빅테크들은 황 CEO를 둘러싼 리스크가 커지자 자체 칩 양산과 경쟁사 제품 도입에 속도를 내고 있다. …"
     }
    ]
   },
@@ -187,16 +191,8 @@
    "name": "삼성전자",
    "code": "005930",
    "market": "KR",
-   "articles": [
-    {
-     "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
-     "office": "블로터",
-     "publishedAt": "2026-12-30T16:10:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/293/0000095620",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층."
-    }
-   ]
+   "articles": [],
+   "note": "수집 실패 — 다음에 다시 시도합니다"
   },
   "000660": {
    "name": "SK하이닉스",
@@ -204,12 +200,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
-     "office": "블로터",
-     "publishedAt": "2026-12-30T16:10:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/293/0000095620",
+     "title": "SK하이닉스, ASML서 9.3조원 규모 노광장비 구매",
+     "office": "아이뉴스24",
+     "publishedAt": "2026-12-30T17:19:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nNGtMaDlCclgxT1JtM1RqX2llaEZkS3l2Z3p5ZUluNVFWT3lrbUd3MU5JNE5raF9lQWl2V0VjMnRDWWhUMkdja2RBNA?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층."
+     "summary": "2028년 말까지 DUV 장비 확보⋯용인·이천·청주 등에 투입장비 제작·공급 기간 고려해 중장기 물량 선제 확보 SK하이닉스가 네덜란드 반도체 장비 기업 ASML로부터 9조원대 노광장비를 구매한다. 인공지능(AI) 확산에 따른 중장기 메모리 반도체 수요에 대응하기 위해 핵심 생산장비를 선제적으로 확보하는 차원이다. SK하이닉스는 30일 ASML SK하이닉스가 네덜란드 반도체 장비 기업 ASML로부터 9조원대 노광장비를 구매한다."
+    },
+    {
+     "title": "동부건설, SK 용인 반도체 단지서 3213억 수주",
+     "office": "한국경제",
+     "publishedAt": "2026-12-30T17:15:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005371502",
+     "lang": "ko",
+     "summary": "동부건설이 SK하이닉스의 경기 용인 반도체 클러스터에서 3213억원 규모 공사를 수주했다. 이번 계약으로 올해 반도체 산업시설 수주액은 1조원을 넘어섰다. 생산시설에 이어 전력 인프라까지 맡으며 첨단산업시설 분야로 사업 영역을 넓히고."
+    },
+    {
+     "title": "SK하이닉스, ASML 장비 9.3조원어치 취득…\"메모리 생산 대응\"",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-30T17:13:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRXZIRzZiVHd5eUJXbExNdURHOThQNFo2UHBmQm5NVVFZQ1YtWE03bm53SkhnTUJjczhscEk2aENrejF4azhybDhqN0haXzgtU0ktazN5eDlDRDBJSnNhOEVqSEl6OEw3N3RVdnVBdFY?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "SK하이닉스, ASML서 9.3조 규모 노광장비 확보",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-30T17:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaUdsTl9Xdk8tazhFcGRzMkx3MHhSYlBITTh0VlFOcUVNWk9ONEFrcG84bFNHOS1lN0ZaTEhFczc3WGY1MWhfcTllVE02T1FBcDhidG1kbmhINGdf?oc=5",
+     "lang": "ko",
+     "summary": "SK하이닉스가 메모리 반도체 생산 수요에 대응하기 위해 9조원 규모의 노광장비 확보에 나선다. SK하이닉스는 네덜란드 반도체 장비업체 ASML로부터 9조3135억원 규모의 심자외선(DUV) 노광장비를 취득하기로 결정했다고…"
+    },
+    {
+     "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약",
+     "office": "연합뉴스",
+     "publishedAt": "2026-12-30T17:10:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3RpMXRxNzA4Vm4wMU9SWDR1dFpISkFVRi1rdU5DYUFzSEF6WVZXSzBHNm11WVBNZEJXWHlzV0J5YUVPNVNuYTUzam1uVGhEb2RVXzFuUEd1LXPSAWBBVV95cUxOQzhlR3pJMFF3enQ5NzViYjNjd1lGNEpkS1VlWmpTMldjOGdaWjZ3N29LRTNpUnN0UExBZjIyb2sxMVlFclpTSHNhZnZsMHpPX0NOdlJ5bHNlYTBmaGpsY3c?oc=5",
+     "lang": "ko",
+     "summary": "(서울=연합뉴스) 김민지 기자 = SK하이닉스가 네덜란드 반도체 장비 업체 ASML로부터 약 9조3천억원 규모의 심자외선(DUV) 노광장비를 구. .."
     }
    ]
   },
@@ -219,6 +246,30 @@
    "market": "KR",
    "articles": [
     {
+     "title": "구세군·클로봇, 신촌서 휴머노이드 로봇 투입한 자선냄비 모금 진행",
+     "office": "기독일보",
+     "publishedAt": "2026-12-30T15:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtaTFpaFp4dG9uQ0ZrWERiaWxhZy1SVnpiRi1yZ0pEend6NU9RZmpIaEdyODdJdTVPU1NUUkUzckdoSFN4eC0yVjYwYnNiTm41cDRkY1cxQdIBXEFVX3lxTE80S0ZxRm9PNnVWUVVyR2NDTnhNQjIxZ2VHdHFBaTNwRTctZVk2VlB0aXRQZ2dPTnEzc3hIbUROenlrYlhSb3JoSm1uMC10UG5GMUR3Tms3b2lUV0Rj?oc=5",
+     "lang": "ko",
+     "summary": "구세군 한국군국(사령관 김병윤)은 로봇 서비스 전문기업 클로봇(CLOBOT)과 지난 24일 서울 신촌 일대에서 로봇을 활용한 자선냄비 모금 캠페인을 진행했다고 30일 밝혔다. 이날 오후 3시부터 4시까지 신촌 명물쉼터(스타광장) 모금 현장에는 산타 복장을 한 휴머노이드 로봇과 루돌프 복장의 사족보행 로봇이 자원봉사자들과 함께 투입됐다. 휴머노이드 로봇은 자선냄비 옆에서 종을 울리며 기부를 독려하고, 기부 참여자에게 감사 인사와 크리스마스 메시지를 전했다."
+    },
+    {
+     "title": "클로봇, 현대차·기아 ‘모베드’ 양산 1호로 산업시설 순찰 실증",
+     "office": "로봇신문",
+     "publishedAt": "2026-12-30T10:25:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmeVZ6ZkdTLWVsdW1MWWFnWm9qSVNIZkVwclFvdTRfdzZCQjdZamFZVEptTnZTcGdvQ2JqMDNhak5FaXNHcDljYkpDWjE1a1hyNFlsTUtUa3VjVzhiNUdZVFZJemZsSHRCWVp1Yw?oc=5",
+     "lang": "ko",
+     "summary": "로봇 운영 플랫폼 전문기업 클로봇(466100)은 현대·기아차의 모바일 로봇 플랫폼 ‘모베드(MobED)’ 양산 1호를 한국원자력환경공단 지상지원시설의 안전…"
+    },
+    {
+     "title": "클로봇, 현대차 '모베드' 양산 1호 순찰 투입",
+     "office": "뉴스핌",
+     "publishedAt": "2026-12-30T10:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51R1l0aHVGSjBDbUxuMlZrQjJYMTBXRXNtQURLYVZiZnc2akJTSjVJeHNoTGhPcHNUaXdUajl2ZTg3T3gzemd6SWRVeXNJWVJ5eE5kcE1GemNQUVI1?oc=5",
+     "lang": "ko",
+     "summary": "로봇 운영 플랫폼 전문기업 클로봇은 현대차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 한국원자력환경공단 지상지원시설의 안전 순찰에 투입했다고 30일 밝혔다. 클로봇은 한국로봇산업진흥원이 지원하는 '고위험…"
+    },
+    {
      "title": "클로봇, 현대차·기아 '모베드' 양산 1호 투입⋯원자력 시설 순찰 실증",
      "office": "아이뉴스24",
      "publishedAt": "2026-12-30T10:01:00+09:00",
@@ -227,12 +278,12 @@
      "summary": "클로봇이 현대자동차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 원자력 시설 안전 순찰에 투입하며 산업용 순찰 로봇 상용화에 나섰다. 클로봇은 한국원자력환경공단 지상지원시설에 모베드 기반 순찰 로봇과 자체 이기종 로봇 통합관제. .."
     },
     {
-     "title": "클로봇, 보스턴다이내믹스 '스팟' 통합 파트너 자격 갱신",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-28T17:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/092/0002451164",
+     "title": "[여의도 투자본부 2부] LS에코에너지 vs 흥구석유 vs 멜콘 vs 클로봇, 공략법은?",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-30T05:23:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZTAya2xma3A3TTRWWFplNDlCUU9GeU1TbW5UbFBhMXhDUVg3Z094UlZRYVFYaHhCVVE5cUdFblZ3OHI1WVl5dXlxUUdMbEtQVzBGN0VOaFpxdWl1Ul80VElLalZOenhN0gFuQVVfeXFMUGItQUh4NzBzeFVneExDNFQ4RUJwTC1WRDl2VWJQY3VVX3hDajNlZGMzY3hXLTJqMUhCQklhT3VsNU9VTElqRnVnWkVfeksyZ1JYYjVaVHpOQW13dHh5akphek8xUlp4Zy1XaTd6MVE?oc=5",
      "lang": "ko",
-     "summary": "지능형 로봇 서비스 기업 클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟' 공인 시스템 통합 파트너(Certified Integrator) 자격을 갱신했다. 클로봇은 지난해에 이어 2년 연속 파트너 인증을 획득했다고 28일 밝혔다. 양사는 2027년에도 기술, 사업."
+     "summary": "▶ 진행 - 이수연 앵커 ▶ 출연 - 임광빈 MTNW 어드바이저 좋은정보 MTNW 어드바이저 황민혁 MTNW 어드바이저 ▶▶▶ 마스터의 전략 임광빈 관심주 ① LS에코에너지 - 미중 갈등 속 희토류 사업 부각 - AI DC 전력 인프라· 초고압 케이블 수출 확대 - 목표가 70,000원 / 손절가 44,000원 임광빈 관심주 ② 흥구석유 - 미국· 쿠바, 지정학적 긴장 고조 - 국제유가 상승 변수 부각 - 목표가 15,000원 / 손절가 9,500원 ▶▶▶ 세 가지 시선 좋은정보 관심주…"
     }
    ]
   },
@@ -275,8 +326,8 @@
     {
      "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
      "office": "ThinkPool",
-     "publishedAt": "2026-12-29T21:26:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lV0pTNlhadmZNWGhnSk9GQk0xejFqQnpORDNqZndPY19rb2Nwck9kN1BvZkhYejJ2cXNDalRPTTFZU1VwMG1OaVZLcjJNOHZRUEp0d01kSGdma2t2WGdnNlpHLXpncUVP?oc=5",
+     "publishedAt": "2026-12-29T22:48:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EdzA1c29yQk9UMlppYjlTc2ZzdDRCaXFTX0VqNlVURDdVLTJCdk9rTVpKZFQ2eFJ3Yzh6MjM5RDh6VnlFM19IeTBLNVlpOVNtdHBWNk9Jak4wTXVHVUNvS241dU1TTGZm?oc=5",
      "lang": "ko"
     }
    ]
@@ -286,6 +337,13 @@
    "code": "009150",
    "market": "KR",
    "articles": [
+    {
+     "title": "삼성전기 15조 부산 투자, 5개월째 증설 부지 못 정해",
+     "office": "재경일보",
+     "publishedAt": "2026-12-30T16:22:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaRGJIN2xYWURlbDZmVWRna1JPbnhGSTRMZ1NNX2Q5a05mVGtHajlvdDFaS3Y0SmNRMFJoM3h5SWJkQklRTmpMZHZocw?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "삼성전기 주가 33,000원 하락 후 장마감",
      "office": "아시아뉴스통신",
@@ -316,14 +374,6 @@
      "publishedAt": "2026-12-30T10:21:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92Tm12ajlFdmFMdUlRNmVvbktyTC1MRDlYYTFocGVWMDNINmdFNzA2STZEWm9iamVkc3dLcHBwVDBDbGtkMFZxbHhzSQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "반도체만 호황이라고?...AI 시대, 진짜 돈 버는 곳은 따로 있었네",
-     "office": "시사의창",
-     "publishedAt": "2026-12-30T10:03:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GYURrYWk5cDhnVnA1ZXJZNHFMVW1kZk1kMVJmYnNxN2NrMFUtUDZjcjJGa0QzWGtlZ2ZIaV9zNEZLZEhBTUx3VG9BRy1sTGh3Y09XSg?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 산업의 성장으로 반도체 시장이 주목받고 있지만, 그 수혜가 반도체 제조사에만 집중되는 것은 아니다. AI 반도체를 작동시키고 고성능 서버의 전력과 신호를 안정적으로 제어하는 전자부품 시장도 빠르게 팽창하고 있다. 특히 적층세라믹콘덴서(MLCC)와 반도체 패키지 기판을 공급하는 삼성전기가 AI 인프라 확장의 새로운 수혜 기업으로 부상하고 있다."
     }
    ]
   },
@@ -332,6 +382,14 @@
    "code": "068270",
    "market": "KR",
    "articles": [
+    {
+     "title": "셀트리온 주가 8,000원 상승 후 장마감",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-30T16:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xNmMyb1M3YmtaNnVVbUtmMWF6bzhnbjdPS1VYY01zMkdya1ltbTltVnFDLS1pVXJCdVdoa1Y1U1hWcDA4X2tYLThkaC04STZoc1ZVOS1LR3A2RnNm?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온 로고 /아시아뉴스통신DB 셀트리온 주가 30일 기준으로 3.56% 상승 후 장마감 했다. 시가는 224,000원이다. 금일 고가는 234,000원이고, 저가는 222,500원이다."
+    },
     {
      "title": "바이오톡스텍, 셀트리온 보유 148만주로… 지분율 11.31%에서 9.28%로",
      "office": "파이낸스투데이",
@@ -363,13 +421,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sNFFTRDQ5akNSVlFkbW5pd200TkZyWjhiUWU3ckpiWUJOTENKdmpFZ19EbzRlazVSTVRQeE5mMzk5eHhXRG5iay1HNzBaa2RScDRhYlFTQ0lRa0lPQ05ELS1rN3I5STNWZWdZ0gFvQVVfeXFMT0ZEZlFSMy1LbUJsZm84bGFPaV9aX0t0OFd4bHlFc1IwX0Eta3lHQ0lRX0d0NUFFYm0tNlRCWXpidHpzWHYyOWQxVlpDcFpTN1JDM3dXakQzcTE4ZjB3TDF6ZFJ0dFlpcGNrTndOdXQ0?oc=5",
      "lang": "ko",
      "summary": "미국이 바이오시밀러(바이오의약품 복제약)의 허가 절차를 간소화하고 약국에서의 대체조제 문턱을 낮춘다. 바이오시밀러 개발에 소요되는 비용과 기간이 줄어들면서 삼성바이오에피스와 셀트리온 등 국내 기업들의 미국 시장 진출에도 속도가 붙을 전망이다. 29일(현지시간)"
-    },
-    {
-     "title": "'이번엔 여기다'…여의도 큰손들 대거 사들인 바이오주는?",
-     "office": "한국경제",
-     "publishedAt": "2026-12-30T10:37:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wYjc3NE9ZTEY3VUhwNFNKaDdqNF9ybklwM01MZm93N0wxRGVab19KX0JtUEQyUVhRdmV1UVBRemJoN2E0WFMyZU9GeHgyNV9sUkxYT2pqLVpWdw?oc=5",
-     "lang": "ko"
     }
    ]
   }
