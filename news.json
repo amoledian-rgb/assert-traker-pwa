@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T02:21:09+09:00",
- "count": 46,
+ "updatedAt": "2026-12-31T03:21:30+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -9,6 +9,13 @@
    "code": "LAES.O",
    "market": "US",
    "articles": [
+    {
+     "title": "SEALSQ stock drops more than 3% amid persistent intraday volatility",
+     "office": "Traders Union",
+     "publishedAt": "2026-12-31T02:45:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWJrSG4yaEQ5cGxRNVFZOUhITHcxamJvdWJFM2ZtajdqUWNGMHFGTHdtNEpFMXBUbDhiT1pueGgzVzNiaDBaY0lrN3RwM0ZkNk8xbzV1Vjk3OFBacFNXTHRrc1NtZTVqOGVvYXZWRGktM3EtcDdXMHNYVUFjQjZ5M0lYNy0tU3lMVExyZ1d3?oc=5",
+     "lang": "en"
+    },
     {
      "title": "SEALSQ stock consolidates as seller pressure prevents upside breakout",
      "office": "Traders Union",
@@ -37,13 +44,6 @@
      "publishedAt": "2026-12-30T02:02:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjNjT2E3X25qTHY0X2VCQ1hMMWdESEZoOFFqYV84VVVjQl9nSFcwbnpKMGJveXBRaW5vekZKOHNTa3Fzd3prY2d6MWtyUkpRRFVLZGFnQTlEZ0dvcWtocXQxT0lWbWR4bXNuSW5QT0pkOE5MZ0tqM21NZzRORlBQQ2ZaazlPbUN5dlpTR1hENlE5dzM4WmFyQm9jUlA?oc=5",
      "lang": "en"
-    },
-    {
-     "title": "SEALSQ shares technical analysis: Weak momentum and seller pressure threaten $1.83 support",
-     "office": "Traders Union",
-     "publishedAt": "2026-12-30T01:59:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHl1RDRoY2RsMUQzTVQzTkZPeUprRnRaczMxUmE3cEZxUHlLcnppUS1uaDZOREQyd0l2Q2JrSUhtS25ic3dCYTR1b0gxWk9fTkh6U3dTTDEwOURqV256dGRlS0JkVWtxVy1ocGRtZGJqVUd4bVBCc3g4eE9FWUZteXQxRXdfQ3JiRVZiR0d4RmQ?oc=5",
-     "lang": "en"
     }
    ]
   },
@@ -53,19 +53,20 @@
    "market": "US",
    "articles": [
     {
+     "title": "스페이스X, '그록' 학습에 앤트로픽 AI 몰래 사용 논란…주가 장중 3%대↓",
+     "office": "연합인포맥스",
+     "publishedAt": "2026-12-31T02:39:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50SkxzWGRDWHNVZTJvYkRQT3lqUUd3VFZWQjJiMjhUYnNHZFdNcG4xY19rMktRWHNBcW13c0RnRmlhUlFuQzFjTVlrWHJuN1NxamZYWWVSdm5aQ0YxRE9xTDF1Z2dkV282RnI2QUZVMXo?oc=5",
+     "lang": "ko",
+     "summary": "일론 머스크가 이끄는 스페이스X(NAS:SPCX)가 자사 인공지능(AI) 챗봇 '그록(Grok)'을 학습시키는 데 경쟁사 앤트로픽(NAS:ANT)의 AI 모델을 몰래 사용했다는 논란이 제기됐다. 30일(현지시간) CNBC 등 현지 언론에 따르면 업계 전·현직 관계자들은 스페이스X 엔지니어들이 앤트로픽 모델의 답변으로 그록을 학습시키는 '증류(distillation)' 기법을 활용했다고 전했다. 증류는 한 AI 모델의 답변으로 다른 모델을 훈련시키는 방식이다."
+    },
+    {
      "title": "뉴욕타임스 보도에 따르면, 스페이스X는 ‘그록(Grok)’을 훈련시키는 데 앤트로픽 AI를 은밀히 활용했다",
      "office": "로이터",
      "publishedAt": "2026-12-31T01:51:48+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2866362",
      "lang": "ko",
      "summary": "12월 30일 (로이터) - 엘론 머스크가 이끄는 스페이스X의 엔지니어들이 앤트로픽의 인공지능 모델을 몰래 사용해 자사의 챗봇 ‘그록(Grok)’을 훈련시킨 것으로 드러났으며, 이에 앤트로픽이 항의하자 스페이스X는 지난달 직원들의 접근 권한을 차단했다고 뉴욕타임스가 수요일 보도했다. 이 보고서는 현직 및 전직 직원들의 말을 인용해, 엔지니어들이 한 A..."
-    },
-    {
-     "title": "민·관 9.3조원 투입…한국판 앤트로픽 육성",
-     "office": "한국경제",
-     "publishedAt": "2026-12-31T01:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SVzBvMExGeDAyVHFmSHdBQ0hpWDJxUlJsNXc4T1VUMkZtODNXc2hFQnhJamNCZDVITUZ1U0VaREV2STF5cnB1Sk5fMWs1SFNwR3U1ZEYyVlJKQQ?oc=5",
-     "lang": "ko"
     },
     {
      "title": "클로드 몰래 써서 ‘그록’ 훈련한 스페이스X…앤트로픽, 테슬라까지 차단-NYT｜Global Money Club",
@@ -80,7 +81,8 @@
      "office": "위키트리",
      "publishedAt": "2026-12-31T01:34:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4SFgyR2x2NVhtZ2Jsemk0c2V1WjlJQW5oWWR6bHdYaWNCTDZZY0ZRbk1FOWRZMGU5dnp6YlpldVB0c3dvUE1CV2l3MVJmTjJwbURCTUxn?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "앤트로픽, 스페이스X·테슬라 직원의 클로드 접근 차단,그록 몰래 학습 1년 넘게…월 31억 달러 계약도…"
     },
     {
      "title": "앤스로픽, AI 관련 투자에 대한 우려 과도…목표가 상향-로젠블렛",
@@ -97,11 +99,19 @@
    "market": "US",
    "articles": [
     {
+     "title": "B. Riley, 엔비디아 협력에 SolarBank 매수 의견·목표가 78달러 유지",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-31T02:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfemlyUHlBVzVDNHNXRDZXbms1TFd0RUV1S0dJU3ZqWEdoYXlFNUcwME4xdXhNQ1BYSHhxank1NTRIMW01LUd2WVJSTlhndlBUX3hPQmktamRkbl9YTTQ4M0hlUHd2ejY3V1B5SlhHT0hIcGFi?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아, 핵융합 연구 속도 30배 높인다!",
      "office": "데일리카",
      "publishedAt": "2026-12-31T02:02:49+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UQ1FubXZyNzdFVVVlWk1IR2pJcldCbkRZM1NBTnkyU0NMU1oxZ2JzZzF6cEFhNXlicHUwNDRFcGVldTRSaUVxaENwN1BZN2VhLWN0NVkzNFZ4SlduMk9wMEZfWGpMcWZlMDBzVjJYQUp6dWRyTGc?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "인공지능(AI) 반도체 시장을 장악한 엔비디아가 핵융합 연구의 오랜 난제인 계산 속도 개선에 나섰다. 기존 슈퍼컴퓨터로 넉 달 가까이 걸리던 3차원 플라즈마 시뮬레이션을 차세대 그래픽처리장치(GPU)로 나흘 만에 끝내는 기술을 공개했다. 핵융합 발전에 필요한 실험 설계와 검증 주기를 단축할 수 있는 기반을 마련한 것이다."
     },
     {
      "title": "엔비디아 지원 조건 바뀐 네오클라우드, 2027년 자금 구조 흔들린다",
@@ -125,13 +135,6 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uT3c0X29HQVQyZWljOVFzQXFfeVVfa2RHdVJSeDhJcEphcmNxRE0wMGN0QTBYZGVHTGRtTlVPZ05qcXo1R3UtQXZKMFJlNy0ySzRGMzJXYnFZLWZfcDFZRkZuZ2R2NWRWUHR3T2h4SXLSAXRBVV95cUxQLXJGdlhuSGlyMG1TYlNyY2E2aTlxemg0Z0w0V3pPYjVpS004XzZvWkR0ZmpnTmRWU094TUU5Y2QyVDAwdzE0WWZIM3FfYkl3RndRT2J6alIxaHJwdS1DaVhoRzBkVms4UGtkdU5ra2hSaENESg?oc=5",
      "lang": "ko",
      "summary": "[뉴욕증시 개장]미국 뉴욕증시 3대 지수가 30일(현지시간) 장 초반 소폭 내렸다. 연방준비제도(연준)의 의사록 공개를 앞두고 관망세가 이어진 가운데 사이버보안주는 이틀째 강세를 보였다. 인베스팅닷컴에 따르면 미 동부시간 오전 10시 30분(한국 시간 31일…"
-    },
-    {
-     "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
-     "office": "한국경제",
-     "publishedAt": "2026-12-31T00:37:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOG1hNURhVlpDaFBnaVFhMURQUTdyamtzd2p0U1ZXQWJDd2hFU2ZNRWpkTExBU0JSMm5SQ3ZuUlRaZWJ0UXlmb192X3JQWElDdXFiTVlRcTdoUQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -190,14 +193,16 @@
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-31T02:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXZhZ3V0Vm1xaTBUeXo3Zl9mVmhJNlBreWc4c1hxSC1NVmFhRlA2VFVXMlFPWnhQRmxaNHNvLVR2anNVNmhHem5zeUNOX29za3lsNWsyU2tZMTk1aWt1SlMwZEVTWFBCVkpmTEtmcnlPQU9xZW9vMHJ0eXFhUU1wUi1B?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "삼성전자가 지난해 1~9월 영업활동으로 벌어들인 현금은 연결 기준 243조9421억원이다. 같은 기간 받은 이자와 배당금, 지급한 이자에 올해부터 적용하는 새 회계기준을 대입하면 이 금액이 239조989억원으로 줄어든다. 통장 잔액은 그대로인데 영업활동으로 들어온 순현금은…"
     },
     {
      "title": "“초고주사율·멀티 모드로 승부수”..삼성전자, 2027년형 ‘오디세이 게이밍 모니터’ 6종 공개",
      "office": "데일리카",
      "publishedAt": "2026-12-31T01:26:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aYUxaSXJmX1JmQ0JKNXI4V0hXREF5SzJPel8wSkliSDRYeW9ucGZQTnNRRzR0ZEJvRndIZzF0OEdHNTQ3VlZmV2RSVFdTYWE4aXN0Tmh6d25uTHZKb2pJbzhsWVZ2ZXZyOGdUeFFtRU9SVm9nTWc?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "삼성전자가 내년 1월 4일(현지시간) 미국 라스베이거스 ‘더 퍼스트룩(The First Look)’ 행사에서 2027년형 오디세이 게이밍 모니터 신제품을 선보인다. 라인업은 32:9 초광폭 ‘클리어 모션 프로’를 얹은 57형 오디세이 Neo G9(57G95NJ), 레이저(Razer) 협업 45형 오디세이 OLED G9(45G95SJ·45G93SJ),..."
     },
     {
      "title": "사원증 대면 1000원씩 기부… ‘나눔 키오스크’로 11년간 144억원",
@@ -302,9 +307,9 @@
     },
     {
      "title": "클로봇, 모베드 양산 1호 산업현장 투입…AI 순찰 사업화 추진",
-     "office": "마켓인",
-     "publishedAt": "2026-12-30T09:57:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQTZndWtuMVBOOXI3aVUtWE5kYnc0V0tsVnBNT2ZWZUFsOG1FNTNSd01DMGxBbzIyaFZLNml3bWRrcmpYT0ZVdnMwYnlHakxRdVpWejlRZUtKVU5ZU1hZcWhSNVZiVTNhLXRaN191RmZVVGs?oc=5",
+     "office": "이데일리",
+     "publishedAt": "2026-12-30T09:59:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006432640",
      "lang": "ko",
      "summary": "로봇 운영 플랫폼 전문기업 클로봇(466100)이 현대차·기아의 모바일 로봇 플랫폼 ‘모베드(MobED)’ 양산 1호를 산업시설 안전 순찰에 투입하고 인공지능(AI) 기반 순찰 서비스 사업화에 나선다고 30일 밝혔다. 클로봇 CI.(사진=클로봇)클로봇은 한국로봇산업. .."
     },
@@ -313,7 +318,8 @@
      "office": "프라임경제",
      "publishedAt": "2026-12-30T09:44:37+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00QVVOcHhsUDdva2pvUEV5Rmp5TVVSZGhHdHIxS05XSE9jbHY0OURFNE1USFpHY0MtMjdnV1g1WktnV3FzNEJiZXhyOTNtQ1NQNWpkV0UxeVNMVU5HYW5oWS1QSllDdU1xOTVudUZlMFB5Zw?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "한국원자력환경공단 지상지원시설에 순찰 로봇과 통합관제 시스템 구축[프라임경제] 로봇 운영 플랫폼 전문기업 클로봇(466100)은 현대차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 한국원자력환경공단 지상지원시설의 안전 순찰에 투입했다고 30일 밝혔다. 클로봇은 한국로봇산업진흥원이 지원하는 '고위험 …"
     }
    ]
   },
@@ -422,6 +428,38 @@
      "url": "https://n.news.naver.com/mnews/article/138/0002253825",
      "lang": "ko",
      "summary": "삼성바이오로직스와 셀트리온 등 국내 주요 바이오기업이 자리 잡은 인천에 첨단바이오 전문 교육·연구기관을 설립하는 방안이 추진된다. 바이오산업 기반과 전문인력 양성 체계를 연계해 연구개발부터 임상, 사업화까지 이어지는 산업 생태계를. .."
+    },
+    {
+     "title": "[단독] 뉴질랜드, 인플릭시맙 파격적 급여 적용 피하주사로 확대…셀트리온 입찰 참여 여부 초미의 관심",
+     "office": "헬스케어N",
+     "publishedAt": "2026-12-30T18:23:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRYzI4OGI3YnQ3MzJvbll1R3FmenJJT3dQX3hXeTdscUliSlUxX3BWV0xWY09IRkNHTUJmdDFXaFFzZHJyU0cyVk9xYWFLalRyQWwxWGdBNFpoMFVjZmY3NjFiM2F5OEVCSDZ2azRseTByWmE1?oc=5",
+     "lang": "ko",
+     "summary": "J&J의 자가면역질환 치료제 '레미케이드'.[헬스코리아뉴스 / 이창용] 뉴질랜드 정부가 자가면역질환 치료제 인플릭시맙(infliximab) 정맥주사제에 이어 피하주사제에…"
+    },
+    {
+     "title": "키트루다 시밀러 경쟁…에피스 FDA 심사·셀트리온 추격",
+     "office": "서울경제TV",
+     "publishedAt": "2026-12-30T17:57:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43Z1dVemY2UGdYcHI5U0h2dm9MQTB3ODUxWXRtVW5YUEwybmhYbHEtMHlYNGxxSW1qdU8xRkFjVVlIcFJlQVN1WVlkN3hiTXFLdl9NWlQzZ09NbUF3Z3lkb19Xc3I?oc=5",
+     "lang": "ko",
+     "summary": "전 세계에서 가장 많이 팔리는 의약품, 면역항암제 '키트루다'의 복제약 시장을 선점하기 위한 경쟁이 본격화하고 있습니다. 삼성바이오에피스가…"
+    },
+    {
+     "title": "셀트리온 주가 8,000원 상승 후 장마감",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-30T16:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCWFJyR2xHazNTNVMxQldqVG5MaE44YVlJWUdBTThtaEM5OUdPcUtHNHhjXzFGeVF6RnNhRWp4MEhleVFHaktRcWJ6aEMyRjhhZmxIeDFLYWdoS25XZkEtWWtmTmF5ZWVLZHdOVThKREpVWEVt?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온 로고 /아시아뉴스통신DB 셀트리온 주가 30일 기준으로 3.56% 상승 후 장마감 했다. 시가는 224,000원이다. 금일 고가는 234,000원이고, 저가는 222,500원이다."
+    },
+    {
+     "title": "바이오톡스텍, 셀트리온 보유 148만주로… 지분율 11.31%에서 9.28%로",
+     "office": "파이낸스투데이",
+     "publishedAt": "2026-12-30T16:04:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ranp4MUZ3UjVMUHVpaUJ0RkN5dk9xcWVSUGhRczdwRGd0azN6bkprZnRSMHBFWDl4eW1QWWtuQVI4ZjVoVXRPQzBxemxtX3V2REF2MkFhcUZiWHg4RFVkYlp2OEItd0NqWHpLMA?oc=5",
+     "lang": "ko",
+     "summary": "코스닥 상장사 바이오톡스텍(086040)이 주요주주 셀트리온의 보통주 15만 주 장내매도로 셀트리온의 지분율이 10% 아래로 낮아졌다고 30일 공시했다. 이번 임원ㆍ주요주주 특정증권등 소유상황보고서의 제출인은 셀트리온이다. 보고서에 따르면 셀트리온은 12월 29일 바이오톡스텍 보통주 15만 주를 주당 4,340원에 장내매도했다."
     }
    ]
   }
