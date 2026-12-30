@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T06:14:21+09:00",
+ "updatedAt": "2026-12-31T07:14:26+09:00",
  "count": 76,
  "stockCount": 10,
  "items": {
@@ -10,6 +10,18 @@
    "market": "US",
    "source": "SEC EDGAR",
    "disclosures": [
+    {
+     "kind": "US",
+     "form": "4/A",
+     "hint": "내부자거래 정정",
+     "level": "other",
+     "title": "",
+     "titleRaw": "",
+     "date": "2026-12-30",
+     "reportDate": "2026-03-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211028126000033/xslF345X06/form4a-12302026_041201.xml",
+     "accession": "0002110281-26-000033"
+    },
     {
      "kind": "US",
      "form": "6-K",
@@ -93,18 +105,6 @@
      "reportDate": "2026-12-11",
      "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128714/ea0315207-6k_sealsq.htm",
      "accession": "0001213900-26-128714"
-    },
-    {
-     "kind": "US",
-     "form": "6-K",
-     "hint": "외국기업 수시공시",
-     "level": "major",
-     "title": "Report of Foreign Private Issuer",
-     "titleRaw": "REPORT OF FOREIGN PRIVATE ISSUER",
-     "date": "2026-12-09",
-     "reportDate": "2026-12-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea0314731-6k_sealsq.htm",
-     "accession": "0001213900-26-128070"
     }
    ],
    "cik": 1951222,
