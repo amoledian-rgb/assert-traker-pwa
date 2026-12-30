@@ -405,3 +405,9 @@ sites_v98/
 test_v99.py
 shots_v99/
 sites_v99/
+
+# 🗺 히트맵 탭 신설 — 코스피200 · 코스닥150 · 나스닥100 검증 (2026-12-30, v100 · heatmap-v1)
+fetch_heatmap.py
+test_v100.py
+shots_v100/
+sites_v100/
