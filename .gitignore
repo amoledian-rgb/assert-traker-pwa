@@ -386,3 +386,12 @@ sites_v95/
 test_v96.py
 shots_v96/
 sites_v96/
+
+# 관심 뉴스 선택 삭제·48시간 자동 삭제 + 추이 비교포인트 지수·툴팁 닫기 검증 (2026-12-30, v97 · news-prune-v1 / trpin-idx-v1 / trtip-close-v1)
+test_v97.py
+shots_v97/
+shots_v97_smoke/
+sites_v97/
+sites_v97_smoke/
+smoke_v97.py
+dbg_v97_tip.py
