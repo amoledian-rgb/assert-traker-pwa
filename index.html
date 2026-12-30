@@ -1336,6 +1336,7 @@
     font-variant-numeric:tabular-nums; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .mk-fdet .c{display:block; margin-top:1px; font-size:13px; font-weight:700; letter-spacing:-.02em;
     font-variant-numeric:tabular-nums; white-space:normal; word-break:keep-all; line-height:1.25}
+  .mk-fdet .c .fseg{display:inline-block; white-space:nowrap}
   /* ---------- v102 · 투자자별 매매동향 카드 — 옵션·달러선물 삭제 후 국채수익률처럼 여백을 고르게 분산 ---------- */
   #mk-investors{display:flex; flex-direction:column}
   #mk-investors .mk-ivwrap{flex:1 1 auto; display:flex; flex-direction:column; justify-content:space-evenly}
@@ -14221,8 +14222,9 @@ function renderMarket(){
     (fdt.rows || []).forEach(function(r){
       var fc = (r.change > 0 ? 'up' : (r.change < 0 ? 'down' : 'flat'));
       var ftxt = '';
-      if(r.change !== null && r.change !== undefined) ftxt += '전일 ' + mkSigned(r.change, 0);
-      if(r.pct !== null && r.pct !== undefined) ftxt += (ftxt ? ' · ' : '') + '미수금 대비 ' + Number(r.pct).toFixed(1) + '%';
+      /* v105: 좁은 화면(360px)에서도 '전일 -45 ·' 와 '미수금 대비 1.1%' 사이에서만 줄이 바뀌게 조각을 나눈다 */
+      if(r.change !== null && r.change !== undefined) ftxt += '<span class="fseg">전일 ' + mkSigned(r.change, 0) + '</span>';
+      if(r.pct !== null && r.pct !== undefined) ftxt += (ftxt ? ' ' : '') + '<span class="fseg">' + (ftxt ? '· ' : '') + '미수금 대비 ' + Number(r.pct).toFixed(1) + '%</span>';
       fdh += '<div data-fdet="' + esc(r.key) + '"><span class="n">' + esc(r.name) + '</span>'
         + '<span class="v">' + (r.value === null || r.value === undefined ? '—' : mkFixed(r.value, 0)) + '</span>'
         + '<span class="c ' + fc + '">' + (ftxt || '—') + '</span></div>';
