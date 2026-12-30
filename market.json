@@ -403,57 +403,7 @@
     }
    ],
    "ready": true,
-   "note": "선물은 계약 수, 주식선물은 억원(명목)입니다. 콜옵션·풋옵션은 억원, 달러선물은 계약 수입니다.",
-   "ext": {
-    "asOf": "2026-12-30",
-    "cols": [
-     {
-      "key": "CALL",
-      "name": "콜옵션",
-      "unit": "억원"
-     },
-     {
-      "key": "PUT",
-      "name": "풋옵션",
-      "unit": "억원"
-     },
-     {
-      "key": "USD",
-      "name": "달러선물",
-      "unit": "계약"
-     }
-    ],
-    "rows": [
-     {
-      "key": "individual",
-      "name": "개인",
-      "values": [
-       null,
-       null,
-       null
-      ]
-     },
-     {
-      "key": "foreign",
-      "name": "외인",
-      "values": [
-       null,
-       null,
-       null
-      ]
-     },
-     {
-      "key": "inst",
-      "name": "기관",
-      "values": [
-       null,
-       null,
-       null
-      ]
-     }
-    ],
-    "note": "콜옵션·풋옵션·달러선물은 네이버 증권 투자자별 매매동향에 없고 한국거래소 정보데이터시스템(data.krx.co.kr)에만 공개됩니다. KRX 가 자동화 조회를 막아(IP 접속 제한) 받지 못해 —로 둡니다."
-   },
+   "note": "선물은 계약 수, 주식선물은 억원(명목)입니다.",
    "warn": null
   },
   "bonds": {
