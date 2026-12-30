@@ -3311,7 +3311,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-30 · 가뛰삶 — 달러 종목 현재가 소수점 4자리 표시 (v98)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2026-12-30 · 가뛰삶 — 달러 종목 현재가 2~4자리 자동 표시 (v99)</span></div>
     </div>
     </div>
 
@@ -3347,7 +3347,7 @@
   <button data-tab="coins"><i>🪙</i>코인</button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v98" role="note" aria-label="가뛰삶 앱 버전 v98"><span>버전</span><b>v98</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v99" role="note" aria-label="가뛰삶 앱 버전 v99"><span>버전</span><b>v99</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -3524,14 +3524,15 @@ function usd(n){
   var v = Math.round(num(n)*10000)/10000;
   return (v < 0 ? '-' : '') + '$' + Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:4});
 }
-/* USD 종목 현재가 — 달러 $ + 소수점 넷째 자리 고정: $2.0715 · $150.3400 · $1,234.5600  (usd4-px-v1 · 2026-12-30 v98)
-   평가액·예수금·손익 같은 달러 금액은 usd()(최소 2·최대 4자리) 그대로, '현재가'만 넷째 자리까지 고정으로 보여 준다. */
+/* USD 종목 현재가 — 달러 $ + 최소 둘째·최대 넷째 자리: $2.06 · $2.065 · $2.0715 · $150.34  (usd2-4-px-v1 · 2026-12-30 v99)
+   v98 은 넷째 자리 고정($2.0600)이었으나 "동전주가 아닌 이상 2자리만 보는 것이 맞는 것 같아" → 2자리로 보이고
+   실값이 3~4자리로 올 때만 펼친다. 평가액·예수금·손익 같은 달러 금액 usd() 와 같은 자리 규칙. */
 function usdPx(n){
   var v = Math.round(num(n)*10000)/10000;
-  return (v < 0 ? '-' : '') + '$' + Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:4, maximumFractionDigits:4});
+  return (v < 0 ? '-' : '') + '$' + Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:4});
 }
-/* USD 현재가 입력칸 값(부호·$ 없음): 2.0715 → 2.0715 · 140.51 → 140.5100 · 1234.5 → 1,234.5000  (usd4-px-v1 · v98) */
-function fmtPx4(v){ return num(v).toLocaleString('en-US',{minimumFractionDigits:4, maximumFractionDigits:4}); }
+/* USD 현재가 입력칸 값(부호·$ 없음): 2.06 → 2.06 · 2.065 → 2.065 · 2.0715 → 2.0715 · 140.51 → 140.51 · 1234.5 → 1,234.5  (usd2-4-px-v1 · v99) */
+function fmtPx4(v){ return num(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:4}); }
 /* 입력칸 값: 1234.5 → 1,234.5 (dec=false 면 정수, true 면 소수점 넷째 자리까지)  (usd4-v1) */
 function fmtNum(v, dec){
   var n = num(v);
@@ -9128,7 +9129,7 @@ function refreshAll(opts){
   return true;
 }
 /* ---------- 숫자 입력 포맷 ---------- */
-/* 입력칸 소수 자릿수 (usd4-v1): false → 정수, true·'money' → 2자리, 'usd'·'usdq'·'usdpx' → 4자리 */
+/* 입력칸 소수 자릿수 (usd4-v1 usd2-4-px-v1): false → 정수, true·'money' → 2자리, 'usd'·'usdq'·'usdpx' → 최대 4자리 입력 */
 function decDigits(dec){
   if(!dec) return 0;
   if(dec === 'usd' || dec === 'usdq' || dec === 'usdpx') return 4;
@@ -9160,13 +9161,13 @@ function formatLive(e, dec){
 }
 /* 포커스가 빠질 때 정리 (usd4-v1)
    'usd'   → 달러 금액: 최소 2·최대 4자리 (500 → 500.00, 123.4567 → 123.4567)
-   'usdpx' → 달러 종목 현재가: 소수점 넷째 자리 고정 (2.06 → 2.0600, 140.51 → 140.5100 · usd4-px-v1 · v98)
+   'usdpx' → 달러 종목 현재가: 최소 2·최대 4자리 (2.06 → 2.06, 2.065 → 2.065, 2.0715 → 2.0715 · usd2-4-px-v1 · v99)
    'usdq'  → 달러 수량: 최대 4자리 (10 → 10, 1.2345 → 1.2345)
    그 밖(true·'money') → 소수점 둘째 자리 고정 (환율 1,350.00) */
 function settleNum(e, dec){
   if(!dec || !e || e.value === '') return;
   var v = num(e.value);
-  if(dec === 'usdpx')     e.value = v.toLocaleString('en-US',{minimumFractionDigits:4, maximumFractionDigits:4});
+  if(dec === 'usdpx')     e.value = v.toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:4});
   else if(dec === 'usd')  e.value = v.toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:4});
   else if(dec === 'usdq') e.value = v.toLocaleString('en-US',{maximumFractionDigits:4});
   else if(dec === 'coinq')e.value = v.toLocaleString('en-US',{maximumFractionDigits:8});
@@ -9596,7 +9597,7 @@ function fieldDec(e, holding){
            || e.classList.contains('a-principal') || e.classList.contains('a-cashkrw');
   if(!isNum) return false;
   if(!holding || holding.cur !== 'USD') return false;
-  if(e.classList.contains('a-price')) return 'usdpx';     /* USD 현재가 — 소수점 넷째 자리까지 고정 표시 (usd4-px-v1 · v98) */
+  if(e.classList.contains('a-price')) return 'usdpx';     /* USD 현재가 — 최소 2·최대 4자리 (usd2-4-px-v1 · v99) */
   return e.classList.contains('a-qty') ? 'usdq' : 'usd';
 }
 function bindHolds(cur){
@@ -10934,7 +10935,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2026-12-30T20:21:25+09:00",
+ "updatedAt": "2026-12-30T20:50:19+09:00",
  "bizdate": "20261230",
  "sections": {
   "index": {
@@ -10983,11 +10984,11 @@ var MARKET_INLINE = {
     {
      "key": "NIGHT",
      "name": "야간선물",
-     "value": 786.8,
-     "change": 1.35,
-     "pct": 0.17,
+     "value": 787,
+     "change": 1.55,
+     "pct": 0.2,
      "tradingValue": null,
-     "asOf": "2026-12-30T20:20:57.660311+09:00",
+     "asOf": "2026-12-30T20:49:43.717270+09:00",
      "marketStatus": "OPEN",
      "status": "OPEN",
      "statusText": "야간장",
@@ -11263,45 +11264,45 @@ var MARKET_INLINE = {
      "c10": 0,
      "y2": 1.932,
      "c2": 0.004,
-     "y30": 4.156,
-     "c30": 0.031,
+     "y30": 4.159,
+     "c30": 0.034,
      "asOf": "2026-12-30T18:10:15+09:00"
     },
     {
      "key": "US",
      "name": "미국",
-     "y10": 5.08,
-     "c10": 0.0165,
-     "y2": 4.866,
-     "c2": 0.0021,
-     "y30": 5.482,
-     "c30": 0.0225,
-     "asOf": "2026-12-30T06:19:59-05:00"
+     "y10": 5.07,
+     "c10": 0.0063,
+     "y2": 4.86,
+     "c2": -0.0041,
+     "y30": 5.472,
+     "c30": 0.0117,
+     "asOf": "2026-12-30T06:49:47-05:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "market": {
-   "asOf": "2026-12-30T06:11:12-05:00",
+   "asOf": "2026-12-30T06:40:07-05:00",
    "src": "네이버 증권 · CNBC · 야후 파이낸스",
    "rows": [
     {
      "key": "DXY",
      "name": "달러인덱스",
-     "value": 106.9,
-     "change": 0.09,
-     "pct": 0.08,
-     "asOf": "2026-12-30T06:11:12-05:00",
+     "value": 106.93,
+     "change": 0.13,
+     "pct": 0.12,
+     "asOf": "2026-12-30T06:40:07-05:00",
      "unit": "pt"
     },
     {
      "key": "VIX",
      "name": "VIX",
-     "value": 15.71,
-     "change": 0.16,
-     "pct": 1.03,
-     "asOf": "2026-12-30T06:06:17-05:00",
+     "value": 15.67,
+     "change": 0.12,
+     "pct": 0.77,
+     "asOf": "2026-12-30T06:35:10-05:00",
      "unit": "pt"
     },
     {
@@ -11360,7 +11361,7 @@ var MARKET_INLINE = {
      "value": 85.2,
      "change": -1.98,
      "pct": -2.27,
-     "asOf": "2026-12-30T11:11:17Z",
+     "asOf": "2026-12-30T11:40:10Z",
      "unit": "USD/Bbl"
     },
     {
@@ -11379,17 +11380,17 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2026-12-30T20:06:55+09:00",
+   "asOf": "2026-12-30T20:38:47+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 48822.66,
-     "change": 660.08,
-     "pct": 1.37,
+     "value": 48907.97,
+     "change": 745.39,
+     "pct": 1.55,
      "unit": "USDT",
-     "asOf": "2026-12-30T20:06:55+09:00"
+     "asOf": "2026-12-30T20:38:47+09:00"
     },
     {
      "key": "ETH",
@@ -11398,52 +11399,52 @@ var MARKET_INLINE = {
      "change": 39.67,
      "pct": 2.57,
      "unit": "USDT",
-     "asOf": "2026-12-30T19:27:17+09:00"
+     "asOf": "2026-12-30T20:21:34+09:00"
     },
     {
      "key": "SOL",
      "name": "솔라나",
-     "value": 60.54,
-     "change": 1.23,
-     "pct": 2.07,
+     "value": 60.83,
+     "change": 1.52,
+     "pct": 2.56,
      "unit": "USDT",
-     "asOf": "2026-12-30T18:00:09+09:00"
+     "asOf": "2026-12-30T20:26:23+09:00"
     }
    ],
    "ready": true,
    "note": null
   },
   "fx": {
-   "asOf": "2026-12-30T20:19:54+09:00",
+   "asOf": "2026-12-30T20:46:33+09:00",
    "src": "네이버 증권",
    "rows": [
     {
      "key": "USDKRW",
      "name": "USDKRW",
-     "value": 1331.9,
-     "change": -1.1,
-     "pct": -0.08,
-     "asOf": "2026-12-30T20:19:54+09:00",
+     "value": 1333,
+     "change": 0,
+     "pct": 0,
+     "asOf": "2026-12-30T20:46:33+09:00",
      "dec": 2,
      "unit": "원"
     },
     {
      "key": "JPYKRW",
      "name": "JPYKRW",
-     "value": 819.81,
-     "change": 0.59,
-     "pct": 0.07,
-     "asOf": "2026-12-30T20:19:54+09:00",
+     "value": 820.51,
+     "change": 1.29,
+     "pct": 0.16,
+     "asOf": "2026-12-30T20:46:33+09:00",
      "dec": 2,
      "unit": "100엔당 원"
     },
     {
      "key": "EURKRW",
      "name": "EURKRW",
-     "value": 1413.15,
-     "change": -3.23,
-     "pct": -0.23,
-     "asOf": "2026-12-30T20:19:54+09:00",
+     "value": 1413.91,
+     "change": -2.47,
+     "pct": -0.17,
+     "asOf": "2026-12-30T20:46:33+09:00",
      "dec": 2,
      "unit": "원"
     }
@@ -11453,33 +11454,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2026-12-30T20:21:24+09:00",
+  "asOf": "2026-12-30T20:50:10+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
-  "fx": 1331.9,
+  "fx": 1333,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 65689000.0,
-    "usdt": 48841.7,
-    "pct24": 1.362,
-    "kimp": 0.98
+    "krw": 65539000.0,
+    "usdt": 48738.21,
+    "pct24": 0.832,
+    "kimp": 0.88
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2129000.0,
-    "usdt": 1583.75,
-    "pct24": 2.482,
-    "kimp": 0.93
+    "krw": 2132000.0,
+    "usdt": 1584.08,
+    "pct24": 2.198,
+    "kimp": 0.97
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 81250.0,
-    "usdt": 60.43,
-    "pct24": 1.837,
-    "kimp": 0.95
+    "krw": 81400.0,
+    "usdt": 60.53,
+    "pct24": 1.56,
+    "kimp": 0.88
    }
   ],
   "ready": true,

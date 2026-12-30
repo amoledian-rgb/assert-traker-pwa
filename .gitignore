@@ -400,3 +400,8 @@ dbg_v97_tip.py
 test_v98.py
 shots_v98/
 sites_v98/
+
+# 💵 달러 종목 현재가 2~4자리 자동 표시 검증 (2026-12-30, v99 · usd2-4-px-v1)
+test_v99.py
+shots_v99/
+sites_v99/
