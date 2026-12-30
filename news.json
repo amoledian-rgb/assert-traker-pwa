@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T15:21:06+09:00",
- "count": 50,
+ "updatedAt": "2026-12-30T16:20:56+09:00",
+ "count": 39,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -55,41 +55,41 @@
    "market": "US",
    "articles": [
     {
-     "title": "앤트로픽, 클로드 데스크톱 부정방지 테스트 중단…수집 데이터 전량 삭제",
-     "office": "위런치",
-     "publishedAt": "2026-12-30T15:05:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zQWdoRWgtYzNER2lOQXQyVk83YmZNUzdleFk4MUlheEZGal9IMWxSdEJISXl4S0FSOWZIN0FWRGswaXRMNDE0TGhxNDZVUzFLMDJqdHkwUE1VRG5mbDZ4cmFGX2I?oc=5",
-     "lang": "ko"
+     "title": "OpenAI Loses Ground to Anthropic as Altman Replacement Talk Emerges",
+     "office": "조선일보",
+     "publishedAt": "2026-12-30T15:18:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG13c1U0RGptNG12bFc5bHhEWmRvNFdzaEhUSWdXeUFQNndiaFFYWlBHdXhSSzhGWlJPU3YwN3l3dGZCT2d0UUQ5VFJJSkF5U2hVaHhESHJScmQzcUFKUE05dnJDVkFNbXdEVmVuT3lzbjh2TDJuU3lZTklzV0RDZVVmUk5xWlpx?oc=5",
+     "lang": "en"
     },
     {
-     "title": "KODEX 미국AI에이전트 ETF, 2주 수익률 13.44%…액티브 1위",
-     "office": "코리아리포트",
-     "publishedAt": "2026-12-30T14:42:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWDVFbWd3QkdnNHBGdU02QzBWNmFHcjFkTGFHdzl5Vm0wblc5cG9HNUxEbUVFMTFWYjhxYUFqblM1d293aHcwTVFWQ3pVekdhdFRiZ1FCWGNtQjFpbjhJR0N6czl3MFJ0WmpqcEFPcWo?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 투자의 무게중심이 인프라 구축에서 실질적인 수익 창출로 옮겨가는 가운데 AI 에이전트 핵심 기업에 투자하는 삼성자산운용의…"
+     "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
+     "office": "Yahoo Finance",
+     "publishedAt": "2026-12-30T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3JNeFQ3b2d1cEVsTUxscDdlLXM2dmJOd2NRV0xUUmtEVlVwOEdaXzVLNUZ3RVFob3hTUmtnNldEVHRRdXpOZW1uWVZfel96anppUTNmckt5S0hGV000THVqZ3hSQlVIeU54QUthWmhTV0E0LVBhcnRRNGhBNExiTGRUeDBnMGhBdDdmQmowUXc5bHI2aHc?oc=5",
+     "lang": "en",
+     "summary": "Yardeni sees persistent investor pessimism as a contrarian bullish signal and warned that following “perma bears” could leave investors missing market rebounds."
     },
     {
-     "title": "클로드 헌법 개정판 (앤트로픽, 2026년 12월, 영문) - anthropic.com | 내 손 안의 광장, 빠띠",
-     "office": "캠페인즈",
-     "publishedAt": "2026-12-30T14:33:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xb3B2TVJQdlNIb04wN2VYQi1rS1I2cmxuQzFTVkt2ajRZTzV3NWdtS01Od05vVVVLOGREbk0tWHBMS201ckVoUUFzbw?oc=5",
-     "lang": "ko"
+     "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+     "office": "PCMag Middle East",
+     "publishedAt": "2026-12-30T14:51:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDlORDhUNFlkQ0tpWG5QSTdHcFJOLTlFMlJnUEs5QkxLR2pnWVVxQmo4QXcyakFkZF9pTVowdExhLW9jQndVc1J3d1pES1RNVGxzdWozOW03U1lfWDdsdTB4RDJheTVXbU5CWHJBeGExWTdGbVRIZkN1bGxSMURtbDhDZG9QQ2g4ODNCX2tjTS13OWVCZTRVNUE4cnBSdjhRTG9FY1ZkcmZKQQ?oc=5",
+     "lang": "en",
+     "summary": "After a developer disclosed 'Umber Finch' last week, Anthropic admitted it was part of a fraud prevention test and promised 'to be more transparent with users in the future.'"
     },
     {
-     "title": "\"AI 자의식은 이미 진화 중\"…앤트로픽 연구 방해 주장도",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-30T14:15:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WNTI5SDFiUldYX2E1Y1piYzFocGpwcW1OUGxsMjZscFIxODV0ZnRyYVFmb0dJRy1lQ0tXU1hWMDJ0T0RjbEw5M1UzQXFROGVrcmRJUDRhNFRfbGh5ZXI3QdIBZkFVX3lxTE5vOXZjczZ0ZGxkQ1J6b0FBbHVDSzM0TjUzMHA1eVdjZlRuWFoxaU11VmNrMnVSa1NTcnMzVUxnMmZNQjN3MXNTTmo3cTVvVmhza09FSVA5dERyQm8wb3pxVnI1TXFpUQ?oc=5",
-     "lang": "ko"
+     "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
+     "office": "CyberSecurityNews",
+     "publishedAt": "2026-12-30T14:51:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
+     "lang": "en"
     },
     {
-     "title": "업무용 PC도 정보 수집 대상…앤트로픽 논란에 기업 ‘AI 보안’ 도마 위",
-     "office": "테크월드",
-     "publishedAt": "2026-12-30T14:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vTDFQSmJaNjVzTVNPTkp5T00tTGt2SnZWRFlQNHhvQ0pmc08xeTl5OUgyYjNJTGZ0TU1pc04wZHUxb0I5aHhDcmFSZkxqcjZ4a3Y2dUhITlU4ZmhKQVU5bUREMXN2NS1C?oc=5",
-     "lang": "ko",
-     "summary": "미국 인공지능(AI) 기업 앤트로픽이 최근 클로드(Claude) 이용자의 PC와 스마트폰 정보를 수집해 논란이 일자 개발진이 사과하고…"
+     "title": "Anthropic ends zero data retention for Opus 5.6, drawing customer backlash",
+     "office": "Dealroom",
+     "publishedAt": "2026-12-30T14:28:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU4wdG5YZjhqc254UFB2YjF6MXlyZldGWjBRNzVPdTViVDNxbjFuSEZ0MnlpTG9rdDVKdGtJQ1ZlcjhUdjRKSTJlbGtKZHhjQmdSMDR5SGZVUm4wTnQ1dzVMZUNHMmpCVUxsT0FvQ1Zvd2hqY0pYcHliVUI2c2VZbzRWTHVBN1h0QWdocFBiYXRNLUZuTnpKZ0pSYTdWU09DaWhPUldZdHdSQVU?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -99,41 +99,41 @@
    "market": "US",
    "articles": [
     {
-     "title": "Nvidia Pressured by Skeptical Lawmakers, Leery AI Investors",
-     "office": "Bloomberg.com",
-     "publishedAt": "2026-12-30T15:03:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2lCdDFmYkY0aFRUNURzUWo2dTFTVHAyeTdKOUd0Q3pWSFpUOXZpYmV1MG1YeVBUTlRCRnFhX1I4eFRPSUJlRlZYeDM4ZXRTM2NXOUdwcGwySFlESUwzWkxEalpKNjVqS1U2QXN4Q0pjZzVOTHpSa2VBckdjV1djTDEtYWhreUFFQkdBWF9YOGt1RWhERDNiSTJaWUJDYWl6ZjRWWTVfWXg4b3V4MVVSTGc1RWpIUHlsMDdVTW9HQm42VHBFUEE?oc=5",
-     "lang": "en"
+     "title": "메가스피드, 엔비디아 칩 탑재 서버 US$161.8 million 불법 이전 혐의로 기소",
+     "office": "IDNFinancials",
+     "publishedAt": "2026-12-30T16:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNODhmZE9KZWRWT29OZS1jSndCWDdiVmswZ3BfQXFRWG9fa2FIbnhBZl9IOUxGNFVWWDdxWlFGUmxUZEw1LWloaGd6a3BpOXUxN0FIdnhpWWJVZ1dPdWxUdkx4aTR6RFRycGFIRXFrX3FDWkVkVm1UTzhvSmtGZEFMeXN2UHFnUnlkZkRDYnNELWNWb2tSdVdYazZJX19jMlp1VTJrV0EzLS1laldyaTQtNU9rVUROQ0RjemZFMHEtUmpJVzExWmNPT2t0bzRoYXJuQWNXZ1YyM0J1a29rZ3NveTdpdTdkNVVGTmRhZWxyNzdrdDBmeDFLNkNmdzdZVkV1S0w4TUd1WUgzelZLeVVCNnliNjlvaGV1d3pQSXpYVk9JSjVGYnpLazhsZURkbkVaWDdFR0Z1c3ZYMG1vSUFQMjhSX0lSVEFMMWxIQkt5LWVuWHYwNnpabXBLVjFnSkdhcG1RYTZLV1k2ZTZ5Q2NLM3BLMkhpcU9vczBBUHFIcGdhQy1ZSEJvYk9BMA?oc=5",
+     "lang": "ko",
+     "summary": "메가스피드(Megaspeed)가 엔비디아 칩이 탑재된 서버 576대를 제3자에게 이전한 혐의로 기소됐다."
     },
     {
-     "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
-     "office": "The Motley Fool",
-     "publishedAt": "2026-12-30T15:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVExzcUVFMGV2OVEzLXI1QXpaeUU0ZXZNTEdteWR3SWxWVHdiYWZqS2U5ZXIzcW9zU0NRZXdJbGwwLXNGMnd2bDdIQ0xwWEQwS05fVE01QTBDUFhROEo2ZjkwMS1GZnpaVkd3VDdEeWRmR0pjbFhUNlJBUjZwTERLRlpGSGp0Z1FuMEJFZDdKOVlaZGk1QWRBX214bVgwYVVMLWtZSU15YTl5SXE5UWhNY1FrdEE2bFRTNWJwcnhqc1hVWkdHeEhMUS1Qaw?oc=5",
-     "lang": "en",
-     "summary": "It's down 24% in 2026, but it could spring back, and then some."
+     "title": "젠슨 황 사태 후 빨라진 ‘탈엔비디아’… 구글·아마존 자체 칩 공세에 웃는 삼전닉스",
+     "office": "동아일보",
+     "publishedAt": "2026-12-30T15:56:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQWladVNVTHd6NnpHbU9DWmltS2xWcmF3ZUhVQTh3cXBHajBqdjhqeDFKTDdiSmpyQmhtOGZtVjNVcTNlczVpdDcyeDZ5TTRzSnpPZ1Z6WnhMVlRpenczdzdmNjM1SUg1SUFwNUl5UWx6MUNrV0HSAWZBVV95cUxPTk5fdWZLdjU5Y1VpSjM0bHlyVHk1R2hPNlFwbWJuYnhnZHRLc3VUeE5FOHkxdFRldlVlUXZMeDc2OGdMY0diemhWa19SZDNvVTUxVXFzMm9kc1VmMkJFZm9mbHdzNlE?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "NVIDIA GeForce RTX 5090 prices hit $12,000 in South Korea amid reports of diversion to China",
-     "office": "TweakTown",
-     "publishedAt": "2026-12-30T14:42:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSW84M3lWNlIwN1RVRXNab2lBVU5Wd2JmcnM5VlFYczhfOGRuTFF4VUY1Z1IwaHo2QmNKSl8tYjZYVmw2NlNDQkxxaWJnSkhGT0xSc3RrRXV1eEExZk9iRzdWSktSYlZMczBpSWh4enRQeFJ3RjYwZ3Ixb2VHMUNtZUJxeHBvUUptSExkYkZ1WTY2RTNEbVhRLVNtVktLVzBVVGQxbHhRYXM3eGszVzNUNmtiTDNyanpjVWpvcHExa19QcExDUXNMMXh1d0J3LVpMSGZBNDFfeHRHSmVxdVY4?oc=5",
-     "lang": "en"
+     "title": "가상도로 3만번 달린 자율주행 AI…KAIST 연구진, 엔비디아 국제대회 혁신상",
+     "office": "AI타임스",
+     "publishedAt": "2026-12-30T15:54:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYThWMFBrUk9UelR3ZVRPLThXTHYyVTZSOTdGdEhSODlUNHN1VlhWbmJubDlINkRUMUVrQndSVlFuWmVqRWcyaW90cWU4UW5uTFRkMlRCYU5Rb1EyNldSVWI3U0RScmptT1E?oc=5",
+     "lang": "ko",
+     "summary": "국내 연구진이 실제 운전자의 주행 기록을 학습한 뒤 가상도로에서 3만회 이상 주행하며 운전 능력을 높이도록 설계한 자율주행 AI 기술로 국제대회에서 혁신상을…"
     },
     {
-     "title": "5 Stocks I Like More Than Nvidia for 2027",
-     "office": "Yahoo Finance",
-     "publishedAt": "2026-12-30T14:26:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
-     "lang": "en",
-     "summary": "These top tech stocks have massive opportunities."
+     "title": "엔비디아 로봇 협업 AI, 작업 성공률 86.8%…기존 기술은 37.7%",
+     "office": "AI 매터스",
+     "publishedAt": "2026-12-30T15:50:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iZXJHNUNCSmZWd0RZU2pkblRZTkRzWjFzbFVFMklMbjRyNm50QTBxNkdRRXdqcFJKR2c2U19jUHJVR0FsU1VpVlJxdFFKcmUwd0lUUA?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-     "office": "Financial Times",
-     "publishedAt": "2026-12-30T14:01:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
-     "lang": "en"
+     "title": "구글, 내년 AI 칩 생산량 엔비디아 수준 예상…고객사는 대안 검토",
+     "office": "AI 매터스",
+     "publishedAt": "2026-12-30T15:49:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSUgzZHktZkMyTjVaazY4THE2Q2ZJWFNCVUFFRi1vTHNlMDRmWnVyUUtPMU90ZXREVG1TU3hHRmFwcHhiXzhKbEhwR1Q2MGx6d0hRTw?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -189,44 +189,12 @@
    "market": "KR",
    "articles": [
     {
-     "title": "위드텍, 삼성전자와 34억 규모 AMC 설비 유지보수 위탁계약",
-     "office": "FA저널",
-     "publishedAt": "2026-12-30T15:04:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NHlhMjZFVktpOUFqUlM2aVdEc2daYWdKZVRSb0JSUXB1R1NCUGhhakF0d1U1WkpLZ2dWd0NieFVOSm9od1NEQ3oxWFdsTk5NZTFZT2FYcjd3TWpyT2hoOWx0V3ZDQjNvM3g0?oc=5",
+     "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
+     "office": "블로터",
+     "publishedAt": "2026-12-30T16:10:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/293/0000095620",
      "lang": "ko",
-     "summary": "위드텍은 삼성전자와 AMC 설비 유지보수업무 위탁계약을 체결했다고 30일 자율공시를 통해 밝혔다. 계약금액은 33억6100만원으로…"
-    },
-    {
-     "title": "노타, 삼성전자와 AI 소프트웨어 개발 공급계약 체결",
-     "office": "FA저널",
-     "publishedAt": "2026-12-30T15:01:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tdk5rSTNRdzFxejNkZjkxdUNyWXlIaTJuck1nNFJJSmU2NUgtMXhqQ1NIRFN4RlNTU2ktU3E1WjVVSGFaWEFxX1ZBVWV4eGxFUng2cTVQWGNrd0ZieE9sMDBGblRnZWdxNFpF?oc=5",
-     "lang": "ko",
-     "summary": "노타는 삼성전자와 AI 소프트웨어 개발 공급계약을 체결했다고 30일 공시를 통해 밝혔다. 계약금액은 경영상 비밀유지 필요에 따라…"
-    },
-    {
-     "title": "삼성전자 노태문 사장, 올해 자사주 144억 취득…대기업 전문경영인 중 1위",
-     "office": "전남일보|진일보",
-     "publishedAt": "2026-12-30T14:58:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMjFvUjVjWTM4VlF6MDZ4OWxySWkwbUVMbnRDQ3AxRkIwbkFfbnZJTXVrZWVQM3NGaks1dFZPdWpSOEdNVTE3LVpZRVJEeEJhVXVHMmMwaFBIMzJrOWxKczVTZ0cxMzNfakxQRVgzdw?oc=5",
-     "lang": "ko",
-     "summary": "올해 국내 대기업 전문경영인 가운데 노태문 삼성전자 사장이 가장 많은 자사주를 취득한 것으로 나타났다. 곽노정 SK하이닉스 사장이 뒤를 이은 가운데 삼성전자와…"
-    },
-    {
-     "title": "‘부동의 1위’ 최태원 회장, 9440억어치 팔고도 6조…자사주 보유 경...",
-     "office": "문화일보",
-     "publishedAt": "2026-12-30T14:50:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/021/0002843592",
-     "lang": "ko",
-     "summary": "올해 국내 주요 대기업 전문경영인 가운데 자사주를 가장 많이 취득한 인물은 노태문 삼성전자 사장으로 나타났다. 곽노정 SK하이닉스 사장이 그 뒤를 이었다. 최태원 SK그룹 회장은 1조 원에 육박하는 자사주를 처분하고도 보유 주식."
-    },
-    {
-     "title": "노타, 삼성전자 AI SW 추가 수주…안정적 수익 기반 확보",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-30T14:47:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GRXJkNVh0ZWRycEYwS1hGQkk4X0xJaWV0N3VkS3NFWG13OFVrdDAwajRrVWIzbDlHOUpLcFNaYW4yc2tpSXQ0ZWFSWFRrOXRsTzFWWmNUR2JlQQ?oc=5",
-     "lang": "ko",
-     "summary": "노타가 삼성전자와 AI 소프트웨어 개발·공급 계약을 체결했다."
+     "summary": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층."
     }
    ]
   },
@@ -236,44 +204,12 @@
    "market": "KR",
    "articles": [
     {
-     "title": "AI칩 판도 흔드는 구글…삼성·SK하이닉스 순위도 바뀌나",
-     "office": "조세일보",
-     "publishedAt": "2026-12-30T15:17:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/123/0002397195",
+     "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
+     "office": "블로터",
+     "publishedAt": "2026-12-30T16:10:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/293/0000095620",
      "lang": "ko",
-     "summary": "올해 엔비디아의 절반 수준으로 추산되는 구글의 인공지능(AI) 반도체 출하량이 내년에는 엔비디아의 92% 수준까지 늘어날 전망이다. 엔비디아의 주요 고객사였던 구글은 자체 개발한 AI 반도체를 외부 기업에도 공급하며 오픈AI와 앤트로픽. .."
-    },
-    {
-     "title": "SK하이닉스, HBM 고단 경쟁 속 역주행···공급 효율로 삼성 견제",
-     "office": "이뉴스투데이",
-     "publishedAt": "2026-12-30T15:00:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oN09fcTJMbVAtd3N0SDYxSG16bGk3NGpLX3ZsYkRTbG1QR2JkTjJ2NU5MY216SWM5YjZWeEszLVB4d1A4MFA0ODdQZGk2Q2pvR190Y2dCSENaYUxyWVcxOEsyR2NTbW5wWUVkVkxoY3jSAXRBVV95cUxQTWxacG1sTWRoVmszVnFRTEtDZFdRYzBKaUNRNlh3WTFQQ2FVVG1RSzRINmJVaXAwU3BGTnlkM3N6MkoyYW1DR2RJWUZseGhBRjlEbm9ROHVabDNmWDVHUlprUVlhMjl6clNCRjYyc3JKTk5qdA?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스가 차세대 고대역폭메모리(HBM) 8단 제품의 양산을 앞당겼다. 12단 샘플을 고객사에 공급한 뒤 8단부터 생산한다. 삼성전자의 추격과 인공지능(AI) 가속기 시장의 수요 변화에 대응하는 행보다."
-    },
-    {
-     "title": "삼성전자 노태문 사장, 올해 자사주 144억 취득…대기업 전문경영인 중 1위",
-     "office": "전남일보|진일보",
-     "publishedAt": "2026-12-30T14:58:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMjFvUjVjWTM4VlF6MDZ4OWxySWkwbUVMbnRDQ3AxRkIwbkFfbnZJTXVrZWVQM3NGaks1dFZPdWpSOEdNVTE3LVpZRVJEeEJhVXVHMmMwaFBIMzJrOWxKczVTZ0cxMzNfakxQRVgzdw?oc=5",
-     "lang": "ko",
-     "summary": "올해 국내 대기업 전문경영인 가운데 노태문 삼성전자 사장이 가장 많은 자사주를 취득한 것으로 나타났다. 곽노정 SK하이닉스 사장이 뒤를 이은 가운데 삼성전자와…"
-    },
-    {
-     "title": "‘부동의 1위’ 최태원 회장, 9440억어치 팔고도 6조…자사주 보유 경...",
-     "office": "문화일보",
-     "publishedAt": "2026-12-30T14:50:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/021/0002843592",
-     "lang": "ko",
-     "summary": "올해 국내 주요 대기업 전문경영인 가운데 자사주를 가장 많이 취득한 인물은 노태문 삼성전자 사장으로 나타났다. 곽노정 SK하이닉스 사장이 그 뒤를 이었다. 최태원 SK그룹 회장은 1조 원에 육박하는 자사주를 처분하고도 보유 주식."
-    },
-    {
-     "title": "동부건설, SK하이닉스 용인서 3213억 수주… 반도체 수주 1조 돌파",
-     "office": "에너지경제신문",
-     "publishedAt": "2026-12-30T14:48:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoXzU1TkdNT1ZqRFlwQ2VzZXhIWVRSQkZ1WVlzWHZoUkdSeGxjUWhvQWdrUVctRUJpcVk5UDRWdTF0clNvUEQ5S3BVUmZGSS1fSEZnVWtQQU5XZ3pNVG52OVJNZw?oc=5",
-     "lang": "ko",
-     "summary": "동부건설이 SK하이닉스 용인 반도체 클러스터에서 3213억원 규모의 건설공사를 따냈다. 올해 반도체 산업시설 수주액이 1조원을 넘어선 가운데 플랜트 부문 매출도 큰 폭으로 늘어나는. ."
+     "summary": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층."
     }
    ]
   },
@@ -283,22 +219,6 @@
    "market": "KR",
    "articles": [
     {
-     "title": "클로봇, 현대차·기아 ‘모베드’ 양산 1호로 산업시설 순찰 실증",
-     "office": "로봇신문",
-     "publishedAt": "2026-12-30T10:25:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmeVZ6ZkdTLWVsdW1MWWFnWm9qSVNIZkVwclFvdTRfdzZCQjdZamFZVEptTnZTcGdvQ2JqMDNhak5FaXNHcDljYkpDWjE1a1hyNFlsTUtUa3VjVzhiNUdZVFZJemZsSHRCWVp1Yw?oc=5",
-     "lang": "ko",
-     "summary": "로봇 운영 플랫폼 전문기업 클로봇(466100)은 현대·기아차의 모바일 로봇 플랫폼 ‘모베드(MobED)’ 양산 1호를 한국원자력환경공단 지상지원시설의 안전…"
-    },
-    {
-     "title": "클로봇, 현대차 '모베드' 양산 1호 순찰 투입",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-30T10:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51R1l0aHVGSjBDbUxuMlZrQjJYMTBXRXNtQURLYVZiZnc2akJTSjVJeHNoTGhPcHNUaXdUajl2ZTg3T3gzemd6SWRVeXNJWVJ5eE5kcE1GemNQUVI1?oc=5",
-     "lang": "ko",
-     "summary": "로봇 운영 플랫폼 전문기업 클로봇은 현대차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 한국원자력환경공단 지상지원시설의 안전 순찰에 투입했다고 30일 밝혔다. 클로봇은 한국로봇산업진흥원이 지원하는 '고위험…"
-    },
-    {
      "title": "클로봇, 현대차·기아 '모베드' 양산 1호 투입⋯원자력 시설 순찰 실증",
      "office": "아이뉴스24",
      "publishedAt": "2026-12-30T10:01:00+09:00",
@@ -307,20 +227,12 @@
      "summary": "클로봇이 현대자동차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 원자력 시설 안전 순찰에 투입하며 산업용 순찰 로봇 상용화에 나섰다. 클로봇은 한국원자력환경공단 지상지원시설에 모베드 기반 순찰 로봇과 자체 이기종 로봇 통합관제. .."
     },
     {
-     "title": "[여의도 투자본부 2부] LS에코에너지 vs 흥구석유 vs 멜콘 vs 클로봇, 공략법은?",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-30T05:23:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZTAya2xma3A3TTRWWFplNDlCUU9GeU1TbW5UbFBhMXhDUVg3Z094UlZRYVFYaHhCVVE5cUdFblZ3OHI1WVl5dXlxUUdMbEtQVzBGN0VOaFpxdWl1Ul80VElLalZOenhN0gFuQVVfeXFMUGItQUh4NzBzeFVneExDNFQ4RUJwTC1WRDl2VWJQY3VVX3hDajNlZGMzY3hXLTJqMUhCQklhT3VsNU9VTElqRnVnWkVfeksyZ1JYYjVaVHpOQW13dHh5akphek8xUlp4Zy1XaTd6MVE?oc=5",
+     "title": "클로봇, 보스턴다이내믹스 '스팟' 통합 파트너 자격 갱신",
+     "office": "지디넷코리아",
+     "publishedAt": "2026-12-28T17:05:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/092/0002451164",
      "lang": "ko",
-     "summary": "▶ 진행 - 이수연 앵커 ▶ 출연 - 임광빈 MTNW 어드바이저 좋은정보 MTNW 어드바이저 황민혁 MTNW 어드바이저 ▶▶▶ 마스터의 전략 임광빈 관심주 ① LS에코에너지 - 미중 갈등 속 희토류 사업 부각 - AI DC 전력 인프라· 초고압 케이블 수출 확대 - 목표가 70,000원 / 손절가 44,000원 임광빈 관심주 ② 흥구석유 - 미국· 쿠바, 지정학적 긴장 고조 - 국제유가 상승 변수 부각 - 목표가 15,000원 / 손절가 9,500원 ▶▶▶ 세 가지 시선 좋은정보 관심주…"
-    },
-    {
-     "title": "코스닥 '급등'...알테오젠·삼천당제약·펩트론·클로봇 '점프'",
-     "office": "초이스경제",
-     "publishedAt": "2026-12-29T16:26:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04QnMyV2R4WXJOUU82bmNqQWlTZjB0akVad05hdlJ6RFFzazVwY3QtZ1pMUlA4ZkM1NVpCVkV0S2p2ZTd0UHNiT1d4MmZYTmVHYlpIU3pmZmN0enBrSDEtcnJKaW5NNV9BQU5rU1Y2X1HSAXNBVV95cUxQWXY2Z0VURWhxbVRLOU5rNjVCTUlfLVFLZ201RC1NTmQ4eGdhOWoxRG9ELTRhUGF2NWFnSWpORUY1c29FZnpRZUEzamJOYXB6ekZYY29Ra0pZOFhHdEVDYVdlTXhMX05fa0tXUWpFcFIwRmRz?oc=5",
-     "lang": "ko",
-     "summary": "12월 결산법인 배당락일인 29일 코스닥 지수가 외국인과 기관의 순매수에 힘입어 전일 대비 3.27% 뛰어오른 761선에서 마감했다. 28일(현지시간) 뉴욕증시에서 미국의 쿠바 공습, 트럼프 대통령의 대중 반도체 수출규제법안 발효 용인, 미국 국방부의 중국 CXMT(창신메모리) 군사기업 명단 제외에 따른 경쟁 심화 우려 등으로 3대 지수 모두 하락했지만 필라델피아 반도체지수는 하루 만에 반등해 국내증시 투자심리 회복을 뒷받침했다."
+     "summary": "지능형 로봇 서비스 기업 클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟' 공인 시스템 통합 파트너(Certified Integrator) 자격을 갱신했다. 클로봇은 지난해에 이어 2년 연속 파트너 인증을 획득했다고 28일 밝혔다. 양사는 2027년에도 기술, 사업."
     }
    ]
   },
@@ -363,8 +275,8 @@
     {
      "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
      "office": "ThinkPool",
-     "publishedAt": "2026-12-29T22:48:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EdzA1c29yQk9UMlppYjlTc2ZzdDRCaXFTX0VqNlVURDdVLTJCdk9rTVpKZFQ2eFJ3Yzh6MjM5RDh6VnlFM19IeTBLNVlpOVNtdHBWNk9Jak4wTXVHVUNvS241dU1TTGZm?oc=5",
+     "publishedAt": "2026-12-29T21:26:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lV0pTNlhadmZNWGhnSk9GQk0xejFqQnpORDNqZndPY19rb2Nwck9kN1BvZkhYejJ2cXNDalRPTTFZU1VwMG1OaVZLcjJNOHZRUEp0d01kSGdma2t2WGdnNlpHLXpncUVP?oc=5",
      "lang": "ko"
     }
    ]
@@ -375,6 +287,22 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전기 주가 33,000원 하락 후 장마감",
+     "office": "아시아뉴스통신",
+     "publishedAt": "2026-12-30T16:04:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNRWg5RVVHQUhIUHBYdEJyOGF0b09VSFVleVI4MVZhQmNKOFE4R0RhWkgxUVozM21saHFUZ1F5cUs2UmRBYlJvNDFiU3NkdzNLODJWTG1TUElMNXdL?oc=5",
+     "lang": "ko",
+     "summary": "삼성전기 로고 /아시아뉴스통신DB 삼성전기 주가 30일 기준으로 3.58% 하락 후 장마감 했다. 시가는 902,000원이다. 금일 고가는 904,000원이고, 저가는 871,000원이다."
+    },
+    {
+     "title": "[거래소 외국인] 삼성전자 팔고 LG씨엔에스·포스코퓨처엠 담았다…대형주 수급 엇갈려",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-30T15:54:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aE5MVzZQR0tYanJwRERQZEMxYVRrTWFlcUdhOGZWdlgwQzk0ZmtfS3NHUnJCMEFqVkVweG92U1l0YjdVQVV4dDF0TE9vdzdSM3JpRE5MMU1Ddnk3OW0xSDFFVXcwMTFxTnFsRHlfS2V0UzA?oc=5",
+     "lang": "ko",
+     "summary": "연말 국내 증시에서 외국인 투자자들이 삼성전자와 삼성전기 등 주요 대형주를 대거 순매도하는 한편, LG씨엔에스와 포스코퓨처엠, 삼성물산 등은 사들이며 차별화된 매매 흐름을 보였다. 반도체 대표주에서 자금을 빼내면서도 인공지능(AI) 인프라와 2차전지 소재, 방산, 바이오 등으로 매수 대상을 넓힌 모습이다. 30일 한국거래소에 따르면 이날 외국인 순매수 상위 종목에는 LG씨엔에스와 포스코퓨처엠을 비롯해 삼성물산, LIG디펜스앤에어로스페이스, 삼성바이오로직스 등이 이름을 올렸다."
+    },
+    {
      "title": "삼성전기, 반도체 기판에 통 큰 베팅…6개월 새 투자 21배",
      "office": "www.ebn.co.kr",
      "publishedAt": "2026-12-30T14:01:44+09:00",
@@ -383,27 +311,11 @@
      "summary": "삼성전기가 인공지능(AI) 반도체 시장을 겨냥해 반도체 패키지기판 시설투자를 6개월 새 21배로 늘렸다. 올해 초만 해도 전체 시설투자금의 10%에 불과했던…"
     },
     {
-     "title": "MLCC, AI 수요에 연말에도 몸값 상승…삼성전기 성장세 탄력",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-30T11:04:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/092/0002451399",
-     "lang": "ko",
-     "summary": "일본 주요 적층세라믹커패시터(MLCC) 업체의 평균수출단가(ASP)가 연말에도 상승세를 유지했다. 인공지능(AI)·데이터센터에 탑재하는 고부가품 비중 확대 영향이다. 삼성전기도 MLCC 매출 성장세에 탄력을 받을 전망이다."
-    },
-    {
      "title": "[특징주] 삼성전기 장중 4%대 약세 87만6000원 기록",
      "office": "재경일보",
      "publishedAt": "2026-12-30T10:21:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92Tm12ajlFdmFMdUlRNmVvbktyTC1MRDlYYTFocGVWMDNINmdFNzA2STZEWm9iamVkc3dLcHBwVDBDbGtkMFZxbHhzSQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전기, 기판·콘덴서 동시 수주 5조..내년 영업이익 5조 눈앞",
-     "office": "한국정경신문",
-     "publishedAt": "2026-12-30T10:06:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ESXZ2emZlSkhnQnVLeEdyblh5V2lPY1poWHRTaVk3VkFIZDBVdC0weUtBVy1Fb1dIZXhFUzFFa2tiSDFnVTZuWlhuMGhTT2wxa0E?oc=5",
-     "lang": "ko",
-     "summary": "삼성전기가 올해 5조원 넘는 장기 수주로 내년 영업이익 5조원 시대를 앞뒀다. 일본 양강이 나눈 인공지능 시장에서 일괄 납품으로 점유율을 넓힌다. 30일 업계에 따르면 삼성전기는 설비 증설에 역대 최대 6조7800억원을 쏟는다."
     },
     {
      "title": "반도체만 호황이라고?...AI 시대, 진짜 돈 버는 곳은 따로 있었네",
@@ -421,12 +333,28 @@
    "market": "KR",
    "articles": [
     {
-     "title": "트럼프, 바이오시밀러 규제완화 3법 최종 서명…상호교환성 폐지",
-     "office": "전자신문",
-     "publishedAt": "2026-12-30T14:55:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003502355",
+     "title": "바이오톡스텍, 셀트리온 보유 148만주로… 지분율 11.31%에서 9.28%로",
+     "office": "파이낸스투데이",
+     "publishedAt": "2026-12-30T16:04:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ranp4MUZ3UjVMUHVpaUJ0RkN5dk9xcWVSUGhRczdwRGd0azN6bkprZnRSMHBFWDl4eW1QWWtuQVI4ZjVoVXRPQzBxemxtX3V2REF2MkFhcUZiWHg4RFVkYlp2OEItd0NqWHpLMA?oc=5",
      "lang": "ko",
-     "summary": "미국이 새해 2월 26일부터 바이오시밀러의 약국 대체조제에 필요한 '상호교환성'을 별도 심사 없이 인정하기로 확정했다. 비교 유효성 임상시험도 필요한 경우에만 요구하게 된다. 삼성바이오에피스·셀트리온 등 국내 기업들이 미국 시장에 내놓을."
+     "summary": "코스닥 상장사 바이오톡스텍(086040)이 주요주주 셀트리온의 보통주 15만 주 장내매도로 셀트리온의 지분율이 10% 아래로 낮아졌다고 30일 공시했다. 이번 임원ㆍ주요주주 특정증권등 소유상황보고서의 제출인은 셀트리온이다. 보고서에 따르면 셀트리온은 12월 29일 바이오톡스텍 보통주 15만 주를 주당 4,340원에 장내매도했다."
+    },
+    {
+     "title": "셀트리온제약, 시가배당률 0.7%로 정정…배당금 총액 133억 원",
+     "office": "파이낸스투데이",
+     "publishedAt": "2026-12-30T16:03:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81SGRFTGtyUkZfZEtpWTBHY3FReWhnTndoR3dWTnAxYnBJMnlNdy04Tk52dERBdmZBd3FTRmpGTmw3VlA0Q3dDVXJlUUhicWlGQVRJblRRVHhSQVdWclhlQ25PRGZYdGVsMC1HVA?oc=5",
+     "lang": "ko",
+     "summary": "코스닥 상장사 셀트리온제약(068760)이 결산 현금배당의 보통주 시가배당률을 0.7%로 확정해 배당 결정 공시를 정정했다고 30일 공시했다. 지난 21일 제출한 공시에서 기준일 미도래로 기재하지 않았던 시가배당률을 확정한 데 따른 정정이다. 정정 전에는 시가배당률을 추후 확정해 재공시할 예정이라고 밝혔으나, 정정 후에는 산정을 마쳤다는 내용으로 바꿨다."
+    },
+    {
+     "title": "셀트리온, 자가면역질환 신약 'CT-P77' 韓·美 임상 1상 신청",
+     "office": "뉴데일리 경제",
+     "publishedAt": "2026-12-30T14:45:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14dGlXRFNSa0dYM0oxZDhJUXRzYnNZNXE4SWdIQ1NydlNQMExxZUJIZlAybHFfaHFVQUhjeXZVQU9Ock8tcEdtaUxVMFFRcWZGcXdIMjA3VU84dVVDQVVvVHplZXFaSEdESmFqLUtaelF1WHlheGtLNFBkZ9IBgAFBVV95cUxQcnoyLXFZRUFoODU3cHhQUGVLd1VBX3R6ODlUSHhoTVhEQjllZGk4aWNaQWlBS0lOV2x6TVBibHJUY2IyZU9wWEJMSDFLbjNRblZHa1FqY3JKQjRBaGwwNDZkOXpwRjhRRENqaGdIMVVpRzlaYi03ejJWSlJzeVhrYQ?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온이 항암제 중심의 신약 개발 영역을 자가면역질환으로 확대한다. 올해 임상 진입을 목표로 내세운 신약 후보물질 5종 중 자가면역질환 치료제 'CT-P77'의 임상시험계획을 마지막으로 제출했다. 셀트리온은 미국 식품의약국(FDA)과 국내 식품의약품안전처에 CT-P77의 임상 1상 시험계획(IND)을 제출했다고 30일 밝혔다."
     },
     {
      "title": "트럼프, 바이오시밀러 규제완화 3법 서명…삼성바이오에피스·셀트리온 美 공략 탄력",
@@ -442,22 +370,6 @@
      "publishedAt": "2026-12-30T10:37:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wYjc3NE9ZTEY3VUhwNFNKaDdqNF9ybklwM01MZm93N0wxRGVab19KX0JtUEQyUVhRdmV1UVBRemJoN2E0WFMyZU9GeHgyNV9sUkxYT2pqLVpWdw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "셀트리온 vs 삼성바이오에피스, 美관세·대형 항암제가 가른다",
-     "office": "뉴스프리존",
-     "publishedAt": "2026-12-30T10:35:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWTGdVWHQ2WHBSd1UwVXBOd2ZSYkVxTGJWVHpST1dONjFHRjJPY3BOVXJPZGY4ZDB4ejBYUklqUkg5cV95dko1Znd2X0NFQkJSNEVOZmVxZTRSWE1rS3lpOGc5RUhPcE1vMS1IOENoVk1nTW_SAXdBVV95cUxOZUdleDZCOUNnd1pBX0NNbTFsYkYwTGplVUVlTXdVSEJfU0xEWlhpM3A3ZDVVNVo1ZnlVMjFUZTRoQkJXSEstSkRkUkFIaWk2Y1hEMEt6ZmtzdS05bDFSZEFDMnB1Ukw0dzRLeTBsRUZDZV9ST2ZaUQ?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온과 삼성바이오에피스가 내년 4월 미국 행정부의 바이오시밀러 관세 재평가와 오는 2028년 12월 항암제 키트루다의 미국 핵심 물질특허 만료를 앞두고 있다. 바이오시밀러는 세포 배양 기반 오리지널 의약품을 본떠 효과와 안전성의 동등성을 입증해 허가받는 후속 약이다. 약물의 핵심…"
-    },
-    {
-     "title": "셰브론은 덕신, US여자오픈은 셀트리온과 겹쳐...KLPGA 스타들 선택 고민",
-     "office": "이데일리",
-     "publishedAt": "2026-12-30T10:04:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZEtNakJQZ1JCRFp1aW9PREtaVDJzeVlPckhsQ3dSYUlKbzI0eGl1QkFMUlNSaGt5aERFN2NFNDFDV2ZRMmRacl90OXVubndxMWlyMGUyRmtXdTRSTWNSc2RwUUd6ZUpGQzBfZVRwT3BielR3SzlaUDEybWRWeUVSZQ?oc=5",
-     "lang": "ko",
-     "summary": "2027년 한국과 미국 여자프로골프 투어의 일정이 겹치면서 해외 메이저에 도전하는 KLPGA 선수들의 국내 대회 출전에도 변수가 생겼다. LPGA 투어 메이저 대회 5개 중 4개가 KLPGA 투어 대회와 같은 기간 열려 일부 선수는 국내 대회 출전을 포기해야 하는 상. .."
     }
    ]
   }
