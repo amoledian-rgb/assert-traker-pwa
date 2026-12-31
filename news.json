@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T11:13:24+09:00",
- "count": 48,
+ "updatedAt": "2026-12-31T12:13:25+09:00",
+ "count": 46,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -53,44 +53,44 @@
    "market": "US",
    "articles": [
     {
-     "title": "AI가 AI를 노린다… 구글 이어 앤트로픽도 해킹",
+     "title": "구글 이어 앤트로픽에도 해킹 시도…AI 기술 탈취 ‘경보’",
+     "office": "한겨레",
+     "publishedAt": "2026-12-31T11:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1cFJ3bnNfeENRMnZSc2pxUUc4MnNidVJEcndkTnhid1hLOXNzVk4wcTBUTHJxMDdoeTJiLVVGdm1ZcVpIa2ZXMzhDZFZKYXNaSXZTSFNQRmRyWUdmZWZ5OA?oc=5",
+     "lang": "ko",
+     "summary": "구글이 해킹으로 인공지능(AI) 모델의 코드 일부를 탈취당한 데 이어, 앤트로픽에도 비슷한 침입 시도가 있었던 것으로 드러났다. 막대한 비용을 들여 개발한 인공지능 핵심 기술이 해커들의 새로운 표적으로 떠오르면서, 기술 탈취를 넘어 사이버 공격 등에 악용될 수…"
+    },
+    {
+     "title": "클로드로 그록 키웠나…스페이스X, 160조원 고객사와 갈등",
+     "office": "딜사이트",
+     "publishedAt": "2026-12-31T11:51:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51eVBJNXhOSGlBWGFxSUItRlRvaDh3Z2pjYmpjUFpfWTlFdWxHQWxEcm9WZVZUZXZMdzBQaVdMSVk5Z2t5a0lrb0NYTmpXdDQ?oc=5",
+     "lang": "ko",
+     "summary": "스페이스X가 최대 고객사인 앤트로픽의 AI 모델 '클로드'를 무단 활용해 '그록'을 학습시켰다는 의혹이 제기됐다. 앤트로픽은 올해 3분기 스페이스X 매출의 34.5%를 차지하며, 양사의 연산능력 임대 계약 규모는 2029년까지 최대 160조2650억원에 달한다. 스페이스X가 '증류' 기법을 통해 1년 넘게 클로드의 답변을 학습에 활용했다는 의혹이 나오자 수백 명이 참여한 프로젝트가 일시 중단되기도 했다."
+    },
+    {
+     "title": "단독-한 소식통에 따르면, 앤트로픽은 구글 AI 해킹 사건과 거의 같은 시기에 해킹 시도가 있었으나 모두 실패했다고 한다",
+     "office": "로이터",
+     "publishedAt": "2026-12-31T11:35:50+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2866716",
+     "lang": "ko",
+     "summary": "12월 30일 (로이터) - 앤트로픽(Anthropic)이 화요일 구글에서 발생한 사건과 유사한 자사 시스템 침입 시도를 탐지하고 저지했다고, 이 사안에 정통한 한 관계자가 수요일 밝혔다. 이는 민감한 AI 관련 데이터를 탈취하려는 시도가 이전에 공개된 것보다 더 광범위했음을 시사한다. 이 관계자는 앤트로픽 측에서 어떤 것도 도난당했다는 징후를 발견하."
+    },
+    {
+     "title": "스페이스X, 클로드 무단도용 들켜… 머스크 “쓰레기 같은” 되레 역정",
      "office": "문화일보",
-     "publishedAt": "2026-12-31T11:07:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45WlJSVmZaUHVsOTZPT2VpWEFYSmRoZ040dlhtSXJ3RnpocFM0UVhZZDFFbWptcFlSVFMyQXFKSzNuTnk4U3Fyb1hkNmhRR3hL?oc=5",
+     "publishedAt": "2026-12-31T11:33:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qOEVlY0VSQUlGRnkybzBId25lSXlRN3hUQmFWdHFaSVUxTFZoMFJNT3U1Y2hiajA2RVVqM1VVVE0tWXZPbHpwSGE5NkdPRzI1?oc=5",
      "lang": "ko",
-     "summary": "인공지능(AI)이 해커들의 강력한 공격 무기로 떠오른 가운데 AI 자체를 노리는 사이버 공격도 잇따르고 있다. 구글에 이어 앤트로픽까지 해킹 표적이 된 것으로 드러나면서 천문학적인 자금을 투입해 개발한 AI 핵심 기술을 지키려는 글로벌 빅테크에 비상이 걸렸다.…"
+     "summary": "일론 머스크가 이끄는 우주기업 스페이스X가 앤트로픽의 인공지능(AI) 모델 클로드의 기술을 몰래 도용한 사실이 드러났다. 앤트로픽 측은 즉각 항의하며 스페이스X는 물론 테슬라 직원들의 클로드 접속 권한을 차단했다. 중국의 AI 모델 도용을 비판해오던 미국 기업들이…"
     },
     {
-     "title": "스페이스X, 경쟁사 앤트로픽 AI '몰래 학습' 의혹…머스크는 반박",
-     "office": "아주경제",
-     "publishedAt": "2026-12-31T11:02:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQVptR0lwZTVKOTR6UjIwM0hHbEFpeHQwbjFicFhTNy03c0RfTUxLeGswV3dSRWk3cUs3S2hTbTBkMHJsblByZi15cGVTd3c0b1ktRmdjMFdBZw?oc=5",
+     "title": "구글·앤트로픽까지…빅테크도 예외없는 해킹",
+     "office": "헤럴드경제",
+     "publishedAt": "2026-12-31T11:24:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TT3JZa3lfSXhhR0lzUE5YTFRkTy04SmZKcnJ0UEV4bXJtazI2VG10cGVuN0NidmtHanlRNFR2Q1M1cmRiWGdGbUJrUUNEYWZiTjUtSzNR?oc=5",
      "lang": "ko",
-     "summary": "일론 머스크 최고경영자(CEO)가 이끄는 우주항공·AI 기업 스페이스X가 경쟁사 앤트로픽의 인공지능(AI)을 몰래 활용해 자사 챗봇 그록을 훈련했다는. .."
-    },
-    {
-     "title": "머스크, AI 무단 학습 논란에 반박…\"테슬라, 앤트로픽과 장기 계약\"",
-     "office": "블루밍비트",
-     "publishedAt": "2026-12-31T10:52:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84R1AxTWZuMnozOGRrRnB4aEdHMk5RTXlOcG1yQTFDYW9Cejdpb3FZNXAydkNPUmVZSmgyektsWlY5ZzFDdlc4QWZLaURCSTFS?oc=5",
-     "lang": "ko",
-     "summary": "일론 머스크 테슬라 최고경영자(CEO)가 앤트로픽과의 장기 계약 체결 사실을 공개하며 스페이스X의 인공지능(AI) 모델 무단 활용 논란에 대한 진화에 나섰다. 30일(현지시간) 비즈니스인사이더에 따르면 머스크 CEO는 이날 엑스(X)를 통해 \"테슬라는 지난주…"
-    },
-    {
-     "title": "“AI 개발 늦춰도 보안이 먼저”…다리오 아모데이, 앤트로픽의 2027년 최우선 전략 선언",
-     "office": "인공지능신문",
-     "publishedAt": "2026-12-31T10:41:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pX1RiQ0tubkZSMHlzWjIyTTY3a2ZGRmJodzQ1eTRLX1M2akxpT3ZpZUV4aVJwLWs0R1JhMWdsdGNaWnhCR1JlcHJGU0V5RkZLZ2xGY1FLTENTUEpESjh4ZzJZeEExbVE?oc=5",
-     "lang": "ko",
-     "summary": "글로벌 프런티어 AI 개발 경쟁이 가속화되는 가운데 앤트로픽(Anthropic)이 2027년 최우선 경영 과제로 보안을 내세웠다. 모델 개발 속도가 늦어지더라도 보안 투자를 대폭 확대하고, AI 산업 전반의 경쟁 방식을 변화시켜야 한다는 주장이다."
-    },
-    {
-     "title": "[AI스토리] 스페이스X, 앤트로픽 '클로드'로 그록 '지식 증류' 의혹… 머스크 \"데이터 권리 분쟁\"",
-     "office": "이코노미트리뷴",
-     "publishedAt": "2026-12-31T10:41:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXN0lEcWIyT08wSGVQblZjbUlMbl9WWmFwTmwtVHVjS1FNQWVjUHg4MGZ1U1NMaWs1cENSdDg0eUxBWmRwakI3MC1DNzNZU2xweDNENXJMS2hIVTNydXZpM3VrbUJKdjhpb052QnNaVUN0RERNYXc4?oc=5",
-     "lang": "ko",
-     "summary": "일론 머스크가 이끄는 스페이스X가 경쟁사 앤트로픽의 인공지능(AI) 모델 '클로드(Claude)'를 활용해 자체 모델…"
+     "summary": "사이버 공격의 강력한 도구로 떠오른 인공지능(AI)이 이제는 해커들의 핵심 표적이 되고 있다. 구글의 최신 AI 모델 ‘제미나이’ 코드가 해킹으로 탈취된 데 이어…"
     }
    ]
   },
@@ -100,6 +100,22 @@
    "market": "US",
    "articles": [
     {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "office": "데이터넷",
+     "publishedAt": "2026-12-31T11:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSQm5XQkhCcm9ZNEt2QkNlNUFWMlZ6WlNxdmxfTUZuSWk3SFd4SEpUVVNVZ1lkWUpYZ3FicGNJZkFud3RMSGVQcUlOaHJFSm5FXzJROGxIXzdEUzRkdTN6YmdRQXB6Zk1XeWZkNg?oc=5",
+     "lang": "ko",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로…"
+    },
+    {
+     "title": "현대차그룹, 엔비디아·테슬라·애플 출신 대거 영입…빅테크 인재로 '미래차 진용' 구축",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-31T11:41:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaDZaaGFibmEySW9venJiS0dFcmZkS1EzNHVYX1ZwMDdaREh1eXlOXzQtZl9nR2ZwLVJhLXNwQlJ0REFPMUdYZER6Z19jVkJCNHlDRERJVDJOMmlvbTFiY9IBeEFVX3lxTE9CbUFObXRER2VDQmxJb093LXptTUlfNWotY000S2lhakUxclFOX3JkSGZpclBlbUhtTFNBNVpaVnJIendpSEhTNzZ5MDFoUDVnVmJsaDRLTWVaNGYzVDA0Y2VDT1U1Q0FGMVBXTFU3SU5lWWxnOGhsVQ?oc=5",
+     "lang": "ko",
+     "summary": "SDV·자율주행 드라이브에 빅테크 인력 충원 박민우 사장 이어 부사장·임원급 속속 합류 \"내년에도 기술 인재 확보 이어질 전망\""
+    },
+    {
      "title": "엔비디아, 핵융합 연구 속도 30배 높인다!",
      "office": "데일리카",
      "publishedAt": "2026-12-31T11:08:10+09:00",
@@ -108,34 +124,18 @@
      "summary": "인공지능(AI) 반도체 시장을 장악한 엔비디아가 핵융합 연구의 오랜 난제인 계산 속도 개선에 나섰다. 기존 슈퍼컴퓨터로 넉 달 가까이 걸리던 3차원 플라즈마 시뮬레이션을 차세대 그래픽처리장치(GPU)로 나흘 만에 끝내는 기술을 공개했다. 핵융합 발전에 필요한 실험 설계와 검증 주기를 단축할 수 있는 기반을 마련한 것이다."
     },
     {
-     "title": "LG전자, 엔비디아·퀄컴·구글과 협력 확대…AI 자동차 시장 공략",
-     "office": "키즈맘",
-     "publishedAt": "2026-12-31T10:08:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tblN1UE1TNEFLM0F6NkJHeHBsUGdQLVRQZXNuRnJGSWZ1OTI2X1pQOFFFQU1tdUdWVjE5Q3NpNWNvSkxFekEyVV92emdQTmN0NnpYT2lFT2Qza3dvRllTNkNkdkYxak9U?oc=5",
+     "title": "엔비디아가 키운 네오클라우드 기업들…2027년 자금난 우려",
+     "office": "IT조선",
+     "publishedAt": "2026-12-31T10:26:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CZG1peGV2Q2drSDIwZXB1YkR6clZvOUttVkNVSHh4N1BwWWdFb3Q4TFhfX0JKQmRVVU1TNll1LXozbnM5UnJrdGRmSHJ0VEVveWcwQUxxbDgwT1NMUnk5aF8zQ2VHcDVEQXBTVmNVSjbSAXRBVV95cUxQYXhzcV9Ebk1LRGZOS0VTZHJWMWkzN3VWNHBPVUlrbXh3V3dVOUs2WEIxd1ZQaGxmWkV0bmp5a1V4T3FWQzVkWUxTSVFvQnU0VFoyRTJZa1lKX3NleTd5bkhuOVJXOFZLdmQ0NWVTbVNNanU2Sw?oc=5",
      "lang": "ko",
-     "summary": "LG전자가 인공지능(AI)을 기반으로 자동차의 다양한 기능을 하나로 연결하는 통합 전장 솔루션을 선보이며 미래 모빌리티 시장 공략에 나선다. LG전자는 내년…"
+     "summary": "엔비디아의 지원을 받아 성장해 온 인공지능(AI) 특화 클라우드 기업들이 자금 조달에 어려움을 겪을 수 있다는 전망이 나왔다. 데이터센터 구축에 필요한 막대한…"
     },
     {
-     "title": "엔비디아 의존도 낮추는 오픈AI…오라클, 자체 AI칩 구매에 21조원 조달",
-     "office": "중앙이코노미뉴스",
-     "publishedAt": "2026-12-31T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fdXdtZFNvWUo4S1A5c1IyZ01qallpdGVpNHZVczh4Ri1qNGZ4b2U0LXViV2xjMHNDRXpmdmZhYklZb1l4bC12QW9PZU1ROHQ1Q3FHSDVGQThuR2ZybDhyQk55S0dSRWQ0a3VQaGtZVk5fdw?oc=5",
-     "lang": "ko",
-     "summary": "[중앙이코노미뉴스 윤남웅] 오픈AI가 엔비디아의 그래픽처리장치(GPU) 의존도를 낮추기 위해 개발 중인 자체 인공지능(AI) 반도체 도입에 21조원 규모의…"
-    },
-    {
-     "title": "피지컬 AI, 엔비디아 GPU와 D램 다음의 주인공은 왜 로봇의 손끝에서 나오는가",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-31T09:59:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0xmTVhoVFNxaHg5aU1ab3l5NlppeFNyWEpIUHFwY0NJUU9MakZkYWV5aVRRbWJJUkhFSEFTS2pPRFo1YnQzUmVjWmg2N3BHNEdBU2Z4N3pkQVhpWWVrbGpac2NaTXdkMWMyZERXZGxTZjlzeTlobnV6TGVHODVMS3BzcHBkZVIzbjFXWA?oc=5",
-     "lang": "ko",
-     "summary": "https://t.me/+bQV8JJyruZA3Y2Jl 길이 뚫리면 돈은 길 위를 달리는 것을 찾아갑니다. 2027년 1월 6일 라스베이거스에서 그 첫 장면이…"
-    },
-    {
-     "title": "엔비디아, 수요일 주가 2% 이상 하락한 이유는?",
-     "office": "Benzinga",
-     "publishedAt": "2026-12-31T09:57:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQV3J0OHNqOW83YjdYZURuTTlSTXdHbG1OU0hKWW9CUDEyWEQ5TFVJaFBtVm4zT1pKdTNvamJhVFdEZXFPYk5aMVJYOURGTHRFLThmamFpMHo2d1ZUUk1aODFlckQtdTZBNVBsQldHdnRwU1NscTFUR0lNLW9DTmRfay1IV0ViSnh0QTZTcGNwWTdIRzZVM2oyVmpUQjVlX25tMjMzQXlEcktXbjE3UW16OE9lOHJoN0NNYVFWSlpVZDFYcjhrZTZXRElFRlpIMlVEVzUtNnBUY0FsYnVaU21la3lhbnJKem5UcUQ3bEZOeWthcVFmVUZLTVB4T1FOSjY1czh0MzZoOTFKcDlQLXJ3TV9UMDcxQVktQ3d4Q3RjSlUycmhQaldLNHhn?oc=5",
+     "title": "[숏폼] 흔들리는 엔비디아 제국 구글로 눈 돌리는 고객들",
+     "office": "SBS Biz",
+     "publishedAt": "2026-12-31T10:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LYXZkVjlKVExuQ0d0bGtfWENMRWU3NXNBLVotWU9INl9ZcGM5M1hyTGRzVVVJSzJoRGRmZXVNb29uWmR2V3ZwOHNTY1NqOHl2c0FN0gFYQVVfeXFMTUl4b1FraTJaS2gtRnRlRE5hajFhclpsVjZGWm42VHh0b0sxdEpMdGtPZXhNMEJEeENnNHNpbjRmRHRva1RFVDgxaTFzbHFvbzNIODZhQk1teQ?oc=5",
      "lang": "ko"
     }
    ]
@@ -190,44 +190,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "새해도 반도체에 밝은 빛을",
-     "office": "문화일보",
-     "publishedAt": "2026-12-31T11:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/021/0002843780",
+     "title": "삼성전자, CES 2027서 스타트업 15곳 글로벌 진출 지원",
+     "office": "여성신문",
+     "publishedAt": "2026-12-31T12:09:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/310/0000143119",
      "lang": "ko",
-     "summary": "삼성전자가 인공지능(AI)발 메모리 반도체 수요에 대응하기 위해 건설 중인 경기 평택캠퍼스 P5에서 31일 오전 5시 건설 작업자들이 이동하고 있다. 삼성전자 평택캠퍼스 P5는 지난 2024년 반도체 불황기에 공사가 중단됐다가 올해 3월 재개돼. .."
+     "summary": "삼성전자가 국내 스타트업의 해외 시장 진출을 지원하기 위해 세계 최대 규모의 가전·정보기술(IT) 전시회 CES에 공동 전시관을 마련한다. 삼성전자는 내년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 CES 2027에서 스타트업 육성. .."
     },
     {
-     "title": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
-     "office": "전자신문",
-     "publishedAt": "2026-12-31T11:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003502619",
+     "title": "삼성전자 주주환원책 내달 발표…자사주 매입 규모에 관심 [지배구조 리포트]",
+     "office": "뉴스포스트",
+     "publishedAt": "2026-12-31T11:52:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSEN2OTNFZUlPX2k0Rkt4ekltMjh0dndTNmtldmtQUEZVamdZXzhyOTFfVGFEbUpTckNwV3BRTlZTczNVcnJUWXNkNGFFSGJ6M2ZqZHdDVjUtelhnSWN1N2RGNzBSazNL?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 '갤럭시 Z 플렉스'로 추정되는 첫 슬라이더블폰을 준비하고 있습니다. 말린 디스플레이를 밀어 화면 크기를 조절하는 방식으로, 이르면 2027년 하반기 출시가 예상됩니다. ▶동영상 콘텐츠는 더존비즈온 '원스튜디오'를 활용해."
+     "summary": "삼성전자가 남은 주주환원 재원을 어떻게 분배할지에 관해 투자자들의 이목이 쏠린다. 삼성전자는 내달 말 이사회에서 잔여 주주환원 재원 활용 방식과 규모를 의결할 예정이다. 또 3개년 정책(2024~2026년) 기간이 종료됨에 따라 새로운 3개년…"
     },
     {
-     "title": "[현장에서] 이재용 회장의 신경영 선언을 기다린다",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-31T10:59:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14NEc2ZTNObTJ5VDltVm1DQmlYSmJta3ZyeHVIa2M2U01GekFKdHJkQ09ubXRiX3VxY1BhUm5QdGhlZnZ0WUpqRkFqVXVoSVMtb0xWVklKdERRMjd1?oc=5",
+     "title": "삼성전자·SK하이닉스 합산 영업익 1000조원 전망에도 목표주가 하향",
+     "office": "ABC뉴스",
+     "publishedAt": "2026-12-31T11:37:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOEFQX0NXRFAxZVVKSEV0SmZyWnJrRWxCLW9aMkoyNGp2SUFxX3Y2ZDZydzlITEpRRzBsMks4Nm1aYkQ3YlZvMkxaTDRaT2t5X3lJTDQxR29pbjJtVVcwTFUwd9IBZ0FVX3lxTE13TjJ2by1HWkNERlpHYjBFV21tTTVHUDNpZXc2Wms1Y1NwenM4bjU0bWFwWTNwZ3d0dFRxSms3dzg3ejZGMFBVbXRPbFpfS0JwOW9objNNX1pwVFg0VFJRVXV6V0hCRXc?oc=5",
      "lang": "ko",
-     "summary": "이재용 삼성전자 회장은 올해 신년 메시지에서 \"일하는 방식과 조직 DNA를 송두리째 바꿔야 한다\"고 강조했다. 인공지능(AI)이 산업의 경계를 허무는 시대에 과거의 성공 방식으로는 미래를 담보할 수 없다는 위기의식이 읽힌다. 삼성전자의…"
+     "summary": "ABC뉴스=김강석 기자 / 삼성전자와 SK하이닉스의 내년 합산 영업이익이 사상 처음으로 1000조원을 넘어설 것으로 전망되고 있지만 글로벌 투자은행들은 두 기업의 목표주가를 잇달아 낮추고 있다. 인공지능(AI) 인프라 투자 증가세가 둔화되고 반도체 생산시설이 확충되면서 2028년 이후 현재의 수익성을 유지하기 어려울 수 있다고 보기 때문이다. 금융정보업체 에프앤가이드가 집계한 내년 영업이익 전망치는 삼성전자 603조4882억원, SK하이닉스 463조844억원이다."
     },
     {
-     "title": "메모리 값 천정 부지에 고객사도 '버티기' … 삼성·SK 가격 주도권 시험대",
-     "office": "뉴데일리 경제",
-     "publishedAt": "2026-12-31T10:54:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tYmxWakY5WTZwak12Y1RaVW9wRldqeHdrTXZrWDZ0RFVEM1ZwNjlYSnBPVXpqNnIzTzJlcU5vWk9kQ0s4S1dpRm16bi1yWHlDWHBVQk5aWHpxQWVOMTczU3QyX1JYanR2QzNFd1JhREZzY1hYQXVtSTRra9IBgAFBVV95cUxPWkkzM29pVE4tQzlOaTZWZnlzWHdLRDFwRURsbU9mV1pfdDl1S0pTSExiWm5iQXcwejBQYTNSZHpTMDhmS3dBMWFfNC1LMGd3dXc1c21JM1FYQk9XSDNOeUk0SjFMalhyTTdHN2JnN3g4RFROOU9yVDJoZ0t4ejBSaA?oc=5",
+     "title": "삼성전자, 사내 AI 에이전트 '스피카' 도입…반복 업무 AI에 맡긴다",
+     "office": "솔루션뉴스",
+     "publishedAt": "2026-12-31T11:36:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNWtVclZfWjR0NVVkT0FOTHJBU0JuVU9sN242ZFE4S21zYjVCdVdVMWw0Um12cm5PMTJYSHk3RkdybmUtVnNXRzB0bU1WcmptVWRpYkY4elk0cmp1SDBuZTIwMzJoeE9zRmpF?oc=5",
      "lang": "ko",
-     "summary": "메모리 반도체 가격이 급등하면서 삼성전자와 SK하이닉스의 가격 인상 전략에 제동이 걸릴 수 있다는 관측이 나온다. AI 서버용 메모리 공급 부족으로 가격 협상력이 극대화됐지만 가파른 가격 상승에 부담을 느낀 PC·스마트폰 제조사와 서버 고객사들이 구매량 조절과 가격 인하 요구에 나서면서다. 메모리 업체들이 높아진 가격을 유지하며 실적 개선세를 이어갈 수 있을지 주목된다."
+     "summary": "삼성전자가 임직원의 반복적인 사무 업무를 대신 처리하는 인공지능(AI) 에이전트를 도입했다. 문서 작성과 정보 검색 등에 활용하던 AI를 실제 업무 수행…"
     },
     {
-     "title": "노타, 삼성전자 계약금액 30억 원 공개… 매출액 대비 35.64%",
-     "office": "파이낸스투데이",
-     "publishedAt": "2026-12-31T10:38:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Q0QwclJRTVRCUUxacUt5dXFXNVh5SzAtdjJkUGNYbzFST2dFRzlROVdUOHZyZWJDNm4wdTdsWWxZLVk3T3hkNlJ1ZHlaYkhMOGdoRjBvM29jZ0pVakxMQW5leGFaZlBwVVh6eg?oc=5",
+     "title": "삼성전자, 2027년 폴더블폰 'S펜' 부활 검토",
+     "office": "지디넷코리아",
+     "publishedAt": "2026-12-31T11:35:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XT2pEOEgtSnp6U01CWG9jQmZ3NjJXeTFFdFQ3M0JrdnFQQ1dEVktRZjVFbmhQVUJkeXBZSll1X1M4ZUhkVERSdUdneXc2el8xcTNwZmx3?oc=5",
      "lang": "ko",
-     "summary": "코스닥 상장사 노타(486990)가 삼성전자와 체결한 AI 소프트웨어 개발 공급계약의 비공개 계약금액을 공개하고 부속합의에 따른 변경 금액을 반영해 정정했다고 31일 공시했다. 금융감독원 전자공시시스템에 따르면 이번 정정은 2025년 12월 29일 제출한 단일판매·공급계약 공시에 대한 것이다. 고객사 요청으로 공개를 유보했던 확정 계약금액과 계약금액 총액은 각각 30억 670만 원으로 공개됐다."
+     "summary": "삼성전자가 새해 출시할 폴더블폰에 스타일러스(S펜)를 다시 지원하는 방안을 검토하고 있다. 삼성전자는 지난 2024년 출시한 북 타입 갤럭시Z폴드6를 끝으로 S펜 기능을 지원하지 않고 있다. 31일 한 업계 관계자는 현재 삼성전자는 2027년 폴더블폰 4종 가운데 3종에 S펜을 ..."
     }
    ]
   },
@@ -237,44 +237,28 @@
    "market": "KR",
    "articles": [
     {
-     "title": "美 장비 허가 오늘 만료…삼성·SK하이닉스 中공장, D램·낸드 셈법 갈려",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-31T11:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HYlVva0x6d2hlNTNMS0ZBQ0dObHAyVjY4RU15aFlrU2QyQ2NBZHdranJRSW42Y3BjUmktVXQ4dGZYb3BLSmhfU1k4OE5Kdjlxc29MemxWb0hLTTlN?oc=5",
+     "title": "왜 '용인' 인근서만 무리수와 편법이 끊이지 않을까 [반도체 특별과외...",
+     "office": "오마이뉴스",
+     "publishedAt": "2026-12-31T11:52:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/047/0002541262",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 중국 공장에 대한 미국산 반도체 장비 반입 허가가 31일 만료되는 가운데 양사의 낸드플래시 공정 고도화 일정에 불확실성이 커지고 있다. 내년도 허가 갱신이 해를 넘길 경우 규제 대상 장비와 부품을 반입할…"
+     "summary": "▲ 18일 오후 경기도 북부청사 별관에서 추미애 경기도지사, 김성환 기후에너지환경부 장관, 김보라 안성시장, 곽노정 SK하이닉스 대표이사, 남호성 한국농어촌공사 경기지역본부 안성지사장이 '용인 반도체클러스터 일반산단' 방류수 관련. .."
     },
     {
-     "title": "美 블랙리스트 벗어난 CXMT…삼성·SK하이닉스에 새 경쟁 변수",
-     "office": "테크월드",
-     "publishedAt": "2026-12-31T11:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0UmhXcUlZb0d4TU1GTmhBc1JGaTExejJyM3MtQW83TnJvbm5mUGhQeVJ6bmYwZXdnVndSSWZFLUdGUjAwX2NpM01IV0x4b3Fybkh5MS1lWDVmMFR6TWVERXRUYWp1d0Fa?oc=5",
+     "title": "SK하이닉스 ‘행복AI스터디랩’ 참여자 9000명 육박",
+     "office": "아시아경제",
+     "publishedAt": "2026-12-31T11:36:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/277/0005863057",
      "lang": "ko",
-     "summary": "미국 정부가 중국 최대 D램 제조업체인 창신메모리(CXMT)를 중국 군사기업 명단에서 제외하면서 2027년 글로벌 메모리 반도체…"
+     "summary": "SK하이닉스가 조성한 지역 청소년 인공지능(AI) 교육 공간 '행복AI스터디랩'의 누적 참여자가 9000명에 달하며 지역 간 AI 교육 격차 해소에 기여하고 있다는 평가가 나온다. 31일 SK하이닉스 뉴스룸에 따르면 지난해 1월부터 올해 9월까지 이천. .."
     },
     {
-     "title": "[Editor Pick] 지역 AI 인재 키우는 교육 요람, SK하이닉스 ‘행복AI스터디랩’",
-     "office": "워크투데이",
-     "publishedAt": "2026-12-31T10:58:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxWkF0MEdiQjRwQ2FFQmxGZGpJUkxiaTdXVXBlUUFrVDc0NjdEMWlUN2RYOVhqb2VBaVM4ZHJLTUtqM0dZMXE1WGhwRE54V0lSTkNpS1liNjhjRW1qa2lrWTJEZ3FZcjY2UndPeQ?oc=5",
+     "title": "마이크론 2%↓…SK하닉·ASML 10조원 계약에 과잉공급 우려",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-31T11:35:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005462465",
      "lang": "ko",
-     "summary": "SK하이닉스가 지역 청소년을 대상으로 운영하는 ‘행복AI스터디랩’이 인공지능(AI) 인재 육성과 교육 격차 해소를 위한 지역사회 교육 거점으로 자리매김하고 있다. AI 교육시설과 전문 강사가 부족한 지역에 체험·실습 중심의 학습 환경을 조성하고, 지역 인력까지 교육에 참여시키면서 지속 가능한 AI 교육 생태계를 만들어가고 있는 것이다. 행복AI스터디랩은 SK하이닉스 임직원의 자발적인 기부로 조성한 ‘행복나눔기금’을 기반으로 운영하는 사회공헌 사업이다."
-    },
-    {
-     "title": "SK하이닉스 여주 AI스터디랩, 올해 116회 수업…1100명 참여",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-31T10:55:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005627143",
-     "lang": "ko",
-     "summary": "SK하이닉스가 여주시 청소년수련관에 조성한 인공지능(AI) 교육 공간 '행복AI스터디랩' 여주 5호점의 올해 누적 참여자가 1100명으로 집계됐다. 지역 강사 4명이 AI 코딩과 로봇 실습 등을 가르치는 이곳은 올해 2월부터 11월까지 116회 수업을. .."
-    },
-    {
-     "title": "SK하이닉스, 청소년 AI 교육에 '정성'… 5개 거점서 8785명 키웠다",
-     "office": "디지털포스트",
-     "publishedAt": "2026-12-31T10:47:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzRVhNTjlSVWxnWTRyaG1qY2lsOFkyelQ3MURmdS0xZEwwY1AzeS12eDc0Xy1OSUNEQnVmaU8yMVVlUVBLTllEWG13V205S0Qyb2RSSENBRTFLYXhZX3F1TnB4Ty10NjdTenR3?oc=5",
-     "lang": "ko",
-     "summary": "“집에서 로봇청소기가 자주 부딪히는 걸 보고 장애물을 피하게 해보고 싶었어요. 수업에서 배운 걸 떠올려 필요한 명령어를 직접 찾아보고, 블록 코딩으로 움직임을 만들어 보기도 해요. ”경기 여주시청소년수련관에 마련된 SK하이닉스의 ‘행복AI스터디랩’에서 약 1년간 코딩을 배운 안수애 학생의 말."
+     "summary": "SK하이닉스의 네덜란드 반도체 장비업체 ASML 70억달러(약 10조원) 투자 소식이 미국 메모리 업체 마이크론테크놀로지 주가에 부담으로 작용하고 있다. 설비투자 경쟁이 공급 과잉으로 이어질 수 있다는 우려 때문이다. 중국 경쟁업체의 시장 진입."
     }
    ]
   },
@@ -361,10 +345,10 @@
      "summary": "엔키화이트햇이 코스닥 시장에서 오후 11만원대 초반에 거래됐다. 장중 한때 12만원에 근접했다. 30일 오후 1시 27분 기준…"
     },
     {
-     "title": "씽크풀 : 23일, 외국인 코스닥에서 엔키화이트햇(+13.23%), 알테오젠(-0.11%) 등 순매수",
-     "office": "ThinkPool",
-     "publishedAt": "2026-12-30T07:42:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNXNHclhCekZJT3ZHeVlyTEZfS1B6UWJqVml4ekJ2NDF2WjF4OVE2V2FKaVRZMmstbFl4bUhwS2YwUC1oMnVhSDZkLUpuMFM1dExYdTVJN2xMdnNqSWxRWU5CWXNHMXpi?oc=5",
+     "title": "특징주, 엔키화이트햇-정보보안 테마 상승세에 5.66% ↑",
+     "office": "매일경제",
+     "publishedAt": "2026-12-30T09:23:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Iel8yeWNtV0xWZ211NGVIYy1QWEJKOVVndWlNZkFraHg2N2NfTjhRRGpEYkcyZDd4YlJYSUhUbjJIZFVnQWc?oc=5",
      "lang": "ko"
     }
    ]
@@ -375,12 +359,20 @@
    "market": "KR",
    "articles": [
     {
-     "title": "일본통 찾는 삼성전기·LG이노텍, AI 반도체 기판 공급망 공략 강화[비...",
+     "title": "‘기판 강화’ 일본통 찾는 삼성전기·LG이노텍",
      "office": "헤럴드경제",
-     "publishedAt": "2026-12-31T08:48:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/016/0002743729",
+     "publishedAt": "2026-12-31T11:27:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/016/0002743890",
      "lang": "ko",
      "summary": "국내 양대 전자부품 기업인 삼성전기와 LG이노텍이 기판 사업에서 일본 전문가를 연달아 채용하고 있다. 양사 모두 이미 일본을 주요 소재 공급망으로 활용하고 있는데 기판업계에선 AI 반도체에 쓰이는 플립칩볼그리드어레이(FC-BGA) 생산을. .."
+    },
+    {
+     "title": "시총 톱10서 사라진 ‘조방원’...삼성전기·셀트리온이 대체",
+     "office": "헤럴드경제",
+     "publishedAt": "2026-12-31T11:24:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/016/0002743875",
+     "lang": "ko",
+     "summary": "2025년 국내 증시를 주도했던 ‘조방원(조선·방산·원전)’ 대표주들이 2026년 나란히 코스피 시가총액 10위권 밖으로 밀려났다. HD현대중공업과 한화에어로스페이스, 두산에너빌리티의 빈자리는 삼성전기와 삼성생명, 셀트리온이 채웠다. ..."
     },
     {
      "title": "삼성·SK 7자리, 시총 톱10 ‘양대 그룹 체제’…삼성전기 33위→7위 ‘부품의 반란’",
@@ -405,14 +397,6 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONlhJc1h5NWRlLVl4SVY4eFF5UndzTDl0S2dWa016RVBQdXhscHRqSTBDQUlSRHZRTEFqajAtbms2R2ptYUxZZEx3MWRuOTA1OXhrNVZ4Y2diU3VtYnU0MmdwR3JEV0U0bjZOaUVJWkFLbmFwUnU2QWNqN05VSTYwS1RkMElqTl9qZFE?oc=5",
      "lang": "ko",
      "summary": "오늘 국내 증시는 미국의 대중국 반도체 수출 규제 강화 우려와 D램 가격 상승률 둔화 전망이 부담으로 작용하며 코스피시장과 코스닥시장의 흐름이 뚜렷하게 엇갈린 채 올해 거래를 마무리했습니다. 개인 투자자가 증권시장에서 1조 1,405억 원을 순매수했으나 외국인과…"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 하락하며 코스피 1.16% 내린 채 폐장…개인은 1조1502억 순매수",
-     "office": "https://www.newscenterkorea.com/",
-     "publishedAt": "2026-12-30T18:52:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByWUVjN3ROc19MMm1kc1ZKRTh1REkwNWRNcGlfLWlRT19Ca1FER24zWEtaU19BbnpsaXczTFc3dFdTejFyV0hPNDJ5X1ZvcHhPRjlnTVp3ZTFZSUREVzBjMTFkRDVpdllVd3ZwcVpzSzljQQ?oc=5",
-     "lang": "ko",
-     "summary": "[뉴스센터] 코스피가 올해 마지막 거래일인 30일 기관과 외국인의 매도에 1.16% 내린 5,177.80에 마감했다. 삼성전자와 SK하이닉스까지 하락해 두…"
     }
    ]
   },
@@ -421,6 +405,14 @@
    "code": "068270",
    "market": "KR",
    "articles": [
+    {
+     "title": "시총 톱10서 사라진 ‘조방원’...삼성전기·셀트리온이 대체",
+     "office": "헤럴드경제",
+     "publishedAt": "2026-12-31T11:24:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/016/0002743875",
+     "lang": "ko",
+     "summary": "2025년 국내 증시를 주도했던 ‘조방원(조선·방산·원전)’ 대표주들이 2026년 나란히 코스피 시가총액 10위권 밖으로 밀려났다. HD현대중공업과 한화에어로스페이스, 두산에너빌리티의 빈자리는 삼성전기와 삼성생명, 셀트리온이 채웠다. ..."
+    },
     {
      "title": "5조원 돌파·신약 확보·공장 가동…K-바이오 5개사, 올해 약속 대부분...",
      "office": "헤럴드경제",
@@ -436,14 +428,6 @@
      "url": "https://n.news.naver.com/mnews/article/119/0003172632",
      "lang": "ko",
      "summary": "올해 국내 증시가 막을 내린 가운데 개인투자자들이 가장 많이 사들인 종목은 삼성전자와 SK하이닉스로 나타났다. 반면 셀트리온은 가장 많이 순매도해 외국인과 정반대의 투자 행보를 보였다. 31일 한국거래소에 따르면, 올해 개인투자자는."
-    },
-    {
-     "title": "셀트리온이 먼저 손잡았던 美 라니, 中 이노벤트와 ‘먹는 항체’ 계...",
-     "office": "이데일리",
-     "publishedAt": "2026-12-31T07:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006433098",
-     "lang": "ko",
-     "summary": "주사제로 맞던 항체의약품을 먹는 약으로 바꾸려는 초기 개발 경쟁에서 중국 바이오기업이 존재감을 키우고 있다. 중국 이노벤트는 미국 라니 테라퓨틱스와 손잡고 중국에서 판매 중인 건선 항체 신약의 경구형 개발에 나섰다. 라니의 약물 전달."
     }
    ]
   }
