@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T23:43:31+09:00",
- "count": 46,
+ "updatedAt": "2027-01-01T00:44:09+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -9,6 +9,13 @@
    "code": "LAES.O",
    "market": "US",
    "articles": [
+    {
+     "title": "Why is SEALSQ stock up 8.2% today?",
+     "office": "Traders Union",
+     "publishedAt": "2026-12-31T23:59:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTZMT0VqZmJrV01SdjhkdzAtb1c5T0RSbGVWYlVWbTQtcmZmbktpS3BNeDRqN1AtRV9CZ2JwV2Rsbmktazd0ZkVQaC1DVXJRTVpTU0VfVTE2N1Uxa0QyX3duNUN3Zmw5ME9hbHNRNzVBM1BUalhfeThjQmxZQ1p1WmY2VGxLeXAyWF9hT0FvYms?oc=5",
+     "lang": "en"
+    },
     {
      "title": "SEALSQ Announces Planned $150 Million 2027 Capital Allocation",
      "office": "The Globe and Mail",
@@ -35,13 +42,6 @@
      "office": "Moomoo",
      "publishedAt": "2026-12-31T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeWRlaVpYVE9VZkgxRm5YTTlNUHNQQTNDQXdTSlY5RWdKZlFTTVdrOHd1ekE3Wm1KQ2YyNE02bWlkVWFNUXJUWGwyeURxTENfVVdneDNQVFlwQ09sLWhGcVk1eXh2UXZZRXlTbTZaZl9pSGZYbk1GY3RGbDZVbTZjSy02SlA0OHAxOUg0ci0wXzZ2UzY0QlhfR1dWSXM3ZVlLaTRGczJMYWZNbUh0aHFqaU1sQmdfVW04dHBVTjBvaHk1VXkzRGpSTjdfOU9Iak0wU3NhX3VpY2VYYTdfREZoZEtNakx3bEFRdUt3aVFNWGVCV0tOMlEtTHVlMWJtazd5WU5ZY2F5LVoydy16aWV6SXlBMmxaMkV0bjF1ZkVn?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "SEALSQ stock drops more than 3% amid persistent intraday volatility",
-     "office": "Traders Union",
-     "publishedAt": "2026-12-31T02:45:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWJrSG4yaEQ5cGxRNVFZOUhITHcxamJvdWJFM2ZtajdqUWNGMHFGTHdtNEpFMXBUbDhiT1pueGgzVzNiaDBaY0lrN3RwM0ZkNk8xbzV1Vjk3OFBacFNXTHRrc1NtZTVqOGVvYXZWRGktM3EtcDdXMHNYVUFjQjZ5M0lYNy0tU3lMVExyZ1d3?oc=5",
      "lang": "en"
     }
    ]
@@ -98,40 +98,40 @@
    "market": "US",
    "articles": [
     {
+     "title": "M7 샀는데 왜 마이너스예요…2027년 내 종목의 운명은?｜Global Money Club",
+     "office": "중앙일보",
+     "publishedAt": "2027-01-01T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdGcyREZvSEhyT3dnUWx4ek9lTHQzXy1yYmJSQ1A0aVdQOFVCMkxGamZ5MWJXVktWdWFoRDhVc281c0lScHM1QVctRlVYVkNIcVpfamhoOHJCRms?oc=5",
+     "lang": "ko",
+     "summary": "미장러라면 7개 중 하나쯤은 들고 있다는 M7. 2026년 주가 상승률 1등은 애플, 꼴찌는 엔비디아였습니다. 그런데 월가의 이익 전망이 얼."
+    },
+    {
+     "title": "US: 연간 하락세를 기록할 가능성이 높은 ‘위대한 7종’ 주식",
+     "office": "로이터",
+     "publishedAt": "2026-12-31T23:40:48+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867352",
+     "lang": "ko"
+    },
+    {
+     "title": "미국 증시 동향-비만 치료제 개발사, 금광 기업, 엔비디아",
+     "office": "로이터",
+     "publishedAt": "2026-12-31T23:38:01+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867350",
+     "lang": "ko",
+     "summary": "3월 20일 (로이터) - 목요일, 올해 마지막 거래일을 맞아 미국 주가 지수 선물이 약세로 출발할 것으로 예상되는 가운데, 인공지능(AI) 관련 시장의 혼란과 통화 정책 긴축의 영향으로 주요 지수들의 연간 상승폭이 4년 만에 가장 작은 수준에 그칠 전망이다."
+    },
+    {
+     "title": "2025년 호황 이후 자금 조달 및 부채 우려로 네오클라우드 관련주 하락세",
+     "office": "로이터",
+     "publishedAt": "2026-12-31T23:26:49+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867331",
+     "lang": "ko"
+    },
+    {
      "title": "황 옌시우 스캔들로 주가가 폭락하며 엔비디아, 2026년 말 주가가 10월 최고점 대비 약 44% 하락할 전망",
      "office": "로이터",
      "publishedAt": "2026-12-31T21:25:18+09:00",
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867173",
-     "lang": "ko"
-    },
-    {
-     "title": "[2026년 M7 결산] ‘황’ 당한 엔비디아 몸값, 브로드컴만큼만 쳐준다면?｜Global Money Club",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-31T21:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
-     "lang": "ko",
-     "summary": "시가총액 6조 달러 돌파를 눈앞에 뒀다가 난데없는 젠슨 황 스캔들에 주가가 반 토막 가까이 난 기업. [M7 결산] 마지막 주인공은 엔비디아. .."
-    },
-    {
-     "title": "Hyperscale Data 고객사, 미시간 데이터센터에 엔비디아 B300 서버 설치",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-31T20:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUExOWFhxSUR5WS1SMTQ1YVB6UENBUUF0OXpXUWVfMTVCNlo1YjdZRFVoQ0VnbGFtRTVVLXdaVUc2LVlNemcweFVsNUVyY200eDhMVjQ2Mjcwa2FMZnAzRGwyaU4xd1RtTnpWb2I5LTg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "엔비디아 SceneAnything, 영상 한 편을 편집 가능한 3D로 바꾸는 데 AI 비용 약 47달러",
-     "office": "Martin Cid Magazine",
-     "publishedAt": "2026-12-31T20:11:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV3FidmpiVXQyN1lQMU9JLTQtQ1VrMkt2V196Q09xV0hGNzEyQ3JVM0w5VktEN0JmS1Vzd0lYc3pfQWlQVnVlbWV4RmUwaWxiUnJrdXZ3TUpuY2IyMUdrajh6S05uN3RoV2ZUblZmVVRYaVZBdnY1MHNQUkdacjQ3MTc3cmhPTFhsUFRZdDRIT2hFRzVwd1QyQU5nN0VidENYNHliYTZaX3FkYzJmLU45Q2l1Nlc1dGZWSUZIMS1JTHdrdjZfVmppQkJlSlRMVndzU2JIVmxmekpMbnVpSTRaNVVNZlo2NzZVSlZqbHFqMmp6b001TkU2ZldEeWR6T2hVUWFxcVBtRkNZTEtXWG0wdVF4V2ZHdVg1VTlSTnNnMGk2b00?oc=5",
-     "lang": "ko",
-     "summary": "휴대폰이나 드론으로 찍은 영상을 블렌더 장면으로 재현해 물체를 하나씩 옮기고 조명도 바꿀 수 있는 연구용 시스템이다. 아직 내려받을 수 없고, 카메라에 잡히지 않은 부분은 추측으로 채운다."
-    },
-    {
-     "title": "엔비디아, 2027년 오픈AI·앤트로픽에 맞설 새 무기···퓨처럼 CEO “네모트론에 베팅”",
-     "office": "Benzinga",
-     "publishedAt": "2026-12-31T18:55:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbTFsZDlMdWhpT25xNVhSS2V3eUhKak05TUMwQVcwa09ITnB2cmFfdjBOeFJMSmlZUk5JTC1lTEs1R3I4akh4QURBVzVJMlBXSTcya0ltYmhaT2IzTERaWXZYd2FMd21DSWg0dGJqa1lKNTNrQVgydmV1THJzRFgwV3BtZDd4T1JpTzVMYmVOLUtFZ0tIQ2pUNTAxaWJ0WkNycWowWEs4ZkZLS1ZzM0N6TlZxaHRidzNYcHZUS2JEZms0Y291Z1pCVW5VLXo5MUNoajZhZk5CZF9PSlZTbUR2NFBROUZZS2laUEdOZFFyTG56WWZQajRHeTdNWW00M01Qb2FTTTFUc1p0bVgzbXBrQ1JmVWRUN3pzVm8yaFhqZmxzRVB0dTBZc1pUX3g1eDBqWm52Tlc5TEc5bEJQa0ZwS3FCY04?oc=5",
      "lang": "ko"
     }
    ]
@@ -186,28 +186,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "반도체 호황에 세수 급증…정부 지원금 안 받는 지자체 7곳",
-     "office": "kbc광주방송",
-     "publishedAt": "2026-12-31T22:48:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/660/0000124900",
+     "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
+     "office": "동아일보",
+     "publishedAt": "2027-01-01T00:31:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/020/0003773880",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스 등 국내 반도체 기업의 실적 개선에 힘입어 경기도 이천과 용인, 평택시가 내년부터 정부의 보통교부세 지원 대상에서 제외됩니다. 이에 따라 보통교부세를 받지 않는 지방자치단체는 기존 서울시와 경기도, 성남시, 화성시를. .."
+     "summary": "삼성전자와 SK하이닉스의 중국 공장에 대한 미국 정부의 장비 반입 허가가 연장되지 않은 채 2026년이 마무리되는 모습이다. 최근 미국 의회를 통과한 대중(對中) 장비 수출 제재법(매치법)까지 발효되면서 중국 공장을 둘러싼 불확실성이 한동안. .."
     },
     {
-     "title": "삼전·닉스, 내년 '돈벼락' 맞는다는데…주가 전망은 '안갯속'",
-     "office": "한국경제TV",
-     "publishedAt": "2026-12-31T22:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001278142",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 내년 합산 영업이익이 사상 처음으로 1천조원을 돌파할 것으로 전망된다. 메모리 반도체 호황에 힘입어 역대급 실적이 예상되지만, 증권가에서 바라보는 주가 상승 여력에 대한 전망은 분분하다. 31일 금융정보업체."
+     "title": "새해 첫날 서울 아침 영하 14도 강추위… 10대 증권사 8곳, 2027년 유망주로 ‘삼성전자’ 지목",
+     "office": "뉴스21 통신",
+     "publishedAt": "2027-01-01T00:00:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eVVtc1BsUzBheGNDTVhuMm9zN3gwMTM5cDB0eVVVUkh4LVFjNXEtenF4eGFqVTNpcnlTLWhxTTAtRDhEUEhYYzBnd2RJMTlkc1VqT2tB?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "‘반토막에 속앓이’ 삼성전자 개미 사연…김구라 “팔아야 내 돈이다...",
-     "office": "세계일보",
-     "publishedAt": "2026-12-31T22:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004187322",
+     "title": "[테크 2027] AI 안경 시장 판 커진다…메타 수성·삼성 추격·애플 출격",
+     "office": "IT조선",
+     "publishedAt": "2027-01-01T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tS2tTdU5xMVVyNTBqNVJoclNickpGNHVDSGFjUEp2T3JlR2FKdkRTd2d2cmdFNUZoUjRZNmIxWDZQUldGdFZfLTRJUnJxNDBQQ1p1VkpEck9BZ3htSlVmSTltNGJtTk5zODJLejZNSWjSAXRBVV95cUxQX3Vnbk92X0JEa3V4REJKSzVycFdwUkpRYTRMZTZVT0xxYnRVczA0d1JQekhyLXhKU24yUzdrTjRjNjZYWXdYcUJab1N2aVdTeHYwTzl0bzdxc1dZaHhhZllyNDhWbGRCYVlTOEFkb21Nd0FKRA?oc=5",
      "lang": "ko",
-     "summary": "삼성전자 주식을 5만원대에 매수해 한때 2억원에 가까운 평가이익을 거뒀던 개인투자자가 최근 주가 하락으로 고민에 빠졌다. 여전히 수익을 내고 있지만 고점에서 평가이익이 크게 줄어들자 매도와 보유 사이에서 갈등하고 있다는 사연이다. 지난 26일."
+     "summary": "3줄 요약ㆍAI 안경 시장 2000만대 전망…메타·삼성·애플 경쟁 본격화ㆍ하드웨어 넘어 AI 비서·서비스 생태계 주도권 경쟁ㆍ착용 편의성과 개인정보 보호가…"
+    },
+    {
+     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-31T23:21:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
+    },
+    {
+     "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
+     "office": "금강일보",
+     "publishedAt": "2026-12-31T22:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZeDMxQUZKa0R5ZWR2MHB1YVVMOHNlMTR1Ri1FTjRwVlVZRHFZQXdEYnV5a1d2NDN2SXFLb01JdnVJamdkLUp0TjJCck9CZWtFNGcySkhYamFrMkhzall0c0U1NDIxd0daOHc?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 새해를 맞아 스마트폰부터 생활가전까지 다양한 제품을 대상으로 대규모 할인 행사에 나선다. 삼성전자는 오는 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 '2027 삼성전자 세일 페스타(삼세페)'를 진행한다고 지난 28일 밝혔다. 7회째를 맞는 이번 행사는 기존 가전과 IT 제품에 스마트폰을 추가해 대상 품목을 23개로 확대했다."
     }
    ]
   },
@@ -217,28 +232,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "반도체 호황에 세수 급증…정부 지원금 안 받는 지자체 7곳",
-     "office": "kbc광주방송",
-     "publishedAt": "2026-12-31T22:48:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/660/0000124900",
+     "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
+     "office": "동아일보",
+     "publishedAt": "2027-01-01T00:31:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/020/0003773880",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스 등 국내 반도체 기업의 실적 개선에 힘입어 경기도 이천과 용인, 평택시가 내년부터 정부의 보통교부세 지원 대상에서 제외됩니다. 이에 따라 보통교부세를 받지 않는 지방자치단체는 기존 서울시와 경기도, 성남시, 화성시를. .."
+     "summary": "삼성전자와 SK하이닉스의 중국 공장에 대한 미국 정부의 장비 반입 허가가 연장되지 않은 채 2026년이 마무리되는 모습이다. 최근 미국 의회를 통과한 대중(對中) 장비 수출 제재법(매치법)까지 발효되면서 중국 공장을 둘러싼 불확실성이 한동안. .."
     },
     {
-     "title": "삼전·닉스, 내년 '돈벼락' 맞는다는데…주가 전망은 '안갯속'",
+     "title": "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
      "office": "한국경제TV",
-     "publishedAt": "2026-12-31T22:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001278142",
+     "publishedAt": "2027-01-01T00:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001278146",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 내년 합산 영업이익이 사상 처음으로 1천조원을 돌파할 것으로 전망된다. 메모리 반도체 호황에 힘입어 역대급 실적이 예상되지만, 증권가에서 바라보는 주가 상승 여력에 대한 전망은 분분하다. 31일 금융정보업체."
+     "summary": "SK하이닉스에 투자한 직장인 A씨는 2026년 마지막 거래일인 지난 30일 주식 시세를 살펴보며 한숨을 내리쉬던 중 거래 증권사로부터 배당금 입금 안내 메시지를 받았다. 배당 기준일 11월 30일에 대한 3분기 현금배당에 관한 메시지였다. 주주들은."
     },
     {
-     "title": "“삼전닉스 반토막 날 때 7배 뛰었다”…AI가 바꾼 증시 주인공",
-     "office": "이데일리",
-     "publishedAt": "2026-12-31T21:43:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006433544",
+     "title": "SK하이닉스 ‘행복AI스터디랩’ 8785명 참여",
+     "office": "서울신문",
+     "publishedAt": "2026-12-31T23:45:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0OXRQd1J0V3ZVdnl4VG5RT1dYN0w4cDZaQy1OZXhSNlhuYnl5MGVXLTBQX0pVRzRON0Z0c2ROS3VZSkR4aE5wcXJWdVhmQzlUdDVyZVphbW9jS29YR0Q2SzNCY0dBb0pPaDlxeXhKSGoxRlhJcXg4TWR2UQ?oc=5",
      "lang": "ko",
-     "summary": "올해 상반기 국내 증시를 달궜던 삼성전자와 SK하이닉스의 주가가 하반기 들어 반토막 나는 동안 7배 넘게 오른 종목이 있다. 국내 대표 보안기업 안랩이다. 상반기에는 인공지능(AI) 개발에 필요한 반도체와 전자부품 기업이 주목받았다면."
+     "summary": "SK하이닉스가 지역 간 AI 교육 격차 해소를 위해 운영하는 행복AI스터디랩의 교육 참여자는 지난해 1월부터 올해 9월까지 연인원 8785명을 기록했다. 이 사업은 임직원 기부로 조성한 행복나눔기금으로 지역 청소년에게 AI·디지털 교육을 제공한다."
+    },
+    {
+     "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목",
+     "office": "제민일보",
+     "publishedAt": "2026-12-31T22:37:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVW80SG5lMHBXSV9Vbm1OSHI5RTQzYktqdkxkd3YxUnpiTXNEN3RENllLV1ZUMmlZaFNNdjZMT3VNcVJOeGlTd3d3c0t3ZEV2eDd2bFFoNmRzbzBTZGYxbEs1UnRVa2M?oc=5",
+     "lang": "ko",
+     "summary": "SK하이닉스가 인공지능(AI) 시대의 메모리 반도체 수요 확대에 대응하기 위해 네덜란드 반도체 장비기업 ASML에 9조 원이 넘는 규모의 생산장비를 발주한다. 첨단 메모리 제조시설에 필요한 핵심 설비를 선제적으로 확보하면서 중장기 생산 경쟁력 강화에 나서는 모습이다. 30일 로이터와 SK하이닉스의 미국 증권거래위원회 제출 공시를 종합하면 회사는 ASML로부터 65억 3,000만 유로 규모의 심자외선(DUV) 노광장비를 구매하기로 결정했다."
+    },
+    {
+     "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상",
+     "office": "MBC 뉴스",
+     "publishedAt": "2026-12-31T21:53:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
+     "lang": "ko",
+     "summary": "오늘 오후 5시쯤 경기 용인시 처인구 원삼면 SK하이닉스 반도체클러스터 건설 현장에서 40대 남성 작업자가 떨어지는 방화 셔터 상자에 머리를 맞아 다쳤습니다. 이 남성은 외주 업체. .."
     }
    ]
   },
@@ -348,9 +379,9 @@
     },
     {
      "title": "엔비디아, 삼성전기 AI 기판 증설에 9조 원… 세종·부산 투자 추진",
-     "office": "뉴스N연합",
-     "publishedAt": "2026-12-31T17:48:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83eEdkdTlocUtpWUMzbnNRSW43TFJxTVlFdkJfcmpHTTZQQzllU3JPRGxqRFdTODFaY0wydHR1RDdzSmtfNE1xMjl3?oc=5",
+     "office": "한국IT산업뉴스",
+     "publishedAt": "2026-12-31T17:43:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zLVJEejh3UHFjU0MtSGFyd25HNEFKVGtRMVBxcmZpY2pYSjM5WHZIRnNtVDVDNkRWRXMzVlpWZ1psUmZZNmw0cjNxNFZjZw?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
     },
