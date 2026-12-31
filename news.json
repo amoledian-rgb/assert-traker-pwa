@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T03:43:35+09:00",
+ "updatedAt": "2027-01-01T04:43:47+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -14,13 +14,6 @@
      "office": "Traders Union",
      "publishedAt": "2027-01-01T02:01:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemQ5T2JnT1lQdFRzYVVGOGNXUmlsTk5mQ0JYY2lhcV9nX3RjWGd4ZTVXSmx2OUdtVnd1Z1FWVnN1RnhhcVNXOEhUYXZmVE5zQTR5M2swYUMzSkVpWlIxZDVtRy1Fam9aa0JhUExpYmhJOUZrTGtnMEsydTJGX0FPZ001VXdfeE53SjlYWXF5WQ?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "Why is SEALSQ stock up 8.2% today?",
-     "office": "Traders Union",
-     "publishedAt": "2026-12-31T23:59:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTZMT0VqZmJrV01SdjhkdzAtb1c5T0RSbGVWYlVWbTQtcmZmbktpS3BNeDRqN1AtRV9CZ2JwV2Rsbmktazd0ZkVQaC1DVXJRTVpTU0VfVTE2N1Uxa0QyX3duNUN3Zmw5ME9hbHNRNzVBM1BUalhfeThjQmxZQ1p1WmY2VGxLeXAyWF9hT0FvYms?oc=5",
      "lang": "en"
     },
     {
@@ -43,6 +36,13 @@
      "publishedAt": "2026-12-31T07:08:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yR0lLNmE5dmdYQ2cxNkZPeE1wbWNjc2pSNndtMWw2MVU4RDB1dW9QX2tyaUhCa2dfaEdsZmhTQmJEZWhvU2Fld2ltV1JJLU14QUJhaWVfWEJ6a3AxTXk1eDI1NA?oc=5",
      "lang": "en"
+    },
+    {
+     "title": "SEALSQ Corp(LAES) Stock Price Today | Quotes & News",
+     "office": "Moomoo",
+     "publishedAt": "2026-12-31T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeWRlaVpYVE9VZkgxRm5YTTlNUHNQQTNDQXdTSlY5RWdKZlFTTVdrOHd1ekE3Wm1KQ2YyNE02bWlkVWFNUXJUWGwyeURxTENfVVdneDNQVFlwQ09sLWhGcVk1eXh2UXZZRXlTbTZaZl9pSGZYbk1GY3RGbDZVbTZjSy02SlA0OHAxOUg0ci0wXzZ2UzY0QlhfR1dWSXM3ZVlLaTRGczJMYWZNbUh0aHFqaU1sQmdfVW04dHBVTjBvaHk1VXkzRGpSTjdfOU9Iak0wU3NhX3VpY2VYYTdfREZoZEtNakx3bEFRdUt3aVFNWGVCV0tOMlEtTHVlMWJtazd5WU5ZY2F5LVoydy16aWV6SXlBMmxaMkV0bjF1ZkVn?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -51,6 +51,22 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "머스크 “클로드 무단 학습 보도는 거짓”…그록5 공개",
+     "office": "블록미디어",
+     "publishedAt": "2027-01-01T04:17:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWWZvemdzLXhLSEczU3VkVTJ2Q0h0c1kwVU02MUl5X1VSdFZ3RjhkZ09hOGtmUkhmeldFUGlhYXJoWGVINl9vMjduR0hoQ2Q2bDJpRTg3VlA?oc=5",
+     "lang": "ko",
+     "summary": "일론 머스크는 스페이스X 엔지니어들이 경쟁사 앤트로픽의 클로드 응답 데이터를 무단 활용했다는 NYT 보도를 부인했다. 그는 클로드 사용 중단을 지시했지만 앤트로픽과의 분쟁은 며칠 만에 해결됐고, 테슬라는 장기 사용 계약을 체결했다고 밝혔다."
+    },
+    {
+     "title": "잘 나가던 앤트로픽 '세밑 날벼락'…장중 6%대 급락에 무슨 일",
+     "office": "연합인포맥스",
+     "publishedAt": "2027-01-01T04:10:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EcmRmcTZRV0d3Tzc1WFN0eGxGU3FXV3g1S1ZDd1BJeG16QXhXYVg3d0Y3WS1OSnEtX0FIMHkwN0x4OGpWOHdJQThnMzlCbUZTVHR3RTVHN0IyUWhSZWlLcmFSakxiNE5zcVhKYnVvVl8?oc=5",
+     "lang": "ko",
+     "summary": "올해 마지막 거래일을 맞은 인공지능(AI) 기업 앤트로픽(NAS:ANT)이 장중 6%대 급락세를 나타내고 있다. 개발 속도 둔화 우려와 경쟁사 추격, 개인정보 집단소송이 한꺼번에 투심을 흔들었다. 31일(현지시간) 연합인포맥스 종목현재가(화면번호 7219)에 따르면 미 동부시간 오후 1시 36분 현재 앤트로픽은 전장보다 9.77달러(6.37%) 내린 143.60달러에 거래됐다."
+    },
     {
      "title": "앤트로픽 CEO 다리오 아모데이 “보안 최우선”…차세대 AI 모델 학습은 이미 연기",
      "office": "Martin Cid Magazine",
@@ -73,22 +89,6 @@
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867428",
      "lang": "ko",
      "summary": "나스닥 100 최우수 선수들 변동률 Strategy Inc +4.6% Datadog Inc. +1.5% 다이아몬드백 에너지 주식회사 +0.7% PDD 홀딩스 주식회사 +0.5% 펩시코(PepsiCo, Inc.) +0.1% 성적이 가장 저조한 팀들 변동률 Anthropic, PBC -5.5% 메드라인 주식회사 -4.4% Shopify Inc. -3.0%..."
-    },
-    {
-     "title": "미국 증시 동향-암호화폐 관련주, 마이크로소프트, 앤트로픽",
-     "office": "로이터",
-     "publishedAt": "2027-01-01T00:59:36+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867426",
-     "lang": "ko",
-     "summary": "12월 31일 (로이터) - 목요일, 올해 마지막 거래일인 이날 월스트리트의 주요 지수들이 하락하며, AI와 무역 관련 불확실성 및 긴축적인 통화 정책이 특징이었던 격동의 한 해를 마무리했다. 또한 금리 상승도 주가에 부담을 주었다. 동부 표준시(EST) 오전 10시 30분 기준, 다우존스 산업평균지수는 0.69% 하락한 49,619.73을 기록했습니."
-    },
-    {
-     "title": "美 NSA “양자내성암호화 시급”⋯ 구글 이어 앤트로픽까지 해킹 시도",
-     "office": "국민일보",
-     "publishedAt": "2027-01-01T00:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54ejN5UDFtSlJJRDJXOGtfaC1nZ2FYcHZXWnY4YzNTTGtNanpSaGE5eDhNTXgxRHY3dXMzRm1abVAxNTJZcGVrU0ZLS1pPdnpzUnI3cHYyUUI?oc=5",
-     "lang": "ko",
-     "summary": "미국 국가안보국(NSA)이 신형 사이버 공격에 취약한 기존 암호체계를 폐기하고 양자내성암호(PQC) 전환을 서둘러야 한다고 거듭 촉구했다. 인공지능(AI)과 양자컴퓨터 등 신기술과 결합한 해킹이 전 세계적으로 확산하는 가운데 구글에 이어 앤트로픽도 외부 사이버…"
     }
    ]
   },
@@ -103,6 +103,14 @@
      "publishedAt": "2027-01-01T03:06:43+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hdXd5blNJaXUxUlduNHFFa2hFSU5CMzJPWlEyVDdZMU41cmhjZVRKckhjUElZYUQybS1NdV9INkNKMEFCQXhBbUhpN0Z2RGwxbGs5ODZnb24?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "[테크 2027] 엔비디아 ‘독주 체제’ 깨지나",
+     "office": "IT조선",
+     "publishedAt": "2027-01-01T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQ01xazhtWERrMDRBQ0VjeDhwNnRZU1hQM3VINVp0V3psdmhRdVVjdXM4R0EwMGxvc3lhQjBCZllZLWRvNmswTmI5Z1VmYUNBZm5UZmI1QVcwamJSQnRscEZEVGRxazRHS3NoUVBYclLSAXRBVV95cUxNdjRJbHZOanY5U1piNkdvVzRFWVVLb2N6TEdVVldJTnpWekNFZS1ySERpSE1xLXd0ZjdGa21qaHZQZ1RMMEVTMnJ6Nm52NFdvUzYyMlVDUWR1d0ZOemVmZi1TU2d4cmNMQVZPYzJnU0owSkkweQ?oc=5",
+     "lang": "ko",
+     "summary": "3줄 요약ㆍ쿠다 장벽 완화와 빅테크 자체 반도체 확대로 엔비디아 독주 체제 흔들ㆍ순환 금융·미국 수출통제·경영 불확실성도 엔비디아에…"
     },
     {
      "title": "US: 연간 하락세를 기록할 가능성이 높은 ‘위대한 7종’ 주식",
@@ -125,14 +133,6 @@
      "publishedAt": "2026-12-31T20:49:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUExOWFhxSUR5WS1SMTQ1YVB6UENBUUF0OXpXUWVfMTVCNlo1YjdZRFVoQ0VnbGFtRTVVLXdaVUc2LVlNemcweFVsNUVyY200eDhMVjQ2Mjcwa2FMZnAzRGwyaU4xd1RtTnpWb2I5LTg?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "엔비디아 SceneAnything, 영상 한 편을 편집 가능한 3D로 바꾸는 데 AI 비용 약 47달러",
-     "office": "Martin Cid Magazine",
-     "publishedAt": "2026-12-31T20:11:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV3FidmpiVXQyN1lQMU9JLTQtQ1VrMkt2V196Q09xV0hGNzEyQ3JVM0w5VktEN0JmS1Vzd0lYc3pfQWlQVnVlbWV4RmUwaWxiUnJrdXZ3TUpuY2IyMUdrajh6S05uN3RoV2ZUblZmVVRYaVZBdnY1MHNQUkdacjQ3MTc3cmhPTFhsUFRZdDRIT2hFRzVwd1QyQU5nN0VidENYNHliYTZaX3FkYzJmLU45Q2l1Nlc1dGZWSUZIMS1JTHdrdjZfVmppQkJlSlRMVndzU2JIVmxmekpMbnVpSTRaNVVNZlo2NzZVSlZqbHFqMmp6b001TkU2ZldEeWR6T2hVUWFxcVBtRkNZTEtXWG0wdVF4V2ZHdVg1VTlSTnNnMGk2b00?oc=5",
-     "lang": "ko",
-     "summary": "휴대폰이나 드론으로 찍은 영상을 블렌더 장면으로 재현해 물체를 하나씩 옮기고 조명도 바꿀 수 있는 연구용 시스템이다. 아직 내려받을 수 없고, 카메라에 잡히지 않은 부분은 추측으로 채운다."
     }
    ]
   },
@@ -186,20 +186,20 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2027-01-01T04:02:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
+    },
+    {
      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
      "office": "머니투데이",
      "publishedAt": "2027-01-01T03:01:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
      "lang": "ko",
      "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
-    },
-    {
-     "title": "인간 대신 어디까지 할 수 있니? 한·중·미 휴머노이드, CES 격돌",
-     "office": "국민일보",
-     "publishedAt": "2027-01-01T01:26:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/005/0001894692",
-     "lang": "ko",
-     "summary": "유리 전구를 깨뜨리지 않을 만큼의 힘으로 쥐고 손가락을 움직여 소켓에 돌려 끼운다. 사람에게는 어렵지 않은 일이지만 로봇에게는 정교한 힘 조절과 고도의 손가락 관절 제어 기술이 필요한 고난도 작업이다. 삼성전자는 세계 최대 가전."
     },
     {
      "title": "새해 첫날 서울 아침 영하 14도 강추위… 10대 증권사 8곳, 2027년 유망주로 ‘삼성전자’ 지목",
@@ -209,20 +209,20 @@
      "lang": "ko"
     },
     {
-     "title": "[테크 2027] AI 안경 시장 판 커진다…메타 수성·삼성 추격·애플 출격",
-     "office": "IT조선",
-     "publishedAt": "2027-01-01T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tS2tTdU5xMVVyNTBqNVJoclNickpGNHVDSGFjUEp2T3JlR2FKdkRTd2d2cmdFNUZoUjRZNmIxWDZQUldGdFZfLTRJUnJxNDBQQ1p1VkpEck9BZ3htSlVmSTltNGJtTk5zODJLejZNSWjSAXRBVV95cUxQX3Vnbk92X0JEa3V4REJKSzVycFdwUkpRYTRMZTZVT0xxYnRVczA0d1JQekhyLXhKU24yUzdrTjRjNjZYWXdYcUJab1N2aVdTeHYwTzl0bzdxc1dZaHhhZllyNDhWbGRCYVlTOEFkb21Nd0FKRA?oc=5",
+     "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
+     "office": "금강일보",
+     "publishedAt": "2026-12-31T22:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZeDMxQUZKa0R5ZWR2MHB1YVVMOHNlMTR1Ri1FTjRwVlVZRHFZQXdEYnV5a1d2NDN2SXFLb01JdnVJamdkLUp0TjJCck9CZWtFNGcySkhYamFrMkhzall0c0U1NDIxd0daOHc?oc=5",
      "lang": "ko",
-     "summary": "3줄 요약ㆍAI 안경 시장 2000만대 전망…메타·삼성·애플 경쟁 본격화ㆍ하드웨어 넘어 AI 비서·서비스 생태계 주도권 경쟁ㆍ착용 편의성과 개인정보 보호가…"
+     "summary": "삼성전자가 새해를 맞아 스마트폰부터 생활가전까지 다양한 제품을 대상으로 대규모 할인 행사에 나선다. 삼성전자는 오는 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 '2027 삼성전자 세일 페스타(삼세페)'를 진행한다고 지난 28일 밝혔다. 7회째를 맞는 이번 행사는 기존 가전과 IT 제품에 스마트폰을 추가해 대상 품목을 23개로 확대했다."
     },
     {
-     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-31T23:21:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+     "title": "애플, 모바일 D램 가격 상승에 원가 부담…삼성전자 공급 협상 주목",
+     "office": "제민일보",
+     "publishedAt": "2026-12-31T22:34:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qVk9mOGRsUVJfSXFFN0hnX20yUlAzMnNnWTVqSi1JQTZtZy1fYkFJVmdRUWFsaXluTWhCdnBoUTJsWl8wT21vZ21hTlR1RkZQbkNzQ0Jialo3TVlpVzhDQVBTdHY0UQ?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
+     "summary": "애플이 삼성전자로부터 공급받는 모바일 D램의 구매가격을 약 30% 높이는 조건을 받아들인 것으로 전해졌다. 글로벌 메모리 제조업체들이 인공지능(AI) 데이터센터용 제품에 생산 역량을 집중하면서 스마트폰 제조업체들의 부품 조달 부담이 확대되고 있다. 31일 홍콩 금융정보업체 에이에이스톡스와 기술 전문매체 언와이어는 시장조사업체 시그마인텔의 조사 내용을 인용해 삼성전자의 모바일 메모리 가격 인상 요구를 애플이 수용한 것으로 알려졌다고 보도했다."
     }
    ]
   },
@@ -231,6 +231,22 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "[오늘의 1면 사진] 잠들지 않는 K반도체, 미래를 깨우다",
+     "office": "한국일보",
+     "publishedAt": "2027-01-01T04:30:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/469/0000974894",
+     "lang": "ko",
+     "summary": "2026년이 저물어가던 지난달 22일 경기 용인시 SK하이닉스 반도체 클러스터 건설 현장이 환하게 불을 밝히고 있다. 주변 산자락엔 짙은 어둠이 내려앉았지만, 정미년 새로운 도약을 준비하는 현장에는 분주한 움직임이 이어졌다. 장련성…"
+    },
+    {
+     "title": "잠들지 않는 K반도체… \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\"",
+     "office": "한국일보",
+     "publishedAt": "2027-01-01T04:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3dGs4LXl2VmlFVW1rYTZnQ1A2VDl4enBidDZIbGc4cXh1clhnM01odXF2dy1Rd19iTmVqcjExOW5BUl9peXJreE5wYy0xQlEtV1U5NUJqUFRJVmVCb3AwR0dFcUNLWG4yUU1iMEVn0gFzQVVfeXFMTUNLOElIel9EMW4yd1E4X1FWUHNlamhEbkhyTzZCR1NEdmFDbjNic1BmREtqeUZOZExpbGhrX0g1ek9JR2hSM0k0WkdRS1RhT283bWN0d2wyOGVMdUlwYnpIa0hmdlc5VzRLZUktcVdBd1RpSQ?oc=5",
+     "lang": "ko",
+     "summary": "① SK하이닉스는 용인 Y1 공장 건설을 서두르며 상반기 장비 투입과 4분기 첫 웨이퍼 생산을 목표로 했습니다. ② 삼성전자는 평택 P5 공장 장비 반입과 가동 일정을 앞당기는 방안을 논의하며 대규모 생산능력 확대를 추진했습니다. ③ 반도체 수출 비중이 2026년 11월 처음 50%를 넘었으나 미중 경쟁과 인프라 문제로 불안도 함께 커졌습니다."
+    },
     {
      "title": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당",
      "office": "글로벌이코노믹",
@@ -246,22 +262,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1N3RoeGNkdl93MGNFY3NMWUoyVVhKODBsRWtmS2dhUkdlWnN4SEFkblFiUkh0X0lwQUxqRDFTYTFiUjJnRUJSeDVjbE12UExYdnpXemt3NTNzOE9aWjNOWndR?oc=5",
      "lang": "ko",
      "summary": "SK하이닉스 용인 공사 현장에서 5개월간 일한 근로자가 3000만원넘는 급여를 받았다고 인증해 화제가 되고 있다. 지난 26일 올라온 유튜브 영상에서 A씨는 지난 8월부터 용인 SK하이닉스 공사 현장에서 근무한 후기. .."
-    },
-    {
-     "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
-     "office": "동아일보",
-     "publishedAt": "2027-01-01T00:31:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/020/0003773880",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 중국 공장에 대한 미국 정부의 장비 반입 허가가 연장되지 않은 채 2026년이 마무리되는 모습이다. 최근 미국 의회를 통과한 대중(對中) 장비 수출 제재법(매치법)까지 발효되면서 중국 공장을 둘러싼 불확실성이 한동안. .."
-    },
-    {
-     "title": "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-     "office": "한국경제TV",
-     "publishedAt": "2027-01-01T00:11:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001278146",
-     "lang": "ko",
-     "summary": "SK하이닉스에 투자한 직장인 A씨는 2026년 마지막 거래일인 지난 30일 주식 시세를 살펴보며 한숨을 내리쉬던 중 거래 증권사로부터 배당금 입금 안내 메시지를 받았다. 배당 기준일 11월 30일에 대한 3분기 현금배당에 관한 메시지였다. 주주들은."
     },
     {
      "title": "SK하이닉스 ‘행복AI스터디랩’ 8785명 참여",
@@ -380,18 +380,11 @@
     },
     {
      "title": "엔비디아, 삼성전기 AI 기판 증설에 9조 원… 세종·부산 투자 추진",
-     "office": "유스연합",
+     "office": "한국IT산업뉴스",
      "publishedAt": "2026-12-31T17:43:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EaklNaXFSLUJsRFFuVm91TTF0eWUtY2RCZzhzdHRWeXd0SGszRlRNZF9ySWJScHdXWUJINDVPWWQtdHRCSjZzdmg0WExFakFjQXQ0?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zLVJEejh3UHFjU0MtSGFyd25HNEFKVGtRMVBxcmZpY2pYSjM5WHZIRnNtVDVDNkRWRXMzVlpWZ1psUmZZNmw0cjNxNFZjZw?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
-    },
-    {
-     "title": "삼성전기, 31일 연말 휴장…마지막 거래일 3.69% 하락",
-     "office": "재경일보",
-     "publishedAt": "2026-12-31T16:22:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FZ3MtQVVUWGdsSHU0Qk5sZHh3dHFlY29ieHJuenFoajlDaW0tWkRDZzRCY1R6a2kxRDNGSVZWZ0prQTVacFVkNUtfOA?oc=5",
-     "lang": "ko"
     },
     {
      "title": "그래도 삼성전자…어떡하나 현대차",
@@ -406,6 +399,14 @@
      "publishedAt": "2026-12-31T15:07:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93VGRtY2x6V2dtTWZ0QTJBTEQ4U2daQ2NDc25HWElzaVBhcTlMY3V2MlFlRFNkREpYMF9QdEwxalJNUTB2YnRpLWhVaGlxVy1NWjhPU0ZYY2NtWUcyS0o4?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "삼성전기, 90만 원 아래서 한 해 거래 종료",
+     "office": "잡포스트",
+     "publishedAt": "2026-12-31T14:22:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6NEp6WmJYdzMtZWRQR2NPX3AwYlROMGNXNEphRElfMkozeUx2Wl9LQXYtVG8zM3JxZU9jT1drTmlhNXhLRFNiT19ZWnIwTFNoYmVCeEdkRGZ3elBwQTJpbF9IZG1kQ1Z5anVfOGVR0gFyQVVfeXFMUGgzd3gxcG1lZmhtOHh0Uk85cU5EUjNfNGN6dTZKaU9kR2JTWHpCTDc4c2lSNHFtcUZOeDRLdmY1ODg1d2JyTzlaUXVEQlhIaVNPdmRmbzFqQnFwZ1JRaDVkclo1UWIxSzJvZi1LTWdvTzJ3?oc=5",
+     "lang": "ko",
+     "summary": "삼성전기의 장중 최고가는 89만7,000원으로 90만 원에 못 미쳤다. 첨부 화면의 인기종목 25개 중 하락률이 가장 컸다. 12월…"
     }
    ]
   },
