@@ -2249,6 +2249,9 @@
   .hm-tile.hit{z-index:5; box-shadow:inset 0 0 0 3px #FACC15, 0 0 0 2px #b48a00}
   .hm-sp-bd{position:fixed; inset:0; z-index:57; display:none; background:rgba(60,30,45,.22)}
   .hm-sp-bd.on{display:block}
+  /* v107 — 업종 블록과 요약 카드 사이 12px 틈을 건너갈 때 호버를 유지하는 투명 다리 */
+  .hm-sp-br{position:fixed; z-index:57; display:none; background:transparent}
+  .hm-sp-br.on{display:block}
   .hm-sp{position:fixed; z-index:58; left:0; top:0; width:min(344px, calc(100vw - 16px)); max-height:calc(100vh - 16px);
     display:none; flex-direction:column; box-sizing:border-box; overflow-y:auto; -webkit-overflow-scrolling:touch;
     background:#fff; border:1.5px solid #E7BED1; border-radius:16px;
@@ -4053,7 +4056,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 히트맵 업종 노란 테두리 하이라이트·플로팅 업종 요약 카드(상위 5·비율 바) (v106)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 히트맵 업종 요약 카드 블럭 바깥 배치 (v107)</span></div>
     </div>
     </div>
 
@@ -4089,7 +4092,7 @@
   <button data-tab="watch"><i>⭐</i>관심<span class="navbadge" id="nav-news-badge" aria-label="새 뉴스" style="display:none"></span></button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v106" role="note" aria-label="써니투자 앱 버전 v106"><span>버전</span><b>v106</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v107" role="note" aria-label="써니투자 앱 버전 v107"><span>버전</span><b>v107</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -4127,10 +4130,11 @@
     </div>
   </div>
 </div>
-<!-- ================= 🌟 히트맵 업종 요약 플로팅 카드 (hm-sector-pop-v1 · 2027-01-01 v106) =================
-     PC: 타일·업종에 마우스를 올리면 타일 옆에 뜨는 업종 요약(평균 등락률 · 상승/보합/하락 비율 바 · 시가총액 상위 5).
+<!-- ================= 🌟 히트맵 업종 요약 플로팅 카드 (hm-sector-pop-v1 · 2027-01-01 v106 → v107: 블럭 바깥 배치) =================
+     PC: 타일·업종에 마우스를 올리면 강조된 업종 블록(.hm-grp) 바깥에 뜨는 업종 요약(평균 등락률 · 상승/보합/하락 비율 바 · 시가총액 상위 5).
      모바일: 타일을 탭하면 바텀시트(.sheet)로 열리고 ✕·배경 탭으로 닫힌다. 종목 행을 누르면 종목 상세(#hm-pop)가 열린다. -->
 <div class="hm-sp-bd" id="hm-sp-bd" aria-hidden="true"></div>
+<div class="hm-sp-br" id="hm-sp-br" aria-hidden="true"></div>
 <div class="hm-sp" id="hm-sp" role="dialog" aria-label="업종 요약" aria-hidden="true"></div>
 <!-- ================= 🗺 히트맵 전체화면 확대 보기 (heatmap-zoom · 2026-12-30 v101) =================
      🔍 확대 버튼 또는 보드 더블탭으로 연다. 배율 1×/1.5×/2× · 두 손가락 핀치 · Ctrl+휠 · 업종 확대 · 종목 상세 · ✕/Esc. -->
@@ -16830,10 +16834,10 @@ function hmSelectIdx(k){
 }
 function hmRefresh(){ loadHeatmap({manual: true}); }
 
-/* ================= 🌟 v106 · 업종 하이라이트 + 플로팅 업종 요약 카드 (hm-sector-pop-v1 · 2027-01-01) =================
+/* ================= 🌟 v106 · 업종 하이라이트 + 플로팅 업종 요약 카드 (hm-sector-pop-v1 · 2027-01-01 · v107 블럭 바깥 배치) =================
    · PC: 타일(또는 업종 헤더) 위에 마우스를 올리면 그 업종 전체 영역 + 가리킨 타일을 노란 테두리(#FACC15)로 강조하고
-        타일 옆에 업종 요약 카드(업종 평균 등락률 · 상승/보합/하락 비율 바 · 시가총액 상위 5)를 띄운다.
-        오른쪽·아래쪽에 자리가 없으면 카드를 왼쪽·위로 반전해 화면 밖으로 나가지 않게 한다.
+        강조된 업종 블록(.hm-grp) 바깥에 업종 요약 카드(업종 평균 등락률 · 상승/보합/하락 비율 바 · 시가총액 상위 5)를 띄운다.
+        v107 — ① 블록 오른쪽 ② 왼쪽 ③ 아래 ④ 위 바깥 순으로 12px 틈을 두고 배치, 초대형 블록이면 우측 구석에 최소 겹침 fallback.
    · 모바일: 타일을 한 번 탭하면 같은 노란 테두리 + 바텀시트(.sheet) 카드. ✕·배경 탭으로 닫고, 카드의 종목 행을 누르면 종목 상세(hmOpen).
    · 업종 평균 = 구성 종목 등락률의 시가총액 가중 평균 — heatmap.json 의 m(시총)·r(등락률)·s(업종) 실데이터만으로 계산한다. */
 var HmSp = { sector: null, code: null, src: null, mode: null, key: '', timer: 0, touchAt: 0 };
@@ -16936,32 +16940,81 @@ function hmSpLater(ms){
 function hmSpHide(){
   clearTimeout(HmSp.timer); HmSp.timer = 0;
   var pop = document.getElementById('hm-sp');
-  if(pop){ pop.className = 'hm-sp'; pop.innerHTML = ''; pop.style.left = ''; pop.style.top = ''; pop.style.visibility = ''; pop.setAttribute('aria-hidden', 'true'); pop.scrollTop = 0; }
+  if(pop){ pop.className = 'hm-sp'; pop.innerHTML = ''; pop.style.left = ''; pop.style.top = ''; pop.style.visibility = ''; pop.setAttribute('aria-hidden', 'true'); pop.removeAttribute('data-hm-place'); pop.scrollTop = 0; }
   var bd = document.getElementById('hm-sp-bd'); if(bd) bd.classList.remove('on');
+  var br = document.getElementById('hm-sp-br'); if(br){ br.className = 'hm-sp-br'; br.style.left = ''; br.style.top = ''; br.style.width = ''; br.style.height = ''; }
   HmSp.sector = null; HmSp.code = null; HmSp.src = null; HmSp.mode = null; HmSp.key = '';
   hmHlApply(null, null);
 }
-/* PC 카드 위치 — 기본은 가리킨 타일 오른쪽. 자리가 없으면 왼쪽·위로 반전하고 뷰포트 안으로 clamp */
-function hmSpPlace(anchorEl){
+/* v107 카드↔블록 12px 틈 다리 — 업종 블록과 카드 사이 틈을 건너갈 때 다른 블록 호버로 바뀌지 않고 유지되게 덮는다 */
+function hmSpBridge(g, x, y, w, h, place, ar){
+  var br = document.getElementById('hm-sp-br'); if(!br) return;
+  if(place !== 'left' && place !== 'right' && place !== 'top' && place !== 'bottom'){
+    br.className = 'hm-sp-br'; br.style.left = ''; br.style.top = ''; br.style.width = ''; br.style.height = '';
+    return;
+  }
+  var bx, by, bw, bh, e = 1;
+  if(place === 'right'){ bx = g.right - e; bw = x - g.right + 2 * e; }
+  else if(place === 'left'){ bx = x + w - e; bw = g.left - (x + w) + 2 * e; }
+  else if(place === 'bottom'){ bx = x - e; bw = w + 2 * e; }
+  else { bx = x - e; bw = w + 2 * e; }
+  if(place === 'right' || place === 'left'){
+    var y0 = Math.max(g.top, Math.min(y, ar.top));
+    var y1 = Math.min(g.bottom, Math.max(y + h, ar.bottom));
+    if(y1 - y0 < 4){ y0 = y; y1 = y + h; }
+    by = y0; bh = y1 - y0;
+  } else if(place === 'bottom'){ by = g.bottom - e; bh = y - g.bottom + 2 * e; }
+  else { by = y + h - e; bh = g.top - (y + h) + 2 * e; }
+  if(bw < 1 || bh < 1){ br.className = 'hm-sp-br'; return; }
+  br.style.left = Math.round(bx) + 'px'; br.style.top = Math.round(by) + 'px';
+  br.style.width = Math.max(1, Math.round(bw)) + 'px'; br.style.height = Math.max(1, Math.round(bh)) + 'px';
+  br.className = 'hm-sp-br on';
+}
+/* v107 PC 카드 위치 — 개별 타일이 아니라 강조된 업종 블록(.hm-grp.hl)의 바깥에 띄운다.
+   우선순위: ① 블록 오른쪽 바깥 ② 왼쪽 바깥 ③ 아래 바깥 ④ 위 바깥 → 모두 안 되면(초대형 블록) 우측 상단/하단 구석에 최소한으로 겹치는 fallback.
+   수직(top) 위치는 가리킨 타일(헤더) 상단에 맞추되 뷰포트 [pad, vh - pad - h] 안으로 clamp — 화면 밖 잘림 0.
+   블록이 없는 드릴다운(업종 한 곳만 크게)은 가리킨 타일을 기준으로 같은 규칙을 쓴다. */
+function hmSpPlace(anchorEl, src){
   var pop = document.getElementById('hm-sp'); if(!pop || !anchorEl) return;
-  var r = anchorEl.getBoundingClientRect();
+  var board = anchorEl.closest ? anchorEl.closest('#hmz-board, #hm-board') : null;
+  if(!board) board = document.getElementById(src === 'zoom' ? 'hmz-board' : 'hm-board');
+  var ar = anchorEl.getBoundingClientRect();
+  var grpEl = board ? board.querySelector('.hm-grp.hl') : null;
+  var g = grpEl ? grpEl.getBoundingClientRect() : ar;
   var vw = document.documentElement.clientWidth || window.innerWidth || 0;
   var vh = window.innerHeight || document.documentElement.clientHeight || 0;
-  var w = pop.offsetWidth, h = pop.offsetHeight, m = 8;
-  var right = r.right - 1, left = r.left + 1 - w, x;
-  if(right + w <= vw - m) x = right;
-  else if(left >= m) x = left;
-  else x = Math.max(m, vw - m - w);
-  if(w > vw - 2 * m) x = m;
-  var y = r.top;
-  if(y + h > vh - m) y = vh - m - h;
-  if(y < m) y = m;
+  var w = pop.offsetWidth, h = pop.offsetHeight;
+  var gap = 12, pad = 8, x, y, place;
+  function clamp(v, lo, hi){ return hi < lo ? lo : Math.max(lo, Math.min(hi, v)); }
+  var yTop = clamp(ar.top, pad, vh - pad - h);
+  var xFit = clamp(ar.left, pad, vw - pad - w);
+  if(g.right + gap + w <= vw - pad){
+    x = g.right + gap; y = yTop; place = 'right';                     /* ① 블록 오른쪽 바깥 */
+  } else if(g.left - gap - w >= pad){
+    x = g.left - gap - w; y = yTop; place = 'left';                   /* ② 블록 왼쪽 바깥 */
+  } else if(g.bottom + gap + h <= vh - pad){
+    x = xFit; y = g.bottom + gap; place = 'bottom';                   /* ③ 블록 아래 바깥 */
+  } else if(g.top - gap - h >= pad){
+    x = xFit; y = g.top - gap - h; place = 'top';                     /* ④ 블록 위 바깥 */
+  } else {
+    /* ⑤ 초대형 블록 — 우측 상단/하단 구석 중 블록과 덜 겹치는 쪽 (뷰포트 밖 잘림 0) */
+    x = clamp(vw - pad - w, pad, Math.max(pad, vw - pad - w));
+    var yT = pad, yB = clamp(vh - pad - h, pad, Math.max(pad, vh - pad - h));
+    function ovl(yy){
+      var ix = Math.max(0, Math.min(x + w, g.right) - Math.max(x, g.left));
+      var iy = Math.max(0, Math.min(yy + h, g.bottom) - Math.max(yy, g.top));
+      return ix * iy;
+    }
+    y = ovl(yB) < ovl(yT) ? yB : yT; place = 'corner';
+  }
   pop.style.left = Math.round(x) + 'px';
   pop.style.top = Math.round(y) + 'px';
+  pop.setAttribute('data-hm-place', place);
+  hmSpBridge(g, x, y, w, h, place, ar);
 }
 function hmSpShow(sector, code, anchorEl, mode, src){
   var ix = hmIndex(); if(!ix || !sector) return;
-  var pop = document.getElementById('hm-sp'), bd = document.getElementById('hm-sp-bd');
+  var pop = document.getElementById('hm-sp'), bd = document.getElementById('hm-sp-bd'), br = document.getElementById('hm-sp-br');
   if(!pop) return;
   clearTimeout(HmSp.timer); HmSp.timer = 0;
   HmSp.sector = sector; HmSp.code = code || null; HmSp.src = src || 'main'; HmSp.mode = mode || 'hover';
@@ -16970,13 +17023,15 @@ function hmSpShow(sector, code, anchorEl, mode, src){
   if(mode === 'sheet'){
     pop.className = 'hm-sp sheet on';
     pop.style.left = ''; pop.style.top = ''; pop.style.visibility = '';
+    pop.removeAttribute('data-hm-place');
     pop.scrollTop = 0;
     if(bd) bd.classList.add('on');
+    if(br){ br.className = 'hm-sp-br'; br.style.left = ''; br.style.top = ''; br.style.width = ''; br.style.height = ''; }
   } else {
     pop.className = 'hm-sp on';
     pop.style.visibility = 'hidden';
     if(bd) bd.classList.remove('on');
-    hmSpPlace(anchorEl);
+    hmSpPlace(anchorEl, src || HmSp.src);
     pop.style.visibility = '';
   }
   pop.setAttribute('aria-hidden', 'false');
@@ -17060,6 +17115,12 @@ function hmSpHover(ev, src){
   }
   var bd = document.getElementById('hm-sp-bd');
   if(bd) bd.addEventListener('click', function(){ hmSpHide(); });
+  /* v107 — 블록과 카드 사이 12px 틈의 투명 다리: 들어오면 닫힘 취소, 벗어나면 170ms 뒤 닫힘 */
+  var br = document.getElementById('hm-sp-br');
+  if(br){
+    br.addEventListener('mouseenter', function(){ clearTimeout(HmSp.timer); HmSp.timer = 0; });
+    br.addEventListener('mouseleave', function(){ if(HmSp.mode === 'hover') hmSpLater(170); });
+  }
   /* PC 호버 카드는 페이지가 스크롤되면 타일 위치가 바뀌므로 닫는다 (안쪽 카드 스크롤은 그대로) */
   window.addEventListener('scroll', function(){ if(HmSp.mode === 'hover') hmSpHide(); });
   window.addEventListener('resize', function(){ if(HmSp.mode === 'hover') hmSpHide(); });
