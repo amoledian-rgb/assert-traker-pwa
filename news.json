@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T07:14:37+09:00",
+ "updatedAt": "2027-01-01T08:12:50+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -31,17 +31,18 @@
      "lang": "en"
     },
     {
+     "title": "SEALSQ Corp Ordinary Shares (LAES) Stock Price and Data",
+     "office": "Business Insider",
+     "publishedAt": "2026-12-31T23:37:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5b3J4VlR3c0hCWTR1TVlmRUcxcElaWnNuLTZ5NjdEUzZDRjdCRDM1YXdEdWs4Ql93c2xPUzQ0TnNNZlFxMTRpVkF6bmloLTViUDgwUjdtZnBiVHVBTkRzWGV5V09abk9y?oc=5",
+     "lang": "en",
+     "summary": "Live SEALSQ Corp Ordinary Shares stock price, chart, historical prices and key figures from Markets Insider."
+    },
+    {
      "title": "SEALSQ Announces Planned $150 Million 2027 Capital Allocation",
      "office": "The Globe and Mail",
      "publishedAt": "2026-12-31T14:26:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDRSSnB0NkJreHJ0RUMxN0tZbVJEX3ZxNk1IOU9fSFd1aTVnQ0lOdUhNTlVyTFRQSWVfNGFBTHN4MWZEaVZvVVJsdjAwTHFjaUo1RXNJU3hnUnc5MldxRnNha3VxWHpTc2dDd1dHd0pCa29JbDFQWUl0Qkt5cXU3M2txa2l5X1E0RW04WXg5dDR2NnJSMDVhRzNKWUE2cjRpQlBmU1RJZ1Z5WUtpOUNncDZDRU1MZWhFVnQ3MURuLTZOTFZUU1ZIa2dCN1Nxd0w1MHNiQUJpQTc0QkZUczdtLQ?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "Form 4 SEALSQ Corp: John Charles O’Hara (Director, CFO) For: 30 March",
-     "office": "Investing.com Canada",
-     "publishedAt": "2026-12-31T08:24:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnpVb3VkZjVXLTZCbFF0VjNIWnVnUE1odUtuYWRwcmJOR2pzT2NTekVRX2JCVHptd09rcFhkZkdNdGtHMzhpaUE3TUxxWTN0NTNYc1cyVktnT19zNk80NE5FVVJNZDA4eEhNWnpRNkI1UEJlRFQ1VVNuS3BrSlR0bzJ0bU9TNDFibjJlR2xSWDd1VUtGOExLb3RrM0pxdWVsQUpqajBSdENFUEVHQlc4bzViT1hZazZhLUstWVZhUVh6Zw?oc=5",
      "lang": "en"
     }
    ]
@@ -51,6 +52,21 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다'",
+     "office": "스브스프리미엄",
+     "publishedAt": "2027-01-01T07:29:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yc0tCRHEwbi1XM0hITElDTlUyYjlPU1ZvM1FkZHZVeF9jRVR1eTcwQkNMajFRUVlMNi1NLTlTVG92ZGpxaFlHMlBmbEZUY0dGYzJidEpUNA?oc=5",
+     "lang": "ko",
+     "summary": "클로드 연구 제한에 폭발한 개발자들: 앤트로픽이 오퍼스 5.6부터 LLM 사전학습 관련 연구 5개 분야의 지원을 제한했습니다. 정작 내부 연구용 모델에는 제한을 두지 않아 개발자들이 구독 해지와 불매운동, 앤트로픽을 배제하는 라이선스로 맞서고 있습니다. 앤트로픽이 내세운 이유는 AI…"
+    },
+    {
+     "title": "스페이스X, 그록 5 베타 공개…앤트로픽, 오픈AI 경쟁모델과 비슷한 성능에 낮은 가격",
+     "office": "머니앤로",
+     "publishedAt": "2027-01-01T07:15:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tTHhMMWZVcGVoa2VBNVF0UUE0SjN1d21mQjJUVkw0YzFGcDdrMmtHN1NnRWZsdE8wNWNrNmVoSnUxeXhBRFliUFo1MTU2Y0lWdUxkLTFjUjl5YVpQc2FoWDZXRGExdFZrOVRhYQ?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "스페이스X 시가총액 턱밑까지 추격한 앤트로픽, 월가가 최선호주로 꼽은 이유",
      "office": "주간동아",
@@ -72,22 +88,6 @@
      "publishedAt": "2027-01-01T05:05:46+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZDhOcTBPYjZNN0FxWFJqNU9mV3FQbmpwa2cxNXR1X1FUYmlDX1Zadi02R0tnM213T0FvcTF5RGRQSEE5U0QtOEhRaWhWVmdrNlVld1FR0gFbQVVfeXFMT1ZWQ1hHVmg2QnpTc0hQNE9NUnViRTFiR2c4V0tTRnRCQ2x4ZDZuMkV4dFpjWkxZWktZYzdvVjItMWFJRUdObFU0SVJWY0U4SklRMG1xSHFoc1FhRQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
-     "office": "블록미디어",
-     "publishedAt": "2027-01-01T04:38:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MVkwVFV1ODRiem1XQU9FRmZUOWFMSHNKenA5enJ1dkM4a3liQU1wa3VMSmE3c3ZvUkNyVE5OYzFQWUpHdTVubDgxeXplMkZLSFBHYnp1Zmo?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽 주가는 상장 28거래일째까지 최초 거래 가격 대비 약 37% 올라, 1999년 이후 대형 IPO 기업 중 가장 높은 상승률을 기록했다. 그러나 이날 장중 7% 이상 하락했고, 과거 대형 IPO 기업 18곳 중 15곳은 이후 1년간 주가가 내렸다."
-    },
-    {
-     "title": "머스크 “클로드 무단 학습 보도는 거짓”…그록5 공개",
-     "office": "블록미디어",
-     "publishedAt": "2027-01-01T04:17:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWWZvemdzLXhLSEczU3VkVTJ2Q0h0c1kwVU02MUl5X1VSdFZ3RjhkZ09hOGtmUkhmeldFUGlhYXJoWGVINl9vMjduR0hoQ2Q2bDJpRTg3VlA?oc=5",
-     "lang": "ko",
-     "summary": "일론 머스크는 스페이스X 엔지니어들이 경쟁사 앤트로픽의 클로드 응답 데이터를 무단 활용했다는 NYT 보도를 부인했다. 그는 클로드 사용 중단을 지시했지만 앤트로픽과의 분쟁은 며칠 만에 해결됐고, 테슬라는 장기 사용 계약을 체결했다고 밝혔다."
     }
    ]
   },
@@ -96,6 +96,22 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아·마이크론에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2027-01-01T07:54:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pdXpvQ2RQbTVRWVdmaVZkQldUcXJfV0VRdUdVeFpJT2ZFYWZwWUx0ZGNSYzExTXVtdU5HTzItY244dFV3NS1NTEptUmRIdjFmYV91NEMzeXlYU1U0SlktdjJxeDJBZHIwYmFEWTdPQklQSHc?oc=5",
+     "lang": "ko",
+     "summary": "뉴욕증시 투자자들의 시선이 인공지능(AI) 산업의 핵심 인프라인 반도체와 데이터센터로 향하고 있다. 거래대금 상위 종목에서 엔비디아와 마이크론 테크놀로지가 나란히 선두권을 차지했고, 브로드컴과 AMD, TSMC, 인텔 등 반도체 관련 기업들도 대거 이름을 올렸다. AI 서비스 경쟁이 소프트웨어를 넘어 반도체와 메모리, 저장장치, 전력·네트워크 인프라로 확산하면서 관련 기업에 자금이 집중되는 양상이다."
+    },
+    {
+     "title": "엔비디아 27% 하락·마이크론 138% 급등… AI 반도체 승자 갈렸다",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2027-01-01T07:15:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oYTNIcExDWTI3OUdOQjRka0xsdFlsMnNEOFJrbklrTEVkOGtBUU92bVRLYUhsQ0hlY0J3YWE3dlJodWx6c3Y0dHZaOEQxSFpnRDhaN1ZlQ1o5R1AtakJaNzlSVDRWUE5WOGVhNlNDVnpRSnM?oc=5",
+     "lang": "ko",
+     "summary": "미국 반도체주가 2026년 한 해 동안 큰 폭의 상승률을 기록했지만 마지막 분기에는 급격한 조정을 받으며 불안한 모습으로 거래를 마쳤다. 인공지능(AI) 산업의 성장 기대를 등에 업고 상반기 가파르게 올랐던 반도체주가 하반기 들어 AI 투자 지속성과 수익성에 대한 의구심, 대중국 수출 규제 등 복합적인 악재에 부딪혔다. 연간 성적표만 보면 강세장이었지만 연말 투자자들이 마주한 시장 분위기는 사뭇 달랐다."
+    },
     {
      "title": "그록, 엔비디아 200억 달러 계약 소송 각하 신청…'자산 매각 아니다'",
      "office": "제민일보",
@@ -119,22 +135,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdEVEVUppZmZTM3VyeTJGNFhqYWhSdmNOVnZxZDNGRVdaOXVDbk1LQS0tRXgtcFBLNENSejUwRXVBdEVsTmJnaVpqSXRkRW05ZWZvbkUxT1lmRzjSAWBBVV95cUxOMTU5bkVTOHl4am1ONHF4ZUpKTWg5Wi1Yd29KYzUxU3RnMW5WMnhIaUFERHF5WmpMdWtUbFdvcFZMb3RpYnl3QlUwZ1pNX3lCSzdLaXBpb2FrQ0hFV19VNm0?oc=5",
      "lang": "ko",
      "summary": "(서울=연합뉴스) 정주호 기자 = 미국 반도체주가 인공지능(AI) 투자 지속성에 대한 의구심에 밀려 지난해 4분기 급락하며 상반기 상승분의 상당. .."
-    },
-    {
-     "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
-     "office": "이데일리",
-     "publishedAt": "2027-01-01T06:30:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTh3dk0zamhlbjNQeW1wenJCMlYwOThRdlhpdGp0T3pHVXRFSjEwVWNicHppbmg4cmVybGRKbVBtamUzTXNOTzM1YVRYbTBrOWlRMS1VbmZMZURWR2w3ZjVhdWNCMnhBd3gtMHprUDRVSXdfeTk0bnNFTnkyOU9tbw?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 반도체업체 엔비디아(NVDA)가 올해 마지막 거래일에도 하락하며 지난 2022년 이후 가장 부진한 연간 수익률을 기록했다. 31일(현지시간) 인베스팅닷컴에 따르면 엔비디아의 올해 주가는 약 28% 하락했다. 연초 약 4조5000억달러였던 시가총액은 ..."
-    },
-    {
-     "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
-     "office": "제민일보",
-     "publishedAt": "2027-01-01T06:20:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
-     "lang": "ko",
-     "summary": "미국 반도체 설계기업 AMD가 2026년 뉴욕증시에서 두드러진 주가 상승세를 기록하며 인공지능(AI) 반도체 시장의 주요 경쟁자로 부상했다. 연말 기술주 조정으로 주가가 고점보다 크게 낮아졌지만 엔비디아와 비교하면 연간 투자 성과에서 뚜렷한 우위를 나타냈다. 31일 로이터는 AMD와 마이크론이 올해 마지막 거래일의 약세에도 불구하고 스탠더드앤드푸어스(S&P)500지수 구성 종목 가운데 높은 연간 상승률을 기록한 기업에 포함됐다고 보도했다."
     }
    ]
   },
@@ -146,7 +146,7 @@
     {
      "title": "예상 밖 종목, 2026 최대 랠리",
      "office": "BeInCrypto",
-     "publishedAt": "2026-12-31T23:52:28+09:00",
+     "publishedAt": "2027-01-01T06:00:40+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZSWo3LVdqN2d4dFRvLTVsdk14SFNNMWg2THpMeGs2aGVvRGRrWXNrSVh2RVdsVUVTTms4d042UkdfQWU0RUJKQ2x1UlFHOWdIanM3N045bjIyTExGRFM5QUNoMm4yUmFkNTRz?oc=5",
      "lang": "ko"
     },
@@ -179,7 +179,7 @@
      "publishedAt": "2026-12-31T06:10:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53UGdXa1dDMFBzVjZJTE9adTVHWi1IaHlRdHRfdXlDTHYxaHJCU2NvRldBSWZVbl9uVVRjV1JpWmJVU1dCZm5GNWU0TGhpNUJibDNiZWdNS1hZQXlFajdBYXBQSnRKYk9EMXh0YdIBcEFVX3lxTE1DaUFibDVEa3pzWTkzV2RKU01WaGtHOElnUWtNOXJVS0M3R3RkdzE1RmVWSkpOVGVvRUVkaUJkNk1XcFd1Tkx0Rm80dlNwaWVxclRveUxGeV8wRW4xQnZYMXV4X0NUWVZqS05HVklDcmk?oc=5",
      "lang": "ko",
-     "summary": "다국적 제약사 모더나(Moderna)가 캐나다 바이오기업 아뷰투스바이오파마(Arbutus Biopharma, 이하 아뷰투스) 및 제네반트사이언스(Genevant Sciences, 이하 제네반트)와의 지질나노입자(LNP) 특허소송 관련 항소심에서 승소했다.…"
+     "summary": "다국적 제약사 모더나(Moderna)가 캐나다 바이오기업 아뷰투스바이오파마(Arbutus Biopharma, 이하 아뷰투스) 및 제네반트사이언스(Genevant Sciences, 이하 제네반트)와의 지질나노입자(LNP) 특허소송 관련 항소심에서 승소했다. …"
     }
    ]
   },
@@ -189,43 +189,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "“로봇산업은 이제 제조업… 자금력 갖춘 삼성전자 승산 있다”",
-     "office": "주간동아",
-     "publishedAt": "2027-01-01T07:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/037/0000039429",
+     "title": "380조도 놀라운데…매 분기 ‘새 역사’ 삼성전자, 올해 ‘영업익 500...",
+     "office": "헤럴드경제",
+     "publishedAt": "2027-01-01T08:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/016/0002744136",
      "lang": "ko",
-     "summary": "이상수 iM증권 연구원 “2028년 부품사부터 실적 가시화… 中 수출 통제도 K-로봇엔 기회” “다들 로봇을 하이테크로 생각하는 경향이 있는데, 이제 로봇은 제조업이다. 설비투자(CAPEX·자본적 지출)와 연구개발(R&D)에 돈을 쓰고 인력을 많이 확보하면. .."
+     "summary": "삼성전자가 인공지능(AI) 데이터센터 투자 불확실성이 가중되는 가운데 지난 4분기에도 120조원 넘는 영업이익을 거뒀을 것으로 예상된다. 지난해 연간 영업이익 전망치는 380조원 수준으로 2025년 영업이익 44조원 대비 8배 넘는 이익을 거뒀을. .."
     },
     {
-     "title": "삼전닉스는 62조 뿌린다는데…우리 회사도 보너스 주나요? [이광식의...",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T07:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005372121",
+     "title": "삼성 D램 30% 인상 수용한 애플…中 메모리 저가 공세 우려 무색",
+     "office": "KPI뉴스",
+     "publishedAt": "2027-01-01T07:53:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81OWtPVmt4TC1mLWg2MkhDMjRBVXd4U2tMeTVNdlJoaWRJcGNReHNUUE1CcnlOUzJiYXpyN2JZdXRFZE9RS3h4QzQxYm51YlJReS1OWWc0UdIBU0FVX3lxTFBOekN4b1FZOVBvTHhTbUtTdHZMMlVRR3c4bEZEb2FVdnFNSmFRVGdKWHJ5TFZxTS04dno5c3VlR1NTcmtmcHlVcU11bEFBSWxZU1lJ?oc=5",
      "lang": "ko",
-     "summary": "‘62조원’. 한국은행이 추산한 삼성전자와 SK하이닉스의 올해 성과급 총 지급액다. 인공지능(AI) 혁명과 반도체 슈퍼사이클(초호황기)이 낳은 천문학적인 영업이익을 'N% 성과급' 시스템으로 소화한 결과다."
+     "summary": "중국 최대 D램 업체 창신메모리(CXMT)의 애플 공급 가능성이 부각되면서 삼성전자와 SK하이닉스의 가격 협상력이 약화할 수 있다는 우려가 제기됐지만 정작 애플은 삼성전자의 모바일 D램 공급가격 30% 인상 요구를 수용한 것으로 알려졌다. 인공지능(AI)발 메모리 반도 ..."
     },
     {
-     "title": "‘삼전닉스’는 62조원 뿌린다는데…우리 회사도 보너스 주나요? [이광식의 칩코노미]",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T07:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVXF6Rmw2SmlMYUZNOEkwQ0ljekkxdkd4OWFxbS02OU03dEV0X2g1Q2VGSTE3MldvS29PQUYyRjk4NjJIN183NkhSbzB6MzRsbk9aek9GWHhIUQ?oc=5",
+     "title": "한국증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친 악재",
+     "office": "톱스타뉴스",
+     "publishedAt": "2027-01-01T07:47:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSjVxUEVQSUJTNmwzaXY4alZ0QWU3QzA1bWl0X3Z5akNHVnZtSFA2Yk1UODBRNnZEdXFNdXhqeVA1bnZTNlYtZDM1b2hodVUxUkRUS0txclNTQ29YTzdDMEN6ZFBBa0xtLXlPRnFjbDVUZw?oc=5",
+     "lang": "ko",
+     "summary": "한국증시가 새해 첫 거래를 앞두고 미국증시 하락과 국제유가 급등, 미국 국채금리 상승이라는 악재에 직면했다. 메모리 가격 상승세 둔화와 중국 서버 주문 축소도 반도체주에 부담이다."
+    },
+    {
+     "title": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까",
+     "office": "포커스온경제",
+     "publishedAt": "2027-01-01T07:35:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUnd0ZGc3V2ZEQU1vTEtyd3QtcHBuRDV6THJOdGtzcGVBU2pFeGlpVll1OGpRbFZod0R0X0p5R1FadXNoSm5OS3B2azlqZ1M2N2JqUm5UWTNFbjY0MThZ?oc=5",
      "lang": "ko"
     },
     {
-     "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
-     "office": "머니투데이",
-     "publishedAt": "2027-01-01T06:02:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+     "title": "삼전닉스는 62조 뿌린다는데…우리 회사도 보너스 주나요? [이광식의 칩코노미]",
+     "office": "한국경제",
+     "publishedAt": "2027-01-01T07:00:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVXF6Rmw2SmlMYUZNOEkwQ0ljekkxdkd4OWFxbS02OU03dEV0X2g1Q2VGSTE3MldvS29PQUYyRjk4NjJIN183NkhSbzB6MzRsbk9aek9GWHhIUQ?oc=5",
      "lang": "ko",
-     "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
-    },
-    {
-     "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
-     "office": "비즈니스포스트",
-     "publishedAt": "2027-01-01T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다. …"
+     "summary": "‘62조원’. 한국은행이 추산한 삼성전자와 SK하이닉스의 올해 성과급 총 지급액다. 인공지능(AI) 혁명과 반도체 슈퍼사이클(초호황기)이 낳은 천문학적인 영업이익을 'N% 성과급' 시스템으로 소화한 결과다."
     }
    ]
   },
@@ -235,44 +235,41 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼전닉스는 62조 뿌린다는데…우리 회사도 보너스 주나요? [이광식의...",
+     "title": "삼성 D램 30% 인상 수용한 애플…中 메모리 저가 공세 우려 무색",
+     "office": "KPI뉴스",
+     "publishedAt": "2027-01-01T07:53:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81OWtPVmt4TC1mLWg2MkhDMjRBVXd4U2tMeTVNdlJoaWRJcGNReHNUUE1CcnlOUzJiYXpyN2JZdXRFZE9RS3h4QzQxYm51YlJReS1OWWc0UdIBU0FVX3lxTFBOekN4b1FZOVBvTHhTbUtTdHZMMlVRR3c4bEZEb2FVdnFNSmFRVGdKWHJ5TFZxTS04dno5c3VlR1NTcmtmcHlVcU11bEFBSWxZU1lJ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "한국증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친 악재",
+     "office": "톱스타뉴스",
+     "publishedAt": "2027-01-01T07:47:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSjVxUEVQSUJTNmwzaXY4alZ0QWU3QzA1bWl0X3Z5akNHVnZtSFA2Yk1UODBRNnZEdXFNdXhqeVA1bnZTNlYtZDM1b2hodVUxUkRUS0txclNTQ29YTzdDMEN6ZFBBa0xtLXlPRnFjbDVUZw?oc=5",
+     "lang": "ko",
+     "summary": "한국증시가 새해 첫 거래를 앞두고 미국증시 하락과 국제유가 급등, 미국 국채금리 상승이라는 악재에 직면했다. 메모리 가격 상승세 둔화와 중국 서버 주문 축소도 반도체주에 부담이다."
+    },
+    {
+     "title": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까",
+     "office": "포커스온경제",
+     "publishedAt": "2027-01-01T07:35:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUnd0ZGc3V2ZEQU1vTEtyd3QtcHBuRDV6THJOdGtzcGVBU2pFeGlpVll1OGpRbFZod0R0X0p5R1FadXNoSm5OS3B2azlqZ1M2N2JqUm5UWTNFbjY0MThZ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "뉴욕증시 또 하락.. AI주 쇼크에 SK하이닉스 ADR도 흔들 > 뉴스",
+     "office": "지데일리",
+     "publishedAt": "2027-01-01T07:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GWkNROTJyYTFySURNQVJCenk2OUZJRXFMeVB4SU41MUJYREMyVjU1LUlsczdBN0FQNEY1MmVhcXpnbFN1ejh4a2tXTG1fYXE5T0lpUEdxd2VCcTEzUGJJWFdoYlY4d3dNYW96YQ?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "'삼전닉스 직원들 7억씩 받는다는데'…속 타는 사장님들 [이광식의 칩...",
      "office": "한국경제",
      "publishedAt": "2027-01-01T07:01:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/015/0005372121",
      "lang": "ko",
      "summary": "‘62조원’. 한국은행이 추산한 삼성전자와 SK하이닉스의 올해 성과급 총 지급액다. 인공지능(AI) 혁명과 반도체 슈퍼사이클(초호황기)이 낳은 천문학적인 영업이익을 'N% 성과급' 시스템으로 소화한 결과다."
-    },
-    {
-     "title": "K-반도체 'HBM 내전', 2027년 글로벌 1위는 누구",
-     "office": "파이낸셜포스트",
-     "publishedAt": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xZ2pic1pNbUZBR2RFNFI3cWtKalZobFVHeGJWcmVxM3lnU05jZkRkbWQxYTBmSzZfN3BLNEJBTmE2cGdfVlV5Wm5pTW43VFJtd3hPNTJsVzh3aWx6LUVMRFBwdlNKR0xVZ2hOVzZNVjVVSjA3?oc=5",
-     "lang": "ko",
-     "summary": "메모리반도체 슈퍼사이클이 그칠 줄 모르는 가운데 올해 고대역폭메모리(HBM) 시장 1위를 두고 전망이 갈리고 있다. 글로벌 출하량 기준 SK하이닉스 우세가…"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
-     "office": "비즈니스포스트",
-     "publishedAt": "2027-01-01T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다. …"
-    },
-    {
-     "title": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당",
-     "office": "글로벌이코노믹",
-     "publishedAt": "2027-01-01T02:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1pmOEhCRXVxUzMyampkOGV6OHRvc0htbjl1UWlfY3JLTnJyek9uOHlPLWh5R3kwd192bWdPRHc3eDljTDBqRHI0bGF0cGl3MGcySS1KZ1d3amJab1NTaGlOQkxFRmJ3QWxwU29TOEM0QUw4MHhqQlNzSXZqTjY0b09B?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스가 네덜란드 반도체 장비업체 ASML에서 2028년까지 들여올 심자외선(DUV) 노광장비로 월 20만장 규모의 웨이퍼 생산에 대응할 수 있다는 분석이 나왔다. 시장조사업체 옴디아는 SK하이닉스가 지난해 12월 30일(이하 현지시각) 도입 계획을 밝힌 ASML 장비로 감당할…"
-    },
-    {
-     "title": "[2027 it피플] HBM으로 일어선 SK하이닉스…곽노정의 다음 승부수",
-     "office": "IT조선",
-     "publishedAt": "2027-01-01T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUXJtRnBYdS15c3o4MWh5VWNiQk1HU0FoSnVJek56b0g0ekViVU5hRzZxQ3VpSUFyNTR3ZGxPUE8weGdZUHVyZjJEZUJfUUhYak5pbld6T0UzdEJXUEdyc05XMXBOQXJ6MVVQUHQ3LW_SAXRBVV95cUxNd1hsVC03N0lwSXl2aFlDMm1peFR3UV9sN1RZb05pUjY0aEJlbUFuMURsS1VnY3QyQnp4SVF3UUdsOGo2MmozU3N4QjVRdWdjVjM4NUY3RnJmY2dmRmx4M0xsMDBldGlSQzNubnUxRE9HTlZsTA?oc=5",
-     "lang": "ko",
-     "summary": "3줄 요약ㆍHBM으로 실적 반등 이끈 곽노정, AI 메모리 솔루션 기업으로 도약 추진ㆍ고객사 전담 조직 신설·해외 R&D 거점 확충으로 맞춤형 메모리 경쟁력…"
     }
    ]
   },
@@ -298,6 +295,14 @@
      "summary": "구세군 한국군국(사령관 김병윤)은 로봇 서비스 전문기업 클로봇(CLOBOT)과 지난 24일 서울 신촌 일대에서 로봇을 활용한 자선냄비 모금 캠페인을 진행했다고 30일 밝혔다. 이날 오후 3시부터 4시까지 신촌 명물쉼터(스타광장) 모금 현장에는 산타 복장을 한 휴머노이드 로봇과 루돌프 복장의 사족보행 로봇이 자원봉사자들과 함께 투입됐다. 휴머노이드 로봇은 자선냄비 옆에서 종을 울리며 기부를 독려하고, 기부 참여자에게 감사 인사와 크리스마스 메시지를 전했다."
     },
     {
+     "title": "클로봇, 현대차·기아 ‘모베드’ 양산 1호로 산업시설 순찰 실증",
+     "office": "로봇신문",
+     "publishedAt": "2026-12-30T10:25:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmeVZ6ZkdTLWVsdW1MWWFnWm9qSVNIZkVwclFvdTRfdzZCQjdZamFZVEptTnZTcGdvQ2JqMDNhak5FaXNHcDljYkpDWjE1a1hyNFlsTUtUa3VjVzhiNUdZVFZJemZsSHRCWVp1Yw?oc=5",
+     "lang": "ko",
+     "summary": "로봇 운영 플랫폼 전문기업 클로봇(466100)은 현대·기아차의 모바일 로봇 플랫폼 ‘모베드(MobED)’ 양산 1호를 한국원자력환경공단 지상지원시설의 안전…"
+    },
+    {
      "title": "클로봇, 현대차 모베드 양산 1호 순찰robot 투입",
      "office": "데일리바이트",
      "publishedAt": "2026-12-30T10:09:53+09:00",
@@ -311,14 +316,6 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51R1l0aHVGSjBDbUxuMlZrQjJYMTBXRXNtQURLYVZiZnc2akJTSjVJeHNoTGhPcHNUaXdUajl2ZTg3T3gzemd6SWRVeXNJWVJ5eE5kcE1GemNQUVI1?oc=5",
      "lang": "ko",
      "summary": "로봇 운영 플랫폼 전문기업 클로봇은 현대차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 한국원자력환경공단 지상지원시설의 안전 순찰에 투입했다고 30일 밝혔다. 클로봇은 한국로봇산업진흥원이 지원하는 '고위험…"
-    },
-    {
-     "title": "클로봇, 현대차·기아 '모베드' 양산 1호 투입⋯원자력 시설 순찰 실증",
-     "office": "아이뉴스24",
-     "publishedAt": "2026-12-30T10:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/031/0001088103",
-     "lang": "ko",
-     "summary": "클로봇이 현대자동차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 원자력 시설 안전 순찰에 투입하며 산업용 순찰 로봇 상용화에 나섰다. 클로봇은 한국원자력환경공단 지상지원시설에 모베드 기반 순찰 로봇과 자체 이기종 로봇 통합관제. .."
     }
    ]
   },
@@ -347,7 +344,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
@@ -419,6 +416,21 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[미리보는 제약바이오]K바이오, 수출 넘어 현지 생산 시대",
+     "office": "비즈워치",
+     "publishedAt": "2027-01-01T08:00:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fb2RpZ2w3a0lVT0RGNWRIYVltSEQtYjNjQ1Nkc3BfbnU1TTFaMFdLMk85bVdZS0ZWM2JCdTNHR3lCOFdTSGtDUmxnNldTQlhaY2U5bUZSbndPNzFaQ3Z1ZVRDMTd0c2pfM1A0ZnV3UQ?oc=5",
+     "lang": "ko",
+     "summary": "올해 국내 대형 바이오기업들의 해외 생산사업을 본격화한다. 미국 생산거점을 확보한 삼성바이오로직스와 셀트리온, 롯데바이오로직스가 신규 수주와 자사 의약품의 현지 생산에 속도를 낼 전망이다. 글로벌 제약사들."
+    },
+    {
+     "title": "셀트리온 키트루다 시밀러, 유럽 1상 종료…美 임상 완화법에 허가신청 시점 주목",
+     "office": "메디코파마",
+     "publishedAt": "2027-01-01T07:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IUC1FbmFMTW4zR3dUeTdGQ3JqS3dyWnNjNEVJc01zdXdZbklhUFQ4eHl0MEkyU1d1aGxVRFptNl9NeUxTbFRLZnlRTTYxdGU5clNfYmc2MFRZNk5rRWl4SjZfbmFnZksyd01VQ05RT0Q4QQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "K바이오, 새해 벽두 샌프란시스코행… JP모건서 ‘빅딜’ 타진",
      "office": "조선비즈",
      "publishedAt": "2027-01-01T06:02:00+09:00",
@@ -441,22 +453,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YeS00alBwSlhmQ3U4aEpPMENIOWt0Ri1wdVZEVDJMZjF5bkU0aHE2YXVPd2V5Ul9zVk5RbzJJRFNQVk1Cckk5WU44MEt2c1hpZDZrbGNOdFZEeWhFU1FhVURMQnNqMU0?oc=5",
      "lang": "ko",
      "summary": "지난해 주식 시장이 크게 요동친 가운데 제약ㆍ바이오주들이 상대적으로 고전했던 것으로 나타났다. 의약뉴스가 한국거래소의 자료를 바탕으로 유가증권시장과 코스닥시장 내에서 제약지수 편입 종목(우선주 제외)들의 주가 상승률 순위를 집계한 결과, 양 시장 통틀어 100위 내에 한올바이오파마와 셀트리온 등 2개 종목만 이름을 올린 것으로 확인됐다."
-    },
-    {
-     "title": "셀트리온 '스테키마' 오토인젝터 국내 식약처 허가",
-     "office": "이슈밸리",
-     "publishedAt": "2026-12-31T19:20:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teHpxRk9JZjREclZpY19DclE2V2hJTnZxWUVwUU1VM3lMVDFaSDh1eW1OY1N4TllRcGJ4REFSdE9wZmFId09EblhBcXJ5RG8wTUxPRHBxRTloT3BfaHpBNW9HaktrTW9aOVBXRmx3?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온의 자가면역질환 치료제 '스테키마' 오토인젝터(자동주사제) 제형이 국내 품목허가를 받았다. 셀트리온은 식품의약품안전처로부터 '스테키마'(성분명 우스테키누맙)의 자동주사제 제형인 '스테키마펜주' 90mg에 대한 국내 품목허가를 획득했다고 31일 밝혔다. 스테키마는 자가면역질환 치료제 '스텔라라'의 바이오시밀러다."
-    },
-    {
-     "title": "셀트리온,\"스테키마 자동주사제 식약처 허가\"",
-     "office": "증권일보",
-     "publishedAt": "2026-12-31T17:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZlpQbnRuNWhnUk9FaVJyUVpPZzB5MHBQbEFicE1hWFIwVklqV3JCalV2R2NKVWhnNlM0YXF0NFRDU1kwNWFrMDVXV0R4OEx3QmZzY1RHRUdwUUxsZ1NmaQ?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 '스테키마(STEQEYMA·성분명 우스테키누맙)'의 오토인젝터(AI·자동주사제) 제형에 대한 국내 품목허가를 획득했다. 31일 업계에 따르면 이번에 허가받은 제품은 90mg 용량의 '스테키마펜주'다. 판상 건선, 건선성 관절염, 크론병, 궤양성 대장염 등 오리지널 의약품의 주요 적응증을 확보했다."
     }
    ]
   }
