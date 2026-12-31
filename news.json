@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T02:43:10+09:00",
+ "updatedAt": "2027-01-01T03:43:35+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -14,6 +14,13 @@
      "office": "Traders Union",
      "publishedAt": "2027-01-01T02:01:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemQ5T2JnT1lQdFRzYVVGOGNXUmlsTk5mQ0JYY2lhcV9nX3RjWGd4ZTVXSmx2OUdtVnd1Z1FWVnN1RnhhcVNXOEhUYXZmVE5zQTR5M2swYUMzSkVpWlIxZDVtRy1Fam9aa0JhUExpYmhJOUZrTGtnMEsydTJGX0FPZ001VXdfeE53SjlYWXF5WQ?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Why is SEALSQ stock up 8.2% today?",
+     "office": "Traders Union",
+     "publishedAt": "2026-12-31T23:59:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTZMT0VqZmJrV01SdjhkdzAtb1c5T0RSbGVWYlVWbTQtcmZmbktpS3BNeDRqN1AtRV9CZ2JwV2Rsbmktazd0ZkVQaC1DVXJRTVpTU0VfVTE2N1Uxa0QyX3duNUN3Zmw5ME9hbHNRNzVBM1BUalhfeThjQmxZQ1p1WmY2VGxLeXAyWF9hT0FvYms?oc=5",
      "lang": "en"
     },
     {
@@ -36,13 +43,6 @@
      "publishedAt": "2026-12-31T07:08:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yR0lLNmE5dmdYQ2cxNkZPeE1wbWNjc2pSNndtMWw2MVU4RDB1dW9QX2tyaUhCa2dfaEdsZmhTQmJEZWhvU2Fld2ltV1JJLU14QUJhaWVfWEJ6a3AxTXk1eDI1NA?oc=5",
      "lang": "en"
-    },
-    {
-     "title": "SEALSQ Corp(LAES) Stock Price Today | Quotes & News",
-     "office": "Moomoo",
-     "publishedAt": "2026-12-31T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeWRlaVpYVE9VZkgxRm5YTTlNUHNQQTNDQXdTSlY5RWdKZlFTTVdrOHd1ekE3Wm1KQ2YyNE02bWlkVWFNUXJUWGwyeURxTENfVVdneDNQVFlwQ09sLWhGcVk1eXh2UXZZRXlTbTZaZl9pSGZYbk1GY3RGbDZVbTZjSy02SlA0OHAxOUg0ci0wXzZ2UzY0QlhfR1dWSXM3ZVlLaTRGczJMYWZNbUh0aHFqaU1sQmdfVW04dHBVTjBvaHk1VXkzRGpSTjdfOU9Iak0wU3NhX3VpY2VYYTdfREZoZEtNakx3bEFRdUt3aVFNWGVCV0tOMlEtTHVlMWJtazd5WU5ZY2F5LVoydy16aWV6SXlBMmxaMkV0bjF1ZkVn?oc=5",
-     "lang": "en"
     }
    ]
   },
@@ -51,6 +51,14 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "앤트로픽 CEO 다리오 아모데이 “보안 최우선”…차세대 AI 모델 학습은 이미 연기",
+     "office": "Martin Cid Magazine",
+     "publishedAt": "2027-01-01T02:41:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNalNlS3BtLXFoUFhhV1pQUlFtY2RWOC00b2hmenY2eG1IVzZHRFRlVVVJUnNVVGp1MksxVnZrVjJoQ3lLQ1c2bVE1UEo5enRMSXFKRmlua1VYd1dfblAxakljNC1HT3Mzb3ZyNTlMUHZWMUVxTmZXY3hiNE9iQ3JKSTM3SVdOVHIwZkhjZ0ViQ1dMSjNvbndVRXFOWVkzUVBIbFptT0RpM2duRGdIbzVMUnQxbzJQRHRTYlE2SVRhLUhaN2xYLUl4MHp4enk2Qy0xN0pZV2VQOW42akR3S2NwakNDVGJVeFJFTEFUQ2NvbF82amNhZ3o1OHFkU1ZHLUE4T3hobG4wMGJ4U1JfbTE1SG9Kal9YekUzbXVWNjMwVDA3NFg4Y1IydThMX2JFcW13dUVGbWRyaWdHNTYxLURqN1AtdnpVUmJLQWUxNmdOLWJ1N1lYcFI1eVliVEZldw?oc=5",
+     "lang": "ko",
+     "summary": "다리오 아모데이가 모델 개발이 늦어지더라도 보안 투자를 크게 늘리겠다고 밝혔다. 차세대 모델 학습은 구글 해킹 전에 이미 미뤄졌고, 앤트로픽이 정한 보안 목표 시점은 7월이다."
+    },
     {
      "title": "앤스로픽, 하락…아모데이 \"AI 개발 속도 느려져도 보안에 집중\"",
      "office": "마켓인",
@@ -81,14 +89,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54ejN5UDFtSlJJRDJXOGtfaC1nZ2FYcHZXWnY4YzNTTGtNanpSaGE5eDhNTXgxRHY3dXMzRm1abVAxNTJZcGVrU0ZLS1pPdnpzUnI3cHYyUUI?oc=5",
      "lang": "ko",
      "summary": "미국 국가안보국(NSA)이 신형 사이버 공격에 취약한 기존 암호체계를 폐기하고 양자내성암호(PQC) 전환을 서둘러야 한다고 거듭 촉구했다. 인공지능(AI)과 양자컴퓨터 등 신기술과 결합한 해킹이 전 세계적으로 확산하는 가운데 구글에 이어 앤트로픽도 외부 사이버…"
-    },
-    {
-     "title": "[美특징주]앤트로픽 CEO “2027년 보안 최우선…AI 모델 개발 늦어져도 투자 확대”",
-     "office": "이데일리",
-     "publishedAt": "2026-12-31T21:10:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVIzcWxSeVY3bGVSTzdkQTJmeGhVRzhtS21ETDVqd2IzSXNUbzFheXoyT0JaSTRTS2o3X2s3d3BSRzFWSWtTNGlNcE1aNDRYRkRWaW1mQ0RvSXBnS0E5ak9ELUtGcWQtdWdzWm5qOTItQVJGQzlLMXdIX2N5MWJpaw?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 기업 앤스로픽(ANT)이 해킹 시도를 차단한 가운데 내년부터 보안 강화를 최우선 경영 과제로 삼겠다고 밝히며 31일(현지 시간) 프리마켓에서 소폭 상승 중이다. 현지 시간 이날 오전 7시 5분 기준 프리마켓에서 앤스로픽의 주가는 전일 대비 0.24%..."
     }
    ]
   },
@@ -97,6 +97,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "트럼프, 젠슨 황 불륜녀 中 첩보 '성 추문' 취급…앨리스 황 사진만 찾아",
+     "office": "뉴스1",
+     "publishedAt": "2027-01-01T03:06:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hdXd5blNJaXUxUlduNHFFa2hFSU5CMzJPWlEyVDdZMU41cmhjZVRKckhjUElZYUQybS1NdV9INkNKMEFCQXhBbUhpN0Z2RGwxbGs5ODZnb24?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "US: 연간 하락세를 기록할 가능성이 높은 ‘위대한 7종’ 주식",
      "office": "로이터",
@@ -126,13 +133,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV3FidmpiVXQyN1lQMU9JLTQtQ1VrMkt2V196Q09xV0hGNzEyQ3JVM0w5VktEN0JmS1Vzd0lYc3pfQWlQVnVlbWV4RmUwaWxiUnJrdXZ3TUpuY2IyMUdrajh6S05uN3RoV2ZUblZmVVRYaVZBdnY1MHNQUkdacjQ3MTc3cmhPTFhsUFRZdDRIT2hFRzVwd1QyQU5nN0VidENYNHliYTZaX3FkYzJmLU45Q2l1Nlc1dGZWSUZIMS1JTHdrdjZfVmppQkJlSlRMVndzU2JIVmxmekpMbnVpSTRaNVVNZlo2NzZVSlZqbHFqMmp6b001TkU2ZldEeWR6T2hVUWFxcVBtRkNZTEtXWG0wdVF4V2ZHdVg1VTlSTnNnMGk2b00?oc=5",
      "lang": "ko",
      "summary": "휴대폰이나 드론으로 찍은 영상을 블렌더 장면으로 재현해 물체를 하나씩 옮기고 조명도 바꿀 수 있는 연구용 시스템이다. 아직 내려받을 수 없고, 카메라에 잡히지 않은 부분은 추측으로 채운다."
-    },
-    {
-     "title": "엔비디아, 2027년 오픈AI·앤트로픽에 맞설 새 무기···퓨처럼 CEO “네모트론에 베팅”",
-     "office": "Benzinga",
-     "publishedAt": "2026-12-31T18:55:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbTFsZDlMdWhpT25xNVhSS2V3eUhKak05TUMwQVcwa09ITnB2cmFfdjBOeFJMSmlZUk5JTC1lTEs1R3I4akh4QURBVzVJMlBXSTcya0ltYmhaT2IzTERaWXZYd2FMd21DSWg0dGJqa1lKNTNrQVgydmV1THJzRFgwV3BtZDd4T1JpTzVMYmVOLUtFZ0tIQ2pUNTAxaWJ0WkNycWowWEs4ZkZLS1ZzM0N6TlZxaHRidzNYcHZUS2JEZms0Y291Z1pCVW5VLXo5MUNoajZhZk5CZF9PSlZTbUR2NFBROUZZS2laUEdOZFFyTG56WWZQajRHeTdNWW00M01Qb2FTTTFUc1p0bVgzbXBrQ1JmVWRUN3pzVm8yaFhqZmxzRVB0dTBZc1pUX3g1eDBqWm52Tlc5TEc5bEJQa0ZwS3FCY04?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -186,6 +186,14 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
+     "office": "머니투데이",
+     "publishedAt": "2027-01-01T03:01:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
+    },
+    {
      "title": "인간 대신 어디까지 할 수 있니? 한·중·미 휴머노이드, CES 격돌",
      "office": "국민일보",
      "publishedAt": "2027-01-01T01:26:00+09:00",
@@ -215,14 +223,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
      "lang": "ko",
      "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
-    },
-    {
-     "title": "삼전·하이닉스 덕에 곳간 넘쳤더니…내년부터 정부 지원금 끊기는 이곳",
-     "office": "매일경제",
-     "publishedAt": "2026-12-31T22:35:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zSEtENEpvTXg4Sld4NHV6cnFjN3hpbFl2ckdFT3JSMEswcG1Nd0pBQTRTb1Q5OUloa1QxUW1zcDdtNmZyWWwyNW5FX3FWeDRCX2JneUJR?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 실적 호조로 지방세 수입이 늘어난 경기 이천·용인·평택시가 내년 보통교부세 지급 대상에서 빠졌다. 31일 행정안전부는 각 지방자치단체에 2027년도 보통교부세 산정 결과를 통보했다. 보통교부세를 받지 않는 지자체는 올해 서울시와 경기도, 성남시, 화성시 등 4곳에서 내년 7곳으로 늘어난다."
     }
    ]
   },
@@ -344,7 +344,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
@@ -380,9 +380,9 @@
     },
     {
      "title": "엔비디아, 삼성전기 AI 기판 증설에 9조 원… 세종·부산 투자 추진",
-     "office": "한국공공정책신문",
+     "office": "유스연합",
      "publishedAt": "2026-12-31T17:43:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hcjB6aUhLTjJESUtNRmpaaXhhYU5lTTZnOFZzT1FKMUFaSmZZeFh6Rk5FQmJ5Tk9QQzlMRUE2dE1Uekt6?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EaklNaXFSLUJsRFFuVm91TTF0eWUtY2RCZzhzdHRWeXd0SGszRlRNZF9ySWJScHdXWUJINDVPWWQtdHRCSjZzdmg0WExFakFjQXQ0?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
     },
