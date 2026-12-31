@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T18:13:38+09:00",
- "count": 47,
+ "updatedAt": "2026-12-31T19:13:25+09:00",
+ "count": 48,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,6 +52,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "제미나이 유출 하루 뒤 클로드도 노렸다…AI 보안 비상등 [자막뉴스]",
+     "office": "채널A",
+     "publishedAt": "2026-12-31T18:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xOXh1Tzk3U0JjcS13ak5aeFhPNmo0ZUxiaDRQU2pHRzFtYVVSa0RicVhkZ1JsSlRHdnFMTU9aZFVlS3ZfdHJHVm9iWTlfek1QaWJHQjJHeE5rWHc3aGfSAWNBVV95cUxQYXZHVDNaYUdXQW4tb3A4aldWbmVBZDJBNGVaaHA4Z2lTaGEyVnZQYzYyQjBZUkJ3eFd4a0RoQk9jdGd6NF9LTGF1Z0lNbnZrQko5TUxZa0Voc3VvSm9XT1Vaelk?oc=5",
+     "lang": "ko",
+     "summary": "구글의 AI 모델 ’제미나이 4’ 코드 유출 공개 하루 만에 ’클로드’ 개발사 앤트로픽도 해킹 시도를 받았습니다. 다리오 아모데이 앤트로픽 CEO는 “모델 개발이 늦어지더라도 보안 투자를 늘려야 한다”며 핵심 인력 재배치와 차기 모델. .."
+    },
+    {
      "title": "\"클로드 몰래 베껴 그록 키웠다\"…머스크의 스페이스X AI, 무단도용 논란",
      "office": "AI포스트",
      "publishedAt": "2026-12-31T17:47:00+09:00",
@@ -60,7 +68,15 @@
      "summary": "11월 접속 차단과 감사권 논란 뒤로 머스크는 '오염된 데이터 분쟁에서 자신이 먼저 끊었다'고 선을 그었으나, 인프라 임대·약관 감시·주가 조정이 겹치며 AI 모델 간 증류전이 전방위로 번지고 있습니다. AI포스트 핵심 요약 ✅ [1년 넘는 우회 증류 의혹] 스페이스X 엔지니어들이…"
     },
     {
-     "title": "해커 표적된 AI 모델…구글 이어 앤트로픽도 공격 받아",
+     "title": "해킹에 뚫린 구글, 막아낸 앤트로픽…망 분리·통제가 운명 갈라",
+     "office": "서울경제",
+     "publishedAt": "2026-12-31T17:39:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjU2wyTkIyc2kydDhrZElpU24zQU5YQ0VXMW54a3p1bDZsRl84ZVZhVGpyLWgwRnRxWmRMaDZ2U21wdm1DSXJuRGFaTTh5SFhmdGfSAVNBVV95cUxQTXhvOHpTcE05TDBWOV9qNEE4ejRpT2VVaGZIZVVwZFFtVnFCcWNpUFlfeVlGU1NrRFdVU1VXenE5d29WTS1yYUltSGlKTXVfM3F6aw?oc=5",
+     "lang": "ko",
+     "summary": "구글이 사이버 공격으로 지난달 정식 출시된 인공지능(AI) 모델 ‘제미나이4 하이드로젠’과 ‘제미나이4 카본’의 코드를 탈취당했다고 공개한 가운데 앤트로픽도 최근 해킹 공격을 받았으나 이를 막아낸 것으로 나타났다. 로이터통신은 30일(현지 시간) 사안에 정통한…"
+    },
+    {
+     "title": "AI로 돈 쓸어담더니…'거꾸로 AI에 당했다' 공포 휩싸인 곳",
      "office": "한국경제",
      "publishedAt": "2026-12-31T16:32:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uSVRkYi1mX2ZCWGpGekRVYjVhWjZkd1lsSlFvNkl5T0ZQbnd6c2l4bldVeHR1SEJrdVFtRHg1ckNzOFhOT2t2NHRiQ0hzRE5nUTQyYWdWUFpLZw?oc=5",
@@ -73,22 +89,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UNGQwRndGS3pWbzVvNFMwYWNnWXFEX1U3TmRCeEQxWXRaS3J5dUdzNmxnX3JjUmJuNmZtN1hXd2dsR0JoZGRVYUZRMTBkdnFSdFVub1l0OW91YUwyUkFSRWVrYk1EaFNLMzJBN0xB0gFzQVVfeXFMTlBQcDJPUUFfc1RyUDRTcW1IT253QlM1TEk1TWU2M3NUdWp3bVZ3cXZJMkxLMEVkSnc0TmxreUxmQ0tWUGFrWE5HaUluNmRnLUxiUjRVRjU3SlZWVUxNUkZYNW9VcWRxRTJncnVhWVF5OVo5Zw?oc=5",
      "lang": "ko",
      "summary": "① 뉴욕타임스는 스페이스X 엔지니어들이 1년 넘게 앤트로픽의 클로드를 써서 그록을 학습시켰다고 보도했습니다. ② 스페이스X는 접속 차단 뒤에도 개인 계정과 제3자 서비스를 이용해 우회했고 이는 약관 위반 의혹으로 이어졌습니다. ③ 앤트로픽의 항의 뒤 스페이스X는 클로드 접속을 끊고 훈련을 중단했으며 머스크는 영향이 미미하다고 반박했습니다."
-    },
-    {
-     "title": "내 PC 몰래 훑은 클로드…구독 취소에 독립 감사 요구까지",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-31T16:11:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10UjFiNzZTX2dUcXIzZ2JFSWpUZ1lsc2tkdlktalNWamsyeFJpVUlqX0U0S0taekVCSGktaHY3Nm1JRXJLV1Fac3o5bFFKUWhuTWU0NHNZTFBrYzBQWjRpTNIBeEFVX3lxTE9PYi00eTVIWDFHMEk0d2d0aUxyTF9aUzBUeklfTkItQlItNnBYR2tEa3RqdHRaOGt4RFJWa1dWTV9ydE1qWEZ2VlYySm04Y3FrdDM5em82aHNQRGZfODhwVVhNWnp2a0JiSWtGREp4Ul92MVNqa0MyXw?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽 \"대화·문서 안 읽어\"…보안 전문가, 실제 수집 내역 검증 제안 회사 PC서 개인 계정 썼다면 점검 대상 됐을…"
-    },
-    {
-     "title": "연봉 4억 걸고 '우파 방어막' 찾는 앤트로픽…\"워싱턴 비판 여론 전담 관리\"",
-     "office": "AI포스트",
-     "publishedAt": "2026-12-31T15:17:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82enlyNlRkYXp4N1RiNEUtMkxBV0VpbGwxbDNjUUF5QjNTRFVOVDhwQ2JRZ3luYVVwLXM1WHlRaWplYVpPcExIcWFyUFI5Q3RRT0RrcGJiOWZ4d3M0Z0tSY2k3Q1VuZjNsaDhxcDl30gFyQVVfeXFMT1dpSWI1bHYyR2NoUGZ0XzhQT0JoVXpMNlRCR1FEYkJJc1gwSFFUMWlxUU02M2hvVUE1WERKOHlnb0F1MEhpUWZ0Y055TGRUYm5YLXo2V0FIX3lZVFFmLS1ZOTllZGRVZHBQckVrLUZVN2dB?oc=5",
-     "lang": "ko",
-     "summary": "2026년 정치 기부와 클로드 편향성 논란이 겹친 가운데, 좌파 언급 없이 보수 진영만 겨냥한 이번 채용은 AI 거버넌스를 둘러싼 실리콘밸리의 본격적인 '정치적 방어전'을 단적으로 보여줍니다. AI포스트 핵심 요약 ✅ ['우파 비평가' 대응·대리 홍보] 연봉 26만…"
     }
    ]
   },
@@ -97,6 +97,29 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "엔비디아, 2027년 오픈AI·앤트로픽에 맞설 새 무기···퓨처럼 CEO “네모트론에 베팅”",
+     "office": "Benzinga",
+     "publishedAt": "2026-12-31T18:55:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbTFsZDlMdWhpT25xNVhSS2V3eUhKak05TUMwQVcwa09ITnB2cmFfdjBOeFJMSmlZUk5JTC1lTEs1R3I4akh4QURBVzVJMlBXSTcya0ltYmhaT2IzTERaWXZYd2FMd21DSWg0dGJqa1lKNTNrQVgydmV1THJzRFgwV3BtZDd4T1JpTzVMYmVOLUtFZ0tIQ2pUNTAxaWJ0WkNycWowWEs4ZkZLS1ZzM0N6TlZxaHRidzNYcHZUS2JEZms0Y291Z1pCVW5VLXo5MUNoajZhZk5CZF9PSlZTbUR2NFBROUZZS2laUEdOZFFyTG56WWZQajRHeTdNWW00M01Qb2FTTTFUc1p0bVgzbXBrQ1JmVWRUN3pzVm8yaFhqZmxzRVB0dTBZc1pUX3g1eDBqWm52Tlc5TEc5bEJQa0ZwS3FCY04?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "엔비디아 대신 월마트· 코스트코…새 투자 피난처 ‘클라우드9’은 안전할까 [경제용어사전]",
+     "office": "더스쿠프",
+     "publishedAt": "2026-12-31T18:53:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IRXVrRUF0dHdEZnVZQ2lpWlVqelFxU2pVOFZLcmhYbXBTX2JQNE1SSGJwNWRVSXFhSkNUMm1tTFAtTWFwNUdlZUZfNE9RcFd1c2JqYnpMSk5wdWIzcUQtaXdsSGNBWFJBaEpxejhR?oc=5",
+     "lang": "ko",
+     "summary": "# 인공지능(AI) 열풍을 타고 글로벌 증시를 주도했던 미국 대형 기술주들이 흔들리고 있다. 그사이 새로운 투자 피난처로 떠오른 종목들이 있다. 마이클 하트넷 뱅크오브아메리카(BofA) 투자전략가가 ‘클라우드9(Cloud9)’이라고 명명한 월마트·코스트코 등 9개…"
+    },
+    {
+     "title": "인도네시아, 엔비디아 반도체 우회 수출 의혹 일축…AI 인프라 확충 속도",
+     "office": "제민일보",
+     "publishedAt": "2026-12-31T18:47:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nanZyMnRIVm1jQ2loeld3b0ZGT2ZzMFRVSzUzWS1BcGtITG1WbFhTQmZTX3ZEQTBJa2R3OHVOd3ViOGFRc05VWVZVSDVleTZURjAxT2hUTWQ0WHcwZndyQzdrRE8yTGs?oc=5",
+     "lang": "ko",
+     "summary": "인도네시아 정부가 엔비디아의 첨단 인공지능 반도체를 제3국으로 유통한다는 의혹에 대해 공식적으로 부인했다. 미국이 중국으로 향하는 고성능 반도체의 우회 공급을 차단하기 위해 규제를 강화하는 가운데 인도네시아는 자체 디지털 산업 육성과 미국과의 기술 협력을 동시에 추진하겠다는 입장을 밝혔다. 30일 아이르랑가 하르타르토 인도네시아 경제조정장관은 자국에 도입된 엔비디아 반도체가 국내 데이터센터의 연산 수요를 충족하기 위한 장비라며 해외 재판매를 목적으로 반입된 것이 아니라고 설명했다."
+    },
     {
      "title": "엔비디아, 삼성전기 AI 기판에 9조원 투자…2029년 물량 확보",
      "office": "한국신용신문",
@@ -112,30 +135,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83eEdkdTlocUtpWUMzbnNRSW43TFJxTVlFdkJfcmpHTTZQQzllU3JPRGxqRFdTODFaY0wydHR1RDdzSmtfNE1xMjl3?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
-    },
-    {
-     "title": "[데일리픽] 2027년 주목할 코인…구글 자체 AI 칩 생산량 '엔비디아급'",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-31T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uN0VPOXN2ZjIxX0xDaks1cWxzOXB1Si1GRHlvQ2UwWVBBQjVIM21nckh2c0czdkdXVjlaNzB3aDBkYlY5aGtORlBkWUU3YjVnWExnaXk5cGpwU29ZbzRWcDJMZjBzRlVnbWNLYlp6RkV2N3c?oc=5",
-     "lang": "ko",
-     "summary": "■ \"비트코인보다 2배 더 뛴다\"…2027년 주목받는 코인하십 쿠레시(Haseeb Qureshi) 드래곤플라이(Dragonfly) 매니징 파트너가 비트코인이 2027년 말 8만달러까지 회복할 것으로 예상했다. 지캐시(Zcash)와 펄(PRL) 등 일부 알트코인은 비트코인보다 훨씬 높은 수익률을 낼 수 있을 것이라는 전망도 더해졌다. 비트코인 가격을 4만8500달러로 놓고 계산하면 8만달러에 도달하기까지 약 64.95% 올라야 한다."
-    },
-    {
-     "title": "삼성·엔비디아 이어 CES 2027 3위…세라젬, 올해 글로벌 수상 결실",
-     "office": "파이낸셜포스트",
-     "publishedAt": "2026-12-31T16:32:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xejMyWDZGWkFwRHhmaEZZczgwbWk0Nm44WXFxakFGSmFGUWxxNXpDQkU1YnNua0lKQVV5cTk2dXRnUjdpU19ycWNHZS1XbUpGYWtfTm9HY2gtTnFwd0t3MVBRbEgwS0dWV0dlR2RBTmlIRmNf?oc=5",
-     "lang": "ko",
-     "summary": "세라젬이 올해 'CES 2027 혁신상'에서 9개 상을 받아 삼성전자와 엔비디아에 이어 글로벌 3위에 오르는 등 국내외 주요 시상식과 정부포상에서 전방위…"
-    },
-    {
-     "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
-     "office": "지디넷코리아",
-     "publishedAt": "2026-12-31T16:18:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44WW5qTUUwT3B2WDFVekZPaFZXd0xBNm9acGlRVWdMa3FVUHFKWEZGdFc5TGhLTDEtODNlbXUxakhfcDhGVS1XNW42SXZQLTFubFA2NDRn?oc=5",
-     "lang": "ko",
-     "summary": "오라클이 오픈AI의 자체 인공지능(AI) 반도체 구매를 위해 브로드컴으로부터 최대 157억 달러를 조달한다. 오픈AI가 초기 투자 부담을 줄이면서 자체 설계한 반도체를 대규모로 활용할 기반을 마련해 엔비디아 그래픽처리장치(GPU) 의존도를 낮출 수 있을지 주목된다. 28일(현지시간)..."
     }
    ]
   },
@@ -189,28 +188,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "전구 갈아 끼우는 삼성, 두 발로 걷는 LG… ‘로봇 대전’ 열린다",
-     "office": "국민일보",
-     "publishedAt": "2026-12-31T17:59:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/005/0001894605",
+     "title": "삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-31T19:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005462663",
      "lang": "ko",
-     "summary": "유리 전구를 깨뜨리지 않을 만큼의 힘으로 쥐고 손가락을 움직여 소켓에 돌려 끼운다. 사람에게는 어렵지 않은 일이지만 로봇에게는 정교한 힘 조절과 고도의 손가락 관절 제어 기술이 필요한 고난도 작업이다. 삼성전자는 세계 최대 가전."
+     "summary": "삼성전자와 SK하이닉스가 중국 내 반도체 생산시설에 미국산 장비를 반입하는 데 필요한 연간 허가를 연내 갱신하기 어려울 전망이다. 허가가 갱신되지 않으면 양사는 수출통제 대상 장비와 부품을 중국 공장에 들여올 때마다 미국 정부의 개별. .."
     },
     {
-     "title": "삼전닉스 중국 공장 장비반입 美 승인 '아직'",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-31T17:42:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/374/0000552382",
+     "title": "삼성전자, CES 2027서 게이밍 모니터 6종 공개…최대 720Hz 지원",
+     "office": "PRESS9",
+     "publishedAt": "2026-12-31T19:03:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sTGl2NE9FQm8xcWpKQlNQTmoyUm93UVdNWUpOTE9xVFRMcHR3Wl9jd1dRN2lFZjhzVFZjcjdDSzJUOHExN2p5RTJwQ1kxdmNtTnlXdlJmeElqVFZuRWhqRXNNY19mdw?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려울 전망입니다. 미국 현지시간으로 31일까지 허가가 나오지 않으면 새해부터는 수출통제 대상 장비와 부품을 중국 공장에 들여올. .."
+     "summary": "[프레스나인] 삼성전자가 최대 720Hz 주사율과 해상도 전환 기능을 갖춘 2027년형 오디세이 게이밍 모니터 신제품 6종을 공개한다. 5세대 QD-OLED…"
     },
     {
-     "title": "“내년 D램 팹만 5곳 추가 가동된다는데”…D램 가격 흔들리지 않을 ...",
-     "office": "매일경제",
-     "publishedAt": "2026-12-31T17:40:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/009/0005785485",
+     "title": "\"삼성전자·마이크론보다 하이닉스\"…반도체주 하나만 고른다면",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-31T18:30:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014418024",
      "lang": "ko",
-     "summary": "2027년 메모리 반도체 가격 방향은 삼성전자와 SK하이닉스의 주가가 지지부진합니다. 폭락세는 멈췄지만 고점대비 많게는 60% 하락한 주가가 다시 상승세로 반전될 기미가 보이지 않습니다. 두 회사의 내년 실적은 좋습니다."
+     "summary": "삼성전자와 SK하이닉스, 미국 마이크론 가운데 반도체주 하나만 선택한다면 여전히 SK하이닉스가 가장 유망하다는 분석이 나왔다. 삼성전자의 고대역폭메모리(HBM) 경쟁력이 빠르게 개선되고 있지만 메모리 가격과 실적의 연관성 등을 고려하면. .."
+    },
+    {
+     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-31T18:07:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
+    },
+    {
+     "title": "삼성전자 5500억 하이-NA 장비 D램 선제 투입, 2028년 양산",
+     "office": "한국신용신문",
+     "publishedAt": "2026-12-31T17:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90WjE3YXFzWXp6dmg3T2thMHBlNnhoTXpFTDloSVVzcmV6RXprTE0wV0F0cHRRSlhMdlBlQ2syQk1PcHp3b1Z0eFZVNHhyVmttX2E1OHZuSGwtM0ZKWW1tbUZaekpJc2RyWGNj?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 반도체 업계 최첨단 기술인 고개구수(High-NA) 극자외선(EUV) 노광 장비를 D램 생산에 선제적으로 투입해 2028년 양산에 나선다. 미세…"
     }
    ]
   },
@@ -220,36 +235,28 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명",
+     "office": "머니투데이",
+     "publishedAt": "2026-12-31T19:04:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005462663",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스가 중국 내 반도체 생산시설에 미국산 장비를 반입하는 데 필요한 연간 허가를 연내 갱신하기 어려울 전망이다. 허가가 갱신되지 않으면 양사는 수출통제 대상 장비와 부품을 중국 공장에 들여올 때마다 미국 정부의 개별. .."
+    },
+    {
+     "title": "\"삼성전자·마이크론보다 하이닉스\"…반도체주 하나만 고른다면",
+     "office": "뉴시스",
+     "publishedAt": "2026-12-31T18:30:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014418024",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스, 미국 마이크론 가운데 반도체주 하나만 선택한다면 여전히 SK하이닉스가 가장 유망하다는 분석이 나왔다. 삼성전자의 고대역폭메모리(HBM) 경쟁력이 빠르게 개선되고 있지만 메모리 가격과 실적의 연관성 등을 고려하면. .."
+    },
+    {
      "title": "SK하이닉스 여주 AI스터디랩에 1100명 참여",
      "office": "파이낸셜뉴스",
      "publishedAt": "2026-12-31T17:48:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/014/0005627420",
      "lang": "ko",
      "summary": "SK하이닉스가 경기 여주시 청소년수련관에 조성한 인공지능(AI) 교육공간 '행복AI스터디랩' 여주 5호점의 2026년 누적 참여자가 1100명으로 집계됐다. 지역 강사 4명이 AI 코딩과 로봇 실습 등을 가르치는 이곳은 2026년 2월부터 11월까지 116회. .."
-    },
-    {
-     "title": "SK하이닉스 ‘행복AI스터디랩’ 지역 청소년 교육격차 해소 앞장",
-     "office": "서울경제",
-     "publishedAt": "2026-12-31T17:48:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004698541",
-     "lang": "ko",
-     "summary": "SK하이닉스(000660)가 지역 청소년의 인공지능(AI) 교육 격차 해소에 앞장서고 있다. SK하이닉스는 청소년 인공지능(AI) 교육 공간 ‘행복AI스터디랩’을 운영하며 8785명에게 AI 교육을 제공했다고 31일 밝혔다. 행복AI스터디랩은 지역 청소년의 AI와."
-    },
-    {
-     "title": "삼전닉스 중국 공장 장비반입 美 승인 '아직'",
-     "office": "SBS Biz",
-     "publishedAt": "2026-12-31T17:42:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/374/0000552382",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려울 전망입니다. 미국 현지시간으로 31일까지 허가가 나오지 않으면 새해부터는 수출통제 대상 장비와 부품을 중국 공장에 들여올. .."
-    },
-    {
-     "title": "“내년 D램 팹만 5곳 추가 가동된다는데”…D램 가격 흔들리지 않을 ...",
-     "office": "매일경제",
-     "publishedAt": "2026-12-31T17:40:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/009/0005785485",
-     "lang": "ko",
-     "summary": "2027년 메모리 반도체 가격 방향은 삼성전자와 SK하이닉스의 주가가 지지부진합니다. 폭락세는 멈췄지만 고점대비 많게는 60% 하락한 주가가 다시 상승세로 반전될 기미가 보이지 않습니다. 두 회사의 내년 실적은 좋습니다."
     }
    ]
   },
@@ -329,19 +336,19 @@
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
     {
+     "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
+     "office": "ThinkPool",
+     "publishedAt": "2026-12-30T23:11:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zQ3ByMzJhNG9haEdjcnhRcW8zMU5tb1Y4cldib2hsTUgzQm4zUGpCeFdSZzE3MXVzM1E0MDZ4ck02ZzBPMzEzeTNzT0plUlk0RjdHWlZ0VzR5LXZldHg5dVRTbGlzVWJP?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "댓글 : [마감영상] 1/4(월) 관심종목 13선 — 엔키화이트햇 5일선 지지",
      "office": "네이버 프리미엄콘텐츠",
      "publishedAt": "2026-12-30T18:38:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnFicnk4ZEowSk40dlAxRjBIT2F3OGFCeWR2ekpIRDdjc0dGRVpOVGdRa054czlIeDVqRm1RdVVtWnhsWnN3MFVfN0RhREpmRm5yV3dLZGxyQlhmdGFURFhUZlRPNFBRQk1XcnhQNl9BTmYzZlU5UEQ5ZVpQa3VMOVhjTWJsZ3l5UDhqTEZQZw?oc=5",
      "lang": "ko",
      "summary": "1/4(월) 관심종목 영상 12/30(수) 장 마감 후 정리한 관심종목 브리핑입니다. 13개 종목을 차트와 수급 근거로 같이 짚었습니다. ⏱ 챕터 0:00 시작 05:58 엔키화이트햇 — 5일선 지지·거래대금 유지 확인 07:55 데스틴파워 — 13,100원 돌파…"
-    },
-    {
-     "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
-     "office": "ThinkPool",
-     "publishedAt": "2026-12-30T18:17:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1USUh0NlFvZlA4YmpTaXYtU2JXbExsVmx0dW5PbmNkNXFPRUZOZjlmcTFKTl8tcEhpYzJVXzRkVk5OUm5ESDlYQ1YxNURyQ2Q5NjlLdVpBQ0NwWHo1MmdiUks1eHI0TW0y?oc=5",
-     "lang": "ko"
     }
    ]
   },
