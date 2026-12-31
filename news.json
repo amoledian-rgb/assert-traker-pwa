@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T19:13:25+09:00",
- "count": 48,
+ "updatedAt": "2026-12-31T20:14:00+09:00",
+ "count": 50,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -52,12 +52,19 @@
    "market": "US",
    "articles": [
     {
-     "title": "제미나이 유출 하루 뒤 클로드도 노렸다…AI 보안 비상등 [자막뉴스]",
-     "office": "채널A",
-     "publishedAt": "2026-12-31T18:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xOXh1Tzk3U0JjcS13ak5aeFhPNmo0ZUxiaDRQU2pHRzFtYVVSa0RicVhkZ1JsSlRHdnFMTU9aZFVlS3ZfdHJHVm9iWTlfek1QaWJHQjJHeE5rWHc3aGfSAWNBVV95cUxQYXZHVDNaYUdXQW4tb3A4aldWbmVBZDJBNGVaaHA4Z2lTaGEyVnZQYzYyQjBZUkJ3eFd4a0RoQk9jdGd6NF9LTGF1Z0lNbnZrQko5TUxZa0Voc3VvSm9XT1Vaelk?oc=5",
+     "title": "앤트로픽부터 오픈AI까지…고액 연봉 내걸고 주민 설득 나선다",
+     "office": "디지털투데이",
+     "publishedAt": "2026-12-31T20:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55QTRPMVV2cHJfX1BoZnhocVJvbWNnZGEtNExJSTlVWWtmRlB1T3piYjFlVGxNTG15Nmg4LTBaeGh2bjRSNzJ4UmRjYnQ0N1dMNFZnZDRzcEhxSlA4N2lDTXZicFJQTzI4VHNUUDgtdVA0ZUk?oc=5",
      "lang": "ko",
-     "summary": "구글의 AI 모델 ’제미나이 4’ 코드 유출 공개 하루 만에 ’클로드’ 개발사 앤트로픽도 해킹 시도를 받았습니다. 다리오 아모데이 앤트로픽 CEO는 “모델 개발이 늦어지더라도 보안 투자를 늘려야 한다”며 핵심 인력 재배치와 차기 모델. .."
+     "summary": "글로벌 빅테크 기업들이 AI 데이터센터 건설을 둘러싼 지역사회의 반발을 해소하기 위해 고액 연봉을 내걸고 전문 인력 확보에 나섰다. 전력과 용수 확보뿐 아니라 지역 주민과의 관계 역시 데이터센터 사업의 주요 변수로 떠오르고 있다. 30일(이하 현지시간) IT 매체 테크레이더에 따르면 앤트로픽, 오픈AI, 구글, 메타, 마이크로소프트(MS), 아마존 등은 최근 데이터센터 관련 지역사회 협력 담당자(Community Engagement Manager) 채용에 나섰다."
+    },
+    {
+     "title": "앤트로픽, 스페이스X의 클로드 사용 감사권 확보…뉴욕타임스 보도",
+     "office": "AI 매터스",
+     "publishedAt": "2026-12-31T19:36:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01bnE0WXRfTnRneUxuUi12M0VzZWttVk5SbWRtSU91LW9WVm16MkwtWUJYZEpOLU9ObmV1UGtqbTk3anBHNkhneEY2bWx4TG1OTEdIXw?oc=5",
+     "lang": "ko"
     },
     {
      "title": "\"클로드 몰래 베껴 그록 키웠다\"…머스크의 스페이스X AI, 무단도용 논란",
@@ -81,14 +88,6 @@
      "publishedAt": "2026-12-31T16:32:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uSVRkYi1mX2ZCWGpGekRVYjVhWjZkd1lsSlFvNkl5T0ZQbnd6c2l4bldVeHR1SEJrdVFtRHg1ckNzOFhOT2t2NHRiQ0hzRE5nUTQyYWdWUFpLZw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "일론 머스크의 '그록', 앤트로픽 AI 몰래 베껴 1년 넘게 훈련",
-     "office": "한국일보",
-     "publishedAt": "2026-12-31T16:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UNGQwRndGS3pWbzVvNFMwYWNnWXFEX1U3TmRCeEQxWXRaS3J5dUdzNmxnX3JjUmJuNmZtN1hXd2dsR0JoZGRVYUZRMTBkdnFSdFVub1l0OW91YUwyUkFSRWVrYk1EaFNLMzJBN0xB0gFzQVVfeXFMTlBQcDJPUUFfc1RyUDRTcW1IT253QlM1TEk1TWU2M3NUdWp3bVZ3cXZJMkxLMEVkSnc0TmxreUxmQ0tWUGFrWE5HaUluNmRnLUxiUjRVRjU3SlZWVUxNUkZYNW9VcWRxRTJncnVhWVF5OVo5Zw?oc=5",
-     "lang": "ko",
-     "summary": "① 뉴욕타임스는 스페이스X 엔지니어들이 1년 넘게 앤트로픽의 클로드를 써서 그록을 학습시켰다고 보도했습니다. ② 스페이스X는 접속 차단 뒤에도 개인 계정과 제3자 서비스를 이용해 우회했고 이는 약관 위반 의혹으로 이어졌습니다. ③ 앤트로픽의 항의 뒤 스페이스X는 클로드 접속을 끊고 훈련을 중단했으며 머스크는 영향이 미미하다고 반박했습니다."
     }
    ]
   },
@@ -144,6 +143,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "“대중 위한 백신도 국익”…미 백신기업 모더나, 약 1조 7000억 원 지급 피했다",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2026-12-31T10:44:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkNROXVaZmVOUGFla1VTQVU4OXh0TXctaWktUE55c2NTVW1aYmlYcEVXZE1ZT1JIUFF2THM5Q0RiNUVJUlFIRXRycWU5TDZzeUJBVjlEVlg5ZURkem1fcXE2NHItdnA0Rmp0cmVXWTFDa3YtTWR2X3luVEZNY0JZc2pNczU?oc=5",
+     "lang": "ko",
+     "summary": "미국의 대표적인 코로나 백신 기업 모더나가 미국 항소법원 판결로 코로나19 백신 특허 분쟁에서 13억 달러(약 1조 7349억 원)의 조건부 추가 지급 의무를 덜게 됐다. 로이터통신은 12월 29일(현지시각) 미 연방순회항소법원 3인 재판부가 아부투스 바이오파마와 제네반트 사이언스의…"
+    },
+    {
      "title": "코로나 뒤 휘청이던 모더나…암 백신으로 주가 700% 껑충",
      "office": "한국경제",
      "publishedAt": "2026-12-31T08:14:49+09:00",
@@ -172,13 +179,6 @@
      "publishedAt": "2026-12-30T20:37:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjaFlDZHdMU3lpcEZKeWVva0FoVlJiY1paNzZGQjB6VVRRMndYYlQ4ektoODFPWG1PTFFPRDZLYVIzWnZSRkM5VmlHeWVCZkhDY2plMi1n0gFbQVVfeXFMTVBsdk14LTNPQWFrcGc3Z2RMUWJIWG5veTBkNG5KUGVmSU85ZHRRSkppSXMwa3JHVXJ2QVFfUWZIWFg0MnhmSjdJUk1YMTRHTHluTnBLZkZNdEFiZw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "모더나, 연초 수익률 751%로 S&P500 선두",
-     "office": "토큰포스트",
-     "publishedAt": "2026-12-30T20:16:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYN2NIdTl4ck5KWFBScXpZOW9HUWFKUW5ETXlreGdTakhweFNiOXpoTVZKd3NzM0NOaTR5dENzejA3MTBUekNsZlhqOUJ1R3RYNWNfN09n0gFbQVVfeXFMT2cyZkluNEFuNXJLUS1PTXRualp2M2FzRG9yTWpmckNha1BkMnhmWEZSOXN1ZkctUnlqTmNqZ3p1S2N6cUhOLUdhZ0NrbFphWWtUUmdPWmtaVmtXVQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -187,6 +187,14 @@
    "code": "005930",
    "market": "KR",
    "articles": [
+    {
+     "title": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증...",
+     "office": "헤럴드경제",
+     "publishedAt": "2026-12-31T19:40:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/016/0002744084",
+     "lang": "ko",
+     "summary": "메모리 반도체 업황 둔화 우려 속에 코스피가 5200선을 밑돌며 2026년 거래를 마쳤다. 반도체 대형주가 주춤한 사이 바이오·2차전지주로 매수세가 유입되면서 코스닥은 한 주 동안 5% 넘게 상승했다. 새해 첫 거래 주간에는 삼성전자의 2026년."
+    },
     {
      "title": "삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명",
      "office": "머니투데이",
@@ -207,7 +215,7 @@
      "title": "\"삼성전자·마이크론보다 하이닉스\"…반도체주 하나만 고른다면",
      "office": "뉴시스",
      "publishedAt": "2026-12-31T18:30:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014418024",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45RllvM3NFdjltYS1VSXVOUWJLcGN4bWtDdVc4N0o1VnRUVlF0Yjl3UENoMWM5alhSR3JkdEZxcExiVkpaUmJwWnpmcFR5NlZScVo3UlZOY2t6YzR3bjVqOdIBeEFVX3lxTE5haGx6WWJ3aDBneU41Y3N1SC13eGhvODk3NTFFT1ZEWlBINW1BdWVlVWx3WGFHNU9rY0g5Z3dNbzR3ZDVaZ2IwMVhyQXRWN3dXVGlfSi05VXdaaUNmaTE1Wk1Qc1RhX0RIVnBFTGk1NmVyVlRaS2pqbA?oc=5",
      "lang": "ko",
      "summary": "삼성전자와 SK하이닉스, 미국 마이크론 가운데 반도체주 하나만 선택한다면 여전히 SK하이닉스가 가장 유망하다는 분석이 나왔다. 삼성전자의 고대역폭메모리(HBM) 경쟁력이 빠르게 개선되고 있지만 메모리 가격과 실적의 연관성 등을 고려하면. .."
     },
@@ -218,14 +226,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
      "lang": "ko",
      "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
-    },
-    {
-     "title": "삼성전자 5500억 하이-NA 장비 D램 선제 투입, 2028년 양산",
-     "office": "한국신용신문",
-     "publishedAt": "2026-12-31T17:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90WjE3YXFzWXp6dmg3T2thMHBlNnhoTXpFTDloSVVzcmV6RXprTE0wV0F0cHRRSlhMdlBlQ2syQk1PcHp3b1Z0eFZVNHhyVmttX2E1OHZuSGwtM0ZKWW1tbUZaekpJc2RyWGNj?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 반도체 업계 최첨단 기술인 고개구수(High-NA) 극자외선(EUV) 노광 장비를 D램 생산에 선제적으로 투입해 2028년 양산에 나선다. 미세…"
     }
    ]
   },
@@ -235,6 +235,30 @@
    "market": "KR",
    "articles": [
     {
+     "title": "\"일당 27만원에 월평균 615만원\"…하이닉스는 '건설 현장'도 급이 다르...",
+     "office": "한국경제TV",
+     "publishedAt": "2026-12-31T19:33:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001278135",
+     "lang": "ko",
+     "summary": "태국에서 생활하다 귀국해 경기 용인시 SK하이닉스 건설 현장에서 일하기 시작한 초보 근로자가 월평균 600만원이 넘는 급여 내역을 공개했다. 연장근무와 철야·휴일 근무 등을 소화한 그가 5개월간 받을 세전 급여는 3,000만원을 웃돈다. 최근."
+    },
+    {
+     "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 장비 구매",
+     "office": "아이티데일리",
+     "publishedAt": "2026-12-31T19:21:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRXR2TEt3UndLZWRBUDZmQ2MyX2p6TVdhbF9NYTVHQlNpUk1ScDBVdlJHbUxpcGVMQzNqTDNHeHlRQ2owMUk3WmhpelRKd1lpRkllMjBXUlFoMmtENVZKeEs4d1F1M3hm?oc=5",
+     "lang": "ko",
+     "summary": "SK하이닉스가 중장기 메모리 반도체 수요에 대응하기 위해 9조3000억 원 규모의 노광장비를 추가 확보한다. SK하이닉스는 네덜란드 반도체 장비업체 ASML로부터 심자외선(DUV) 노광장비를 구매하기로 했다고 30일 공시했다. 계약 금액은 65억3000만 유로(약 9조3135억 원)로 지난해 말 연결 기준 자산총액의 5.3%에 해당한다."
+    },
+    {
+     "title": "용인 SK하이닉스서 셔터박스 추락…40대 부상",
+     "office": "OBC 뉴스",
+     "publishedAt": "2026-12-31T19:17:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51Z3lSSlljaTNBNHZacndCb0c1aUpEa0Ixd1hESG1QbnJ4NXFrR2ZKc2taT25qamdtTlcyMi1KamFYNGRFOTJPZjNLSWpFV01wVmlhaHVVOVczUTZhYkxyVkJYMEhNQXlHYnc?oc=5",
+     "lang": "ko",
+     "summary": "[OBC뉴스=용인] 경기 용인 SK하이닉스 반도체클러스터 건설 현장에서 40대 근로자가 공중에서 떨어진 구조물에 머리를 맞아 다치는 사고가 발생했습니다. 오늘(31일) 경기 용인동부경찰서에 따르면 오늘 오후 5시 15분쯤 용인시 처인구 원삼면 SK하이닉스 반도체클러스터 건설현장 내…"
+    },
+    {
      "title": "삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명",
      "office": "머니투데이",
      "publishedAt": "2026-12-31T19:04:00+09:00",
@@ -243,20 +267,12 @@
      "summary": "삼성전자와 SK하이닉스가 중국 내 반도체 생산시설에 미국산 장비를 반입하는 데 필요한 연간 허가를 연내 갱신하기 어려울 전망이다. 허가가 갱신되지 않으면 양사는 수출통제 대상 장비와 부품을 중국 공장에 들여올 때마다 미국 정부의 개별. .."
     },
     {
-     "title": "\"삼성전자·마이크론보다 하이닉스\"…반도체주 하나만 고른다면",
-     "office": "뉴시스",
-     "publishedAt": "2026-12-31T18:30:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014418024",
+     "title": "서동주, SK하이닉스 280만원에 샀다가 약 48% 손실…비트코인·미국 주식까지",
+     "office": "톱스타뉴스",
+     "publishedAt": "2026-12-31T17:49:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Lb1pTdEZReXFud2pOcWpDdktacE5WVjVFczV6b3ZwVEowU2JxTmN1ZWwtMUZ4dTVkUTNHT2lGNzBscUhFbTc4aXVJMjU0QWtjbzlrb2NGb3ZZU3RZNjJaQldNNllXbV9XWkdXN3RGVXBMdw?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스, 미국 마이크론 가운데 반도체주 하나만 선택한다면 여전히 SK하이닉스가 가장 유망하다는 분석이 나왔다. 삼성전자의 고대역폭메모리(HBM) 경쟁력이 빠르게 개선되고 있지만 메모리 가격과 실적의 연관성 등을 고려하면. .."
-    },
-    {
-     "title": "SK하이닉스 여주 AI스터디랩에 1100명 참여",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2026-12-31T17:48:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005627420",
-     "lang": "ko",
-     "summary": "SK하이닉스가 경기 여주시 청소년수련관에 조성한 인공지능(AI) 교육공간 '행복AI스터디랩' 여주 5호점의 2026년 누적 참여자가 1100명으로 집계됐다. 지역 강사 4명이 AI 코딩과 로봇 실습 등을 가르치는 이곳은 2026년 2월부터 11월까지 116회. .."
+     "summary": "서동주가 비트코인으로 3배 수익을 올렸지만 미국 부동산과 국내외 주식 투자에서 손실을 본 경험을 공개했다. SK하이닉스는 280만원에 매수한 뒤 물타기를 반복했지만 촬영 당시 약 48%의 평가손실을 기록한 것으로 추산됐다."
     }
    ]
   },
@@ -331,7 +347,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
@@ -403,6 +419,22 @@
    "market": "KR",
    "articles": [
     {
+     "title": "셀트리온,\"스테키마 자동주사제 식약처 허가\"",
+     "office": "증권일보",
+     "publishedAt": "2026-12-31T19:35:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZlpQbnRuNWhnUk9FaVJyUVpPZzB5MHBQbEFicE1hWFIwVklqV3JCalV2R2NKVWhnNlM0YXF0NFRDU1kwNWFrMDVXV0R4OEx3QmZzY1RHRUdwUUxsZ1NmaQ?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 '스테키마(STEQEYMA·성분명 우스테키누맙)'의 오토인젝터(AI·자동주사제) 제형에 대한 국내 품목허가를 획득했다. 31일 업계에 따르면 이번에 허가받은 제품은 90mg 용량의 '스테키마펜주'다. 판상 건선, 건선성 관절염, 크론병, 궤양성 대장염 등 오리지널 의약품의 주요 적응증을 확보했다."
+    },
+    {
+     "title": "셀트리온 '스테키마' 오토인젝터 국내 식약처 허가",
+     "office": "이슈밸리",
+     "publishedAt": "2026-12-31T19:20:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teHpxRk9JZjREclZpY19DclE2V2hJTnZxWUVwUU1VM3lMVDFaSDh1eW1OY1N4TllRcGJ4REFSdE9wZmFId09EblhBcXJ5RG8wTUxPRHBxRTloT3BfaHpBNW9HaktrTW9aOVBXRmx3?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온의 자가면역질환 치료제 '스테키마' 오토인젝터(자동주사제) 제형이 국내 품목허가를 받았다. 셀트리온은 식품의약품안전처로부터 '스테키마'(성분명 우스테키누맙)의 자동주사제 제형인 '스테키마펜주' 90mg에 대한 국내 품목허가를 획득했다고 31일 밝혔다. 스테키마는 자가면역질환 치료제 '스텔라라'의 바이오시밀러다."
+    },
+    {
      "title": "셀트리온, 자가면역질환 치료제 ‘스테키마’ 자동주사제 국내 허가",
      "office": "인더뉴스",
      "publishedAt": "2026-12-31T17:12:02+09:00",
@@ -425,22 +457,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjc5N1ZNQ1dEd0R1dE5nUXlzcnhfdmtscmdvRG9vWDdvWUNVcFJadmhuRnRfS0ltOVAxVUg4WXZpaVM3MjBoQjRpcU1lbGltYnl4YVpGcUpES1BqUG9TNGlkYUFTNGZmVEVn?oc=5",
      "lang": "ko",
      "summary": "올해 제약바이오 증시는 인공지능(AI) 반도체 랠리에 밀린 소외감과 한·미 금리 인상 기조 전환에 따른 자금조달 압박이 시장을 짓누르며 유례없이 험난한 한 해를 보냈다. 연초 이후 3월 말까지 상승 흐름을 타며 기대감을 키우기도 했지만, 코스닥 바이오주들은 금리 인상 우려가 본격화된 상반기 후반부터 하락세로 돌아서며 연고점 대비 반토막 난 종목이 속출했다."
-    },
-    {
-     "title": "셀트리온, '스테키마' 자동주사제형 국내 품목허가 획득",
-     "office": "머니투데이",
-     "publishedAt": "2026-12-31T16:21:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xR1VmekxpUzJTLUVISkRwcy12enlzQUx3b3o2UlVnNVkzNWdlZHR1OHp5aWZNTF81MUw2b19keC1jU09Tb3JELWhlU1BxZ1dLZm5Bc1pfRGQ3TTJYczc3TllJOXBTRjM2LWfSAW9BVV95cUxQa01Uc0JZOVZmMTByZVVScDBUemxKaGtybDEtWFRCQTZQYjhrYVN6N2JCbkt5ZlVncFNGeUE3SExJWFpDUHN4Rjk5TndmQlNhdmFGQU1tVEdTQTBiZFQtQnBpbHlUYkRQMEpoY2VsUFk?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온은 식품의약품안전처(식약처)로부터 '스테키마'(STEQEYMA, 성분명 우스테키누맙)의 '오토인젝터'(Auto Injector, 자동주사제) 제형에 대한 국내 품목허가를 획득했다고 31일 밝혔다."
-    },
-    {
-     "title": "셀트리온, '스테키마' 자동주사제 국내 허가…제형 차별화로 승부",
-     "office": "아주경제",
-     "publishedAt": "2026-12-31T16:17:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xOTJ4cFV6cHNXMzVEMTZBOHptQzl2TWJWN0VURnNYTU5EN2lRZ0VqSUE1MjJEWllRcWtfZFk2S0dlbnVHYnZnMENvbm1ZNEI1dkR4WUF0TXdnUQ?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온이 자가면역질환 치료제 ‘스테키마’의 투약 편의성을 앞세워 시장 공략에 속도를 낸다. 유럽과 캐나다에 이어 국내에서도 환자가 직접 간. .."
     }
    ]
   }
