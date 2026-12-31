@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T05:44:03+09:00",
+ "updatedAt": "2027-01-01T06:12:41+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -99,6 +99,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "엔비디아 주가, 2022년 이후 최악 해…$95 경고",
+     "office": "BeInCrypto",
+     "publishedAt": "2027-01-01T04:42:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04VjNBN1JZVDVxR3IxUHVzV2RhQWI3UG5WcnkxU1NJdldtMFJZVHJVclJoZTc2OGNoNkM2Y3NHVE1INkdQQ3RfMWprRFFlTFJBUTZDb29OcnFWVXdXX0RYNWx3MEVVbk5qMDFFQmp3?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "트럼프, 젠슨 황 불륜녀 中 첩보 '성 추문' 취급…앨리스 황 사진만 찾아",
      "office": "뉴스1",
      "publishedAt": "2027-01-01T03:06:43+09:00",
@@ -128,13 +135,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
      "lang": "ko",
      "summary": "시가총액 6조 달러 돌파를 눈앞에 뒀다가 난데없는 젠슨 황 스캔들에 주가가 반 토막 가까이 난 기업. [M7 결산] 마지막 주인공은 엔비디아. .."
-    },
-    {
-     "title": "Hyperscale Data 고객사, 미시간 데이터센터에 엔비디아 B300 서버 설치",
-     "office": "Investing.com 한국어",
-     "publishedAt": "2026-12-31T20:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUExOWFhxSUR5WS1SMTQ1YVB6UENBUUF0OXpXUWVfMTVCNlo1YjdZRFVoQ0VnbGFtRTVVLXdaVUc2LVlNemcweFVsNUVyY200eDhMVjQ2Mjcwa2FMZnAzRGwyaU4xd1RtTnpWb2I5LTg?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -188,58 +188,28 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2027-01-01T04:02:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
-    },
-    {
      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
      "office": "머니투데이",
-     "publishedAt": "2027-01-01T03:01:38+09:00",
+     "publishedAt": "2027-01-01T06:02:09+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
      "lang": "ko",
      "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
     },
     {
-     "title": "새해 첫날 서울 아침 영하 14도 강추위… 10대 증권사 8곳, 2027년 유망주로 ‘삼성전자’ 지목",
-     "office": "뉴스21 통신",
-     "publishedAt": "2027-01-01T00:00:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eVVtc1BsUzBheGNDTVhuMm9zN3gwMTM5cDB0eVVVUkh4LVFjNXEtenF4eGFqVTNpcnlTLWhxTTAtRDhEUEhYYzBnd2RJMTlkc1VqT2tB?oc=5",
-     "lang": "ko"
+     "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2027-01-01T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMU25tdHJMTGxZMWtXQjZPRUhpUG5IeXV0YlFTOWtTOUp5eTVReWtCNThtc2FZRm5raUIwWUUwNzV0QTZ3dHRHTjBOOTFRcWZ5ZlZNdm5QcWVMUQ?oc=5",
+     "lang": "ko",
+     "summary": "새해 코스피의 첫 시험대로 반도체 실적과 세계 최대 정보기술 전시회 'CES 2027'이 꼽혔다. 다만 연초부터 미국의 대중국 수출통제법 발효와 미국 경제지표 발표가 이어져 변동성이 커질 수 있다는 지적도 나온다."
     },
     {
-     "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
-     "office": "금강일보",
-     "publishedAt": "2026-12-31T22:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZeDMxQUZKa0R5ZWR2MHB1YVVMOHNlMTR1Ri1FTjRwVlVZRHFZQXdEYnV5a1d2NDN2SXFLb01JdnVJamdkLUp0TjJCck9CZWtFNGcySkhYamFrMkhzall0c0U1NDIxd0daOHc?oc=5",
+     "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
+     "office": "비즈니스포스트",
+     "publishedAt": "2027-01-01T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
      "lang": "ko",
-     "summary": "삼성전자가 새해를 맞아 스마트폰부터 생활가전까지 다양한 제품을 대상으로 대규모 할인 행사에 나선다. 삼성전자는 오는 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 '2027 삼성전자 세일 페스타(삼세페)'를 진행한다고 지난 28일 밝혔다. 7회째를 맞는 이번 행사는 기존 가전과 IT 제품에 스마트폰을 추가해 대상 품목을 23개로 확대했다."
-    },
-    {
-     "title": "애플, 모바일 D램 가격 상승에 원가 부담…삼성전자 공급 협상 주목",
-     "office": "제민일보",
-     "publishedAt": "2026-12-31T22:34:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qVk9mOGRsUVJfSXFFN0hnX20yUlAzMnNnWTVqSi1JQTZtZy1fYkFJVmdRUWFsaXluTWhCdnBoUTJsWl8wT21vZ21hTlR1RkZQbkNzQ0Jialo3TVlpVzhDQVBTdHY0UQ?oc=5",
-     "lang": "ko",
-     "summary": "애플이 삼성전자로부터 공급받는 모바일 D램의 구매가격을 약 30% 높이는 조건을 받아들인 것으로 전해졌다. 글로벌 메모리 제조업체들이 인공지능(AI) 데이터센터용 제품에 생산 역량을 집중하면서 스마트폰 제조업체들의 부품 조달 부담이 확대되고 있다. 31일 홍콩 금융정보업체 에이에이스톡스와 기술 전문매체 언와이어는 시장조사업체 시그마인텔의 조사 내용을 인용해 삼성전자의 모바일 메모리 가격 인상 요구를 애플이 수용한 것으로 알려졌다고 보도했다."
-    }
-   ]
-  },
-  "000660": {
-   "name": "SK하이닉스",
-   "code": "000660",
-   "market": "KR",
-   "articles": [
-    {
-     "title": "SK하이닉스 ‘행복AI스터디랩’ 8785명 참여",
-     "office": "서울신문",
-     "publishedAt": "2027-01-01T05:06:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/081/0003714034",
-     "lang": "ko",
-     "summary": "SK하이닉스가 지역 간 AI 교육 격차 해소를 위해 운영하는 행복AI스터디랩의 교육 참여자는 지난해 1월부터 올해 9월까지 연인원 8785명을 기록했다. 이 사업은 임직원 기부로 조성한 행복나눔기금으로 지역 청소년에게 AI·디지털 교육을 제공한다."
+     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다.…"
     },
     {
      "title": "잠들지 않는 K반도체… \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\"",
@@ -250,12 +220,43 @@
      "summary": "① SK하이닉스는 용인 Y1 공장 건설을 서두르며 상반기 장비 투입과 4분기 첫 웨이퍼 생산을 목표로 했습니다. ② 삼성전자는 평택 P5 공장 장비 반입과 가동 일정을 앞당기는 방안을 논의하며 대규모 생산능력 확대를 추진했습니다. ③ 반도체 수출 비중이 2026년 11월 처음 50%를 넘었으나 미중 경쟁과 인프라 문제로 불안도 함께 커졌습니다."
     },
     {
+     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2027-01-01T04:02:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
+    }
+   ]
+  },
+  "000660": {
+   "name": "SK하이닉스",
+   "code": "000660",
+   "market": "KR",
+   "articles": [
+    {
+     "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
+     "office": "비즈니스포스트",
+     "publishedAt": "2027-01-01T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다.…"
+    },
+    {
      "title": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당",
      "office": "글로벌이코노믹",
      "publishedAt": "2027-01-01T02:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1pmOEhCRXVxUzMyampkOGV6OHRvc0htbjl1UWlfY3JLTnJyek9uOHlPLWh5R3kwd192bWdPRHc3eDljTDBqRHI0bGF0cGl3MGcySS1KZ1d3amJab1NTaGlOQkxFRmJ3QWxwU29TOEM0QUw4MHhqQlNzSXZqTjY0b09B?oc=5",
      "lang": "ko",
      "summary": "SK하이닉스가 네덜란드 반도체 장비업체 ASML에서 2028년까지 들여올 심자외선(DUV) 노광장비로 월 20만장 규모의 웨이퍼 생산에 대응할 수 있다는 분석이 나왔다. 시장조사업체 옴디아는 SK하이닉스가 지난해 12월 30일(이하 현지시각) 도입 계획을 밝힌 ASML 장비로 감당할…"
+    },
+    {
+     "title": "SK하이닉스 ‘행복AI스터디랩’ 8785명 참여",
+     "office": "서울신문",
+     "publishedAt": "2026-12-31T23:45:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0OXRQd1J0V3ZVdnl4VG5RT1dYN0w4cDZaQy1OZXhSNlhuYnl5MGVXLTBQX0pVRzRON0Z0c2ROS3VZSkR4aE5wcXJWdVhmQzlUdDVyZVphbW9jS29YR0Q2SzNCY0dBb0pPaDlxeXhKSGoxRlhJcXg4TWR2UQ?oc=5",
+     "lang": "ko",
+     "summary": "SK하이닉스가 지역 간 AI 교육 격차 해소를 위해 운영하는 행복AI스터디랩의 교육 참여자는 지난해 1월부터 올해 9월까지 연인원 8785명을 기록했다. 이 사업은 임직원 기부로 조성한 행복나눔기금으로 지역 청소년에게 AI·디지털 교육을 제공한다."
     },
     {
      "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목",
@@ -382,9 +383,9 @@
     },
     {
      "title": "엔비디아, 삼성전기 AI 기판 증설에 9조 원… 세종·부산 투자 추진",
-     "office": "한국공공정책신문",
-     "publishedAt": "2026-12-31T17:43:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hcjB6aUhLTjJESUtNRmpaaXhhYU5lTTZnOFZzT1FKMUFaSmZZeFh6Rk5FQmJ5Tk9QQzlMRUE2dE1Uekt6?oc=5",
+     "office": "뉴스N연합",
+     "publishedAt": "2026-12-31T17:48:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83eEdkdTlocUtpWUMzbnNRSW43TFJxTVlFdkJfcmpHTTZQQzllU3JPRGxqRFdTODFaY0wydHR1RDdzSmtfNE1xMjl3?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
     },
@@ -418,6 +419,30 @@
    "market": "KR",
    "articles": [
     {
+     "title": "K바이오, 새해 벽두 샌프란시스코행… JP모건서 ‘빅딜’ 타진",
+     "office": "조선비즈",
+     "publishedAt": "2027-01-01T06:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/366/0001215221",
+     "lang": "ko",
+     "summary": "1월 11~14일 JP모건 헬스케어 콘퍼런스 개최 제약·바이오 산업 청사진 제시… 삼성바이오 초격차 전략 발표하고 셀트리온 신약 개발 성과 공유할듯 SK바이오팜과 한미약품도 美 출동 국내 제약·바이오 기업들이 오는 11~14일(현지 시각) 열리는 JP모건. .."
+    },
+    {
+     "title": "[경력채용] 셀트리온제약, 엘앤씨바이오, 제테마, 삼성제약, 큐로젠",
+     "office": "히트뉴스",
+     "publishedAt": "2027-01-01T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ka3RnWGIxblVCZXczdW54WWM3cXJOdFl1d3pyOGhNcDRlNS1pM1lEb0JpOUpfWjh4Ql9ZTG03RzdLQ2pPYmtRdHFwQ3pnbzlsb21YYUZfZW5nbGU2NWhGZ2l3SjY3eTlBX1BN?oc=5",
+     "lang": "ko",
+     "summary": "제약바이오 채용 현황2026.12.31셀트리온제약약리평가 / IN VIVO~1/10엘앤씨바이오AM~채용시 마감제테마품질관리~채용시 마감삼성제약인사총무~1/30큐로젠CMC 개발~채용시 마감티앤알바이오팹RA~1/30셀트리온제약약리평가~ 1/10업무면역질환 및 대사질환 관련 저분자 신약 후보물질 약효 평가 등자격요건석사(생명과학, 면역학, 분자생물학 등) | 경력 5년 이상우대영어 능통자, 박사지원하기셀트리온제약IN VIVO~ 1/10업무독성시험 관리, 허가문서 등 리뷰 및 검토…"
+    },
+    {
+     "title": "한올바이오파마ㆍ셀트리온, 유가증권시장 2026년 주가상승률 Top100",
+     "office": "의약뉴스",
+     "publishedAt": "2027-01-01T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YeS00alBwSlhmQ3U4aEpPMENIOWt0Ri1wdVZEVDJMZjF5bkU0aHE2YXVPd2V5Ul9zVk5RbzJJRFNQVk1Cckk5WU44MEt2c1hpZDZrbGNOdFZEeWhFU1FhVURMQnNqMU0?oc=5",
+     "lang": "ko",
+     "summary": "지난해 주식 시장이 크게 요동친 가운데 제약ㆍ바이오주들이 상대적으로 고전했던 것으로 나타났다. 의약뉴스가 한국거래소의 자료를 바탕으로 유가증권시장과 코스닥시장 내에서 제약지수 편입 종목(우선주 제외)들의 주가 상승률 순위를 집계한 결과, 양 시장 통틀어 100위 내에 한올바이오파마와 셀트리온 등 2개 종목만 이름을 올린 것으로 확인됐다."
+    },
+    {
      "title": "셀트리온 '스테키마' 오토인젝터 국내 식약처 허가",
      "office": "이슈밸리",
      "publishedAt": "2026-12-31T19:20:17+09:00",
@@ -432,30 +457,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZlpQbnRuNWhnUk9FaVJyUVpPZzB5MHBQbEFicE1hWFIwVklqV3JCalV2R2NKVWhnNlM0YXF0NFRDU1kwNWFrMDVXV0R4OEx3QmZzY1RHRUdwUUxsZ1NmaQ?oc=5",
      "lang": "ko",
      "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 '스테키마(STEQEYMA·성분명 우스테키누맙)'의 오토인젝터(AI·자동주사제) 제형에 대한 국내 품목허가를 획득했다. 31일 업계에 따르면 이번에 허가받은 제품은 90mg 용량의 '스테키마펜주'다. 판상 건선, 건선성 관절염, 크론병, 궤양성 대장염 등 오리지널 의약품의 주요 적응증을 확보했다."
-    },
-    {
-     "title": "셀트리온, 자가면역질환 치료제 ‘스테키마’ 자동주사제 국내 허가",
-     "office": "인더뉴스",
-     "publishedAt": "2026-12-31T17:12:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnN0g4bUNGdXRHVHdZTFJ0V2ZfcVBWSVRnQktDaWMyVU1HT05hNGtJb3pXeDFibHU0R1JybmZlenpKVldydnMtZnJNZ2NUNUVCVnduVWRFcXNUOURHTlBPb3hvT2Y?oc=5",
-     "lang": "ko",
-     "summary": "인더뉴스 문정태 기자ㅣ셀트리온이 자가면역질환 치료제 ‘스테키마’의 자동주사제 국내 허가를 받았습니다. 기존 정맥주사와 약물이 미리 충전된 피하주사기에 펜형 자가주사 제품을 추가했습니다. 셀트리온은 식품의약품안전처로부터 스테키마(성분명 우스테키누맙)의 자동주사제 ‘스테키마펜주’ 90mg에 대한 품목허가를 받았다고 31일 밝혔습니다."
-    },
-    {
-     "title": "셀트리온, '스테키마' 오토인젝터 제형 국내 식약처 품목허가 획득",
-     "office": "파이낸셜신문",
-     "publishedAt": "2026-12-31T16:55:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0QUpmSmV5My0temlJdjhzSGhnRlhLQnQ0eXQxQ1VaZnZyYlBCVjY5c2hONG92WUhidTM3eldzQnhad3FTcGVZbEMweFlpN2hEYjR0SWNLNzV1UkpVWm5ZNEhIaUZIQnJpVEhv?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온이 자가면역질환 치료제 '스테키마(STEQEYMA·성분명 우스테키누맙)'의 오토인젝터(AI·자동주사제) 제형에 대한 국내 품목허가를 획득했다. 기존 정맥주사와 프리필드시린지(PFS)에 이어 자동주사제까지 제품군을 확대하면서 환자의 투여 편의성과 의료진의 처방 선택권을 강화할 수 있게 됐다. 셀트리온은 식품의약품안전처로부터 스테키마 90mg 용량의 자동주사제 '스테키마펜주' 품목허가를 받았다고 31일 밝혔다."
-    },
-    {
-     "title": "[2026 증시 결산] 실적주 셀트리온만 웃었다…바이오텍은 ‘반토막’",
-     "office": "히트뉴스",
-     "publishedAt": "2026-12-31T16:33:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjc5N1ZNQ1dEd0R1dE5nUXlzcnhfdmtscmdvRG9vWDdvWUNVcFJadmhuRnRfS0ltOVAxVUg4WXZpaVM3MjBoQjRpcU1lbGltYnl4YVpGcUpES1BqUG9TNGlkYUFTNGZmVEVn?oc=5",
-     "lang": "ko",
-     "summary": "올해 제약바이오 증시는 인공지능(AI) 반도체 랠리에 밀린 소외감과 한·미 금리 인상 기조 전환에 따른 자금조달 압박이 시장을 짓누르며 유례없이 험난한 한 해를 보냈다. 연초 이후 3월 말까지 상승 흐름을 타며 기대감을 키우기도 했지만, 코스닥 바이오주들은 금리 인상 우려가 본격화된 상반기 후반부터 하락세로 돌아서며 연고점 대비 반토막 난 종목이 속출했다."
     }
    ]
   }
