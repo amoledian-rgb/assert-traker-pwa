@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T06:12:41+09:00",
+ "updatedAt": "2027-01-01T07:14:37+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -9,6 +9,13 @@
    "code": "LAES.O",
    "market": "US",
    "articles": [
+    {
+     "title": "Cboe data suggests bullish flow in Sealsq with shares up 4.4%",
+     "office": "TipRanks",
+     "publishedAt": "2027-01-01T07:00:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmE1OFdRd1pfU3ZDWXBqMURGOWhTQVFtb1dreng4a1JQMGhWZC01V1lzMFFpUW9Nd2oxTEtQaHFWTkV1Y3Z2MTNSbWFqbkVkQS1TYlRzWEttUFE2WXB3aVVwaUtBRVFWLWRXeFBlQ2R4QVhaNk53VnFVV0FLX0xJQllacEw3TllfUEowZExzWFQ1M2J6SjB3NDdfWFozUnNuNEthM2cteXV0aUFkVTM0?oc=5",
+     "lang": "en"
+    },
     {
      "title": "SEALSQ stock posts upward move while buyers show a modest advantage despite high volatility",
      "office": "Traders Union",
@@ -22,14 +29,6 @@
      "publishedAt": "2026-12-31T23:59:37+09:00",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTZMT0VqZmJrV01SdjhkdzAtb1c5T0RSbGVWYlVWbTQtcmZmbktpS3BNeDRqN1AtRV9CZ2JwV2Rsbmktazd0ZkVQaC1DVXJRTVpTU0VfVTE2N1Uxa0QyX3duNUN3Zmw5ME9hbHNRNzVBM1BUalhfeThjQmxZQ1p1WmY2VGxLeXAyWF9hT0FvYms?oc=5",
      "lang": "en"
-    },
-    {
-     "title": "SEALSQ Corp Ordinary Shares (LAES) Stock Price and Data",
-     "office": "Business Insider",
-     "publishedAt": "2026-12-31T23:37:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5b3J4VlR3c0hCWTR1TVlmRUcxcElaWnNuLTZ5NjdEUzZDRjdCRDM1YXdEdWs4Ql93c2xPUzQ0TnNNZlFxMTRpVkF6bmloLTViUDgwUjdtZnBiVHVBTkRzWGV5V09abk9y?oc=5",
-     "lang": "en",
-     "summary": "Live SEALSQ Corp Ordinary Shares stock price, chart, historical prices and key figures from Markets Insider."
     },
     {
      "title": "SEALSQ Announces Planned $150 Million 2027 Capital Allocation",
@@ -52,6 +51,13 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "스페이스X 시가총액 턱밑까지 추격한 앤트로픽, 월가가 최선호주로 꼽은 이유",
+     "office": "주간동아",
+     "publishedAt": "2027-01-01T07:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xeXpLNkJLVS1yVmVBX0xHMXF4aGF5TmNWSWhXUzdGSnoxX09lb1NGeEpRNDRadEZaUmxVWkM1ZXo1dTUwem5DTzRram02clR2eDNSVnZTS1JtVUswckpNX1NFYWZmdVB0?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "앤트로픽, 침입 막고도 “운이 컸을 수 있다”…아모데이 새해 보안 최우선 선언",
      "office": "위키트리",
@@ -82,14 +88,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWWZvemdzLXhLSEczU3VkVTJ2Q0h0c1kwVU02MUl5X1VSdFZ3RjhkZ09hOGtmUkhmeldFUGlhYXJoWGVINl9vMjduR0hoQ2Q2bDJpRTg3VlA?oc=5",
      "lang": "ko",
      "summary": "일론 머스크는 스페이스X 엔지니어들이 경쟁사 앤트로픽의 클로드 응답 데이터를 무단 활용했다는 NYT 보도를 부인했다. 그는 클로드 사용 중단을 지시했지만 앤트로픽과의 분쟁은 며칠 만에 해결됐고, 테슬라는 장기 사용 계약을 체결했다고 밝혔다."
-    },
-    {
-     "title": "잘 나가던 앤트로픽 '세밑 날벼락'…장중 6%대 급락에 무슨 일",
-     "office": "연합인포맥스",
-     "publishedAt": "2027-01-01T04:10:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EcmRmcTZRV0d3Tzc1WFN0eGxGU3FXV3g1S1ZDd1BJeG16QXhXYVg3d0Y3WS1OSnEtX0FIMHkwN0x4OGpWOHdJQThnMzlCbUZTVHR3RTVHN0IyUWhSZWlLcmFSakxiNE5zcVhKYnVvVl8?oc=5",
-     "lang": "ko",
-     "summary": "올해 마지막 거래일을 맞은 인공지능(AI) 기업 앤트로픽(NAS:ANT)이 장중 6%대 급락세를 나타내고 있다. 개발 속도 둔화 우려와 경쟁사 추격, 개인정보 집단소송이 한꺼번에 투심을 흔들었다. 31일(현지시간) 연합인포맥스 종목현재가(화면번호 7219)에 따르면 미 동부시간 오후 1시 36분 현재 앤트로픽은 전장보다 9.77달러(6.37%) 내린 143.60달러에 거래됐다."
     }
    ]
   },
@@ -99,42 +97,44 @@
    "market": "US",
    "articles": [
     {
-     "title": "엔비디아 주가, 2022년 이후 최악 해…$95 경고",
-     "office": "BeInCrypto",
-     "publishedAt": "2027-01-01T04:42:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04VjNBN1JZVDVxR3IxUHVzV2RhQWI3UG5WcnkxU1NJdldtMFJZVHJVclJoZTc2OGNoNkM2Y3NHVE1INkdQQ3RfMWprRFFlTFJBUTZDb29OcnFWVXdXX0RYNWx3MEVVbk5qMDFFQmp3?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "트럼프, 젠슨 황 불륜녀 中 첩보 '성 추문' 취급…앨리스 황 사진만 찾아",
-     "office": "뉴스1",
-     "publishedAt": "2027-01-01T03:06:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hdXd5blNJaXUxUlduNHFFa2hFSU5CMzJPWlEyVDdZMU41cmhjZVRKckhjUElZYUQybS1NdV9INkNKMEFCQXhBbUhpN0Z2RGwxbGs5ODZnb24?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "[테크 2027] 엔비디아 ‘독주 체제’ 깨지나",
-     "office": "IT조선",
-     "publishedAt": "2027-01-01T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQ01xazhtWERrMDRBQ0VjeDhwNnRZU1hQM3VINVp0V3psdmhRdVVjdXM4R0EwMGxvc3lhQjBCZllZLWRvNmswTmI5Z1VmYUNBZm5UZmI1QVcwamJSQnRscEZEVGRxazRHS3NoUVBYclLSAXRBVV95cUxNdjRJbHZOanY5U1piNkdvVzRFWVVLb2N6TEdVVldJTnpWekNFZS1ySERpSE1xLXd0ZjdGa21qaHZQZ1RMMEVTMnJ6Nm52NFdvUzYyMlVDUWR1d0ZOemVmZi1TU2d4cmNMQVZPYzJnU0owSkkweQ?oc=5",
+     "title": "그록, 엔비디아 200억 달러 계약 소송 각하 신청…'자산 매각 아니다'",
+     "office": "제민일보",
+     "publishedAt": "2027-01-01T06:45:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvbm5NTjhKalk2Ny1YcERJX1NuMkVhZ0NOc29BWGZNYnlqbTI1VkpuRVNnUG1KSjBEeERMRk5aenJWNjBXZDN1M000d0ZLcWIxRU0yWWpqQ1pQNHdmSWtRSXBGc0VJZw?oc=5",
      "lang": "ko",
-     "summary": "3줄 요약ㆍ쿠다 장벽 완화와 빅테크 자체 반도체 확대로 엔비디아 독주 체제 흔들ㆍ순환 금융·미국 수출통제·경영 불확실성도 엔비디아에…"
+     "summary": "미국의 인공지능(AI) 추론 반도체 기업 그록(Groq)이 엔비디아와의 대규모 기술 제휴를 둘러싼 주주 소송을 각하해 달라고 델라웨어주 형평법원에 요청했다. 파이낸셜타임스는 31일(현지시간) 회사가 이번 주 공개한 신청서에서 해당 계약이 자산 매각에 해당하지 않는다고 맞섰다고 전했다. 소송은 전직 엔지니어이자 주주인 벤저민 세레브린과 조슈아 루빈이 지난 10월 2일 제기했다."
     },
     {
-     "title": "뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 일제 하락…엔비디아·마이크론↓ vs 구리株 급등",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-31T23:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nZHFDM0dGZ1JXMEZxUDVDTHVOR3hVaGd6MWM3YXhxeS1MUElwUEhhcHQ5ZDVORUZHYmdjU3QtLWFMaHZseHkwNDRmbmQxeld1SjV1YUZQY21PZnhG?oc=5",
+     "title": "구글, 자체 AI 칩 공급 확대 추진…엔비디아와 반도체 경쟁 격화",
+     "office": "제민일보",
+     "publishedAt": "2027-01-01T06:43:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1haWI0UGVkWkF4T2FfUlN1WTJEREtCZWtrRENKeUZwNGYzekk5TnNlRFhXc0ZtaTEyT1NTcXRPSHNjN3lIaUtHQ0VVOFRqZ2dVS3czMl9vVDZHelJqTGp2dE5hRTRWUQ?oc=5",
      "lang": "ko",
-     "summary": "올해 마지막 거래일인 31일(현지시간) 뉴욕 증시 개장을 앞두고 미국 주요 주가지수 선물이 일제히 하락하고 있다. 도널드 트럼프 미국 대통령이 이란에 대한 대규모 공습 재개를 검토하고 있다는 소식에 국제유가가 급등하면서…"
+     "summary": "글로벌 인공지능(AI) 반도체 산업에서 구글의 영향력이 빠르게 확대되고 있다. 자체 설계한 텐서처리장치(TPU)의 공급 규모가 올해 엔비디아의 그래픽처리장치(GPU)에 근접할 것이라는 전망이 나오면서 데이터센터 장비 제조업계에도 관심이 쏠리고 있다. 지난해 12월 31일 미국 금융정보업체 티커가 공개한 분석 자료에서 JP모건은 구글의 2027년 TPU 출하 규모를 950만 개로 추산했다."
     },
     {
-     "title": "[2026년 M7 결산] ‘황’ 당한 엔비디아 몸값, 브로드컴만큼만 쳐준다면?｜Global Money Club",
-     "office": "중앙일보",
-     "publishedAt": "2026-12-31T21:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
+     "title": "美 반도체지수 작년 32%↑ 마감…4분기엔 26% 급락",
+     "office": "연합뉴스",
+     "publishedAt": "2027-01-01T06:35:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdEVEVUppZmZTM3VyeTJGNFhqYWhSdmNOVnZxZDNGRVdaOXVDbk1LQS0tRXgtcFBLNENSejUwRXVBdEVsTmJnaVpqSXRkRW05ZWZvbkUxT1lmRzjSAWBBVV95cUxOMTU5bkVTOHl4am1ONHF4ZUpKTWg5Wi1Yd29KYzUxU3RnMW5WMnhIaUFERHF5WmpMdWtUbFdvcFZMb3RpYnl3QlUwZ1pNX3lCSzdLaXBpb2FrQ0hFV19VNm0?oc=5",
      "lang": "ko",
-     "summary": "시가총액 6조 달러 돌파를 눈앞에 뒀다가 난데없는 젠슨 황 스캔들에 주가가 반 토막 가까이 난 기업. [M7 결산] 마지막 주인공은 엔비디아. .."
+     "summary": "(서울=연합뉴스) 정주호 기자 = 미국 반도체주가 인공지능(AI) 투자 지속성에 대한 의구심에 밀려 지난해 4분기 급락하며 상반기 상승분의 상당. .."
+    },
+    {
+     "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
+     "office": "이데일리",
+     "publishedAt": "2027-01-01T06:30:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTh3dk0zamhlbjNQeW1wenJCMlYwOThRdlhpdGp0T3pHVXRFSjEwVWNicHppbmg4cmVybGRKbVBtamUzTXNOTzM1YVRYbTBrOWlRMS1VbmZMZURWR2w3ZjVhdWNCMnhBd3gtMHprUDRVSXdfeTk0bnNFTnkyOU9tbw?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 반도체업체 엔비디아(NVDA)가 올해 마지막 거래일에도 하락하며 지난 2022년 이후 가장 부진한 연간 수익률을 기록했다. 31일(현지시간) 인베스팅닷컴에 따르면 엔비디아의 올해 주가는 약 28% 하락했다. 연초 약 4조5000억달러였던 시가총액은 ..."
+    },
+    {
+     "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
+     "office": "제민일보",
+     "publishedAt": "2027-01-01T06:20:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
+     "lang": "ko",
+     "summary": "미국 반도체 설계기업 AMD가 2026년 뉴욕증시에서 두드러진 주가 상승세를 기록하며 인공지능(AI) 반도체 시장의 주요 경쟁자로 부상했다. 연말 기술주 조정으로 주가가 고점보다 크게 낮아졌지만 엔비디아와 비교하면 연간 투자 성과에서 뚜렷한 우위를 나타냈다. 31일 로이터는 AMD와 마이크론이 올해 마지막 거래일의 약세에도 불구하고 스탠더드앤드푸어스(S&P)500지수 구성 종목 가운데 높은 연간 상승률을 기록한 기업에 포함됐다고 보도했다."
     }
    ]
   },
@@ -148,13 +148,6 @@
      "office": "BeInCrypto",
      "publishedAt": "2026-12-31T23:52:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZSWo3LVdqN2d4dFRvLTVsdk14SFNNMWg2THpMeGs2aGVvRGRrWXNrSVh2RVdsVUVTTms4d042UkdfQWU0RUJKQ2x1UlFHOWdIanM3N045bjIyTExGRFM5QUNoMm4yUmFkNTRz?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "해킹 사건 급증 속 2026년 사이버보안주 강세",
-     "office": "로이터",
-     "publishedAt": "2026-12-31T22:57:11+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867305",
      "lang": "ko"
     },
     {
@@ -179,6 +172,14 @@
      "publishedAt": "2026-12-31T08:14:49+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12QndpenA3b1VqU1ZBZnUyaGlEbkdnbFRGeGJpQWtKMHVlMlJWLWRSbURwR2xDVTZqRUdaekhpeWtFUEdLRHBSN2xWandjZHh3ay0zSzVmUlg1dw?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "모더나, 美 LNP 특허소송 항소심 승소…1.7조원 규모 추가 지급 부담 덜어",
+     "office": "더바이오",
+     "publishedAt": "2026-12-31T06:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53UGdXa1dDMFBzVjZJTE9adTVHWi1IaHlRdHRfdXlDTHYxaHJCU2NvRldBSWZVbl9uVVRjV1JpWmJVU1dCZm5GNWU0TGhpNUJibDNiZWdNS1hZQXlFajdBYXBQSnRKYk9EMXh0YdIBcEFVX3lxTE1DaUFibDVEa3pzWTkzV2RKU01WaGtHOElnUWtNOXJVS0M3R3RkdzE1RmVWSkpOVGVvRUVkaUJkNk1XcFd1Tkx0Rm80dlNwaWVxclRveUxGeV8wRW4xQnZYMXV4X0NUWVZqS05HVklDcmk?oc=5",
+     "lang": "ko",
+     "summary": "다국적 제약사 모더나(Moderna)가 캐나다 바이오기업 아뷰투스바이오파마(Arbutus Biopharma, 이하 아뷰투스) 및 제네반트사이언스(Genevant Sciences, 이하 제네반트)와의 지질나노입자(LNP) 특허소송 관련 항소심에서 승소했다.…"
     }
    ]
   },
@@ -188,6 +189,29 @@
    "market": "KR",
    "articles": [
     {
+     "title": "“로봇산업은 이제 제조업… 자금력 갖춘 삼성전자 승산 있다”",
+     "office": "주간동아",
+     "publishedAt": "2027-01-01T07:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/037/0000039429",
+     "lang": "ko",
+     "summary": "이상수 iM증권 연구원 “2028년 부품사부터 실적 가시화… 中 수출 통제도 K-로봇엔 기회” “다들 로봇을 하이테크로 생각하는 경향이 있는데, 이제 로봇은 제조업이다. 설비투자(CAPEX·자본적 지출)와 연구개발(R&D)에 돈을 쓰고 인력을 많이 확보하면. .."
+    },
+    {
+     "title": "삼전닉스는 62조 뿌린다는데…우리 회사도 보너스 주나요? [이광식의...",
+     "office": "한국경제",
+     "publishedAt": "2027-01-01T07:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005372121",
+     "lang": "ko",
+     "summary": "‘62조원’. 한국은행이 추산한 삼성전자와 SK하이닉스의 올해 성과급 총 지급액다. 인공지능(AI) 혁명과 반도체 슈퍼사이클(초호황기)이 낳은 천문학적인 영업이익을 'N% 성과급' 시스템으로 소화한 결과다."
+    },
+    {
+     "title": "‘삼전닉스’는 62조원 뿌린다는데…우리 회사도 보너스 주나요? [이광식의 칩코노미]",
+     "office": "한국경제",
+     "publishedAt": "2027-01-01T07:00:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVXF6Rmw2SmlMYUZNOEkwQ0ljekkxdkd4OWFxbS02OU03dEV0X2g1Q2VGSTE3MldvS29PQUYyRjk4NjJIN183NkhSbzB6MzRsbk9aek9GWHhIUQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
      "office": "머니투데이",
      "publishedAt": "2027-01-01T06:02:09+09:00",
@@ -196,36 +220,12 @@
      "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
     },
     {
-     "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
-     "office": "파이낸셜뉴스",
-     "publishedAt": "2027-01-01T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMU25tdHJMTGxZMWtXQjZPRUhpUG5IeXV0YlFTOWtTOUp5eTVReWtCNThtc2FZRm5raUIwWUUwNzV0QTZ3dHRHTjBOOTFRcWZ5ZlZNdm5QcWVMUQ?oc=5",
-     "lang": "ko",
-     "summary": "새해 코스피의 첫 시험대로 반도체 실적과 세계 최대 정보기술 전시회 'CES 2027'이 꼽혔다. 다만 연초부터 미국의 대중국 수출통제법 발효와 미국 경제지표 발표가 이어져 변동성이 커질 수 있다는 지적도 나온다."
-    },
-    {
      "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
      "office": "비즈니스포스트",
      "publishedAt": "2027-01-01T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다.…"
-    },
-    {
-     "title": "잠들지 않는 K반도체… \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\"",
-     "office": "한국일보",
-     "publishedAt": "2027-01-01T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3dGs4LXl2VmlFVW1rYTZnQ1A2VDl4enBidDZIbGc4cXh1clhnM01odXF2dy1Rd19iTmVqcjExOW5BUl9peXJreE5wYy0xQlEtV1U5NUJqUFRJVmVCb3AwR0dFcUNLWG4yUU1iMEVn0gFzQVVfeXFMTUNLOElIel9EMW4yd1E4X1FWUHNlamhEbkhyTzZCR1NEdmFDbjNic1BmREtqeUZOZExpbGhrX0g1ek9JR2hSM0k0WkdRS1RhT283bWN0d2wyOGVMdUlwYnpIa0hmdlc5VzRLZUktcVdBd1RpSQ?oc=5",
-     "lang": "ko",
-     "summary": "① SK하이닉스는 용인 Y1 공장 건설을 서두르며 상반기 장비 투입과 4분기 첫 웨이퍼 생산을 목표로 했습니다. ② 삼성전자는 평택 P5 공장 장비 반입과 가동 일정을 앞당기는 방안을 논의하며 대규모 생산능력 확대를 추진했습니다. ③ 반도체 수출 비중이 2026년 11월 처음 50%를 넘었으나 미중 경쟁과 인프라 문제로 불안도 함께 커졌습니다."
-    },
-    {
-     "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2027-01-01T04:02:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
+     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다. …"
     }
    ]
   },
@@ -235,12 +235,28 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼전닉스는 62조 뿌린다는데…우리 회사도 보너스 주나요? [이광식의...",
+     "office": "한국경제",
+     "publishedAt": "2027-01-01T07:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005372121",
+     "lang": "ko",
+     "summary": "‘62조원’. 한국은행이 추산한 삼성전자와 SK하이닉스의 올해 성과급 총 지급액다. 인공지능(AI) 혁명과 반도체 슈퍼사이클(초호황기)이 낳은 천문학적인 영업이익을 'N% 성과급' 시스템으로 소화한 결과다."
+    },
+    {
+     "title": "K-반도체 'HBM 내전', 2027년 글로벌 1위는 누구",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2027-01-01T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xZ2pic1pNbUZBR2RFNFI3cWtKalZobFVHeGJWcmVxM3lnU05jZkRkbWQxYTBmSzZfN3BLNEJBTmE2cGdfVlV5Wm5pTW43VFJtd3hPNTJsVzh3aWx6LUVMRFBwdlNKR0xVZ2hOVzZNVjVVSjA3?oc=5",
+     "lang": "ko",
+     "summary": "메모리반도체 슈퍼사이클이 그칠 줄 모르는 가운데 올해 고대역폭메모리(HBM) 시장 1위를 두고 전망이 갈리고 있다. 글로벌 출하량 기준 SK하이닉스 우세가…"
+    },
+    {
      "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
      "office": "비즈니스포스트",
      "publishedAt": "2027-01-01T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다.…"
+     "summary": "삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출통제 강화법 발효에 힘입어 중국 메모리업체의 고대역폭메모리(HBM) 추격을 따돌릴 시간을 벌 것으로 전망된다. 다만 중국 업체들이 이미 핵심 장비를 상당량 확보한 것으로 알려지는 만큼 두 회사가 기술 격차를 벌릴 수 있는 시간이 길지 않을 수 있다는 관측도 나온다. …"
     },
     {
      "title": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당",
@@ -251,28 +267,12 @@
      "summary": "SK하이닉스가 네덜란드 반도체 장비업체 ASML에서 2028년까지 들여올 심자외선(DUV) 노광장비로 월 20만장 규모의 웨이퍼 생산에 대응할 수 있다는 분석이 나왔다. 시장조사업체 옴디아는 SK하이닉스가 지난해 12월 30일(이하 현지시각) 도입 계획을 밝힌 ASML 장비로 감당할…"
     },
     {
-     "title": "SK하이닉스 ‘행복AI스터디랩’ 8785명 참여",
-     "office": "서울신문",
-     "publishedAt": "2026-12-31T23:45:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0OXRQd1J0V3ZVdnl4VG5RT1dYN0w4cDZaQy1OZXhSNlhuYnl5MGVXLTBQX0pVRzRON0Z0c2ROS3VZSkR4aE5wcXJWdVhmQzlUdDVyZVphbW9jS29YR0Q2SzNCY0dBb0pPaDlxeXhKSGoxRlhJcXg4TWR2UQ?oc=5",
+     "title": "[2027 it피플] HBM으로 일어선 SK하이닉스…곽노정의 다음 승부수",
+     "office": "IT조선",
+     "publishedAt": "2027-01-01T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUXJtRnBYdS15c3o4MWh5VWNiQk1HU0FoSnVJek56b0g0ekViVU5hRzZxQ3VpSUFyNTR3ZGxPUE8weGdZUHVyZjJEZUJfUUhYak5pbld6T0UzdEJXUEdyc05XMXBOQXJ6MVVQUHQ3LW_SAXRBVV95cUxNd1hsVC03N0lwSXl2aFlDMm1peFR3UV9sN1RZb05pUjY0aEJlbUFuMURsS1VnY3QyQnp4SVF3UUdsOGo2MmozU3N4QjVRdWdjVjM4NUY3RnJmY2dmRmx4M0xsMDBldGlSQzNubnUxRE9HTlZsTA?oc=5",
      "lang": "ko",
-     "summary": "SK하이닉스가 지역 간 AI 교육 격차 해소를 위해 운영하는 행복AI스터디랩의 교육 참여자는 지난해 1월부터 올해 9월까지 연인원 8785명을 기록했다. 이 사업은 임직원 기부로 조성한 행복나눔기금으로 지역 청소년에게 AI·디지털 교육을 제공한다."
-    },
-    {
-     "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목",
-     "office": "제민일보",
-     "publishedAt": "2026-12-31T22:37:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jRVNJdTBvUUszSmxFUXdNQWJJT1ZwdE9GN1VIWE1rV2VpdWJVdFZ6NzBTSnRBTmdUTF9yM0ZQbE0wUmNvN0V0T3JMOV9RY3ZuT3Y2XzNCWTB2cklMYWliUDdQSlBydw?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스가 인공지능(AI) 시대의 메모리 반도체 수요 확대에 대응하기 위해 네덜란드 반도체 장비기업 ASML에 9조 원이 넘는 규모의 생산장비를 발주한다. 첨단 메모리 제조시설에 필요한 핵심 설비를 선제적으로 확보하면서 중장기 생산 경쟁력 강화에 나서는 모습이다. 30일 로이터와 SK하이닉스의 미국 증권거래위원회 제출 공시를 종합하면 회사는 ASML로부터 65억 3,000만 유로 규모의 심자외선(DUV) 노광장비를 구매하기로 결정했다."
-    },
-    {
-     "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상",
-     "office": "MBC 뉴스",
-     "publishedAt": "2026-12-31T21:53:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
-     "lang": "ko",
-     "summary": "오늘 오후 5시쯤 경기 용인시 처인구 원삼면 SK하이닉스 반도체클러스터 건설 현장에서 40대 남성 작업자가 떨어지는 방화 셔터 상자에 머리를 맞아 다쳤습니다. 이 남성은 외주 업체. .."
+     "summary": "3줄 요약ㆍHBM으로 실적 반등 이끈 곽노정, AI 메모리 솔루션 기업으로 도약 추진ㆍ고객사 전담 조직 신설·해외 R&D 거점 확충으로 맞춤형 메모리 경쟁력…"
     }
    ]
   },
