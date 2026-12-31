@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T00:44:09+09:00",
+ "updatedAt": "2027-01-01T01:44:17+09:00",
  "count": 50,
  "stockCount": 10,
  "items": {
@@ -9,13 +9,6 @@
    "code": "LAES.O",
    "market": "US",
    "articles": [
-    {
-     "title": "Why is SEALSQ stock up 8.2% today?",
-     "office": "Traders Union",
-     "publishedAt": "2026-12-31T23:59:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTZMT0VqZmJrV01SdjhkdzAtb1c5T0RSbGVWYlVWbTQtcmZmbktpS3BNeDRqN1AtRV9CZ2JwV2Rsbmktazd0ZkVQaC1DVXJRTVpTU0VfVTE2N1Uxa0QyX3duNUN3Zmw5ME9hbHNRNzVBM1BUalhfeThjQmxZQ1p1WmY2VGxLeXAyWF9hT0FvYms?oc=5",
-     "lang": "en"
-    },
     {
      "title": "SEALSQ Announces Planned $150 Million 2027 Capital Allocation",
      "office": "The Globe and Mail",
@@ -43,6 +36,13 @@
      "publishedAt": "2026-12-31T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeWRlaVpYVE9VZkgxRm5YTTlNUHNQQTNDQXdTSlY5RWdKZlFTTVdrOHd1ekE3Wm1KQ2YyNE02bWlkVWFNUXJUWGwyeURxTENfVVdneDNQVFlwQ09sLWhGcVk1eXh2UXZZRXlTbTZaZl9pSGZYbk1GY3RGbDZVbTZjSy02SlA0OHAxOUg0ci0wXzZ2UzY0QlhfR1dWSXM3ZVlLaTRGczJMYWZNbUh0aHFqaU1sQmdfVW04dHBVTjBvaHk1VXkzRGpSTjdfOU9Iak0wU3NhX3VpY2VYYTdfREZoZEtNakx3bEFRdUt3aVFNWGVCV0tOMlEtTHVlMWJtazd5WU5ZY2F5LVoydy16aWV6SXlBMmxaMkV0bjF1ZkVn?oc=5",
      "lang": "en"
+    },
+    {
+     "title": "SEALSQ Corp (8OE.SG) Analyst insights, Price targets and Recommendations",
+     "office": "Yahoo Finance UK",
+     "publishedAt": "2026-12-30T17:05:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMmRWaHZxQ3JCMmNmSEZ1SjdSWUZNR3prMm85TGFBY3diYkFjQnpnUk1vOGRpd1BOZ2tHNUdjQ2Q2RVZJWG9tc0lhc2gycHdJOXdxYThNYzJDaDFZRGZxd3puY1Y3UnZkZ0hN?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -52,43 +52,43 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤스로픽, 하락…아모데이 \"AI 개발 속도 느려져도 보안에 집중\"",
+     "office": "마켓인",
+     "publishedAt": "2027-01-01T01:01:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SWmVfdU03eFlDUTNZYWNaUklKa3h6bTFwTkhoQW5Nc0k2b2IwT1RiaFB3empPUUNoRzcyUXh0QlIySDBLczBjQW1uSG51VHRkUU9UaUNhc3JMX0FudWtEY2E1TEtfZDB6XzJ6VEZEUnVBOWs?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "2026년 12월 31일 오전 11시 01분(미국 동부 표준시) 기준 나스닥 상승률 및 하락률 상위 종목",
+     "office": "로이터",
+     "publishedAt": "2027-01-01T01:01:06+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867428",
+     "lang": "ko",
+     "summary": "나스닥 100 최우수 선수들 변동률 Strategy Inc +4.6% Datadog Inc. +1.5% 다이아몬드백 에너지 주식회사 +0.7% PDD 홀딩스 주식회사 +0.5% 펩시코(PepsiCo, Inc.) +0.1% 성적이 가장 저조한 팀들 변동률 Anthropic, PBC -5.5% 메드라인 주식회사 -4.4% Shopify Inc. -3.0%..."
+    },
+    {
+     "title": "미국 증시 동향-암호화폐 관련주, 마이크로소프트, 앤트로픽",
+     "office": "로이터",
+     "publishedAt": "2027-01-01T00:59:36+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867426",
+     "lang": "ko",
+     "summary": "12월 31일 (로이터) - 목요일, 올해 마지막 거래일인 이날 월스트리트의 주요 지수들이 하락하며, AI와 무역 관련 불확실성 및 긴축적인 통화 정책이 특징이었던 격동의 한 해를 마무리했다. 또한 금리 상승도 주가에 부담을 주었다. 동부 표준시(EST) 오전 10시 30분 기준, 다우존스 산업평균지수는 0.69% 하락한 49,619.73을 기록했습니."
+    },
+    {
+     "title": "美 NSA “양자내성암호화 시급”⋯ 구글 이어 앤트로픽까지 해킹 시도",
+     "office": "국민일보",
+     "publishedAt": "2027-01-01T00:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54ejN5UDFtSlJJRDJXOGtfaC1nZ2FYcHZXWnY4YzNTTGtNanpSaGE5eDhNTXgxRHY3dXMzRm1abVAxNTJZcGVrU0ZLS1pPdnpzUnI3cHYyUUI?oc=5",
+     "lang": "ko",
+     "summary": "미국 국가안보국(NSA)이 신형 사이버 공격에 취약한 기존 암호체계를 폐기하고 양자내성암호(PQC) 전환을 서둘러야 한다고 거듭 촉구했다. 인공지능(AI)과 양자컴퓨터 등 신기술과 결합한 해킹이 전 세계적으로 확산하는 가운데 구글에 이어 앤트로픽도 외부 사이버…"
+    },
+    {
      "title": "[美특징주]앤트로픽 CEO “2027년 보안 최우선…AI 모델 개발 늦어져도 투자 확대”",
      "office": "이데일리",
      "publishedAt": "2026-12-31T21:10:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVIzcWxSeVY3bGVSTzdkQTJmeGhVRzhtS21ETDVqd2IzSXNUbzFheXoyT0JaSTRTS2o3X2s3d3BSRzFWSWtTNGlNcE1aNDRYRkRWaW1mQ0RvSXBnS0E5ak9ELUtGcWQtdWdzWm5qOTItQVJGQzlLMXdIX2N5MWJpaw?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI) 기업 앤스로픽(ANT)이 해킹 시도를 차단한 가운데 내년부터 보안 강화를 최우선 경영 과제로 삼겠다고 밝히며 31일(현지 시간) 프리마켓에서 소폭 상승 중이다. 현지 시간 이날 오전 7시 5분 기준 프리마켓에서 앤스로픽의 주가는 전일 대비 0.24%..."
-    },
-    {
-     "title": "앤트로픽, 사이버 침해 위협에 보안 강화…AI 개발 안전성 주목",
-     "office": "제민일보",
-     "publishedAt": "2026-12-31T20:06:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0tiS2d4MEhrYkFUbWdBRzVSRlVVM2JEMmhiWXpfdE5MSU55SmE3Qmo5T2tvMlJTLWt1S3lkbWRIM25SMHplREhsaTRoTTRBM2xqLWk1LTM1N1ZWMk9RVXB4NUtPQ2c?oc=5",
-     "lang": "ko",
-     "summary": "미국 인공지능 기업 앤트로픽이 내부 전산망을 겨냥한 사이버 공격을 차단하고 새해 정보보호 역량을 대폭 강화하기로 했다. 구글에 이어 주요 인공지능 개발기업이 잇따라 해킹 표적이 되면서 첨단 기술을 보호하기 위한 보안 투자가 글로벌 정보기술 산업의 핵심 과제로 떠오르고 있다. 30일 로이터는 관련 사정에 정통한 관계자의 설명을 인용해 앤트로픽이 외부 침입 시도를 발견하고 이를 저지했다고 보도했다."
-    },
-    {
-     "title": "앤트로픽부터 오픈AI까지…고액 연봉 내걸고 주민 설득 나선다",
-     "office": "디지털투데이",
-     "publishedAt": "2026-12-31T20:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55QTRPMVV2cHJfX1BoZnhocVJvbWNnZGEtNExJSTlVWWtmRlB1T3piYjFlVGxNTG15Nmg4LTBaeGh2bjRSNzJ4UmRjYnQ0N1dMNFZnZDRzcEhxSlA4N2lDTXZicFJQTzI4VHNUUDgtdVA0ZUk?oc=5",
-     "lang": "ko",
-     "summary": "글로벌 빅테크 기업들이 AI 데이터센터 건설을 둘러싼 지역사회의 반발을 해소하기 위해 고액 연봉을 내걸고 전문 인력 확보에 나섰다. 전력과 용수 확보뿐 아니라 지역 주민과의 관계 역시 데이터센터 사업의 주요 변수로 떠오르고 있다. 30일(이하 현지시간) IT 매체 테크레이더에 따르면 앤트로픽, 오픈AI, 구글, 메타, 마이크로소프트(MS), 아마존 등은 최근 데이터센터 관련 지역사회 협력 담당자(Community Engagement Manager) 채용에 나섰다."
-    },
-    {
-     "title": "앤트로픽, 스페이스X의 클로드 사용 감사권 확보…뉴욕타임스 보도",
-     "office": "AI 매터스",
-     "publishedAt": "2026-12-31T19:36:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01bnE0WXRfTnRneUxuUi12M0VzZWttVk5SbWRtSU91LW9WVm16MkwtWUJYZEpOLU9ObmV1UGtqbTk3anBHNkhneEY2bWx4TG1OTEdIXw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "해킹에 뚫린 구글, 막아낸 앤트로픽…망 분리·통제가 운명 갈라",
-     "office": "서울경제",
-     "publishedAt": "2026-12-31T17:39:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjU2wyTkIyc2kydDhrZElpU24zQU5YQ0VXMW54a3p1bDZsRl84ZVZhVGpyLWgwRnRxWmRMaDZ2U21wdm1DSXJuRGFaTTh5SFhmdGfSAVNBVV95cUxQTXhvOHpTcE05TDBWOV9qNEE4ejRpT2VVaGZIZVVwZFFtVnFCcWNpUFlfeVlGU1NrRFdVU1VXenE5d29WTS1yYUltSGlKTXVfM3F6aw?oc=5",
-     "lang": "ko",
-     "summary": "구글이 사이버 공격으로 지난달 정식 출시된 인공지능(AI) 모델 ‘제미나이4 하이드로젠’과 ‘제미나이4 카본’의 코드를 탈취당했다고 공개한 가운데 앤트로픽도 최근 해킹 공격을 받았으나 이를 막아낸 것으로 나타났다. 로이터통신은 30일(현지 시간) 사안에 정통한…"
     }
    ]
   },
@@ -97,14 +97,6 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
-    {
-     "title": "M7 샀는데 왜 마이너스예요…2027년 내 종목의 운명은?｜Global Money Club",
-     "office": "중앙일보",
-     "publishedAt": "2027-01-01T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdGcyREZvSEhyT3dnUWx4ek9lTHQzXy1yYmJSQ1A0aVdQOFVCMkxGamZ5MWJXVktWdWFoRDhVc281c0lScHM1QVctRlVYVkNIcVpfamhoOHJCRms?oc=5",
-     "lang": "ko",
-     "summary": "미장러라면 7개 중 하나쯤은 들고 있다는 M7. 2026년 주가 상승률 1등은 애플, 꼴찌는 엔비디아였습니다. 그런데 월가의 이익 전망이 얼."
-    },
     {
      "title": "US: 연간 하락세를 기록할 가능성이 높은 ‘위대한 7종’ 주식",
      "office": "로이터",
@@ -128,10 +120,18 @@
      "lang": "ko"
     },
     {
-     "title": "황 옌시우 스캔들로 주가가 폭락하며 엔비디아, 2026년 말 주가가 10월 최고점 대비 약 44% 하락할 전망",
-     "office": "로이터",
-     "publishedAt": "2026-12-31T21:25:18+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867173",
+     "title": "[2026년 M7 결산] ‘황’ 당한 엔비디아 몸값, 브로드컴만큼만 쳐준다면?｜Global Money Club",
+     "office": "중앙일보",
+     "publishedAt": "2026-12-31T21:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
+     "lang": "ko",
+     "summary": "시가총액 6조 달러 돌파를 눈앞에 뒀다가 난데없는 젠슨 황 스캔들에 주가가 반 토막 가까이 난 기업. [M7 결산] 마지막 주인공은 엔비디아. .."
+    },
+    {
+     "title": "Hyperscale Data 고객사, 미시간 데이터센터에 엔비디아 B300 서버 설치",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2026-12-31T20:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUExOWFhxSUR5WS1SMTQ1YVB6UENBUUF0OXpXUWVfMTVCNlo1YjdZRFVoQ0VnbGFtRTVVLXdaVUc2LVlNemcweFVsNUVyY200eDhMVjQ2Mjcwa2FMZnAzRGwyaU4xd1RtTnpWb2I5LTg?oc=5",
      "lang": "ko"
     }
    ]
@@ -141,6 +141,13 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "예상 밖 종목, 2026 최대 랠리",
+     "office": "BeInCrypto",
+     "publishedAt": "2026-12-31T23:52:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZSWo3LVdqN2d4dFRvLTVsdk14SFNNMWg2THpMeGs2aGVvRGRrWXNrSVh2RVdsVUVTTms4d042UkdfQWU0RUJKQ2x1UlFHOWdIanM3N045bjIyTExGRFM5QUNoMm4yUmFkNTRz?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "해킹 사건 급증 속 2026년 사이버보안주 강세",
      "office": "로이터",
@@ -164,13 +171,6 @@
      "summary": "미국 바이오기업 모더나가 메신저 리보핵산(mRNA) 기술을 기반으로 항암 치료제 시장에서 새로운 성장동력 확보에 나서고 있다. 코로나19 백신에 집중됐던 사업 구조에서 벗어나 개인 맞춤형 암 치료 분야로 연구개발 영역을 확대하는 전략이다. 모더나가 개발하는 맞춤형 항암 백신은 환자의 종양에서 발견되는 유전적 특성을 분석하고 이를 바탕으로 면역반응을 유도하는 방식이다."
     },
     {
-     "title": "모더나, 암 백신 개발 추진으로 4년 만의 부진을 떨쳐내고 상장 이후 최고의 실적을 기록",
-     "office": "로이터",
-     "publishedAt": "2026-12-31T20:19:44+09:00",
-     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867118",
-     "lang": "ko"
-    },
-    {
      "title": "“대중 위한 백신도 국익”…미 백신기업 모더나, 약 1조 7000억 원 지급 피했다",
      "office": "글로벌이코노믹",
      "publishedAt": "2026-12-31T10:44:51+09:00",
@@ -185,6 +185,14 @@
    "code": "005930",
    "market": "KR",
    "articles": [
+    {
+     "title": "인간 대신 어디까지 할 수 있니? 한·중·미 휴머노이드, CES 격돌",
+     "office": "국민일보",
+     "publishedAt": "2027-01-01T01:26:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/005/0001894692",
+     "lang": "ko",
+     "summary": "유리 전구를 깨뜨리지 않을 만큼의 힘으로 쥐고 손가락을 움직여 소켓에 돌려 끼운다. 사람에게는 어렵지 않은 일이지만 로봇에게는 정교한 힘 조절과 고도의 손가락 관절 제어 기술이 필요한 고난도 작업이다. 삼성전자는 세계 최대 가전."
+    },
     {
      "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
      "office": "동아일보",
@@ -215,14 +223,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
      "lang": "ko",
      "summary": "삼성전자가 2027년 새해를 맞아 대규모 할인 행사에 나섭니다. 2027 삼성전자 세일 페스타, 일명 삼세페가 1월 1일부터 시작되는데요. 이번 행사에서 가장 주목할 부분은 기존 가전제품과 IT 제품뿐만 아니라 갤럭시 스마트폰까지 다품목 구매 혜택 대상에 포함됐다는…"
-    },
-    {
-     "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
-     "office": "금강일보",
-     "publishedAt": "2026-12-31T22:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZeDMxQUZKa0R5ZWR2MHB1YVVMOHNlMTR1Ri1FTjRwVlVZRHFZQXdEYnV5a1d2NDN2SXFLb01JdnVJamdkLUp0TjJCck9CZWtFNGcySkhYamFrMkhzall0c0U1NDIxd0daOHc?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 새해를 맞아 스마트폰부터 생활가전까지 다양한 제품을 대상으로 대규모 할인 행사에 나선다. 삼성전자는 오는 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 '2027 삼성전자 세일 페스타(삼세페)'를 진행한다고 지난 28일 밝혔다. 7회째를 맞는 이번 행사는 기존 가전과 IT 제품에 스마트폰을 추가해 대상 품목을 23개로 확대했다."
     }
    ]
   },
@@ -231,6 +231,14 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "“SK하이닉스 용인 공사장에서 5개월 일하고 3000만원 받아”",
+     "office": "미주중앙일보",
+     "publishedAt": "2027-01-01T01:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1N3RoeGNkdl93MGNFY3NMWUoyVVhKODBsRWtmS2dhUkdlWnN4SEFkblFiUkh0X0lwQUxqRDFTYTFiUjJnRUJSeDVjbE12UExYdnpXemt3NTNzOE9aWjNOWndR?oc=5",
+     "lang": "ko",
+     "summary": "SK하이닉스 용인 공사 현장에서 5개월간 일한 근로자가 3000만원넘는 급여를 받았다고 인증해 화제가 되고 있다. 지난 26일 올라온 유튜브 영상에서 A씨는 지난 8월부터 용인 SK하이닉스 공사 현장에서 근무한 후기. .."
+    },
     {
      "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
      "office": "동아일보",
@@ -262,14 +270,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVW80SG5lMHBXSV9Vbm1OSHI5RTQzYktqdkxkd3YxUnpiTXNEN3RENllLV1ZUMmlZaFNNdjZMT3VNcVJOeGlTd3d3c0t3ZEV2eDd2bFFoNmRzbzBTZGYxbEs1UnRVa2M?oc=5",
      "lang": "ko",
      "summary": "SK하이닉스가 인공지능(AI) 시대의 메모리 반도체 수요 확대에 대응하기 위해 네덜란드 반도체 장비기업 ASML에 9조 원이 넘는 규모의 생산장비를 발주한다. 첨단 메모리 제조시설에 필요한 핵심 설비를 선제적으로 확보하면서 중장기 생산 경쟁력 강화에 나서는 모습이다. 30일 로이터와 SK하이닉스의 미국 증권거래위원회 제출 공시를 종합하면 회사는 ASML로부터 65억 3,000만 유로 규모의 심자외선(DUV) 노광장비를 구매하기로 결정했다."
-    },
-    {
-     "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상",
-     "office": "MBC 뉴스",
-     "publishedAt": "2026-12-31T21:53:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
-     "lang": "ko",
-     "summary": "오늘 오후 5시쯤 경기 용인시 처인구 원삼면 SK하이닉스 반도체클러스터 건설 현장에서 40대 남성 작업자가 떨어지는 방화 셔터 상자에 머리를 맞아 다쳤습니다. 이 남성은 외주 업체. .."
     }
    ]
   },
@@ -344,7 +344,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
@@ -356,11 +356,12 @@
      "lang": "ko"
     },
     {
-     "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
-     "office": "ThinkPool",
-     "publishedAt": "2026-12-30T23:11:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zQ3ByMzJhNG9haEdjcnhRcW8zMU5tb1Y4cldib2hsTUgzQm4zUGpCeFdSZzE3MXVzM1E0MDZ4ck02ZzBPMzEzeTNzT0plUlk0RjdHWlZ0VzR5LXZldHg5dVRTbGlzVWJP?oc=5",
-     "lang": "ko"
+     "title": "댓글 : [마감영상] 1/4(월) 관심종목 13선 — 엔키화이트햇 5일선 지지",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2026-12-30T18:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnFicnk4ZEowSk40dlAxRjBIT2F3OGFCeWR2ekpIRDdjc0dGRVpOVGdRa054czlIeDVqRm1RdVVtWnhsWnN3MFVfN0RhREpmRm5yV3dLZGxyQlhmdGFURFhUZlRPNFBRQk1XcnhQNl9BTmYzZlU5UEQ5ZVpQa3VMOVhjTWJsZ3l5UDhqTEZQZw?oc=5",
+     "lang": "ko",
+     "summary": "1/4(월) 관심종목 영상 12/30(수) 장 마감 후 정리한 관심종목 브리핑입니다. 13개 종목을 차트와 수급 근거로 같이 짚었습니다. ⏱ 챕터 0:00 시작 05:58 엔키화이트햇 — 5일선 지지·거래대금 유지 확인 07:55 데스틴파워 — 13,100원 돌파…"
     }
    ]
   },
@@ -379,9 +380,9 @@
     },
     {
      "title": "엔비디아, 삼성전기 AI 기판 증설에 9조 원… 세종·부산 투자 추진",
-     "office": "한국IT산업뉴스",
+     "office": "한국공공정책신문",
      "publishedAt": "2026-12-31T17:43:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zLVJEejh3UHFjU0MtSGFyd25HNEFKVGtRMVBxcmZpY2pYSjM5WHZIRnNtVDVDNkRWRXMzVlpWZ1psUmZZNmw0cjNxNFZjZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hcjB6aUhLTjJESUtNRmpaaXhhYU5lTTZnOFZzT1FKMUFaSmZZeFh6Rk5FQmJ5Tk9QQzlMRUE2dE1Uekt6?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
     },
@@ -414,20 +415,20 @@
    "market": "KR",
    "articles": [
     {
-     "title": "셀트리온,\"스테키마 자동주사제 식약처 허가\"",
-     "office": "증권일보",
-     "publishedAt": "2026-12-31T19:35:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZlpQbnRuNWhnUk9FaVJyUVpPZzB5MHBQbEFicE1hWFIwVklqV3JCalV2R2NKVWhnNlM0YXF0NFRDU1kwNWFrMDVXV0R4OEx3QmZzY1RHRUdwUUxsZ1NmaQ?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 '스테키마(STEQEYMA·성분명 우스테키누맙)'의 오토인젝터(AI·자동주사제) 제형에 대한 국내 품목허가를 획득했다. 31일 업계에 따르면 이번에 허가받은 제품은 90mg 용량의 '스테키마펜주'다. 판상 건선, 건선성 관절염, 크론병, 궤양성 대장염 등 오리지널 의약품의 주요 적응증을 확보했다."
-    },
-    {
      "title": "셀트리온 '스테키마' 오토인젝터 국내 식약처 허가",
      "office": "이슈밸리",
      "publishedAt": "2026-12-31T19:20:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teHpxRk9JZjREclZpY19DclE2V2hJTnZxWUVwUU1VM3lMVDFaSDh1eW1OY1N4TllRcGJ4REFSdE9wZmFId09EblhBcXJ5RG8wTUxPRHBxRTloT3BfaHpBNW9HaktrTW9aOVBXRmx3?oc=5",
      "lang": "ko",
      "summary": "셀트리온의 자가면역질환 치료제 '스테키마' 오토인젝터(자동주사제) 제형이 국내 품목허가를 받았다. 셀트리온은 식품의약품안전처로부터 '스테키마'(성분명 우스테키누맙)의 자동주사제 제형인 '스테키마펜주' 90mg에 대한 국내 품목허가를 획득했다고 31일 밝혔다. 스테키마는 자가면역질환 치료제 '스텔라라'의 바이오시밀러다."
+    },
+    {
+     "title": "셀트리온,\"스테키마 자동주사제 식약처 허가\"",
+     "office": "증권일보",
+     "publishedAt": "2026-12-31T17:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZlpQbnRuNWhnUk9FaVJyUVpPZzB5MHBQbEFicE1hWFIwVklqV3JCalV2R2NKVWhnNlM0YXF0NFRDU1kwNWFrMDVXV0R4OEx3QmZzY1RHRUdwUUxsZ1NmaQ?oc=5",
+     "lang": "ko",
+     "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 '스테키마(STEQEYMA·성분명 우스테키누맙)'의 오토인젝터(AI·자동주사제) 제형에 대한 국내 품목허가를 획득했다. 31일 업계에 따르면 이번에 허가받은 제품은 90mg 용량의 '스테키마펜주'다. 판상 건선, 건선성 관절염, 크론병, 궤양성 대장염 등 오리지널 의약품의 주요 적응증을 확보했다."
     },
     {
      "title": "셀트리온, 자가면역질환 치료제 ‘스테키마’ 자동주사제 국내 허가",
