@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T01:42:30+09:00",
- "count": 51,
+ "updatedAt": "2027-01-02T02:42:40+09:00",
+ "count": 50,
  "stockCount": 12,
  "items": {
   "LAES.O": {
@@ -9,13 +9,6 @@
    "code": "LAES.O",
    "market": "US",
    "articles": [
-    {
-     "title": "Cboe data suggests bullish flow in Sealsq with shares up 4.4%",
-     "office": "TipRanks",
-     "publishedAt": "2027-01-01T07:00:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmE1OFdRd1pfU3ZDWXBqMURGOWhTQVFtb1dreng4a1JQMGhWZC01V1lzMFFpUW9Nd2oxTEtQaHFWTkV1Y3Z2MTNSbWFqbkVkQS1TYlRzWEttUFE2WXB3aVVwaUtBRVFWLWRXeFBlQ2R4QVhaNk53VnFVV0FLX0xJQllacEw3TllfUEowZExzWFQ1M2J6SjB3NDdfWFozUnNuNEthM2cteXV0aUFkVTM0?oc=5",
-     "lang": "en"
-    },
     {
      "title": "Why is SEALSQ stock up 8.2% today?",
      "office": "Traders Union",
@@ -146,6 +139,13 @@
    "market": "US",
    "articles": [
     {
+     "title": "2026년 S&P 500 최고 상승 종목은 모더나, 최대 하락 종목은 Fair Isaac",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2027-01-02T01:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4RmJZWWxZTjJodmZHS2o3T3k4Zm11X0x6ZThVVkpqTWVjd01EWXV1N0RFY25velhxSzluWG90ZWw5bnFmUWRSTk93LVpjSlZMY2c3M1RMZzVYZFhGaFRaOFFzYXE4WWdBcDRRVDF0NUc?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "모더나, 항소심 승소…최대 13억달러 추가금은 항소 확정 뒤",
      "office": "토큰포스트",
      "publishedAt": "2027-01-01T16:57:12+09:00",
@@ -175,13 +175,6 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkNROXVaZmVOUGFla1VTQVU4OXh0TXctaWktUE55c2NTVW1aYmlYcEVXZE1ZT1JIUFF2THM5Q0RiNUVJUlFIRXRycWU5TDZzeUJBVjlEVlg5ZURkem1fcXE2NHItdnA0Rmp0cmVXWTFDa3YtTWR2X3luVEZNY0JZc2pNczU?oc=5",
      "lang": "ko",
      "summary": "미국의 대표적인 코로나 백신 기업 모더나가 미국 항소법원 판결로 코로나19 백신 특허 분쟁에서 13억 달러(약 1조 7349억 원)의 조건부 추가 지급 의무를 덜게 됐다. 로이터통신은 12월 29일(현지시각) 미 연방순회항소법원 3인 재판부가 아부투스 바이오파마와 제네반트 사이언스의…"
-    },
-    {
-     "title": "코로나 뒤 휘청이던 모더나…암 백신으로 주가 700% 껑충",
-     "office": "한국경제",
-     "publishedAt": "2026-12-31T08:14:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12QndpenA3b1VqU1ZBZnUyaGlEbkdnbFRGeGJpQWtKMHVlMlJWLWRSbURwR2xDVTZqRUdaekhpeWtFUEdLRHBSN2xWandjZHh3ay0zSzVmUlg1dw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -204,7 +197,7 @@
      "publishedAt": "2027-01-02T00:20:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbEMyd0doY2pSb0JGYXpUWFRTSFBNUXY0Ylp5cXNzOHVMSnZoMll3TEM5Y0pGZnZGd2NYem1KSVJIQ0o0Ty1Od0NDV2MwZ0MwYWFLeDgzWWVubjFwal9kZXJFdjhrdms2azFRQS1B?oc=5",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스 등 국내 상장기업의 배당 확대에 대한 관심이 높아지는 가운데 올해부터 배당소득에 대한 세금 부담을 줄일 수 있는 새로운 제도가 도입된다.…"
+     "summary": "삼성전자와 SK하이닉스 등 국내 상장기업의 배당 확대에 대한 관심이 높아지는 가운데 올해부터 배당소득에 대한 세금 부담을 줄일 수 있는 새로운 제도가 도입된다. …"
     },
     {
      "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
@@ -270,12 +263,12 @@
      "summary": "(유교신문) 박주영 기자 = 올해 하반기 고대역폭메모리(HBM) 생산을 앞둔 SK하이닉스 용인반도체클러스터에 새해 첫날부터 남한강 물이 공급되기 시작했다. 용인특례시(시장 이상일)는 1일 처인구 원삼면에 조성 중인 용인반도체클러스터 일반산업단지의 반도체 생산시설(팹·FAB) 1·2기에 필요한 공업용수 공급시설을 본격 가동했다고 밝혔다. 이번에 가동한…"
     },
     {
-     "title": "최태원 SK회장 ‘AI 플라이휠’로 반도체·에너지·서비스 묶어 ‘선순환 성장 엔진’ 만든다",
-     "office": "이코노미트리뷴",
-     "publishedAt": "2027-01-01T21:31:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1aGF4MWFTVjY0X1hSQTBWTHVYdHpMUzZsdUo3bmp6ZE1SMy1yYUMtNW5kd1dyVFJZNDQzVVFVNHFuNkNGLUYzRTJMLVFSN3lSaTBSeGx5WGFRVzhSUDk5YWptQTJ5SDN6RmJicWlKeFQwMnI4dVE0?oc=5",
+     "title": "새해 삼성닉스 반등 온다?…물린 개미들 주목할 분석 나왔다",
+     "office": "경기일보",
+     "publishedAt": "2027-01-01T18:57:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yVVc3TnljNk5yZEpKNUg5bXdrdEE1R1RDWFhQOFhlQW41VmxWc2lXdzNPZE5TUjZmeWFRS2E5SWlQYjlla3k1MTlkZDk3RTJjM3k0YktCYTUtUlU?oc=5",
      "lang": "ko",
-     "summary": "최태원(66) SK그룹 회장이 2027년 경영 화두로 ‘AI(인공지능) 플라이휠(AI Flywheel)’ 카드를 꺼내 그…"
+     "summary": "삼성전자와 SK하이닉스의 12개월 예상 주가수익비율(PER)이 2배대까지 낮아진 가운데 두 종목의 주가 반등 가능성에 관심이 쏠리고 있다. 아시아경제에 따르면 하나증권이 지난 2007년부터 2026년까지 20년간 1월 증시 흐름을 살펴본 결과, PER과…"
     }
    ]
   },
