@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T05:43:12+09:00",
+ "updatedAt": "2027-01-02T06:12:33+09:00",
  "count": 49,
  "stockCount": 12,
  "items": {
@@ -38,6 +38,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 클로드 이용자 정보 외부 업체에 공유…2년 반 만에 사과",
+     "office": "블루밍비트",
+     "publishedAt": "2027-01-02T06:00:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHeWtoTWVpMVdDUklpT1czNk81MGxKeVNIRTFnY1Nod28yZkp6OWRwTXdTZDk4M3dlVldjck1JdHNLcmZmVG0xdW5EMmpoMldr?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 기업 앤트로픽(Anthropic)이 자사 AI 서비스 클로드(Claude) 이용자들의 일부 개인정보를 외부 업체에 공유한 사실을 공개하고 사과했다. 1일(현지시간) 경제 속보 계정 월터 블룸버그에 따르면 앤트로픽은 사기 방지 솔루션 업체…"
+    },
+    {
      "title": "구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나",
      "office": "헬로티",
      "publishedAt": "2027-01-02T00:00:00+09:00",
@@ -68,14 +76,6 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wb0JHZk5ZLVc0cmFVLTN2X1FMdVpNM3Nmb2JJdjZqc1RlV2xWaUF0VWhZWndhbjNqa05CM2JFem13QXE0LXNjM0U2RjJZcDJLaVNrRnhB?oc=5",
      "lang": "ko",
      "summary": "머스크, 테슬라가 앤트로픽과 장기 사용 계약을 맺었다고 12월 30일 공개,‘오염 데이터’ 분쟁 뒤 접근 복구, 금액·기간은…"
-    },
-    {
-     "title": "앤트로픽이 미래생명연구소의 AI 안전성 평가에서 1위를 하며 받은 등급은 무엇일까요?",
-     "office": "스브스프리미엄",
-     "publishedAt": "2027-01-01T20:49:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WTJma3EySUxoeTJFX1lVMklmWG1fWmNxS0VPbWI0UUZlM0lnOUVMY1BnSm9ZWkVPRnBka3BldVJjZFhnZUlEQk91NEFtTk4wYUNMcDlsa1I2ZXRfdUpXb1djbkN3U3FRclc4ZG9B?oc=5",
-     "lang": "ko",
-     "summary": "보기: B+등급 / C등급 / D-등급 / A등급. 관련 기사: AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다'"
     }
    ]
   },
@@ -84,6 +84,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
+     "office": "매일경제 마켓",
+     "publishedAt": "2027-01-02T06:04:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lbTh4NWYtbEFVZWR5cTRfeFdwSktpcmYyMEszczh6YWRjZkFjRVAxNTd6aUdLN1VYZlFCVW1QRVVFRWpPVEhSWTNYTDhpM3c4S1E?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[세상을 바꾼 기업들 ②] 엔비디아, 게임용 반도체 기업은 어떻게 AI 시대의 지배자가 되었나?",
      "office": "강릉뉴스",
@@ -114,14 +121,6 @@
      "publishedAt": "2027-01-01T17:24:23+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GZDlWTlNFQmdUcVdVUTNadGl4Si1naWxPbnhKTy1HZUpQaFRBakIzdDFVc01kWThDM2xGRnhnT3FsYTU3Z1lkSC04VnMzbk82UjB0aURpbGFHQQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
-     "office": "이데일리",
-     "publishedAt": "2027-01-01T16:06:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVRQQWFiTDRKTGtUWWtDblpJT3BuMGlsSV85NGVNTmdQX1BOX256cVU3VHVQWUROSkdRLVYxdFVIbXFtaGtxbXF2d3VJM2NPbW5QbTFMaEVpT3BsZFlmN1FwWi02V0gtcG1SUzRsb1dMekw0N0pGckNkSnpzOEhqaw?oc=5",
-     "lang": "ko",
-     "summary": "엔비디아 주가가 지난해 30% 가까이 하락해 2022년 이후 최악의 연간 수익률을 기록했음에도 월가에서는 올해 반등을 기대하는 시각이 우세한 것으로 나타났다. 엔비디아 담당 애널리스트 72명 중 56명(78%)이 '매수' 의견을 유지했다. (사진=로이터 연합뉴스)1..."
     }
    ]
   },
@@ -176,20 +175,36 @@
    "market": "KR",
    "articles": [
     {
-     "title": "고점 찍고 반토막 난 ‘삼전닉스’…20년간 1월엔 ’싼 주식’이 앞섰...",
-     "office": "세계일보",
-     "publishedAt": "2027-01-02T05:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004187557",
+     "title": "외국기업 최초로 美 안보 규제 넘은 레인보우로보틱스… 휴머노이드 ...",
+     "office": "조선비즈",
+     "publishedAt": "2027-01-02T06:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/366/0001215280",
      "lang": "ko",
-     "summary": "삼전 51%·하닉 61%대 하락…예상 PER 2배대 1월엔 저평가주 우세…코스피 20년 중 11번 상승 8일 삼성전자 잠정실적…전망치 보름 새 5조원 하향 지난해 6월 종가 기준 36만2500원까지 올랐던 삼성전자 주가가 17만6100원으로 한 해를 마쳤다. 같은. .."
+     "summary": "로봇업계, 북미 시장 확대 기대감 ↑ 삼성전자의 자회사인 레인보우로보틱스가 글로벌 휴머노이드 기업 중 처음으로 미국의 외국산 로봇에 대한 안보 규제 문턱을 넘었다. 미국은 지난해 7월부터 해외에서 생산된 첨단 로봇에 대한 규제를 강화하고. .."
     },
     {
-     "title": "[CES 2027 프리뷰①] 춤추던 휴머노이드, 이제는 일한다…K로봇, 美·中...",
-     "office": "뉴시스",
-     "publishedAt": "2027-01-02T05:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014419829",
+     "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+     "office": "이투데이",
+     "publishedAt": "2027-01-02T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
      "lang": "ko",
-     "summary": "인간의 움직임을 모방하는 수준을 넘어 실제 노동을 대신할 수 있는 휴머노이드 로봇이 세계 최대 IT·가전 전시회 'CES 2027'에 대거 등장한다. 미국과 중국 기업들이 휴머노이드 개발과 상용화에 속도를 내는 가운데 삼성전자와 LG전자, 현대차그룹 등. .."
+     "summary": "▲주간증시전망. (사진=AI 생성)새해 첫 거래를 앞둔 국내 증시는 삼성전자의 4분기 잠정실적과 세계 최대 정보기술(IT)·가전 전시회 CES 2027을 중. .."
+    },
+    {
+     "title": "[리더십] '기술통' 황상준, 전영현 바통 이어받다…삼성전자 메모리 패러다임 전환",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2027-01-02T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wSlpZNDdhRVBObGNpQ3NtQ1lzYkprNDgxTWswQnEzQkxhdVQ3cFJLZGNFMFNkb19CRER1S0pIdzNXMjU5bTU3bE9SR0MwX0FrbTlLLXFEQlR5Z0hEdlQwbzV3TV9XQ08yRmRBTHZDQ1BJeHpO?oc=5",
+     "lang": "ko",
+     "summary": "1996년 메모리사업부 D램설계팀으로 입사해 설계와 상품기획, 마케팅을 두루 거친 '기술통' 황상준 삼성전자 메모리사업부장 사장이 전영현 부회장의 바통을…"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②]",
+     "office": "뉴시스",
+     "publishedAt": "2027-01-02T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN1Zia1B2X1pnUW9Lbjd0T2phd0Z6cFFzNlhHUmR6aHBFN3UwUDJWUzhIMzd3QThOdFRydF9zaXU2RENjN0QzZ2F5M0t6eFJkOGY3bXRocHhaSlBBZXJLV9IBeEFVX3lxTE1LTmFHdE5GSzVaLWxsRTVOS2hkampJMHZKQnpjYlUzSkxCX21udDB6a2o1bW1DdHpnV2tsd0V4cWNlZGVVTTZxSlR6RzZzcmpRZWdZVnJxSFJ0RWxkb3pRV3NqNHdPcUFPdjk4OWVqTE51YmZfMVNXVQ?oc=5",
+     "lang": "ko",
+     "summary": "CES 행사장 별도 공간서 고객과 비즈니스 미팅 HBM 등 차세대 메모리 협력 논의할 듯 젠슨 황 등 빅테크 수장과 회동 여부도…"
     },
     {
      "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까",
@@ -198,22 +213,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVTVnd1VSSDBuVFRxTjdhVzlFN0Y4Um1JblE1Wmw3VkhtV3loUUtzZFFQMk4zX0s4djNRbmVmdVNvdHVoQks1RXdhY01DR3ZEUndZcG02WWV4VkNncVNxdWdIZU52Ti1lUkw4dGZn?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI) 산업을 둘러싼 거품 논란에도 글로벌 기술기업들의 대규모 투자가 올해 더욱 확대될 것이라는 전망이 나왔다. 주요 AI 관련 기업의 자본지출…"
-    },
-    {
-     "title": "[경제 PICK] 삼성전자 배당금 받아도 세금 0원?…새해 달라진 절세계좌, 누가 혜택 받나",
-     "office": "데일리25",
-     "publishedAt": "2027-01-02T00:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbEMyd0doY2pSb0JGYXpUWFRTSFBNUXY0Ylp5cXNzOHVMSnZoMll3TEM5Y0pGZnZGd2NYem1KSVJIQ0o0Ty1Od0NDV2MwZ0MwYWFLeDgzWWVubjFwal9kZXJFdjhrdms2azFRQS1B?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스 등 국내 상장기업의 배당 확대에 대한 관심이 높아지는 가운데 올해부터 배당소득에 대한 세금 부담을 줄일 수 있는 새로운 제도가 도입된다. …"
-    },
-    {
-     "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
-     "office": "더구루",
-     "publishedAt": "2027-01-02T00:00:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5",
-     "lang": "ko",
-     "summary": "국내외 증권사들이 올해 코스피 전망치를 잇따라 하향 조정하고 있다. 외국인 매수세가 부진한 상황에서 삼성전자와 SK하이닉스의 주주환원이 상반기 6000선 회복을 이끌 것이라는 분석이 나온다. 2일 금융권에 따르면 현대차증권은 지난달 28일 '눈높이는 낮춰도, 방향성은 그대로' 보고서를 통해 올해 말 코스피 목표치를 기존…"
     }
    ]
   },
@@ -222,6 +221,22 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "SK하이닉스, 12단 대신 8단 32GB HBM4E 먼저 양산…고객 요구가 순서 바꿨다",
+     "office": "위키트리",
+     "publishedAt": "2027-01-02T06:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWU19IWEhoUTJ0Mlg4NDB6UFBWYjI5Si1fd05ZWXAwcHI4Y25TQ1pSelJRRkljQXoxZTBBOEZvQXpZM1dsbnhYa2FtSFRGcTNhUExSUG5n?oc=5",
+     "lang": "ko",
+     "summary": "SK하이닉스, HBM4E 초기 양산 8단 32GB 중심으로,2027년 4회 분할 100억 달러 AI 투자 기구 배정, 구조는…"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업...",
+     "office": "뉴시스",
+     "publishedAt": "2027-01-02T06:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014419852",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스가 세계 최대 IT·가전 전시회 'CES 2027'에서 차세대 메모리 기술력을 내세우며 글로벌 빅테크 고객사 확보 경쟁에 나선다. 엔비디아 등 반도체 분야의 빅테크들이 이번 CES를 찾으면서 양사 경영진은 빅테크 관계자들을. .."
+    },
     {
      "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까",
      "office": "데일리25",
@@ -245,21 +260,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yVVc3TnljNk5yZEpKNUg5bXdrdEE1R1RDWFhQOFhlQW41VmxWc2lXdzNPZE5TUjZmeWFRS2E5SWlQYjlla3k1MTlkZDk3RTJjM3k0YktCYTUtUlU?oc=5",
      "lang": "ko",
      "summary": "삼성전자와 SK하이닉스의 12개월 예상 주가수익비율(PER)이 2배대까지 낮아진 가운데 두 종목의 주가 반등 가능성에 관심이 쏠리고 있다. 아시아경제에 따르면 하나증권이 지난 2007년부터 2026년까지 20년간 1월 증시 흐름을 살펴본 결과, PER과…"
-    },
-    {
-     "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T17:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QY21rQ2pMS2RFeXB1NElSM191Y0d2dzIwSzIxUFhCSTQxa0NDclpNNlctRFlpbmdHWlc2cjVDUE5CdnRhaDJiNjIxSzhBaUlSOVo4amRBWXdjdw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "SK하이닉스 용인 반도체클러스터, 공업용수 공급 본격화…10월 HBM 수출 전망",
-     "office": "폴리타임즈",
-     "publishedAt": "2027-01-01T16:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZlYwbUpURUFnMjl1ZkpDbTJaNmVLM2VNNzdqR1hvNkJsaHRyV3lLMXA2OWhLLVA1SXJPVGhqbzk2UVRtTU5pdDlPVFpxX0NkVGE0ZWtjTkswSzFvYU9ZSTJFMzB6QzBkaTBEWA?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스가 용인특례시 처인구 원삼면에 조성 중인 용인반도체클러스터 일반산업단지의 1단계 공업용수 공급시설이 본격 가동에 들어갔다. 용인특례시는 1일 해당…"
     }
    ]
   },
@@ -336,6 +336,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "삼성전기·삼성생명·셀트리온, 코스피 시총 톱10 진입",
+     "office": "재경일보",
+     "publishedAt": "2027-01-02T05:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nYmVKWVBiWWJnM211OXNEc0NPTy1zalFpZm5LOFdxS3dqajJOeEoxREVYdThhOU9VSGhYcDEyMXRlaEJCVnlkcnRUdw?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아, 삼성전기 9조 투자 보도…반도체 수출 258.5%",
      "office": "토큰포스트",
      "publishedAt": "2027-01-01T21:05:06+09:00",
@@ -363,14 +370,6 @@
      "publishedAt": "2027-01-01T10:21:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ja2UxWGhad3FFZVBjeDF6cHplb1lzNjlMZFBvalcyWGZhMk1XMmNOaEZjVFZHemp4eV9PcV84VGNsMnZQeHVwOEcwSQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "삼성전자 전기레인지 화재 소송 29건… 1월 28일 마이애미서 MDL 3210 통합심리 청문회",
-     "office": "뉴스클레임",
-     "publishedAt": "2027-01-01T08:59:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90dnlOVkFjZEZYVkhwZFFQMlhuVk90MmxPYlc1eENoVDhvb3JVdWhoR1Qwc2hfNjgtM1o1RzIwRnRabmpjdFJsNTlNZU01SnU4OU85bEl6MUhtRGNGbFIxNWVYaFpwVGxwdlIycDEtZ27SAXRBVV95cUxQMFVwNkQ2VUxBQm5kUm9jQzgwT2ZFdTRNTDVUUXp2bmxHODFodThsOWRkTVVlbmRyOGNCOTRGR1BjN1NkeVg0QldxWVQzR0tQdTJ2dkhad3dOa0N5WEJ0MkZieUIxY04wLTFjT1RlMllJekRqdw?oc=5",
-     "lang": "ko",
-     "summary": "미국 연방 다지역소송 사법패널(JPML)이 삼성전자 전기레인지 화재 손해배상 소송 29건을 한 재판부에 모을지 심리하는 청문회를 2027년 1월 28일(현지시간) 플로리다주 마이애미 연방법원에서 엽니다. 패널이 지난달 16일 공개한 청문회 명령에서 이 안건은 29건의 통합심리 여부를 다루는 구두변론 대상 A부에 올랐습니다. 사건 번호는 MDL No."
     }
    ]
   },
@@ -414,7 +413,7 @@
      "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
      "office": "한스경제",
      "publishedAt": "2027-01-01T16:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HVXhveGhsU21kTmRYU29PQ015TVliTUdhVWplb1N2S2tyNDhCMUZMeTNNZHA0Yk1DdVozSzBLWTRSaUkxdk55WVh4VFpBazhMWlIyblJJYjlwemJiTWxsbE5XNVB1eDdxc2VB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNUxmTmJvM1otRUNQeWctMzlYX3pzQW1HalJ4TmN4NXJxYktYdUpGV1pYWjRCQVUydng2YWFtZFVhVU8xdmFyT3JDN3hKT0xKc1Vyc0Q0Z3cwVzB5QnRuRFZyYjZPWk9ZRV9qNdIBb0FVX3lxTE93V09WRnFVLXBCMmRjbE5CaWJPQ0JueGhyMFJIbE43RXBscjg1d2RHTUZhTlI5TWlWNWNKMHNOcFJVMHBEeGExSG8xc2lxb1Fxd0xuRUV2SnNHVTdhdFpjX0NjMEIzR2x2aWhxMnZGZw?oc=5",
      "lang": "ko",
      "summary": "안랩이 피지컬 인공지능(AI) 시장 확대에 발맞춰 로봇 보안 시장에 진출한다. 기존 산업제어시스템과 생산설비를 중심으로 축적한 보안 기술을 로봇에 접목해 사이버 공격에 따른 오작동과 물리적 사고 예방에 나선다. 안랩은 로봇 전용 보안 솔루션 ‘안랩 EPS for ROS’를 출시했다고 1일 밝혔다."
     },
