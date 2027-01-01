@@ -3783,7 +3783,7 @@
     <div class="card" id="mk-fx"></div>
     </div>
 
-    <p class="hint" style="margin:0 16px 18px">가격은 네이버 증권·업비트의 공개 시세이고, <b>코스피 야간선물</b>은 앤트위키(KOSCOM 야간 분봉)에서 받습니다. 받지 못한 항목은 값을 지어내지 않고 <b>—</b>로 둡니다. 값 옆의 <b>▲ 빨강</b>은 상승·순매수, <b>▼ 파랑</b>은 하락·순매도입니다. 예탁금·신용잔고는 확정 발표가 하루 늦고, <b>자금 세부</b>(신용융자 코스피·코스닥·선물예수금·고객 RP 잔고·미수금·반대매매)는 금융투자협회 FreeSIS(결제일 기준) 값입니다. <b>투자자별 매매동향</b>은 네이버 증권의 코스피·코스닥·선물·주식선물 값입니다. 국채·유가·지수·금·은·구리는 각 시장의 마지막 체결 기준입니다. <b>미국 지수</b>는 미국 정규장 마지막 체결값이고, <b>기타 증시</b>(유로스톡스50·니케이225·상해종합·심천종합·항셍지수·대만가권)는 각 시장의 마지막 체결값입니다. <b>환율</b>은 모두 원화 기준으로 <b>JPYKRW</b>는 100엔당 원화입니다.</p>
+    <p class="hint" style="margin:0 16px 18px">가격은 네이버 증권·업비트의 공개 시세이고, <b>코스피 야간선물</b>은 앤트위키(KOSCOM 야간 분봉)에서 받습니다. 받지 못한 항목은 값을 지어내지 않고 <b>—</b>로 둡니다. 값 옆의 <b>▲ 빨강</b>은 상승·순매수, <b>▼ 파랑</b>은 하락·순매도입니다. 예탁금·신용잔고는 확정 발표가 하루 늦고, <b>자금 세부</b>(신용융자 코스피·코스닥·선물예수금·고객 RP 잔고·미수금·반대매매)는 금융투자협회 FreeSIS(결제일 기준) 값입니다. <b>투자자별 매매동향</b>은 네이버 증권의 코스피·코스닥·선물·주식선물 값입니다. 국채·유가·지수·금·은·구리는 각 시장의 마지막 체결 기준입니다. <b>미국 지수</b>는 미국 정규장 마지막 체결값이고, <b>기타 지수</b>(유로스톡스50·니케이225·상해종합·심천종합·항셍지수·대만가권)는 각 시장의 마지막 체결값입니다. <b>환율</b>은 모두 원화 기준으로 <b>JPYKRW</b>는 100엔당 원화입니다.</p>
     </div>
   </section>
 
@@ -4277,7 +4277,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — PC 2열 리스트(보유·추이 등) 첫 행·구분선 정렬 통일 · 종목 보유 내역·추이 저장 기록 좌우 줄 맞춤 · 요약·보유·예수금·관심·백업 2열 카드 상·하단선 맞춤 (v112)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 해외 증시 소제목 '기타 지수' 통일 (v113)</span></div>
     </div>
     </div>
 
@@ -4313,7 +4313,7 @@
   <button data-tab="watch"><i>⭐</i>관심<span class="navbadge" id="nav-news-badge" aria-label="새 뉴스" style="display:none"></span></button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v112" role="note" aria-label="써니투자 앱 버전 v112"><span>버전</span><b>v112</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v113" role="note" aria-label="써니투자 앱 버전 v113"><span>버전</span><b>v113</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -14733,7 +14733,7 @@ function renderMarket(){
         + '<span class="tv tv-empty" aria-hidden="true">&nbsp;</span>'
         + '</div>';
     });
-    ihx = '<div class="mk-intlwrap"><div class="mk-tbl-h"><b>기타 증시</b> <span>'
+    ihx = '<div class="mk-intlwrap"><div class="mk-tbl-h"><b>기타 지수</b> <span>'
       + esc(it.asOf ? mkUsDay(it.asOf) + ' 기준' : '') + ' · 네이버 증권</span></div>'
       + '<div class="mk-us mk-us-long mk-intl">' + itH + '</div>'
       + mkNote(it.note, !it.ready) + '</div>';
