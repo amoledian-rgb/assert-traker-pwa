@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T12:12:31+09:00",
+ "updatedAt": "2027-01-01T13:12:47+09:00",
  "count": 47,
  "stockCount": 10,
  "items": {
@@ -53,6 +53,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "앤트로픽, 개인정보 유출 사고 이후 데이터 처리 관행 및 협력사 관계에 대한 감사 실시",
+     "office": "로이터",
+     "publishedAt": "2027-01-01T12:12:07+09:00",
+     "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867709",
+     "lang": "ko",
+     "summary": "12월 31일 (로이터) - 앤트로픽(Anthropic)의 라훌 파틸 최고기술책임자(CTO)는 목요일, 지난주 두 건의 개인정보 유출 사고를 공개한 데 이어, 데이터 수집 관행과 협력업체와의 관계를 점검할 것이라고 밝혔다. 파틸은 회사의 X 계정에 올린 게시물을 통해, 앤트로픽이 사용자 개인정보 보호 관행과 사기 방지 시스템을 검토하던 중 오류를 발견. .."
+    },
+    {
      "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
      "office": "AI타임스",
      "publishedAt": "2027-01-01T11:46:26+09:00",
@@ -82,14 +90,6 @@
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867701",
      "lang": "ko",
      "summary": "12월 31일 (로이터) - 앤트로픽(Anthropic, PBC) : 'anthropic'의 파틸은 현재 모든 공급업체 관계에 대해 공동 감사를 진행 중이며, 조사 결과가 나오면 보고할 것이라고 밝혔다. 'anthropic'의 파틸: 사용자 개인정보 보호와 관련해 회사가 어떻게 운영될지에 대한 일련의 원칙을 발표할 예정 anthropic의 파틸: 자체. .."
-    },
-    {
-     "title": "해킹 무기서 해커 표적으로…구글·앤트로픽 노리는 AI 기술 탈취",
-     "office": "한스경제",
-     "publishedAt": "2027-01-01T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yRUp4bWxfRzFFaGlrSkVuZU52dnRGTi1vZG9HNE9wYTRxRTBzWEZ4MFpXdXV5RlRyS3hDSFdCaEd6YV9STUdsUmFRNHhlb2JkakhVLWxUa2o0Y2lmT3RrOGZxekRmMFhYcDZ30gFvQVVfeXFMT2hzenFBbThabGprLTVZOVNfT2VRMVgtMG5vQmhXR0t1OFlkcGpCa3VhOG4yR08tbmoyZG85cVhZeFY4aTIzdkRDZWktR0J5Z2UwNVdhU051NFBfdnBwRTREWXB6UDR1RDZ3SUI2ekow?oc=5",
-     "lang": "ko",
-     "summary": "사이버 공격의 수단으로 활용되던 인공지능(AI)이 해커들의 주요 표적으로 떠올랐다. 구글의 최신 AI 모델 코드가 탈취된 데 이어 앤트로픽도 유사한 침입 시도를 겪은 것으로 나타났다. 막대한 자본과 인력을 투입해 확보한 기술 경쟁력이 한 차례의 해킹으로 훼손될 수 있다는 우려가 커지면서 글로벌 AI 기업들의 보안 강화 움직임도 빨라지고 있다."
     }
    ]
   },
@@ -98,6 +98,13 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "[AI 예측] 엔비디아 H100 1월 대여료 2.6달러 넘을 확률 52%…하루 새 15%p↓",
+     "office": "코인리더스",
+     "publishedAt": "2027-01-01T13:06:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKWm9TQ0YzalZVUHZjdUs4OUZuX25TS3c4aHBTOTZtUUg1Z3pKUGpvM2wybzd0NzlTMU1QTDg3Q3dhckstd3BZSWp3?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아 주가 급락에도…월가 새해 전망 '낙관'",
      "office": "아시아경제",
@@ -128,14 +135,6 @@
      "publishedAt": "2027-01-01T11:10:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WDVTWWkyNzhNbndzdTRlUUI1NmpxT2R5QUxVYUQ5QUF5U1lWNkJsWG1UdXFrWi1HdGl2WV9SZTBXU0N2ejJlWkFxT1V0Ny1UOGgwYUJFVTktZw?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "“엔비디아 폭락, 아무도 이유 몰라” AI 예언한 2027년…18개 사건 봤더니",
-     "office": "헤럴드경제",
-     "publishedAt": "2027-01-01T11:09:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcFBpek1fSU5hbndpbkUyYTZHZzQ0YzFUTmlQT1RVTnc5dThTdUxQeml5UlN4Z0YySmdrX0Z1akJ4Ty1VTzBsSHJGRVNidkRXRURUSDlB?oc=5",
-     "lang": "ko",
-     "summary": "미국 AI 금융 서비스 업체 알파AI의 최고경영자 케빈 쉬는 지난 27일(현지시간) 앤트픽의 생성형 AI ‘클로드’를 활용해 2027년을 예측한 영상을 공개했는데 클로드가…"
     }
    ]
   },
@@ -190,6 +189,22 @@
    "market": "KR",
    "articles": [
     {
+     "title": "노태문 삼성전자 사장, KEA 회장 취임…AI 대전환 속도",
+     "office": "파이낸셜뉴스",
+     "publishedAt": "2027-01-01T13:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/014/0005627551",
+     "lang": "ko",
+     "summary": "노태문 삼성전자 대표(사장)가 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 노 회장은 AI 가전, 로봇, 반도체 등 미래 신산업을 육성하고 국내 전자·제조기업의 인공지능(AI) 전환을 가속화해 글로벌 경쟁력을 강화한다는 방침이다. 1일."
+    },
+    {
+     "title": "재산 34조 이재용 세계 부호 95위... 반도체 호황에 58단계 올라",
+     "office": "조선일보",
+     "publishedAt": "2027-01-01T12:24:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/023/0004018739",
+     "lang": "ko",
+     "summary": "이재용 삼성전자 회장이 세계 부호 순위에서 95위에 오르며 한국인으로는 유일하게 100위권에 이름을 올렸다. 반도체 호황을 타고 국내 주요 그룹 총수들의 자산이 큰 폭으로 늘며 500위권에 든 한국인이 6명에 달했다. 1일 블룸버그 통신이."
+    },
+    {
      "title": "인도 세무당국, 삼성전자 임원 소환…OLED 부품 관세 15% 쟁점",
      "office": "센머니",
      "publishedAt": "2027-01-01T12:06:02+09:00",
@@ -212,22 +227,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8ySy1PbkNUdE1XeEd2X3VCa2c2NmZORmFtaHVGQnBaUTRtY3FjUkhjampIWW9iT1llUEFnVm9wbXlEcHJQOUNqc0wzTmhVZWVlbDBZOGVrOHo4SkhSUUR0cEJaOUEzb1lhUnJR?oc=5",
      "lang": "ko",
      "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 국내 전자·제조업의 경쟁력을 바탕으로 인공지능(AI) 융합 신산업을 육성하고 대·중소기업 간 기술 협력을 강화해 글로벌 AI 시장에서 주도권 확보에 나선다는 구상이다. 노 회장은 1일 취임을 맞아 “AI 경쟁이 디지털 공간을 넘어 제품과 일상생활, 산업 현장으로 빠르게 확장되면서 세계적 수준의 전자·제조 역량을 갖춘 우리나라에 새로운 성장 기회가 열리고 있다”고 밝혔다."
-    },
-    {
-     "title": "삼성전자, 새해 첫날 '삼세페' 돌입…트레이더스 20개점에 삼성스토어 모바일 동시 오픈",
-     "office": "펜앤마이크",
-     "publishedAt": "2027-01-01T11:53:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MkwyLS1mWFBxcFVzcG9IZWFBZGg0NnRycFRfYnJfei1PS2Zyenc3M2VDWlhYYXRWMUxwRkxGejhjWXpvOEMyLW1CR1JQaXFOdGJjQXdmWFg0Q3E5QnRFeHVqOEtqb1N0TVVv0gFvQVVfeXFMTWwwTzBKSUxGRXFUcXh5N2ZXelVnU1lobWhZdUJmS0VDUlRnU0NjYmltM0huVkpUdjkxVzUyNEVNbTFtQlJuR2V5a0xfNEVNVnpLSzh3ZTFOSHNSRmxfUEd5bTFpNDhBQ0hXQTVBTXhn?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자가 2027년 새해를 맞아 연중 최대 규모 할인 행사인 '삼성전자 세일페스타(삼세페)'를 진행한다. 이와 함께 전국 트레이더스 20개점에 삼성스토어 모바일 매장을 동시에 열며 고객 접점 확대에 나선다. 삼성스토어 모바일은 1일부터 전국 주요 지역의 트레이더스 매장에서 고객들을…"
-    },
-    {
-     "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
-     "office": "지디넷코리아",
-     "publishedAt": "2027-01-01T11:45:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/092/0002451573",
-     "lang": "ko",
-     "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장직에 올랐다. 1일 KEA에 따르면 노 사장은 용석우 삼성전자 디바이스경험(DX)부문장 보좌역의 뒤를 이어 KEA 신임 회장으로 취임했다. 노태문 삼성전자 사장이 지난해 7월."
     }
    ]
   },
@@ -236,6 +235,22 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "댓글 : SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다",
+     "office": "네이버 프리미엄콘텐츠",
+     "publishedAt": "2027-01-01T12:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdThSWWRjQjF6N0F3S0lLbU5JV0g0eEtIZ0ozbjAxdFdQckF1aVdoTFloOEV0MzQ1WW80eERaVHBtcDVZaFdLTG5ITEljeDZRYjlPOWtrcVh5ZHVCOTVSZ2x2dEh1eUdwTi1jeTFlTUNuUDhESkVDVlFKTTVINTlfX19RUWdLT1d2Zy1INGdlcTc?oc=5",
+     "lang": "ko",
+     "summary": "최태원 회장 “논의 끝나는 대로 발표” 넉 달…충칭·오하이오설은 부인으로 정리 SK하이닉스가 일본 반도체 공장 신설설에 대한 답을 해를 넘겨 6개월 뒤로 미뤘다. 같은 기간 나온 중국 충칭공장 지분 매각설과 미국 오하이오 D램 공장 착공설은 부인으로 정리했지만…"
+    },
+    {
+     "title": "SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다",
+     "office": "뉴스필드",
+     "publishedAt": "2027-01-01T12:12:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTW5GSWV2V0VfOTNDa0o0REVBQWp2Z21TcUdGdVFITDE2TXVYMENJZVV0LVgybUtzN083VHczYW51b29weGo2ZVN6VGplMDlGMjFuUU5UMEhWb2pSZ1ZZYWstQ1h0UkN1R2RlNVduV0VjSUJLVXRFa1V3Z05hQTY1Rzc4SHlKcVktcXIxeHVvOGFsc2tlNUozZ3FIemtNWEUzWVRGVWZBRFFhVk9KUXlQZmFSZmJuNGY0a2d5SmhhbFNDSU1YSGNtRlF2WGVTOVhhdXI5LTU5QjQxWm4weHBSR29vMjBXNEEtbk1wM2dpbkh1UXladXJiVXpIbmVpTU1mTGhYb3RwRms0dXhMSGFkQ2p5X29yV2Jyd0dKU0RfbjZ2RFJsMDZyUGMzRG9iTk0?oc=5",
+     "lang": "ko",
+     "summary": "일본 건 답변을 6개월 뒤로 미룬 직후에도 지난달 23일 100억달러(약 13조4000억원) 규모의 AI·반도체 펀드 출자를, 30일에는 네덜란드 ASML의 DUV 노광장비 9조3135억원어치 취득을 잇따라 결정했다. 2주 사이 약 22조7000억원이다."
+    },
     {
      "title": "“삼성전자도 SK하이닉스도 아니었다”…‘킹산직’ 만족도 1위는 기아",
      "office": "더퍼블릭",
@@ -259,22 +274,6 @@
      "url": "https://n.news.naver.com/mnews/article/277/0005863318",
      "lang": "ko",
      "summary": "SK하이닉스 용인 반도체 공장 건설현장에 처음 뛰어든 50대 남성이 5개월간 세전 3000만원이 넘는 급여를 받았다고 밝혀 눈길을 끌고 있다. 한 달에 700만원이 넘는 수입을 올리기도 했지만, 새벽부터 출근하고 휴일 없이 일하는 등 상당한 강도의. .."
-    },
-    {
-     "title": "삼전닉스에 대차게 물려있는데…1월은 반등할까[주末머니]",
-     "office": "아시아경제",
-     "publishedAt": "2027-01-01T10:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rNTRIUHhtSVBVT2NrMUxuUFh5ZVd3T3d0NjItLXEtVHAxdE5mdUE3TXZFaVF6TWVBMHhST2d3R2FyRk9LckpEUWw1QnFIM1REYVIxdHhreDhYcE1aQkVuR2d3?oc=5",
-     "lang": "ko",
-     "summary": "우리 증시에서 1월에는 주가수익비율(PER)과 주가순자산비율(PBR) 등이 낮은 저밸류에이션 기업들이 상대적으로 높은 수익률을 기록했다는 분석이 나왔다. 삼성전자와 SK하이닉스의 PER이 2배 수준에 불과해 1월에는 반등 가능성이 있다는. .."
-    },
-    {
-     "title": "SK하이닉스, 여주시 취약계층 위해 온누리상품권 5천만원 기탁",
-     "office": "뉴스파노라마",
-     "publishedAt": "2027-01-01T10:21:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONXpMOExvdnkzbjk5OTcwYVJINVNGWTdjXzQ3UzlXeE1mOTdCclhLbUFLU2xWVllBUVQ0a1JZeGRXeUhpZnRTUzdJTHRoRlRLWDJfbVE5azhadEJNQk9QcGVWOWFkbl9CX01sbDZJSQ?oc=5",
-     "lang": "ko",
-     "summary": "지난 12월 8일 SK하이닉스은 여주시 어려운 이웃의 생활안정을 돕기위해 5천만원 상담의 디지털 온누리상품권을 기탁하며 지역사회나눔에 동참했다. …"
     }
    ]
   },
@@ -398,12 +397,11 @@
    "market": "KR",
    "articles": [
     {
-     "title": "셀트리온, ‘스테키마’ 오토인젝터 제형 국내 품목허가 획득, 환자 투여 편의성 높여… 주요 시장서 제품 경쟁력 제고",
-     "office": "인천타임스",
-     "publishedAt": "2027-01-01T10:23:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5MWM2TTZrOUhMakUzQUY4SnJwd0lpcWlMOUd6MklJdmVsbFhTVktpSEc1NktrbTFCQjZrZFZ3dUg0MjZ3bHdBdHVMY1dkNFhhS3AxTXZR?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 ‘스테키마(STEQEYMA, 성분명: 우스테키누맙)’의 오토인젝터(Auto Injector∙자동주사제) 제형에 대한 국내 품목허가를 획득했다고 31일 밝혔다. 이번에 허가받은 제품은 90mg 용량의 ‘스테키마펜주’로 판상 건선, ..."
+     "title": "셀트리온 '스테키마' 오토인젝터 제형 국내 품목허가 획득",
+     "office": "마일드경제",
+     "publishedAt": "2027-01-01T12:23:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pUXlHOUxMZ0pNSllBREwzNjdoSTlfOVFDdzluSHBsdHkzY2NWRmUydHZuMWVnOWJmaVo0MlBIREctMVM1STRyM1VQeTlUWm11U0pFaVhNUENNZ0lvQ3hZR3ZNWnNWT1BBQy1z?oc=5",
+     "lang": "ko"
     },
     {
      "title": "제약·바이오주, 삼성바이오로직스 8%대 도약에 셀트리온·유한양행도 강세",
