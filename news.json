@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T00:42:48+09:00",
+ "updatedAt": "2027-01-02T01:42:30+09:00",
  "count": 51,
  "stockCount": 12,
  "items": {
@@ -100,6 +100,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "[세상을 바꾼 기업들 ②] 엔비디아, 게임용 반도체 기업은 어떻게 AI 시대의 지배자가 되었나?",
+     "office": "강릉뉴스",
+     "publishedAt": "2027-01-02T01:07:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SHZYUTZrRU41a3pNb2RXcHlTVUo5RkFXQk5nSXJYekMxV3FmbHpfSktPbjUwYTBuRzRveHVablE1ZHVqUTREd1hzQy1tVHhHdlBHOFNqdk9sUEU1SVFCUlptSHJGSXRlLTQ4bF91NA?oc=5",
+     "lang": "ko",
+     "summary": "19세기 산업혁명을 움직인 것이 증기기관이고, 20세기 산업사회를 발전시킨 것이 석유와 전기였다면, 21세기 인공지능 혁명을 움직이는 핵심 자원은 데이터와…"
+    },
+    {
      "title": "엔비디아가 키운 AI 클라우드 생태계, 2027년 자금 압박 시험대에 오른다",
      "office": "뉴스N연합",
      "publishedAt": "2027-01-01T21:39:13+09:00",
@@ -129,14 +137,6 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVRQQWFiTDRKTGtUWWtDblpJT3BuMGlsSV85NGVNTmdQX1BOX256cVU3VHVQWUROSkdRLVYxdFVIbXFtaGtxbXF2d3VJM2NPbW5QbTFMaEVpT3BsZFlmN1FwWi02V0gtcG1SUzRsb1dMekw0N0pGckNkSnpzOEhqaw?oc=5",
      "lang": "ko",
      "summary": "엔비디아 주가가 지난해 30% 가까이 하락해 2022년 이후 최악의 연간 수익률을 기록했음에도 월가에서는 올해 반등을 기대하는 시각이 우세한 것으로 나타났다. 엔비디아 담당 애널리스트 72명 중 56명(78%)이 '매수' 의견을 유지했다. (사진=로이터 연합뉴스)1..."
-    },
-    {
-     "title": "엔비디아에 기술·인력 넘긴 그록… 전직 직원들 “사실상 회사 매각”",
-     "office": "IT조선",
-     "publishedAt": "2027-01-01T16:00:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rbmg2TF8zSUFLNnJwa2RRU1RfanRScHN4bngwd0JqZlBOSW1lOHNucmRZLXBMSnVBaGE1ZU44a2N2TUNFcTlVbEktY2ttam9aNUpkUVBFZVd4Y3FadWxhNTJ4SFdmZzB3cGNuVzkta0LSAXRBVV95cUxPNEpXQVgtMkliTDdBc1VqaU15cXU4RjZaeU1VR0QxeXVOUWNXSjU3T0ozNWU0NDV3UGlWa1FEUjRkM1lQcGdxUXB4enpFdEdLTkpHdUxLajdPTlBmZ0ZxVjVMc1pQTDh3LWhqb1JTY0lKdWs2eg?oc=5",
-     "lang": "ko",
-     "summary": "미국 인공지능(AI) 반도체 스타트업 그록(Groq)이 엔비디아와 체결한 기술 사용 계약을 둘러싸고 전직 직원들과 법적 공방을 벌이고 있다. 당시 그록…"
     }
    ]
   },
@@ -191,20 +191,28 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까",
+     "office": "데일리25",
+     "publishedAt": "2027-01-02T00:37:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVTVnd1VSSDBuVFRxTjdhVzlFN0Y4Um1JblE1Wmw3VkhtV3loUUtzZFFQMk4zX0s4djNRbmVmdVNvdHVoQks1RXdhY01DR3ZEUndZcG02WWV4VkNncVNxdWdIZU52Ti1lUkw4dGZn?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 산업을 둘러싼 거품 논란에도 글로벌 기술기업들의 대규모 투자가 올해 더욱 확대될 것이라는 전망이 나왔다. 주요 AI 관련 기업의 자본지출…"
+    },
+    {
+     "title": "[경제 PICK] 삼성전자 배당금 받아도 세금 0원?…새해 달라진 절세계좌, 누가 혜택 받나",
+     "office": "데일리25",
+     "publishedAt": "2027-01-02T00:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbEMyd0doY2pSb0JGYXpUWFRTSFBNUXY0Ylp5cXNzOHVMSnZoMll3TEM5Y0pGZnZGd2NYem1KSVJIQ0o0Ty1Od0NDV2MwZ0MwYWFLeDgzWWVubjFwal9kZXJFdjhrdms2azFRQS1B?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스 등 국내 상장기업의 배당 확대에 대한 관심이 높아지는 가운데 올해부터 배당소득에 대한 세금 부담을 줄일 수 있는 새로운 제도가 도입된다.…"
+    },
+    {
      "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
      "office": "더구루",
      "publishedAt": "2027-01-02T00:00:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5",
      "lang": "ko",
      "summary": "국내외 증권사들이 올해 코스피 전망치를 잇따라 하향 조정하고 있다. 외국인 매수세가 부진한 상황에서 삼성전자와 SK하이닉스의 주주환원이 상반기 6000선 회복을 이끌 것이라는 분석이 나온다. 2일 금융권에 따르면 현대차증권은 지난달 28일 '눈높이는 낮춰도, 방향성은 그대로' 보고서를 통해 올해 말 코스피 목표치를 기존…"
-    },
-    {
-     "title": "개미들 삼전닉스만 쳐다볼 때 조용히 웃었다…'500% 폭등' 놀라운 성적",
-     "office": "한국경제TV",
-     "publishedAt": "2027-01-01T23:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001278208",
-     "lang": "ko",
-     "summary": "2026년 극심한 롤러코스터 장세를 거치면서도 극강의 수익률로 투자자들에게 회심의 미소를 안긴 종목들이 있었다. 연중 삼전닉스(삼성전자·SK하이닉스) 이름이 시장에서 가장 활발히 오르내리는 사이 조용히 체급을 키운 숨은. .."
     },
     {
      "title": "KEA 회장에 노태문 삼성전자 사장 취임 \"글로벌 AI 산업 주역 도약 힘쓸 것\"",
@@ -221,14 +229,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhTGdFUTBaRndUNmZ1QkhuZWhEdVk1aW9sTk9JeHptWE9IaUJUckNmaVJGZ19Gc3ZBcmxwSTFqdmZTZnM2T0dPS25qX2lYWnpEeXJ6dzR2VEp6TDBIMUpJSDVWUUJDOTloNEE5LQ?oc=5",
      "lang": "ko",
      "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 회장에 취임했다. 용석우 전 회장(삼성전자 사장)의 뒤를 이어 신임 회장으로 취임했다. …"
-    },
-    {
-     "title": "2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까",
-     "office": "강릉뉴스",
-     "publishedAt": "2027-01-01T19:34:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oazQyLUdfVjVNVlo2NWN4blhlaVVnLXV6NFZva2Ytd1NwQ3hET2lSOFRWRXBWd2xoc2JvSmhpOWVCS2xZM3RFRF9tcllOSFQ5Sldtd3JBYzU1NnUwRDVyTjA2aXV0Rzd2WUhNNzRjSQ?oc=5",
-     "lang": "ko",
-     "summary": "새해를 맞아 롯데하이마트와 삼성전자가 대규모 가전 할인행사에 나서면서 냉장고와 세탁기, TV, 에어컨 교체를 준비하는 소비자의 관심이 높아지고 있다. 다만…"
     }
    ]
   },
@@ -237,6 +237,14 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까",
+     "office": "데일리25",
+     "publishedAt": "2027-01-02T00:37:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVTVnd1VSSDBuVFRxTjdhVzlFN0Y4Um1JblE1Wmw3VkhtV3loUUtzZFFQMk4zX0s4djNRbmVmdVNvdHVoQks1RXdhY01DR3ZEUndZcG02WWV4VkNncVNxdWdIZU52Ti1lUkw4dGZn?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI) 산업을 둘러싼 거품 논란에도 글로벌 기술기업들의 대규모 투자가 올해 더욱 확대될 것이라는 전망이 나왔다. 주요 AI 관련 기업의 자본지출…"
+    },
     {
      "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
      "office": "더구루",
@@ -268,14 +276,6 @@
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1aGF4MWFTVjY0X1hSQTBWTHVYdHpMUzZsdUo3bmp6ZE1SMy1yYUMtNW5kd1dyVFJZNDQzVVFVNHFuNkNGLUYzRTJMLVFSN3lSaTBSeGx5WGFRVzhSUDk5YWptQTJ5SDN6RmJicWlKeFQwMnI4dVE0?oc=5",
      "lang": "ko",
      "summary": "최태원(66) SK그룹 회장이 2027년 경영 화두로 ‘AI(인공지능) 플라이휠(AI Flywheel)’ 카드를 꺼내 그…"
-    },
-    {
-     "title": "용인반도체 클러스터 물줄기 새해 첫날 개통, 하반기 생산 '이상 무'",
-     "office": "이데일리",
-     "publishedAt": "2027-01-01T20:32:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGxiRUlwSlQ1YjZlN19IY21PZ3JmZEhnSmZmMUk3RUNGNnF5d3lsTlJIZjlWQmdJZ1ByVjg5dzhaVlJVV0MzVDJjSHVUNm9HQThKSXp5WU02WUFCajlqR1FPZnk3Q0wtS0tuaThqdmRRMm5JdEtZZEpwU0M1VGc2bA?oc=5",
-     "lang": "ko",
-     "summary": "SK하이닉스(000660)의 용인반도체 클러스터 일반산단에 공업용수를 공급할 물길이 새해 첫날 개통됐다. 1일 경기 용인특례시는 용인반도체 클러스터 1·2기 팹(Fab, 생산시설)에 공업용수를 공급하는 시설이 이날부터 가동된다고 밝혔다. 용인반도체클러스터 공업용수."
     }
    ]
   },
@@ -307,6 +307,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "이성권 엔키화이트햇 대표",
+     "office": "전자신문",
+     "publishedAt": "2027-01-01T20:36:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQRWJRejVYTVFqdk9mRHg4TGVnWldZOHFQaHhpMkJ5Uy15SkpjLTFpLUtsT1RFcXB1TFBnRHF2Um8wSGs5MUtHLW03ckstUFM2RjVXTDJtdHJDeVJYRzBjTFJRS21xdG1CTkRWNXdzeXdqNXFOVWlQOG5JeXR6OUZTWUdKTEdpZ0sxSlZmeEFOQ1ZXQ3J5aDB6by1LcmNLUGhkWXJjSDJlNGozNFl6OE4zRGFzVFduQ2NQZElxNWdKS1FyMHpFQk9VUHV0bmQzbzE4akVFOUZhRV83U0huZHd6bGktQWFfYUVHZnlDZlByQVR4Wl9kZjhRNlVBNW5QYm0weFZHb25nT3F5Y296QkJISTJWbnY2OHhBSTdLRHFibFJXWlM3QnB6eXRVUGc5WktPcDg2U09mY2tOTy1hbUF5Y2l4SmkxaWZ0YmQ1cUowREF3Q0JtMTYyUXl6TGlFa25FZDNPejd1eU5iUXpuYW1DWVZjWGo2VDhGcmJGNXY1MlV1cHNGNlNUSGVKc1laYTVoTFI4Z3Z3cnBqdmlBSzR2M0pnV3N4bUhKMmVla25FM2N1QWpGX0NON2ZlVEJpUk56cHZfM1BGVWg3WXpyeTA2NWNQcl90eURkMjR3bWxvcWx6cURoMzY5Ml8wUWgwY3g5Y3Y5UE1COE9rN1cwWVdkSXVCQ1A3dW1pcFhTNlpQSXNQZC1jdGFoUkJYNWRoRm1lSUdFMGkxMjdJM0lZRFRpNnJCdFZpTnU4SlZ3Nmw4UjVaTUtfR3NWVklxT0xkM3c?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "이성권 엔키화이트햇 대표는 지난달 30일 '제27회 소프트웨어산업인의 날' 기념식에서 '2026 대한민국 SW대상' 대통령상을 수상했다. (사진=엔키화이트햇)",
      "office": "전자신문",
      "publishedAt": "2027-01-01T19:14:15+09:00",
@@ -333,16 +340,9 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
-    },
-    {
-     "title": "씽크풀 : 사모펀드, 코스닥 시장에서 엔키화이트햇 138.03억원 순매수",
-     "office": "ThinkPool",
-     "publishedAt": "2026-12-31T02:37:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RMXdQbFVLWXZNb1ZlSDloaXhQZjNCaDhjLWVxTTJZUDFkM3hneGFWUDJIakJRQ3JaNllxWnlJLWsxRURGR0RCMWFDa2xUc3ZDa2NGRHUxbHJwSG5LTnlVX0d0QzVkNC1I?oc=5",
-     "lang": "ko"
     }
    ]
   },
