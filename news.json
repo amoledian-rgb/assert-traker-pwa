@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T23:42:03+09:00",
+ "updatedAt": "2027-01-02T00:42:48+09:00",
  "count": 51,
  "stockCount": 12,
  "items": {
@@ -14,13 +14,6 @@
      "office": "TipRanks",
      "publishedAt": "2027-01-01T07:00:11+09:00",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmE1OFdRd1pfU3ZDWXBqMURGOWhTQVFtb1dreng4a1JQMGhWZC01V1lzMFFpUW9Nd2oxTEtQaHFWTkV1Y3Z2MTNSbWFqbkVkQS1TYlRzWEttUFE2WXB3aVVwaUtBRVFWLWRXeFBlQ2R4QVhaNk53VnFVV0FLX0xJQllacEw3TllfUEowZExzWFQ1M2J6SjB3NDdfWFozUnNuNEthM2cteXV0aUFkVTM0?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "SEALSQ stock posts upward move while buyers show a modest advantage despite high volatility",
-     "office": "Traders Union",
-     "publishedAt": "2027-01-01T02:01:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemQ5T2JnT1lQdFRzYVVGOGNXUmlsTk5mQ0JYY2lhcV9nX3RjWGd4ZTVXSmx2OUdtVnd1Z1FWVnN1RnhhcVNXOEhUYXZmVE5zQTR5M2swYUMzSkVpWlIxZDVtRy1Fam9aa0JhUExpYmhJOUZrTGtnMEsydTJGX0FPZ001VXdfeE53SjlYWXF5WQ?oc=5",
      "lang": "en"
     },
     {
@@ -44,6 +37,13 @@
      "publishedAt": "2026-12-31T14:26:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDRSSnB0NkJreHJ0RUMxN0tZbVJEX3ZxNk1IOU9fSFd1aTVnQ0lOdUhNTlVyTFRQSWVfNGFBTHN4MWZEaVZvVVJsdjAwTHFjaUo1RXNJU3hnUnc5MldxRnNha3VxWHpTc2dDd1dHd0pCa29JbDFQWUl0Qkt5cXU3M2txa2l5X1E0RW04WXg5dDR2NnJSMDVhRzNKWUE2cjRpQlBmU1RJZ1Z5WUtpOUNncDZDRU1MZWhFVnQ3MURuLTZOTFZUU1ZIa2dCN1Nxd0w1MHNiQUJpQTc0QkZUczdtLQ?oc=5",
      "lang": "en"
+    },
+    {
+     "title": "SEALSQ Corp (8OE.HM) Income Statement - Yahoo Finance",
+     "office": "Yahoo! Finance Canada",
+     "publishedAt": "2026-12-31T07:08:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yR0lLNmE5dmdYQ2cxNkZPeE1wbWNjc2pSNndtMWw2MVU4RDB1dW9QX2tyaUhCa2dfaEdsZmhTQmJEZWhvU2Fld2ltV1JJLU14QUJhaWVfWEJ6a3AxTXk1eDI1NA?oc=5",
+     "lang": "en"
     }
    ]
   },
@@ -52,6 +52,14 @@
    "code": "ANT.O",
    "market": "US",
    "articles": [
+    {
+     "title": "구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나",
+     "office": "헬로티",
+     "publishedAt": "2027-01-02T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80YTlTV08yVmFJQ1RpN1FFQ1k2Wm1CYmdjb2VnVjdDR2RCX25LMHF6S2lKd25LcmRscEtpLW1UbUprZ0RRODVTei1fY2xRcVB4b19LZVhQMXpOODBUbEhZ?oc=5",
+     "lang": "ko",
+     "summary": "구글의 최신 인공지능(AI) 모델 코드가 해커에게 탈취된 가운데 경쟁사인 앤트로픽도 비슷한 시기에 해킹 시도를 받은 것으로 나타났다. 프랑스의 대표적인 AI 기업 미스트랄AI에서도 보안 사고가 발생하면서 글로벌 AI 개발사들의 핵심 기술 보호에 비상이 걸렸다. 막대한 자본과 연산 자원을 투입해 개발한 AI 모델이 사이버 공격의 표적으로 떠오르면서…"
+    },
     {
      "title": "앤트로픽, 컴퓨팅 등에 1,198조 원 지출 계약…美 SEC 6번 질의/AI Matters",
      "office": "지디넷코리아",
@@ -83,14 +91,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WTJma3EySUxoeTJFX1lVMklmWG1fWmNxS0VPbWI0UUZlM0lnOUVMY1BnSm9ZWkVPRnBka3BldVJjZFhnZUlEQk91NEFtTk4wYUNMcDlsa1I2ZXRfdUpXb1djbkN3U3FRclc4ZG9B?oc=5",
      "lang": "ko",
      "summary": "보기: B+등급 / C등급 / D-등급 / A등급. 관련 기사: AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다'"
-    },
-    {
-     "title": "클로드 대화 제목 2년 넘게 외부로… 앤트로픽, 개인정보 전면 감사",
-     "office": "IT조선",
-     "publishedAt": "2027-01-01T17:32:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR1dZWENpdkxYVEtJWWVlNFZtMFQwWVFTRGVITjhmTW1Fc1Q5UWVoNVUySUpXR01pekVodEhPcEx4eUV3cVJFcVdpYlVnY0FNV05NNE9GWUpVbHNxR0xFZjhiR21mb01uY1ZfZ2ZIY2LSAXRBVV95cUxNc3NOQ3A4a1IyZUN3SWMwWENaQzVoRWhzVU96X3oxLUdDdHloMzNzNk9PMjNHTTJqdGtjMnFDbl9qQWZhOEZqRWVaalU2UzVsZjJ3dGVTNmE2MVdjU2dFX19JNzJzVTRJd0h5UHhxM0VTbHZCeQ?oc=5",
-     "lang": "ko",
-     "summary": "생성형 인공지능(AI) 클로드 개발사 앤트로픽이 2년 넘게 이용자들의 대화 제목을 외부 업체에 잘못 전송한 것으로 나타났다. 일부 이용자의 위치 정보까지…"
     }
    ]
   },
@@ -161,13 +161,6 @@
      "summary": "2026년 마지막 거래일, 뉴욕증시가 도널드 트럼프 미국 대통령이 이란에 대한 대규모 군사 공격 재개를 검토한다는 소식에 일제히…"
     },
     {
-     "title": "예상 밖 종목, 2026 최대 랠리",
-     "office": "BeInCrypto",
-     "publishedAt": "2027-01-01T06:00:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZSWo3LVdqN2d4dFRvLTVsdk14SFNNMWg2THpMeGs2aGVvRGRrWXNrSVh2RVdsVUVTTms4d042UkdfQWU0RUJKQ2x1UlFHOWdIanM3N045bjIyTExGRFM5QUNoMm4yUmFkNTRz?oc=5",
-     "lang": "ko"
-    },
-    {
      "title": "모더나, 항암 백신으로 성장 돌파구…코로나19 이후 사업 재편 가속",
      "office": "제민일보",
      "publishedAt": "2026-12-31T20:32:38+09:00",
@@ -182,6 +175,13 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkNROXVaZmVOUGFla1VTQVU4OXh0TXctaWktUE55c2NTVW1aYmlYcEVXZE1ZT1JIUFF2THM5Q0RiNUVJUlFIRXRycWU5TDZzeUJBVjlEVlg5ZURkem1fcXE2NHItdnA0Rmp0cmVXWTFDa3YtTWR2X3luVEZNY0JZc2pNczU?oc=5",
      "lang": "ko",
      "summary": "미국의 대표적인 코로나 백신 기업 모더나가 미국 항소법원 판결로 코로나19 백신 특허 분쟁에서 13억 달러(약 1조 7349억 원)의 조건부 추가 지급 의무를 덜게 됐다. 로이터통신은 12월 29일(현지시각) 미 연방순회항소법원 3인 재판부가 아부투스 바이오파마와 제네반트 사이언스의…"
+    },
+    {
+     "title": "코로나 뒤 휘청이던 모더나…암 백신으로 주가 700% 껑충",
+     "office": "한국경제",
+     "publishedAt": "2026-12-31T08:14:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12QndpenA3b1VqU1ZBZnUyaGlEbkdnbFRGeGJpQWtKMHVlMlJWLWRSbURwR2xDVTZqRUdaekhpeWtFUEdLRHBSN2xWandjZHh3ay0zSzVmUlg1dw?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -190,6 +190,14 @@
    "code": "005930",
    "market": "KR",
    "articles": [
+    {
+     "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
+     "office": "더구루",
+     "publishedAt": "2027-01-02T00:00:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5",
+     "lang": "ko",
+     "summary": "국내외 증권사들이 올해 코스피 전망치를 잇따라 하향 조정하고 있다. 외국인 매수세가 부진한 상황에서 삼성전자와 SK하이닉스의 주주환원이 상반기 6000선 회복을 이끌 것이라는 분석이 나온다. 2일 금융권에 따르면 현대차증권은 지난달 28일 '눈높이는 낮춰도, 방향성은 그대로' 보고서를 통해 올해 말 코스피 목표치를 기존…"
+    },
     {
      "title": "개미들 삼전닉스만 쳐다볼 때 조용히 웃었다…'500% 폭등' 놀라운 성적",
      "office": "한국경제TV",
@@ -207,28 +215,20 @@
      "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA)를 이끈다. KEA는 노 사장이 신임 회장에 취임했다고 1일 밝혔다. 노 회장은 1968년생으로 연세대에서 전자공학을 전공했다."
     },
     {
-     "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
-     "office": "머니투데이",
-     "publishedAt": "2027-01-01T21:05:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
-    },
-    {
-     "title": "재산만 34조원 이재용도 “겨우 95위”…세계 100대 부자 중 한국인 유...",
-     "office": "서울경제",
-     "publishedAt": "2027-01-01T20:33:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004698739",
-     "lang": "ko",
-     "summary": "일론 머스크 테슬라·스페이스X 최고경영자(CEO)가 2위의 2.5배에 이르는 재산으로 세계 부자 1위 자리를 지켰다. 세계 10대 부자 가운데 8명이 미국 정보기술(IT) 기업 출신이었다. 한국인 중에서는 이재용 삼성전자 회장이 유일하게 100위."
-    },
-    {
      "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회 신임 회장 취임",
      "office": "생생비즈플러스",
      "publishedAt": "2027-01-01T20:21:49+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhTGdFUTBaRndUNmZ1QkhuZWhEdVk1aW9sTk9JeHptWE9IaUJUckNmaVJGZ19Gc3ZBcmxwSTFqdmZTZnM2T0dPS25qX2lYWnpEeXJ6dzR2VEp6TDBIMUpJSDVWUUJDOTloNEE5LQ?oc=5",
      "lang": "ko",
      "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 회장에 취임했다. 용석우 전 회장(삼성전자 사장)의 뒤를 이어 신임 회장으로 취임했다. …"
+    },
+    {
+     "title": "2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까",
+     "office": "강릉뉴스",
+     "publishedAt": "2027-01-01T19:34:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oazQyLUdfVjVNVlo2NWN4blhlaVVnLXV6NFZva2Ytd1NwQ3hET2lSOFRWRXBWd2xoc2JvSmhpOWVCS2xZM3RFRF9tcllOSFQ5Sldtd3JBYzU1NnUwRDVyTjA2aXV0Rzd2WUhNNzRjSQ?oc=5",
+     "lang": "ko",
+     "summary": "새해를 맞아 롯데하이마트와 삼성전자가 대규모 가전 할인행사에 나서면서 냉장고와 세탁기, TV, 에어컨 교체를 준비하는 소비자의 관심이 높아지고 있다. 다만…"
     }
    ]
   },
@@ -237,6 +237,14 @@
    "code": "000660",
    "market": "KR",
    "articles": [
+    {
+     "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
+     "office": "더구루",
+     "publishedAt": "2027-01-02T00:00:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5",
+     "lang": "ko",
+     "summary": "국내외 증권사들이 올해 코스피 전망치를 잇따라 하향 조정하고 있다. 외국인 매수세가 부진한 상황에서 삼성전자와 SK하이닉스의 주주환원이 상반기 6000선 회복을 이끌 것이라는 분석이 나온다. 2일 금융권에 따르면 현대차증권은 지난달 28일 '눈높이는 낮춰도, 방향성은 그대로' 보고서를 통해 올해 말 코스피 목표치를 기존…"
+    },
     {
      "title": "개미들 삼전닉스만 쳐다볼 때 조용히 웃었다…'500% 폭등' 놀라운 성적",
      "office": "한국경제TV",
@@ -268,14 +276,6 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGxiRUlwSlQ1YjZlN19IY21PZ3JmZEhnSmZmMUk3RUNGNnF5d3lsTlJIZjlWQmdJZ1ByVjg5dzhaVlJVV0MzVDJjSHVUNm9HQThKSXp5WU02WUFCajlqR1FPZnk3Q0wtS0tuaThqdmRRMm5JdEtZZEpwU0M1VGc2bA?oc=5",
      "lang": "ko",
      "summary": "SK하이닉스(000660)의 용인반도체 클러스터 일반산단에 공업용수를 공급할 물길이 새해 첫날 개통됐다. 1일 경기 용인특례시는 용인반도체 클러스터 1·2기 팹(Fab, 생산시설)에 공업용수를 공급하는 시설이 이날부터 가동된다고 밝혔다. 용인반도체클러스터 공업용수."
-    },
-    {
-     "title": "용인특례시, 용인반도체클러스터 1단계 공업용수 공급시설 가동",
-     "office": "매일일보",
-     "publishedAt": "2027-01-01T19:22:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dGdaSHc0VkduY0g4OEwxOGhjVjdZZWdmekIydEpNTXh6cm4yOEJtT2tFeTdnTXBXWjZ0WU9CS1ptU1BnZlpMa0NZTm11alpLdlhqeHBaQWJINHd4TEFCZE42RUk?oc=5",
-     "lang": "ko",
-     "summary": "매일일보 = 김길수 기자 | 용인특례시는 SK하이닉스가 처인구 원삼면에 조성 중인 ‘용인반도체클러스터 일반산단’의 1·2기 생산시설(팹, FAB)에 공업용수를…"
     }
    ]
   },
@@ -430,7 +430,7 @@
      "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
      "office": "한스경제",
      "publishedAt": "2027-01-01T16:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNUxmTmJvM1otRUNQeWctMzlYX3pzQW1HalJ4TmN4NXJxYktYdUpGV1pYWjRCQVUydng2YWFtZFVhVU8xdmFyT3JDN3hKT0xKc1Vyc0Q0Z3cwVzB5QnRuRFZyYjZPWk9ZRV9qNdIBb0FVX3lxTE93V09WRnFVLXBCMmRjbE5CaWJPQ0JueGhyMFJIbE43RXBscjg1d2RHTUZhTlI5TWlWNWNKMHNOcFJVMHBEeGExSG8xc2lxb1Fxd0xuRUV2SnNHVTdhdFpjX0NjMEIzR2x2aWhxMnZGZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HVXhveGhsU21kTmRYU29PQ015TVliTUdhVWplb1N2S2tyNDhCMUZMeTNNZHA0Yk1DdVozSzBLWTRSaUkxdk55WVh4VFpBazhMWlIyblJJYjlwemJiTWxsbE5XNVB1eDdxc2VB?oc=5",
      "lang": "ko",
      "summary": "안랩이 피지컬 인공지능(AI) 시장 확대에 발맞춰 로봇 보안 시장에 진출한다. 기존 산업제어시스템과 생산설비를 중심으로 축적한 보안 기술을 로봇에 접목해 사이버 공격에 따른 오작동과 물리적 사고 예방에 나선다. 안랩은 로봇 전용 보안 솔루션 ‘안랩 EPS for ROS’를 출시했다고 1일 밝혔다."
     },
