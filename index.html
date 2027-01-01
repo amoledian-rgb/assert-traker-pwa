@@ -1746,7 +1746,8 @@
     #tab-summary #s-cmp-rows{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:28px}
 
     /* ================= ✏️ 입력 ================= */
-    #holds-krw, #holds-usd{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; align-items:start}
+    /* v112: 한 행의 두 카드 높이를 같게(stretch) — USD 카드(매수 환율 줄)와 KRW 카드의 아래 끝선을 나란히 */
+    #holds-krw, #holds-usd{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; align-items:stretch}
     #holds-krw > .card, #holds-usd > .card{margin:0}
     #holds-krw > .card + .card, #holds-usd > .card + .card{margin-top:0}
     #holds-krw > .card + .card::before, #holds-usd > .card + .card::before{display:none}
@@ -2133,7 +2134,16 @@
   }
   /* 1200px+: 종목 보유 내역 2열 · 날짜 이력 2열 */
   @media (min-width: 1200px){
-    #stocks{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:36px; align-items:start}
+    /* ✨ v112 · 2열 좌우 행 줄 맞춤 (wrow-align-v112 · 2027-01-01 "줄이 안맞네")
+       · align-items:start 이면 왼쪽(4줄 KRW)과 오른쪽(5줄 USD — 매수환율·환차익 한 줄 더)처럼
+         줄 수가 다른 한 쌍의 하단 구분선이 25px 어긋나고, 첫 항목(.wrow:first-child padding-top:2px)만
+         위로 10px 붙어 제목·바·현재가 줄이 계단처럼 어긋났다.
+       · 한 행의 두 셀을 stretch 로 같은 높이로 채우고 내용은 위에서부터 쌓는다(세로 가운데 정렬 금지).
+         → 같은 행 좌우의 제목·비중 바·수량/현재가 줄과 하단 구분선 Y 가 모두 0.0px 로 일치한다.
+       · 첫 항목·마지막 항목 예외를 없애 모든 행의 위/아래 패딩(12px)과 구분선을 같게 한다. */
+    #stocks{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:36px; align-items:stretch}
+    #stocks > .wrow{padding:12px 0; border-bottom:1px solid var(--line)}
+    #stocks > .wrow:first-child{padding-top:12px}
     #stocks > .wrow:last-child{border-bottom:1px solid var(--line); padding-bottom:12px}
     #tr-list{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:32px; align-items:start}
     #tr-list > .tr-row:last-child{border-bottom:1px solid var(--line); padding-bottom:12px}
@@ -4248,7 +4258,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 투자자별 매매동향 전치 · 국채수익률 한국/일본·미국 타일 분리 · 시장지표 금·은·구리 순서 · 암호화폐 달러·원화 병기·전일 대비 · 환율 CNYKRW 추가 · 유가 천연가스 추가 (v111)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 종목 보유 내역 2열 좌우 줄 맞춤(제목·비중 바·현재가 줄·하단 구분선 일치) · 첫 행 패딩 통일 · 보유 카드 높이 맞춤 (v112)</span></div>
     </div>
     </div>
 
@@ -4284,7 +4294,7 @@
   <button data-tab="watch"><i>⭐</i>관심<span class="navbadge" id="nav-news-badge" aria-label="새 뉴스" style="display:none"></span></button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v111" role="note" aria-label="써니투자 앱 버전 v111"><span>버전</span><b>v111</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v112" role="note" aria-label="써니투자 앱 버전 v112"><span>버전</span><b>v112</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -11945,7 +11955,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2027-01-01T20:17:15+09:00",
+ "updatedAt": "2027-01-01T20:42:02+09:00",
  "bizdate": "20261230",
  "sections": {
   "index": {
@@ -12275,8 +12285,8 @@ var MARKET_INLINE = {
      }
     ],
     "ready": true,
-    "note": "직전 자금 세부(2026-12-30 기준) 값을 유지합니다 — 증시자금추이 조회 실패(시간 초과) · 신용공여 잔고 조회 실패(시간 초과). 신용융자(코스피·코스닥)·선물예수금(장내파생 거래예수금)·고객 RP 잔고·미수금·반대매매는 금융투자협회 FreeSIS(결제일 기준) 값입니다. 위 신용잔고(네이버 증권)와 기준일·집계가 조금 다릅니다.",
-    "carried": 6,
+    "note": "일부 항목(선물예수금, 고객 RP 잔고, 미수금, 반대매매)은 직전 자금 세부(2026-12-30 기준) 값을 유지합니다 — 증시자금추이 조회 실패(시간 초과). 신용융자(코스피·코스닥)·선물예수금(장내파생 거래예수금)·고객 RP 잔고·미수금·반대매매는 금융투자협회 FreeSIS(결제일 기준) 값입니다. 위 신용잔고(네이버 증권)와 기준일·집계가 조금 다릅니다.",
+    "carried": 4,
     "carryAsOf": "2026-12-30"
    },
    "ready": true,
@@ -12504,7 +12514,7 @@ var MARKET_INLINE = {
      "value": 90.33,
      "change": 0,
      "pct": 0,
-     "asOf": "2027-01-01T11:06:13Z",
+     "asOf": "2027-01-01T11:31:24Z",
      "unit": "USD/Bbl"
     },
     {
@@ -12534,26 +12544,26 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2027-01-01T20:09:03+09:00",
+   "asOf": "2027-01-01T20:39:21+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 49600.88,
-     "change": 211.02,
-     "pct": 0.43,
+     "value": 49598.26,
+     "change": 208.4,
+     "pct": 0.42,
      "unit": "USDT",
-     "asOf": "2027-01-01T20:09:03+09:00"
+     "asOf": "2027-01-01T20:39:21+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1627.01,
-     "change": 18.58,
-     "pct": 1.16,
+     "value": 1625.26,
+     "change": 16.83,
+     "pct": 1.05,
      "unit": "USDT",
-     "asOf": "2027-01-01T20:00:01+09:00"
+     "asOf": "2027-01-01T20:36:07+09:00"
     },
     {
      "key": "SOL",
@@ -12618,33 +12628,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2027-01-01T20:17:14+09:00",
+  "asOf": "2027-01-01T20:42:00+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1334,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 67025000.0,
-    "usdt": 49650.57,
-    "pct24": -2.874,
-    "kimp": 1.19
+    "krw": 66903000.0,
+    "usdt": 49530.56,
+    "pct24": -3.079,
+    "kimp": 1.26
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2189000.0,
-    "usdt": 1621.54,
-    "pct24": -1.009,
-    "kimp": 1.2
+    "krw": 2180000.0,
+    "usdt": 1615.38,
+    "pct24": -1.607,
+    "kimp": 1.16
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 82450.0,
-    "usdt": 61.05,
-    "pct24": 0.066,
-    "kimp": 1.24
+    "krw": 82000.0,
+    "usdt": 60.75,
+    "pct24": -0.897,
+    "kimp": 1.18
    }
   ],
   "ready": true,
