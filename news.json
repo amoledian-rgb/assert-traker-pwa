@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T09:12:44+09:00",
+ "updatedAt": "2027-01-01T10:12:31+09:00",
  "count": 48,
  "stockCount": 10,
  "items": {
@@ -31,17 +31,18 @@
      "lang": "en"
     },
     {
+     "title": "SEALSQ Corp Ordinary Shares (LAES) Stock Price and Data",
+     "office": "Business Insider",
+     "publishedAt": "2026-12-31T23:37:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5b3J4VlR3c0hCWTR1TVlmRUcxcElaWnNuLTZ5NjdEUzZDRjdCRDM1YXdEdWs4Ql93c2xPUzQ0TnNNZlFxMTRpVkF6bmloLTViUDgwUjdtZnBiVHVBTkRzWGV5V09abk9y?oc=5",
+     "lang": "en",
+     "summary": "Live SEALSQ Corp Ordinary Shares stock price, chart, historical prices and key figures from Markets Insider."
+    },
+    {
      "title": "SEALSQ Announces Planned $150 Million 2027 Capital Allocation",
      "office": "The Globe and Mail",
      "publishedAt": "2026-12-31T14:26:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDRSSnB0NkJreHJ0RUMxN0tZbVJEX3ZxNk1IOU9fSFd1aTVnQ0lOdUhNTlVyTFRQSWVfNGFBTHN4MWZEaVZvVVJsdjAwTHFjaUo1RXNJU3hnUnc5MldxRnNha3VxWHpTc2dDd1dHd0pCa29JbDFQWUl0Qkt5cXU3M2txa2l5X1E0RW04WXg5dDR2NnJSMDVhRzNKWUE2cjRpQlBmU1RJZ1Z5WUtpOUNncDZDRU1MZWhFVnQ3MURuLTZOTFZUU1ZIa2dCN1Nxd0w1MHNiQUJpQTc0QkZUczdtLQ?oc=5",
-     "lang": "en"
-    },
-    {
-     "title": "SEALSQ Corp (8OE.SG) Analyst insights, Price targets and Recommendations",
-     "office": "Yahoo Finance UK",
-     "publishedAt": "2026-12-30T17:05:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMmRWaHZxQ3JCMmNmSEZ1SjdSWUZNR3prMm85TGFBY3diYkFjQnpnUk1vOGRpd1BOZ2tHNUdjQ2Q2RVZJWG9tc0lhc2gycHdJOXdxYThNYzJDaDFZRGZxd3puY1Y3UnZkZ0hN?oc=5",
      "lang": "en"
     }
    ]
@@ -52,39 +53,42 @@
    "market": "US",
    "articles": [
     {
+     "title": "해킹 무기서 해커 표적으로…구글·앤트로픽 노리는 AI 기술 탈취",
+     "office": "한스경제",
+     "publishedAt": "2027-01-01T10:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yRUp4bWxfRzFFaGlrSkVuZU52dnRGTi1vZG9HNE9wYTRxRTBzWEZ4MFpXdXV5RlRyS3hDSFdCaEd6YV9STUdsUmFRNHhlb2JkakhVLWxUa2o0Y2lmT3RrOGZxekRmMFhYcDZ30gFvQVVfeXFMT2hzenFBbThabGprLTVZOVNfT2VRMVgtMG5vQmhXR0t1OFlkcGpCa3VhOG4yR08tbmoyZG85cVhZeFY4aTIzdkRDZWktR0J5Z2UwNVdhU051NFBfdnBwRTREWXB6UDR1RDZ3SUI2ekow?oc=5",
+     "lang": "ko",
+     "summary": "사이버 공격의 수단으로 활용되던 인공지능(AI)이 해커들의 주요 표적으로 떠올랐다. 구글의 최신 AI 모델 코드가 탈취된 데 이어 앤트로픽도 유사한 침입 시도를 겪은 것으로 나타났다. 막대한 자본과 인력을 투입해 확보한 기술 경쟁력이 한 차례의 해킹으로 훼손될 수 있다는 우려가 커지면서 글로벌 AI 기업들의 보안 강화 움직임도 빨라지고 있다."
+    },
+    {
+     "title": "앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단",
+     "office": "AI타임스",
+     "publishedAt": "2027-01-01T09:53:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yR25wMDFNMHczb1RSQ1Y5RlItdXJjZGgzN2V5d0ZTQjU3V3lSRTZ2TWZKMW12Y1JDNW5tcWswZVR2a1JYTThYekhYM2JZT0NaaEU0MjhmUTVZMjUxMFU3TmJ3RWJYVFpiOHc?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽에 이어 오픈AI도 사용자 동의 없이 PC에 저장된 데이터를 수집한 것으로 드러났다. AI 모델 학습과 데이터 수집 기능을 모두 꺼도 사용자 PC의…"
+    },
+    {
+     "title": "구글 이어 앤트로픽도 해킹 표적…CEO “AI 개발 늦추더라도 보안 강화”",
+     "office": "데일리시큐",
+     "publishedAt": "2027-01-01T09:42:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50RUc4d0JIZW1BRjBSMVJTZlljdEFDQVlGYmxNYm9DSVRUOEZidXhsN0JlRDZQQ3BEa282TEMzYjQxcmtzTjB2NVNpZE40MjkyVko3SUk2MlNPdlJKdHhIRnFBQ0h6Q2lYQVNDZg?oc=5",
+     "lang": "ko",
+     "summary": "생성형 인공지능 서비스 클로드를 개발한 미국 AI 기업 앤트로픽이 최근 자사 시스템을 겨냥한 해킹 시도를 탐지하고 차단한 것으로 확인됐다. 구글의 AI 모델…"
+    },
+    {
+     "title": "2026년, AI가 수학 난제를 넘어 문명·정치·자본주의의 출발선을 넘었다",
+     "office": "이로운넷",
+     "publishedAt": "2027-01-01T09:28:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vb3h5OGJod05oNVZaZXhlamVNeGFsV0dfcDlHNFMyY0pRWGJudnRIbFdKNmFtTFNFc0E1endOQ0tOWUxfSE9aY2hfSjJmUm82QmJGajRudk4wa3ZhT21rbmJhOUE5b28?oc=5",
+     "lang": "ko",
+     "summary": "2026년은 단순한 뉴스의 해를 넘어 인류 문명사의 분기점으로 기록될 만한 사건들이 잇따랐다. 지난 10월 6일 오픈AI가 수십 년간 풀리지 않던 수학 난제들의 해법을 담은 원고 722편을 대거 공개한 데 이어, 한 달 뒤 앤트로픽(Anthropic)의 레벤트 알푀게(Levent…"
+    },
+    {
      "title": "앤트로픽, 컴퓨팅 등에 1,198조 원 지출 계약…美 SEC 6번 질의",
      "office": "AI 매터스",
      "publishedAt": "2027-01-01T08:46:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VT01nWW96MG8tYmRUOGpBT3pxcUMyV3l5X2pod0hJejBvZXVoQUg0Yk1nWDVxcUVLdUZuMldYNmcyWXQwX1RsSzMybDVaMFg5eWdoTQ?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "앤트로픽, 해킹 시도 막았다, 코드·사용자 정보 유출 증거 없어",
-     "office": "디지털포커스",
-     "publishedAt": "2027-01-01T08:44:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lczBIQVNZNTJ4Mk5FV1YwQTRUSWo2N0ZCNE1YbGIzVTJmMHV1OE1USkVoSnMwdTBMVWRxSWl0QjFKYjlDYlpZcGJ3TVJxNlE1UG1nR3JYR2pNcXlydEZYb2ZfeV9MTDd5bkdxRzdlNEo?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽이 연말 무렵 자사 시스템을 노린 해킹 시도를 막아냈다. 비슷한 시기 구글 제미나이 모델 두 종의 코드가 빠져나간 사건과 맞물려 AI 기업들이 잇따라…"
-    },
-    {
-     "title": "앤트로픽 CEO, 2027년 최우선 과제는 보안…개발 늦어져도 투자",
-     "office": "AI 매터스",
-     "publishedAt": "2027-01-01T08:43:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBZ2hMT21QNXdHM2ZyaFJudXBqNjJvc3kyNmhZdjZtSF94Q3JXaFdmSGRPaElnb0R2OW5RZVluTWpUcUZyTTQ3ZmpUdXo2ODlySkotVg?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "클로드 이용자 2명, 앤트로픽에 소송…PC 정보 무단 점검 주장",
-     "office": "AI 매터스",
-     "publishedAt": "2027-01-01T08:43:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pc05SMmVSc3FVa0xjQjg1Q2VmOEY5RmtBMXE3TGtLVXc5M20zVWd6MF9hY0FFMVpyNXlSckRUalZVYmVka1k2TG9QTDA3Q0VqVTlsUA?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "트럼프가 망친 마지막 날…\"다리오 황제\" 앤트로픽 6% 폭락 [김현석의 월스트리트나우]",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T08:42:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mZ2NodWhHck5OaVl3Qm1meFdyRGdQVFZSb1MyV210ZWNBV3AtNWs0UUtZVHpGWGtoSm9PX29INUdMVWhEMWl5d3FrVlp3N0c1Z2ZzZ1NRN2dmdw?oc=5",
      "lang": "ko"
     }
    ]
@@ -186,44 +190,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
-     "office": "머니투데이",
-     "publishedAt": "2027-01-01T09:02:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+     "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환...",
+     "office": "전자신문",
+     "publishedAt": "2027-01-01T10:03:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/030/0003502850",
      "lang": "ko",
-     "summary": "삼성전자의 올해 영업이익이 지난해보다 약 9배 증가할 전망이다. 금융정보업체 에프앤가이드가 집계한 삼성전자의 올해 연간 영업이익 전망치는 380조6449억원이다. 교보증권은 삼성전자의 4분기 D램과 낸드플래시 평균판매단가(ASP)가 전분기 대비 각각 11%, 10% 상승한 것으로 추정했다."
+     "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 1일 신임 회장에 취임했다. 인공지능(AI) 가전과 로봇 등 신산업 육성부터 제조 현장의 AI 전환(AX)까지 국내 전자·IT 산업 전반의 경쟁력 강화에 나선다. 노 회장은 “가전."
     },
     {
-     "title": "삼성스토어 모바일, 전국 트레이더스 20개점 동시 개점",
-     "office": "세계일보",
-     "publishedAt": "2027-01-01T09:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/022/0004187421",
-     "lang": "ko",
-     "summary": "이마트 트레이더스 구월점 (제공=삼성전자) 삼성스토어 모바일이 1일 전국 트레이더스 20개점에 동시 개점한다. 삼성전자의 할인 행사인 '삼성전자 세일페스타(삼세페)'도 2027년 1월 1일 시작된다. 올해로 7회째를 맞는 삼성전자 세일페스타는."
-    },
-    {
-     "title": "\"30만·40만원 외쳤는데\"…삼전 개미들 새해엔 웃을까 [강경주의 테크...",
+     "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
      "office": "한국경제",
-     "publishedAt": "2027-01-01T09:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005372134",
-     "lang": "ko",
-     "summary": "대장주 삼성전자와 SK하이닉스가 연중 고점 대비 반토막 수준까지 밀린 채 지난해 증시 거래를 마쳤다. 인공지능(AI) 데이터센터 투자 확대에 힘입어 급등했던 반도체주가 하반기 들어 업황 정점 논란과 미국의 대중국 수출 규제라는 이중. .."
+     "publishedAt": "2027-01-01T10:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42MlM0RDY5enhIVWZydDcyVnV2bmh6bWNMbmxkUFg1QjlqR3F6cUJOVk1nckRvcTJ1dnowdzRFb3FFanZCQVpIMW1tY2UzTFA0SXlKRllSdWpMQQ?oc=5",
+     "lang": "ko"
     },
     {
-     "title": "삼성스토어 모바일, 트레이더스 20개점 동시 오픈…프로모션 진행",
-     "office": "서울경제TV",
-     "publishedAt": "2027-01-01T09:00:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1aEl2ZDZUYmxVbjRMeGE5bnVqTWwxSTJKOWxOdlJKc3JMWEYyZGRTSXBENjN2ZExFT1k3bnAyc0FtaDFRNzdhTEZDWjNlVkt0dWROQ2htR1E1R3pEanY5OXF4ams?oc=5",
+     "title": "세계 부자 1위 머스크·2위 베이조스…이재용은 95위",
+     "office": "채널A",
+     "publishedAt": "2027-01-01T10:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/449/0000372573",
      "lang": "ko",
-     "summary": "삼성스토어 모바일은 내년 1월 1일 전국 이마트 트레이더스 20개점에 동시 오픈한다고 31일 밝혔다. 신규 매장은 ▲서울 월계점 등 1곳 ▲경기…"
+     "summary": "일론 머스크 테슬라·스페이스X 최고경영자(CEO)가 순자산 9430억 달러, 우리 돈 약 1260조 원으로 세계 부자 1위에 올랐습니다. 이재용 삼성전자 회장은 95위로, 한국인 가운데 유일하게 100위권에 들었습니다. 블룸버그 '억만장자 지수'에."
     },
     {
-     "title": "삼성스토어 모바일, 트레이더스 20개점서 새 출발… 갤럭시 맞춤 상담 제공",
-     "office": "이데일리",
-     "publishedAt": "2027-01-01T09:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2dtblB6b3ZuQlBUOElyUl82M09FVlZEQ2M2T1h6elNvX2NVRlNocDduS2RlcGdSRWxDTmozaUxLZ2U0Q1RVY01qZkNFVy1uYlVoYWF1M3BWdVBHWmUtRUxXanlQSlVIOWxFSUVXaGNCUW5razF4WVpnek9zX3JtZg?oc=5",
+     "title": "삼성전자, 올해 이익 600조시대 연다⋯스마트폰·가전은 적자폭 확대",
+     "office": "엠투데이",
+     "publishedAt": "2027-01-01T09:41:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1SkFreUd0RjIzcWRxSG13RTl2Skk4U2ZzSDVSblFRcnNYYWNkR2VydTg3Y2lQMU5IaGVHQlR1anVZUklheWZKTkhMRU84S0NPcFRER043X0h6bUVyRGJ4dzZMTXBqVEhVTnVqdzBVTQ?oc=5",
      "lang": "ko",
-     "summary": "오는 2027년 1월 1일부터 삼성전자의 연중 최대 규모 할인 행사인 ‘삼성전자 세일페스타(삼세페)’가 진행된다. 올해로 7회째를 맞은 삼성전자 세일페스타는 삼성전자 주요 제품을 대상으로 다양한 구매 혜택을 제공하는 행사로, 새해를 맞아 가전 및 모바일 제품 구매를 ..."
+     "summary": "삼성전자가 인공지능(AI) 인프라 투자 확대에 따른 메모리 반도체 초호황에 힘입어 2027년 연간 영업이익 600조원 시대를 열 것으로 전망된다. 반면…"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 중국 팹 장비 반입 '건별 허가 체제' 가나",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2027-01-01T09:37:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUU1oMmthYUk4dEMyWHZRaTFvOG1aNEd6aXNTNzNVaFNLbWV3SGhMZHgzOUd5cUtrVHdvTGhibVU4aUFwaEVCME13VGVhMHBaUFFEaFBpNzJtZ1R6YXp1S2puaC00c3F5MDNoSkkxWXpwNGRn?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자와 SK하이닉스의 중국 공장 장비 반입 연간 허가가 갱신되지 않을 가능성이 커지면서, 새해부터 건별 승인 체제로 넘어갈지가 변수로 떠올랐다. 다만 미국…"
     }
    ]
   },
@@ -233,28 +236,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "\"반대로 하면 꿀빨아\" 서동주 부동산·주식 실패담…손실률 들어보니",
-     "office": "이코노미스트",
-     "publishedAt": "2027-01-01T09:05:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/243/0000107808",
+     "title": "삼성전자·SK하이닉스, 중국 팹 장비 반입 '건별 허가 체제' 가나",
+     "office": "파이낸셜포스트",
+     "publishedAt": "2027-01-01T09:37:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUU1oMmthYUk4dEMyWHZRaTFvOG1aNEd6aXNTNzNVaFNLbWV3SGhMZHgzOUd5cUtrVHdvTGhibVU4aUFwaEVCME13VGVhMHBaUFFEaFBpNzJtZ1R6YXp1S2puaC00c3F5MDNoSkkxWXpwNGRn?oc=5",
      "lang": "ko",
-     "summary": "비트코인 투자로 원금의 3배를 벌어 미국 샌프란시스코에 집을 장만했던 방송인 겸 변호사 서동주가 해당 주택을 큰 손해를 보고 처분한 사연을 털어놨다. 국내 주식인 SK하이닉스 역시 고점 부근에서 매수해 50%가 넘는 손실률을 기록 중인 것으로. .."
+     "summary": "삼성전자와 SK하이닉스의 중국 공장 장비 반입 연간 허가가 갱신되지 않을 가능성이 커지면서, 새해부터 건별 승인 체제로 넘어갈지가 변수로 떠올랐다. 다만 미국…"
     },
     {
-     "title": "\"30만·40만원 외쳤는데\"…삼전 개미들 새해엔 웃을까 [강경주의 테크...",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T09:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005372134",
+     "title": "[신년사] 최태원 회장 \"반도체 성과, AI 사업 성장 동력으로\"",
+     "office": "뉴스핌",
+     "publishedAt": "2027-01-01T09:28:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYNFNuc296ZGJjY25XNzB0WFVodWF6azhjc1E0SnRDXzFkRGN4QmE4ckZMdjU2eDkzRmpXb0RfbEI2blcwRTNMNC15Q0hEZVU5V3NJa09RSHZFcTBw?oc=5",
      "lang": "ko",
-     "summary": "대장주 삼성전자와 SK하이닉스가 연중 고점 대비 반토막 수준까지 밀린 채 지난해 증시 거래를 마쳤다. 인공지능(AI) 데이터센터 투자 확대에 힘입어 급등했던 반도체주가 하반기 들어 업황 정점 논란과 미국의 대중국 수출 규제라는 이중. .."
+     "summary": "최태원 SK그룹 회장이 메모리 반도체 경쟁력을 기반으로 인공지능(AI) 인프라부터 AI 모델·서비스까지 사업 영역을 확대하겠다는 구상을 밝혔다. 반도체, 에너지, 인프라 등 그룹 내 사업 역량을 결집하고 외부 파트너와의…"
     },
     {
-     "title": "[현장] \"연봉높은 韓대기업 갈래요\" SK하이닉스 日 첫 기술세미나에 ...",
-     "office": "뉴시스",
-     "publishedAt": "2027-01-01T09:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014418924",
+     "title": "SK하이닉스 용인 첫 클린룸 2월 개방한다는데…삼호개발 공사는 3월까지",
+     "office": "녹색경제신문",
+     "publishedAt": "2027-01-01T09:18:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsbWE3RHZ5azhHS041WmVhV2RqamkwNUk5MFVnajBhVlRsZHBHMDVLYjZ3ejlhZXBYVnE4S3NGVUMyMG03RGllWmhRZDFIdEwyRndMRGF2VEI2WllrRkU0cjRfVE8xSlQz?oc=5",
      "lang": "ko",
-     "summary": "한일 경제 관계는 과거 '수직적 분업' 중심에서 최근 '글로벌 공급망 및 경제안보 연대' 단계로 진입하고 있다. 미국발 보호무역주의 강화와 미·중 패권 경쟁 등 글로벌 통상 환경이 급변하는 가운데, 한일 경제협력은 이제 선택이 아닌 생존을 위한. .."
+     "summary": "SK하이닉스의 용인 반도체 클러스터 구축사업에 참여하고 있는 삼호개발의 공사 계약금액이 최초 계약 대비 40% 증가한 것은 물론 공사기간도 9개월 늘어난 것으로 확인됐다. 세 차례에 걸쳐 이어진 설계변경에 따른 것이다. 1일 녹색경제신문이 삼호개발의 용인 클러스터 1기 구축공사 관련 공시를 대조한 결과, 지난해 12월 31일 종료 예정이었던 공사 계약기간은 오는 3월 31일까지로 연장됐다."
+    },
+    {
+     "title": "SK하이닉스 '21조 베팅'... 노광장비 9.3조 추가투입",
+     "office": "한경비즈니스",
+     "publishedAt": "2027-01-01T09:12:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/050/0000115196",
+     "lang": "ko",
+     "summary": "SK하이닉스가 핵심 반도체 제조 설비 중 하나인 노광장비 확보를 위해 9조 3000억원을 추가 투입한다. 2026년 3월 진행된 약 12조원의 노광장비 계약과 합산하면 2026년 노광장비 도입에만 21조원을 쏟아부은 셈이다. 차세대 메모리 시장 주도권을."
+    },
+    {
+     "title": "SK하이닉스 효과?…충북 경제성장률 꼴찌서 전국 1위로",
+     "office": "농민신문",
+     "publishedAt": "2027-01-01T09:02:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wMC1PbFNiVTRTWm9fTlNyLXM3V2p6d1JyZWthWUg4dmY1RGFGTmJaQkJpdGJQXzVwcXVVTzNTc21Dc3FoSzV0dzZyYnNKREpvamV1anlFanVSUQ?oc=5",
+     "lang": "ko",
+     "summary": "2년 연속 역성장했던 충북 경제가 반등에 성공했다. 전국 최하위였던 경제성장률이 1년 만에 전국 1위로 올라섰다. 국가데이터처가 최근 발표한 ‘2025년 지역소득(잠정)’에 따르면 충북의 실질 지역내총생산(GRDP) 성장률은 5.5%로 전국 17개 시·도 가운데…"
     }
    ]
   },
@@ -286,21 +305,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmeVZ6ZkdTLWVsdW1MWWFnWm9qSVNIZkVwclFvdTRfdzZCQjdZamFZVEptTnZTcGdvQ2JqMDNhak5FaXNHcDljYkpDWjE1a1hyNFlsTUtUa3VjVzhiNUdZVFZJemZsSHRCWVp1Yw?oc=5",
      "lang": "ko",
      "summary": "로봇 운영 플랫폼 전문기업 클로봇(466100)은 현대·기아차의 모바일 로봇 플랫폼 ‘모베드(MobED)’ 양산 1호를 한국원자력환경공단 지상지원시설의 안전…"
-    },
-    {
-     "title": "클로봇, 현대차 모베드 양산 1호 순찰robot 투입",
-     "office": "데일리바이트",
-     "publishedAt": "2026-12-30T10:09:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzZnSE1lenM4d29nYkVFQjFkY25KU3o4RkZ6WFNxOTJlX0dZeUR1VjFCQWNfb3lva2lpbFpYejVxTXZkci1haVZHZjBGajQ4T2VZUUNNY0Mxd1lyYzByNVo0aC0xSjQ0bEpFaEdsaGVPN0xWMVROT2FrdUF3RUpSN3NhR1RtZw?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "클로봇, 현대차 '모베드' 양산 1호 순찰 투입",
-     "office": "뉴스핌",
-     "publishedAt": "2026-12-30T10:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51R1l0aHVGSjBDbUxuMlZrQjJYMTBXRXNtQURLYVZiZnc2akJTSjVJeHNoTGhPcHNUaXdUajl2ZTg3T3gzemd6SWRVeXNJWVJ5eE5kcE1GemNQUVI1?oc=5",
-     "lang": "ko",
-     "summary": "로봇 운영 플랫폼 전문기업 클로봇은 현대차·기아의 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호를 한국원자력환경공단 지상지원시설의 안전 순찰에 투입했다고 30일 밝혔다. 클로봇은 한국로봇산업진흥원이 지원하는 '고위험…"
     }
    ]
   },
@@ -329,7 +333,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
@@ -401,6 +405,13 @@
    "market": "KR",
    "articles": [
     {
+     "title": "제약·바이오주, 삼성바이오로직스 8%대 도약에 셀트리온·유한양행도 강세",
+     "office": "CBC뉴스",
+     "publishedAt": "2027-01-01T09:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vZlNFb09FLVZjS0psVEVDVW85WTk1azN6a3VRaVJKbjR0VlVZT01sdloyeHlnMUFQMzdWRng3Q0UzMkdvaFFOc0tmZmQ4QWZxalo4c2lBeGpIaFc1Z2FJWTcxeXo3NGNn?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "[미리보는 제약바이오]K바이오, 수출 넘어 현지 생산 시대",
      "office": "비즈워치",
      "publishedAt": "2027-01-01T08:00:03+09:00",
@@ -414,7 +425,7 @@
      "publishedAt": "2027-01-01T07:10:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IUC1FbmFMTW4zR3dUeTdGQ3JqS3dyWnNjNEVJc01zdXdZbklhUFQ4eHl0MEkyU1d1aGxVRFptNl9NeUxTbFRLZnlRTTYxdGU5clNfYmc2MFRZNk5rRWl4SjZfbmFnZksyd01VQ05RT0Q4QQ?oc=5",
      "lang": "ko",
-     "summary": "셀트리온의 키트루다 바이오시밀러 'CT-P51'(성분명 펨브롤리주맙)이 유럽 임상 1상을 종료했다. 미국에서는 바이오시밀러의 추가 임상시험 요구 요건을 완화하는 법률이 확정되면서 셀트리온의 미국 품목허가 신청 시점과 임상자료 활용 전략에 관심이 쏠린다.…"
+     "summary": "셀트리온의 키트루다 바이오시밀러 'CT-P51'(성분명 펨브롤리주맙)이 유럽 임상 1상을 종료했다. 미국에서는 바이오시밀러의 추가 임상시험 요구 요건을 완화하는 법률이 확정되면서 셀트리온의 미국 품목허가 신청 시점과 임상자료 활용 전략에 관심이 쏠린다. …"
     },
     {
      "title": "K바이오, 새해 벽두 샌프란시스코행… JP모건서 ‘빅딜’ 타진",
@@ -431,14 +442,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ka3RnWGIxblVCZXczdW54WWM3cXJOdFl1d3pyOGhNcDRlNS1pM1lEb0JpOUpfWjh4Ql9ZTG03RzdLQ2pPYmtRdHFwQ3pnbzlsb21YYUZfZW5nbGU2NWhGZ2l3SjY3eTlBX1BN?oc=5",
      "lang": "ko",
      "summary": "제약바이오 채용 현황2026.12.31셀트리온제약약리평가 / IN VIVO~1/10엘앤씨바이오AM~채용시 마감제테마품질관리~채용시 마감삼성제약인사총무~1/30큐로젠CMC 개발~채용시 마감티앤알바이오팹RA~1/30셀트리온제약약리평가~ 1/10업무면역질환 및 대사질환 관련 저분자 신약 후보물질 약효 평가 등자격요건석사(생명과학, 면역학, 분자생물학 등) | 경력 5년 이상우대영어 능통자, 박사지원하기셀트리온제약IN VIVO~ 1/10업무독성시험 관리, 허가문서 등 리뷰 및 검토…"
-    },
-    {
-     "title": "한올바이오파마ㆍ셀트리온, 유가증권시장 2026년 주가상승률 Top100",
-     "office": "의약뉴스",
-     "publishedAt": "2027-01-01T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YeS00alBwSlhmQ3U4aEpPMENIOWt0Ri1wdVZEVDJMZjF5bkU0aHE2YXVPd2V5Ul9zVk5RbzJJRFNQVk1Cckk5WU44MEt2c1hpZDZrbGNOdFZEeWhFU1FhVURMQnNqMU0?oc=5",
-     "lang": "ko",
-     "summary": "지난해 주식 시장이 크게 요동친 가운데 제약ㆍ바이오주들이 상대적으로 고전했던 것으로 나타났다. 의약뉴스가 한국거래소의 자료를 바탕으로 유가증권시장과 코스닥시장 내에서 제약지수 편입 종목(우선주 제외)들의 주가 상승률 순위를 집계한 결과, 양 시장 통틀어 100위 내에 한올바이오파마와 셀트리온 등 2개 종목만 이름을 올린 것으로 확인됐다."
     }
    ]
   }
