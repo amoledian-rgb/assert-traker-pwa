@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T10:12:31+09:00",
- "count": 48,
+ "updatedAt": "2027-01-01T11:12:29+09:00",
+ "count": 46,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -85,11 +85,12 @@
      "summary": "2026년은 단순한 뉴스의 해를 넘어 인류 문명사의 분기점으로 기록될 만한 사건들이 잇따랐다. 지난 10월 6일 오픈AI가 수십 년간 풀리지 않던 수학 난제들의 해법을 담은 원고 722편을 대거 공개한 데 이어, 한 달 뒤 앤트로픽(Anthropic)의 레벤트 알푀게(Levent…"
     },
     {
-     "title": "앤트로픽, 컴퓨팅 등에 1,198조 원 지출 계약…美 SEC 6번 질의",
-     "office": "AI 매터스",
-     "publishedAt": "2027-01-01T08:46:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VT01nWW96MG8tYmRUOGpBT3pxcUMyV3l5X2pod0hJejBvZXVoQUg0Yk1nWDVxcUVLdUZuMldYNmcyWXQwX1RsSzMybDVaMFg5eWdoTQ?oc=5",
-     "lang": "ko"
+     "title": "AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다' [스프]",
+     "office": "SBS 뉴스",
+     "publishedAt": "2027-01-01T09:05:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zNlp4bWxFUUlDUmRjaGVFTl9iNUFpTkFQRTNGVWpKWTk2ME14eTJzMjlRREFrOEMzRl81WVV1T1R6dG5tWlgyUXNUTWxySlZYc1Nqc25GQU9zUng5RXExYi0xRTh0ZGVrLUE?oc=5",
+     "lang": "ko",
+     "summary": "✏️ 스프 핵심 요약 클로드 연구 제한에 폭발한 개발자들: 앤트로픽이 오퍼스 5.6부터 LLM 사전학습 관련 연구 5개 분야의 지원을 제한했습니다."
     }
    ]
   },
@@ -99,43 +100,43 @@
    "market": "US",
    "articles": [
     {
-     "title": "빅테크 한해 성적은?…애플·아마존 선전, 엔비디아 ’최악’",
-     "office": "연합뉴스TV",
-     "publishedAt": "2027-01-01T08:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oNnNXMGlIUFdwcENoNFRXMHpDY2U5ZFpfYmxtV2pEYXY5bVBhV1kxZExIMnEwN0l2Q1RDVlJmZ25Pb1ZKZXVoM2VJcUhJYVE1ZFd2bnpSTll0aTZrZDFaUEFUeGVZZ3c?oc=5",
+     "title": "美 반도체주, AI 투자 회의론에 4분기 26% 급락…엔비디아 연간 27%↓",
+     "office": "산경투데이",
+     "publishedAt": "2027-01-01T11:04:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lVmZRTHd6Y3U1UXlaa0F3dmpFVVg5elM0TU9pdUpOTldaZzBaS0tJUUtYRmNndjEzcFpCdE85T000cFJKVHVmbXlfNlNTUWF0OS1CeC1sQzl5dzlFci1acS1SRl9qVDNubDdWRXNzajTSAXRBVV95cUxPZVMtRkVTQV9BbkZ3VHU2N0NISE1VMzgzRW56NWMzNWJucXU0MFFrbjJzcFVWQkJ4SDhKTUMyRHZHS3E2ektxS2NUZXdyQlN4MU1GeU8tNG56NTBiY2JMc3NhQTVIX1laRnV3Mm1ZczFsR0VjdA?oc=5",
      "lang": "ko",
-     "summary": "미국 증시를 이끌어 온 대형 기술주 7개 종목 ’매그니피센트7’(M7)이 지난해 평균 0.1% 오르는 데 그쳐 S&P500 지수 상승률을 밑돈 것으로 나타났습니다. 지난해 마지막 거래일인 12월 31일 미 금융시장 자료를 종합하면 M7 가운데 애플이 지난해…"
+     "summary": "미국 반도체주가 지난해 상반기 폭발적인 상승세를 보였으나 하반기 들어 인공지능(AI) 투자 회의론이 확산하면서 상승 폭을 크게 줄였다. 31일(현지시간) 뉴욕증시에서 필라델피아 반도체지수(SOX)는 전 거래일보다 1.6% 하락한 9,339.9로 지난해…"
     },
     {
-     "title": "애플 24% 상승, 엔비디아 27.7% 하락…엇갈린 M7 성적",
+     "title": "[서학개미 레이더] 엔비디아 주가 27.63% 털렸다…연초 매수자 손실",
+     "office": "코인리더스",
+     "publishedAt": "2027-01-01T11:02:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVThMTElDYVNuaHh4WTh3NVItVnBXVFI3WTk0NU9aOGVEQ3ZsZXRnbjl4b3J0LVQwTklFRkR2dFhGNkVNdVFEMWJn?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아 주가가 올해 27.63% 떨어지며 2022년 이후 처음으로 연초 매수자에게 손실을 안겼다. AI 반도체 기업 엔비디아(NVDA)는 인공지능(AI) 투자 자금의 지속 가능성 우려와 규제 압박, 젠슨 황 CEO를 둘러싼 논란이 겹치며 대형 기술주 전반과 함께 눌렸다. 12월 30일(현지시간) 금융 전문매체 핀볼드에 따르면 엔비디아 종가는 올해 첫 정규장인 1월 2일 188.85달러에서 136.67달러로…"
+    },
+    {
+     "title": "엔비디아 주가 1년 새 28% 하락…월가는 반등에 베팅",
      "office": "재경일보",
-     "publishedAt": "2027-01-01T08:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HZkVYcTJjQkl4Nk45SmV0alVIWjhHb0FnM21iREYtdDVfWDZDOEhJT082RkdlblloY0QtVTZGVUh4Uk1MaDZaRzM0Zw?oc=5",
+     "publishedAt": "2027-01-01T11:00:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WeUIxQmp6NENxT2x6NEdTNkhZdXpDbkU1dWRtUGRPekRJWExLeXZ6NGJkVGo5Z1hkLUJ0X3dRYXNXYXBtSldjWEFYbw?oc=5",
      "lang": "ko"
     },
     {
-     "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
-     "office": "연합뉴스",
-     "publishedAt": "2027-01-01T08:42:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTamFnTjZtUEdWWWt5S0VaNlR1SUhGaDEzTmxSaUw0bk1VYWFCcDMyZm4taV9KVWV6clREbjF3VzF4X184UHZHMHJJbW1IZmVPTnVJWE5RYWUtZFnSAWBBVV95cUxOcHYtRkJveW9sT0xPNXZmRi1aQXFwb0t1MHl5dHR5MklPN1U4YmZxYlRsZ0k3bUlMWXY0enRFT2IzaTdidDdQRnpYTU1DdTh2MXhxVm5BM1g0eWZBMGV4RnQ?oc=5",
+     "title": "퓨처럼 CEO: 엔비디아는 중국을 억제할 수 없어, 통제권은 ASML 손에 더 많이",
+     "office": "IDNFinancials",
+     "publishedAt": "2027-01-01T11:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPTERiVzVDS3dzVGpIMkpJU01ENTRONGduVU5SUDdtbzZsNWsyMFRpeXJyZHBGSTBXampBLXdEQktKTFB5QnNBQlBaMUR5V2JaZXNxLURnaXotbVVDRnlSaVRVN3Y1VmwyUk5RWDFKbmxneThQdEo2WHZXdmVzdnh1TnJ3SDU2U0t2RE0ydlBVLTVZVkRGaXAwckpuN05DRGJqd3hsWWlZM2Z3ZTByX2xjczkzZWU0OU4zalVzc2VRUlI5Q3pQbHBMaVdBNzR0TzZ1LWxtcnN2VFdFaEhMN19aZVpzemQ5RnVDN1NTZ1FwMlZoS1ZrMEhyOEV1X0NiUUlFdlBNWWh6d0tjZ0JjaGF2VXpGWmpkMFVrNFFNckU3NzNVdndiWllvZUctTHVEMlp6YnUzVnNEWlBaWmdKTW9Ka2dlbjR4eEpKZ0EtSXpIY2g0cVZsdGk5NXR4ZzlnTjBlRWxocXdRd2QxVEdCa0k5MG1RN3lodVdBTXhDR1gzYlYtb2tjZS1iTGh4RjdMdC1hNUMtQ2luOWtqdTBaOFhMQW9reFhKYmc?oc=5",
      "lang": "ko",
-     "summary": "(서울=연합뉴스) 정주호 기자 = 미국 증시를 이끌어온 대형 기술주 7개 종목인 이른바 '매그니피센트7'(M7)이 지난해 평균 0.1% 오르는 ..."
+     "summary": "ASML은 최첨단 칩 생산을 위한 극자외선(EUV) 리소그래피 기술을 장악하고 있다."
     },
     {
-     "title": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓",
-     "office": "서울파이낸스",
-     "publishedAt": "2027-01-01T08:23:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xV2NDM01uY1gxSE1fejZ1UDNDR2NHQndVVFRBZWFUT0pXX2htVTVsMEh6VmhsbkFZdkJNejhRdmhMVWpBMXJfU2pFaTJPYl9rSFNzak9EVXhFQWJyLUxWOUpNTVVIbzI2NGc?oc=5",
+     "title": "[The Numbers] 엔비디아, 삼성전기 기판 증설에 9조원 투자·29년 가동? 양사 미확인…1월 4일 주가 반응 '주목'",
+     "office": "뉴스스페이스",
+     "publishedAt": "2027-01-01T10:54:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKNkpaYkxiWDZnTm56ZEVNWU1JQ3NWeTJRX0tSbVhvZmdSeDFCU0pCUVdBeXZZeXFDZl9FRGVadVllSDZ0cDFHX2R1WG1PazF0eGRZRjlkOFpIcmZ0Ym9UUg?oc=5",
      "lang": "ko",
-     "summary": "2026년 마지막 거래일, 도널드 트럼프 미국 대통령이 이란에 대한 대규모 군사 공격 재개를 검토한다는 소식에 뉴욕증시가 일제히…"
-    },
-    {
-     "title": "뉴욕증시, 나흘 연속 하락으로 한 해 마감…엔비디아 연간 27.7% 급락",
-     "office": "국제뉴스",
-     "publishedAt": "2027-01-01T08:16:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwel95WjNPdHRLLXV4V0NiSjV6XzdOc0xILVdOTDRSbFc5aDBJellEYWRnX09QM3hxbnkwSDA0Z0duX3Rtbm9jV2tMR3pldXJOc24tUm96ZHM4cFVXNXR0Y3U5RWhucUszQlFYNktn?oc=5",
-     "lang": "ko",
-     "summary": "뉴욕증시가 2026년 마지막 거래일에도 하락세를 피하지 못하며 나흘 연속 내림세로 한 해의 문을 닫았다. 로이터통신에 따르면 31일 현지시간 다우존스산업평균지수는 전 거래일 대비 441.73포인트, 0.88% 내린 4만9520.78에 거래를 마쳤다. 스탠더드앤드푸어스500지수는 65.83포인트, 0.90% 떨어진 7265.61, 나스닥종합지수는 236.65포인트, 0.96% 하락한 2만4493.17로 마감했다."
+     "summary": "엔비디아가 삼성전기(009150)의 인공지능(AI) 반도체용 패키지 기판(FC-BGA) 생산시설을 늘리는 데 약 9조원을 투자할 예정이라고 한국경제가 12월 31일 단독 보도했다. 세종사업장에 약 7조원, 부산사업장에 약 2조원을 투입하고 2027년 1월 계약을 맺는다는 내용이다. 엔비디아와 삼성전기 모두 이를 공식 확인하지…"
     }
    ]
   },
@@ -190,43 +191,36 @@
    "market": "KR",
    "articles": [
     {
-     "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환...",
-     "office": "전자신문",
-     "publishedAt": "2027-01-01T10:03:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003502850",
+     "title": "삼성전자 노태문 사장, 한국전자정보통신산업진흥회장 취임",
+     "office": "부산일보",
+     "publishedAt": "2027-01-01T11:03:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/082/0001414505",
      "lang": "ko",
-     "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 1일 신임 회장에 취임했다. 인공지능(AI) 가전과 로봇 등 신산업 육성부터 제조 현장의 AI 전환(AX)까지 국내 전자·IT 산업 전반의 경쟁력 강화에 나선다. 노 회장은 “가전."
+     "summary": "삼성전자 노태문 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 노 회장은 인공지능(AI)과 국내 전자·제조업의 강점을 결합해 새로운 성장동력을 확보하겠다는 포부를 밝혔다. 노 회장은 “인공지능(AI) 경쟁이."
     },
     {
-     "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T10:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42MlM0RDY5enhIVWZydDcyVnV2bmh6bWNMbmxkUFg1QjlqR3F6cUJOVk1nckRvcTJ1dnowdzRFb3FFanZCQVpIMW1tY2UzTFA0SXlKRllSdWpMQQ?oc=5",
-     "lang": "ko"
+     "title": "\"1월 주도주가 상반기 증시 이끈다…삼전·SK하닉 주목\"",
+     "office": "뉴시스",
+     "publishedAt": "2027-01-01T11:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014419217",
+     "lang": "ko",
+     "summary": "새해 첫 달 증시에서 높은 수익률을 기록한 업종이 상반기 주도주로 자리 잡을 가능성이 높다는 분석이 나왔다. 특히 1월은 주가가 실적이나 자산가치에 비해 저평가된 기업에 유리한 시기로, 삼성전자와 SK하이닉스 등에 주목할 필요가 있다는. .."
     },
     {
-     "title": "세계 부자 1위 머스크·2위 베이조스…이재용은 95위",
-     "office": "채널A",
-     "publishedAt": "2027-01-01T10:00:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/449/0000372573",
+     "title": "재산 34조원 이재용도 95위…세계 1위 머스크는 얼마길래",
+     "office": "주간조선",
+     "publishedAt": "2027-01-01T10:58:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/053/0000064301",
      "lang": "ko",
-     "summary": "일론 머스크 테슬라·스페이스X 최고경영자(CEO)가 순자산 9430억 달러, 우리 돈 약 1260조 원으로 세계 부자 1위에 올랐습니다. 이재용 삼성전자 회장은 95위로, 한국인 가운데 유일하게 100위권에 들었습니다. 블룸버그 '억만장자 지수'에."
+     "summary": "이재용 삼성전자 회장이 세계 부호 순위에서 한국인으로는 유일하게 100위권에 이름을 올렸다. 세계 최고 부자는 순자산이 1260조원에 달하는 일론 머스크 테슬라·스페이스X 최고경영자(CEO)였다. 1일 블룸버그의 '억만장자 지수'에 따르면."
     },
     {
-     "title": "삼성전자, 올해 이익 600조시대 연다⋯스마트폰·가전은 적자폭 확대",
-     "office": "엠투데이",
-     "publishedAt": "2027-01-01T09:41:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1SkFreUd0RjIzcWRxSG13RTl2Skk4U2ZzSDVSblFRcnNYYWNkR2VydTg3Y2lQMU5IaGVHQlR1anVZUklheWZKTkhMRU84S0NPcFRER043X0h6bUVyRGJ4dzZMTXBqVEhVTnVqdzBVTQ?oc=5",
+     "title": "삼전닉스에 대차게 물려있는데…1월은 반등할까[주末머니]",
+     "office": "아시아경제",
+     "publishedAt": "2027-01-01T10:39:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/277/0005863307",
      "lang": "ko",
-     "summary": "삼성전자가 인공지능(AI) 인프라 투자 확대에 따른 메모리 반도체 초호황에 힘입어 2027년 연간 영업이익 600조원 시대를 열 것으로 전망된다. 반면…"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 중국 팹 장비 반입 '건별 허가 체제' 가나",
-     "office": "파이낸셜포스트",
-     "publishedAt": "2027-01-01T09:37:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUU1oMmthYUk4dEMyWHZRaTFvOG1aNEd6aXNTNzNVaFNLbWV3SGhMZHgzOUd5cUtrVHdvTGhibVU4aUFwaEVCME13VGVhMHBaUFFEaFBpNzJtZ1R6YXp1S2puaC00c3F5MDNoSkkxWXpwNGRn?oc=5",
-     "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 중국 공장 장비 반입 연간 허가가 갱신되지 않을 가능성이 커지면서, 새해부터 건별 승인 체제로 넘어갈지가 변수로 떠올랐다. 다만 미국…"
+     "summary": "우리 증시에서 1월에는 주가수익비율(PER)과 주가순자산비율(PBR) 등이 낮은 저밸류에이션 기업들이 상대적으로 높은 수익률을 기록했다는 분석이 나왔다. 삼성전자와 SK하이닉스의 PER이 2배 수준에 불과해 1월에는 반등 가능성이 있다는. .."
     }
    ]
   },
@@ -236,44 +230,43 @@
    "market": "KR",
    "articles": [
     {
-     "title": "삼성전자·SK하이닉스, 중국 팹 장비 반입 '건별 허가 체제' 가나",
-     "office": "파이낸셜포스트",
-     "publishedAt": "2027-01-01T09:37:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUU1oMmthYUk4dEMyWHZRaTFvOG1aNEd6aXNTNzNVaFNLbWV3SGhMZHgzOUd5cUtrVHdvTGhibVU4aUFwaEVCME13VGVhMHBaUFFEaFBpNzJtZ1R6YXp1S2puaC00c3F5MDNoSkkxWXpwNGRn?oc=5",
+     "title": "\"1월 주도주가 상반기 증시 이끈다…삼전·SK하닉 주목\"",
+     "office": "뉴시스",
+     "publishedAt": "2027-01-01T11:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/003/0014419217",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스의 중국 공장 장비 반입 연간 허가가 갱신되지 않을 가능성이 커지면서, 새해부터 건별 승인 체제로 넘어갈지가 변수로 떠올랐다. 다만 미국…"
+     "summary": "새해 첫 달 증시에서 높은 수익률을 기록한 업종이 상반기 주도주로 자리 잡을 가능성이 높다는 분석이 나왔다. 특히 1월은 주가가 실적이나 자산가치에 비해 저평가된 기업에 유리한 시기로, 삼성전자와 SK하이닉스 등에 주목할 필요가 있다는. .."
     },
     {
-     "title": "[신년사] 최태원 회장 \"반도체 성과, AI 사업 성장 동력으로\"",
-     "office": "뉴스핌",
-     "publishedAt": "2027-01-01T09:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYNFNuc296ZGJjY25XNzB0WFVodWF6azhjc1E0SnRDXzFkRGN4QmE4ckZMdjU2eDkzRmpXb0RfbEI2blcwRTNMNC15Q0hEZVU5V3NJa09RSHZFcTBw?oc=5",
+     "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+     "office": "전자신문",
+     "publishedAt": "2027-01-01T10:53:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDOTJtVFNRWjdGRUgxdzNGYmZXLXYtQlg4SmNUYm9FT2JabHF5WnBabjlfTFZ1QW9fZ3NJVTRpWkpsWFVJdEQ2SHRjbEtEZw?oc=5",
      "lang": "ko",
-     "summary": "최태원 SK그룹 회장이 메모리 반도체 경쟁력을 기반으로 인공지능(AI) 인프라부터 AI 모델·서비스까지 사업 영역을 확대하겠다는 구상을 밝혔다. 반도체, 에너지, 인프라 등 그룹 내 사업 역량을 결집하고 외부 파트너와의…"
+     "summary": "경기 용인반도체클러스터에 하루 최대 26만5000톤 공업용수를 공급하는 시설이 본격 가동에 들어갔다. 용인시는 SK하이닉스가 처인구 원삼면에 조성 중인 용인반도체클러스터 일반산업단지의 1·2기 반도체 생산시설(팹)에 공업용수 공급을 시작했다고 1일 밝혔다. 이번에 가동한 시설은 1단계 용수 공급 계획에 따른 것으로, 여주시 남한강 취수장 1곳과 이천시 호법면·용인반도체클러스터 가압장 2곳, 산업단지 외부 도수관로 36.8㎞ 등으로 구성됐다."
     },
     {
-     "title": "SK하이닉스 용인 첫 클린룸 2월 개방한다는데…삼호개발 공사는 3월까지",
-     "office": "녹색경제신문",
-     "publishedAt": "2027-01-01T09:18:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsbWE3RHZ5azhHS041WmVhV2RqamkwNUk5MFVnajBhVlRsZHBHMDVLYjZ3ejlhZXBYVnE4S3NGVUMyMG03RGllWmhRZDFIdEwyRndMRGF2VEI2WllrRkU0cjRfVE8xSlQz?oc=5",
+     "title": "삼전닉스에 대차게 물려있는데…1월은 반등할까[주末머니]",
+     "office": "아시아경제",
+     "publishedAt": "2027-01-01T10:39:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/277/0005863307",
      "lang": "ko",
-     "summary": "SK하이닉스의 용인 반도체 클러스터 구축사업에 참여하고 있는 삼호개발의 공사 계약금액이 최초 계약 대비 40% 증가한 것은 물론 공사기간도 9개월 늘어난 것으로 확인됐다. 세 차례에 걸쳐 이어진 설계변경에 따른 것이다. 1일 녹색경제신문이 삼호개발의 용인 클러스터 1기 구축공사 관련 공시를 대조한 결과, 지난해 12월 31일 종료 예정이었던 공사 계약기간은 오는 3월 31일까지로 연장됐다."
+     "summary": "우리 증시에서 1월에는 주가수익비율(PER)과 주가순자산비율(PBR) 등이 낮은 저밸류에이션 기업들이 상대적으로 높은 수익률을 기록했다는 분석이 나왔다. 삼성전자와 SK하이닉스의 PER이 2배 수준에 불과해 1월에는 반등 가능성이 있다는. .."
     },
     {
-     "title": "SK하이닉스 '21조 베팅'... 노광장비 9.3조 추가투입",
-     "office": "한경비즈니스",
-     "publishedAt": "2027-01-01T09:12:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/050/0000115196",
+     "title": "SK하이닉스, 여주시 취약계층 위해 온누리상품권 5천만원 기탁",
+     "office": "뉴스파노라마",
+     "publishedAt": "2027-01-01T10:21:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONXpMOExvdnkzbjk5OTcwYVJINVNGWTdjXzQ3UzlXeE1mOTdCclhLbUFLU2xWVllBUVQ0a1JZeGRXeUhpZnRTUzdJTHRoRlRLWDJfbVE5azhadEJNQk9QcGVWOWFkbl9CX01sbDZJSQ?oc=5",
      "lang": "ko",
-     "summary": "SK하이닉스가 핵심 반도체 제조 설비 중 하나인 노광장비 확보를 위해 9조 3000억원을 추가 투입한다. 2026년 3월 진행된 약 12조원의 노광장비 계약과 합산하면 2026년 노광장비 도입에만 21조원을 쏟아부은 셈이다. 차세대 메모리 시장 주도권을."
+     "summary": "지난 12월 8일 SK하이닉스은 여주시 어려운 이웃의 생활안정을 돕기위해 5천만원 상담의 디지털 온누리상품권을 기탁하며 지역사회나눔에 동참했다.…"
     },
     {
-     "title": "SK하이닉스 효과?…충북 경제성장률 꼴찌서 전국 1위로",
-     "office": "농민신문",
-     "publishedAt": "2027-01-01T09:02:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wMC1PbFNiVTRTWm9fTlNyLXM3V2p6d1JyZWthWUg4dmY1RGFGTmJaQkJpdGJQXzVwcXVVTzNTc21Dc3FoSzV0dzZyYnNKREpvamV1anlFanVSUQ?oc=5",
-     "lang": "ko",
-     "summary": "2년 연속 역성장했던 충북 경제가 반등에 성공했다. 전국 최하위였던 경제성장률이 1년 만에 전국 1위로 올라섰다. 국가데이터처가 최근 발표한 ‘2025년 지역소득(잠정)’에 따르면 충북의 실질 지역내총생산(GRDP) 성장률은 5.5%로 전국 17개 시·도 가운데…"
+     "title": "삼성전자·SK하이닉스, 중국 팹 장비 반입 ’건별 허가 체제’ 가나 By FinancialPost",
+     "office": "Investing.com 한국어",
+     "publishedAt": "2027-01-01T10:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTDdYVmxQRVNsMzR6eHRfSWxuNGJWdXlxd3J5QXViTzFUOEJMYXdITi1SbjB4dmxpU25fSXcwWUgtRF9yaFp6VVBfd0V2R0hrV1hGcVo5cVN5YUFCYWM3OWl5NEpadGlRamJNYlgxeGw?oc=5",
+     "lang": "ko"
     }
    ]
   },
@@ -297,14 +290,6 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtaTFpaFp4dG9uQ0ZrWERiaWxhZy1SVnpiRi1yZ0pEend6NU9RZmpIaEdyODdJdTVPU1NUUkUzckdoSFN4eC0yVjYwYnNiTm41cDRkY1cxQdIBXEFVX3lxTE80S0ZxRm9PNnVWUVVyR2NDTnhNQjIxZ2VHdHFBaTNwRTctZVk2VlB0aXRQZ2dPTnEzc3hIbUROenlrYlhSb3JoSm1uMC10UG5GMUR3Tms3b2lUV0Rj?oc=5",
      "lang": "ko",
      "summary": "구세군 한국군국(사령관 김병윤)은 로봇 서비스 전문기업 클로봇(CLOBOT)과 지난 24일 서울 신촌 일대에서 로봇을 활용한 자선냄비 모금 캠페인을 진행했다고 30일 밝혔다. 이날 오후 3시부터 4시까지 신촌 명물쉼터(스타광장) 모금 현장에는 산타 복장을 한 휴머노이드 로봇과 루돌프 복장의 사족보행 로봇이 자원봉사자들과 함께 투입됐다. 휴머노이드 로봇은 자선냄비 옆에서 종을 울리며 기부를 독려하고, 기부 참여자에게 감사 인사와 크리스마스 메시지를 전했다."
-    },
-    {
-     "title": "클로봇, 현대차·기아 ‘모베드’ 양산 1호로 산업시설 순찰 실증",
-     "office": "로봇신문",
-     "publishedAt": "2026-12-30T10:25:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmeVZ6ZkdTLWVsdW1MWWFnWm9qSVNIZkVwclFvdTRfdzZCQjdZamFZVEptTnZTcGdvQ2JqMDNhak5FaXNHcDljYkpDWjE1a1hyNFlsTUtUa3VjVzhiNUdZVFZJemZsSHRCWVp1Yw?oc=5",
-     "lang": "ko",
-     "summary": "로봇 운영 플랫폼 전문기업 클로봇(466100)은 현대·기아차의 모바일 로봇 플랫폼 ‘모베드(MobED)’ 양산 1호를 한국원자력환경공단 지상지원시설의 안전…"
     }
    ]
   },
@@ -360,6 +345,21 @@
    "market": "KR",
    "articles": [
     {
+     "title": "[The Numbers] 엔비디아, 삼성전기 기판 증설에 9조원 투자·29년 가동? 양사 미확인…1월 4일 주가 반응 '주목'",
+     "office": "뉴스스페이스",
+     "publishedAt": "2027-01-01T10:54:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKNkpaYkxiWDZnTm56ZEVNWU1JQ3NWeTJRX0tSbVhvZmdSeDFCU0pCUVdBeXZZeXFDZl9FRGVadVllSDZ0cDFHX2R1WG1PazF0eGRZRjlkOFpIcmZ0Ym9UUg?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아가 삼성전기(009150)의 인공지능(AI) 반도체용 패키지 기판(FC-BGA) 생산시설을 늘리는 데 약 9조원을 투자할 예정이라고 한국경제가 12월 31일 단독 보도했다. 세종사업장에 약 7조원, 부산사업장에 약 2조원을 투입하고 2027년 1월 계약을 맺는다는 내용이다. 엔비디아와 삼성전기 모두 이를 공식 확인하지…"
+    },
+    {
+     "title": "삼성전기, 88만원대 거래 중… 전일 대비 3.69% 하락",
+     "office": "재경일보",
+     "publishedAt": "2027-01-01T10:21:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ja2UxWGhad3FFZVBjeDF6cHplb1lzNjlMZFBvalcyWGZhMk1XMmNOaEZjVFZHemp4eV9PcV84VGNsMnZQeHVwOEcwSQ?oc=5",
+     "lang": "ko"
+    },
+    {
      "title": "엔비디아, 삼성전기 AI 기판에 9조원 투자…2029년 물량 확보",
      "office": "한국신용신문",
      "publishedAt": "2026-12-31T17:52:00+09:00",
@@ -381,21 +381,6 @@
      "publishedAt": "2026-12-31T15:09:29+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Y3dhU1RMcmxOT0NxaERTYWhzQjdQa3dELUFsT0ZGZ0pNa29pLXJmR3lvb1NHaXlKQ3JYWV9CbkxFNXJ3Wm1yeXo5eUdPa1M2bmhIdQ?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "[2026 코스피] 삼성전기 시총 35위→8위 '껑충'…조선·방산·원전주는 10위권 밖으로",
-     "office": "스마트투데이",
-     "publishedAt": "2026-12-31T15:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93VGRtY2x6V2dtTWZ0QTJBTEQ4U2daQ2NDc25HWElzaVBhcTlMY3V2MlFlRFNkREpYMF9QdEwxalJNUTB2YnRpLWhVaGlxVy1NWjhPU0ZYY2NtWUcyS0o4?oc=5",
-     "lang": "ko"
-    },
-    {
-     "title": "삼성전기, 90만 원 아래서 한 해 거래 종료",
-     "office": "잡포스트",
-     "publishedAt": "2026-12-31T14:22:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6NEp6WmJYdzMtZWRQR2NPX3AwYlROMGNXNEphRElfMkozeUx2Wl9LQXYtVG8zM3JxZU9jT1drTmlhNXhLRFNiT19ZWnIwTFNoYmVCeEdkRGZ3elBwQTJpbF9IZG1kQ1Z5anVfOGVR0gFyQVVfeXFMUGgzd3gxcG1lZmhtOHh0Uk85cU5EUjNfNGN6dTZKaU9kR2JTWHpCTDc4c2lSNHFtcUZOeDRLdmY1ODg1d2JyTzlaUXVEQlhIaVNPdmRmbzFqQnFwZ1JRaDVkclo1UWIxSzJvZi1LTWdvTzJ3?oc=5",
-     "lang": "ko",
-     "summary": "삼성전기의 장중 최고가는 89만7,000원으로 90만 원에 못 미쳤다. 첨부 화면의 인기종목 25개 중 하락률이 가장 컸다. 12월…"
     }
    ]
   },
@@ -409,7 +394,8 @@
      "office": "CBC뉴스",
      "publishedAt": "2027-01-01T09:58:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vZlNFb09FLVZjS0psVEVDVW85WTk1azN6a3VRaVJKbjR0VlVZT01sdloyeHlnMUFQMzdWRng3Q0UzMkdvaFFOc0tmZmQ4QWZxalo4c2lBeGpIaFc1Z2FJWTcxeXo3NGNn?oc=5",
-     "lang": "ko"
+     "lang": "ko",
+     "summary": "30일 제약·바이오주는 대체로 올랐다. 삼성바이오로직스(207940)가 8%대 상승으로 눈에 띄었고, 셀트리온(068270)과 유한양행(000100)도 2~3%대 강세를 보였다. 알테오젠(196170)은 190,200원으로 1,600원(0.85%) 상승한 뒤, 애프터마켓 시세로는 191,200원으로 2,600원(1.38%) 상승하며 오름폭을 더 벌렸다."
     },
     {
      "title": "[미리보는 제약바이오]K바이오, 수출 넘어 현지 생산 시대",
