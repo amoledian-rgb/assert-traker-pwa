@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T02:42:40+09:00",
- "count": 50,
+ "updatedAt": "2027-01-02T03:42:08+09:00",
+ "count": 51,
  "stockCount": 12,
  "items": {
   "LAES.O": {
@@ -9,6 +9,13 @@
    "code": "LAES.O",
    "market": "US",
    "articles": [
+    {
+     "title": "Cboe data suggests bullish flow in Sealsq with shares up 4.4%",
+     "office": "TipRanks",
+     "publishedAt": "2027-01-01T07:00:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmE1OFdRd1pfU3ZDWXBqMURGOWhTQVFtb1dreng4a1JQMGhWZC01V1lzMFFpUW9Nd2oxTEtQaHFWTkV1Y3Z2MTNSbWFqbkVkQS1TYlRzWEttUFE2WXB3aVVwaUtBRVFWLWRXeFBlQ2R4QVhaNk53VnFVV0FLX0xJQllacEw3TllfUEowZExzWFQ1M2J6SjB3NDdfWFozUnNuNEthM2cteXV0aUFkVTM0?oc=5",
+     "lang": "en"
+    },
     {
      "title": "Why is SEALSQ stock up 8.2% today?",
      "office": "Traders Union",
@@ -333,7 +340,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     }
@@ -423,7 +430,7 @@
      "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
      "office": "한스경제",
      "publishedAt": "2027-01-01T16:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HVXhveGhsU21kTmRYU29PQ015TVliTUdhVWplb1N2S2tyNDhCMUZMeTNNZHA0Yk1DdVozSzBLWTRSaUkxdk55WVh4VFpBazhMWlIyblJJYjlwemJiTWxsbE5XNVB1eDdxc2VB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNUxmTmJvM1otRUNQeWctMzlYX3pzQW1HalJ4TmN4NXJxYktYdUpGV1pYWjRCQVUydng2YWFtZFVhVU8xdmFyT3JDN3hKT0xKc1Vyc0Q0Z3cwVzB5QnRuRFZyYjZPWk9ZRV9qNdIBb0FVX3lxTE93V09WRnFVLXBCMmRjbE5CaWJPQ0JueGhyMFJIbE43RXBscjg1d2RHTUZhTlI5TWlWNWNKMHNOcFJVMHBEeGExSG8xc2lxb1Fxd0xuRUV2SnNHVTdhdFpjX0NjMEIzR2x2aWhxMnZGZw?oc=5",
      "lang": "ko",
      "summary": "안랩이 피지컬 인공지능(AI) 시장 확대에 발맞춰 로봇 보안 시장에 진출한다. 기존 산업제어시스템과 생산설비를 중심으로 축적한 보안 기술을 로봇에 접목해 사이버 공격에 따른 오작동과 물리적 사고 예방에 나선다. 안랩은 로봇 전용 보안 솔루션 ‘안랩 EPS for ROS’를 출시했다고 1일 밝혔다."
     },
