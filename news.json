@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T16:12:30+09:00",
- "count": 44,
+ "updatedAt": "2027-01-01T17:12:29+09:00",
+ "count": 45,
  "stockCount": 10,
  "items": {
   "LAES.O": {
@@ -100,11 +100,19 @@
    "articles": [
     {
      "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
-     "office": "이데일리",
+     "office": "마켓인",
      "publishedAt": "2027-01-01T16:06:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVRQQWFiTDRKTGtUWWtDblpJT3BuMGlsSV85NGVNTmdQX1BOX256cVU3VHVQWUROSkdRLVYxdFVIbXFtaGtxbXF2d3VJM2NPbW5QbTFMaEVpT3BsZFlmN1FwWi02V0gtcG1SUzRsb1dMekw0N0pGckNkSnpzOEhqaw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJdUpLbmVBUnNUbURsd0Uxa05WTHo0V2M1eHpWUE5jaHQ3OG9NcmpyZ2NCZjhWTFJGMVg2V0IydmxNWnRBZlJfSzhxQnBMTUdINjU2bnlQZkhxakEyTDVLZjNsOUhVa0hVMEpxOUYzM0U2YkE?oc=5",
      "lang": "ko",
      "summary": "엔비디아 주가가 지난해 30% 가까이 하락해 2022년 이후 최악의 연간 수익률을 기록했음에도 월가에서는 올해 반등을 기대하는 시각이 우세한 것으로 나타났다. 엔비디아 담당 애널리스트 72명 중 56명(78%)이 '매수' 의견을 유지했다. (사진=로이터 연합뉴스)1..."
+    },
+    {
+     "title": "엔비디아에 기술·인력 넘긴 그록… 전직 직원들 “사실상 회사 매각”",
+     "office": "IT조선",
+     "publishedAt": "2027-01-01T16:00:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rbmg2TF8zSUFLNnJwa2RRU1RfanRScHN4bngwd0JqZlBOSW1lOHNucmRZLXBMSnVBaGE1ZU44a2N2TUNFcTlVbEktY2ttam9aNUpkUVBFZVd4Y3FadWxhNTJ4SFdmZzB3cGNuVzkta0LSAXRBVV95cUxPNEpXQVgtMkliTDdBc1VqaU15cXU4RjZaeU1VR0QxeXVOUWNXSjU3T0ozNWU0NDV3UGlWa1FEUjRkM1lQcGdxUXB4enpFdEdLTkpHdUxLajdPTlBmZ0ZxVjVMc1pQTDh3LWhqb1JTY0lKdWs2eg?oc=5",
+     "lang": "ko",
+     "summary": "미국 인공지능(AI) 반도체 스타트업 그록(Groq)이 엔비디아와 체결한 기술 사용 계약을 둘러싸고 전직 직원들과 법적 공방을 벌이고 있다. 당시 그록…"
     },
     {
      "title": "엔비디아, AI 칩 연산력 점유율 63%…구글은 25%로 상승",
@@ -128,14 +136,6 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55SkFpYjhBY2x1MXpnT2pOcE5CVC1la093MnRMT1ZhUDhoR0E4X3h2Ml9GYXBPWlI4c2dMM3NTWUdybTVST3FSb29EbEZzOXBlaDhma21ZbGc3WWtQTmtFdkxOdUtRVDR5R0xwQmJiVDJ5eng2?oc=5",
      "lang": "ko",
      "summary": "미국 증시를 이끌어 온 대형 기술주 7개 종목인 일명 ’매그니피센트7’이 지난해 평균 0.1% 오르는 데 그친 것으로 나타났습니다. 지난해 마지막 거래일인 현지시간 31일 미 금융시장 자료를 종합하면 M7 가운데 애플이 지난해 24.1% 상승해 가장 높은 수익률을…"
-    },
-    {
-     "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
-     "office": "M이코노미뉴스",
-     "publishedAt": "2027-01-01T13:28:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
-     "lang": "ko",
-     "summary": "인공지능(AI) 반도체 시장의 선두주자인 엔비디아 주가가 지난해 30% 가까이 하락하며 2022년 이후 최악의 연간 성적을 기록했다. 다만 미국 월가에서는 엔비디아의 자본 배분 개선과 대규모 자사주 매입 등을 근거로 올해 주가 반등 가능성을 높게 평가하고 있다. 31일(현지시간) 뉴욕증시에서 엔비디아 주가는 전 거래일보다 1.33% 하락한…"
     }
    ]
   },
@@ -144,6 +144,13 @@
    "code": "MRNA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "모더나, 항소심 승소…최대 13억달러 추가금은 항소 확정 뒤",
+     "office": "토큰포스트",
+     "publishedAt": "2027-01-01T16:57:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03NnpLWDl0SnN2Y1VtczM0a2I2SUlNRW1HU2tvcHAtWWEtdWtkUE1XWUNrT1k4LXVWTnFVOEdrd010TExmZGhBbFVlbmVibjcwY3hlTFVTck7SAV5BVV95cUxQaWR2R2NEUjVOUUxpbzhjVDh3c2YtSllvWlh3YnJ5WXcxSE9USEMyMzk3Ry05cUExYjVmd1ZTR2l3Z29DVngxNFdUeVV5OFdjYTU5enhyU0pQWDlWcUJn?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "[뉴욕증시] 유가 급등·구리 관세, 나흘째 하락···연간 모더나 750%↑·엔비디아 28%↓",
      "office": "서울파이낸스",
@@ -174,13 +181,6 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkNROXVaZmVOUGFla1VTQVU4OXh0TXctaWktUE55c2NTVW1aYmlYcEVXZE1ZT1JIUFF2THM5Q0RiNUVJUlFIRXRycWU5TDZzeUJBVjlEVlg5ZURkem1fcXE2NHItdnA0Rmp0cmVXWTFDa3YtTWR2X3luVEZNY0JZc2pNczU?oc=5",
      "lang": "ko",
      "summary": "미국의 대표적인 코로나 백신 기업 모더나가 미국 항소법원 판결로 코로나19 백신 특허 분쟁에서 13억 달러(약 1조 7349억 원)의 조건부 추가 지급 의무를 덜게 됐다. 로이터통신은 12월 29일(현지시각) 미 연방순회항소법원 3인 재판부가 아부투스 바이오파마와 제네반트 사이언스의…"
-    },
-    {
-     "title": "코로나 뒤 휘청이던 모더나…암 백신으로 주가 700% 껑충",
-     "office": "한국경제",
-     "publishedAt": "2026-12-31T08:14:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12QndpenA3b1VqU1ZBZnUyaGlEbkdnbFRGeGJpQWtKMHVlMlJWLWRSbURwR2xDVTZqRUdaekhpeWtFUEdLRHBSN2xWandjZHh3ay0zSzVmUlg1dw?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -190,28 +190,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "\"기업 작동 원리 다시 설계\"-\"완벽 기다리지 마라\"... 재벌 총수들의 ...",
-     "office": "오마이뉴스",
-     "publishedAt": "2027-01-01T16:02:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/047/0002541377",
+     "title": "'사상 초유' CES까지 번지는 노사 갈등… 삼성 DX노조 원정행에 '글로...",
+     "office": "디지털데일리",
+     "publishedAt": "2027-01-01T17:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/138/0002253965",
      "lang": "ko",
-     "summary": "▲ 이재용 삼성전자 회장(왼쪽부터), 정의선 현대차그룹 회장, 구광모 LG 그룹 회장이 5일 베이징 조어대에서 이재명 대통령이 참석한 가운데 열린 한·중 비즈니스 포럼에서 대화하고 있다. 2026.1.5 ⓒ 연합뉴스 \"익숙한 경영 방식에 AI를 더하는. .."
+     "summary": "동행노조 내달 4일 라스베이거스행… 별도 장소 마련해 국내 취재진 대상 브리핑 추진 사측과 사전 협의 없는 일정 파악… CES서 개별 기업 내부 노사 갈등 노출은 이례적 삼성전자 디바이스경험(DX) 부문 노조가 내달 초 미국 라스베이거스에서. .."
+    },
+    {
+     "title": "노태문 삼성전자 사장, KEA 회장 취임…AI 융합 신산업 육성",
+     "office": "디지털데일리",
+     "publishedAt": "2027-01-01T16:52:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/138/0002253962",
+     "lang": "ko",
+     "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 인공지능(AI)을 기반으로 국내 전자·IT 산업의 미래 성장동력을 확보하고 글로벌 경쟁력 강화에 나선다. KEA는 1일 노태문 삼성전자 대표이사 사장이 신임."
+    },
+    {
+     "title": "삼성 갤럭시S27, 2월 출격 유력…달라지는 핵심 기능은?",
+     "office": "한스경제",
+     "publishedAt": "2027-01-01T16:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaZF9DV0tiSnpNRjNmZFlhRklLRDhXNEo3aFFwUXpFSXZ3T3lCcnIza1hlYkJYLW83YzRHa0x1eHU1eWFNb2RuRGFsN0t1WVFMR1dyenhMdjhCUGgzMWhKbEFBTGUxWGxQTG9xQ9IBb0FVX3lxTE9uek1tYWszR2VmTWNVMWRXaFlxcmJfS2hSc3ZvT1pJTVlfRU5UUmxyUWVUWGxObGl6M1RrMElYWDRjUlJ0WEJfUlFrM05kdFNpbTE5SUJIbWp0UXpjMWFKQnFpOGpxTzkxUWRudzdTNA?oc=5",
+     "lang": "ko",
+     "summary": "삼성전자가 차세대 플래그십 스마트폰 ‘갤럭시S27’ 시리즈에 프로 모델을 추가하며 프리미엄 시장 공략을 강화할 전망이다. 최상위 모델인 울트라의 주요 기능을 작은 크기의 제품에서도 구현하는 한편 인공지능(AI)을 활용한 카메라와 편의 기능을 확대해 소비자 선택의 폭을 넓히겠다는 전략으로 풀이된다. 1일 정보기술(IT) 업계에 따르면 삼성전자는 오는 2월 17일 ‘갤럭시 언팩 2027’을 개최하고 갤럭시S27 시리즈를 공개할 것으로 관측된다."
+    },
+    {
+     "title": "노태문 삼성전자 사장, KEA 회장 취임…전자산업 AI 전환 이끈다",
+     "office": "아시아투데이",
+     "publishedAt": "2027-01-01T16:16:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03RGVGUWNuOElUWUZldFdWQVVOZ2NoaGhoX0FjeXMtUV9xSHZyVTlCc1hxQ0JSZ25EZEpqYXhlNUdSVHF5aXZPR2ZTdjJlcGM5Vlp4QmxDZERrVVN5aExMa2VCc3BhVGtYX2xjbTBR?oc=5",
+     "lang": "ko",
+     "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 인공지능(AI) 융합 신산업 육성과 제조 현장의 AI 전환을 중심으로 국내 전자·정보기술. ."
     },
     {
      "title": "삼전닉스 반토막에 개미 피눈물…외국인은 언제 팔았길래",
-     "office": "이데일리",
-     "publishedAt": "2027-01-01T15:45:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006433723",
+     "office": "마켓인",
+     "publishedAt": "2027-01-01T15:43:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydHh1VkVfamdSMmFERFJrNWx2bDRILWdZUWwyaTdOQWo2dk9sZW1aQWtGellVTDRONVN2WTl1RFJxaVl6RWFDSXlrbncwX3RTWHN5VjNwRnZGcExQc2FQNkpJZW5QTTFtc2VaMm44VTIwYkk?oc=5",
      "lang": "ko",
      "summary": "지난해 삼성전자와 SK하이닉스 주가가 각각 47%, 73% 올랐지만 정작 두 종목에 85조원을 쏟아부은 개인투자자들은 연간 순매매로 약 24조원의 손실을 봤을 것으로 추산됐다. 인공지능(AI) 반도체 열풍이 절정에 달했던 5~6월 외국인은 두. .."
-    },
-    {
-     "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔...",
-     "office": "전자신문",
-     "publishedAt": "2027-01-01T15:40:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/030/0003502894",
-     "lang": "ko",
-     "summary": "하나증권 기업별 주가 흐름 분석 PER·PBR 하위기업 수익률 높아 PER 삼전 2.6배·하닉 2.2배 불과 국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월. .."
     }
    ]
   },
@@ -221,6 +237,22 @@
    "market": "KR",
    "articles": [
     {
+     "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의...",
+     "office": "한국경제",
+     "publishedAt": "2027-01-01T17:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005372210",
+     "lang": "ko",
+     "summary": "작년 한 해 동안 SK하이닉스 주가가 크게 내린 날이면 거의 매번 주식을 사들이던 개인투자자가 지난달 28일엔 대거 팔아 관심이 쏠린다. 증권가에서는 주식 양도소득세를 내는 대주주로 분류되지 않으려면 주식을 팔아야 하는 마지막. .."
+    },
+    {
+     "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+     "office": "한국경제",
+     "publishedAt": "2027-01-01T16:41:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005372208",
+     "lang": "ko",
+     "summary": "국내주식코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드] 국내 펀드매니저 10명 중 6명은 올해 코스피지수가 7000선에 도달할 것으로 전망했다. 다만 연말까지 7000선을 지킬 것이라는 응답은 39.4%에 그쳤고. .."
+    },
+    {
      "title": "삼전닉스 반토막에 개미 피눈물…외국인은 언제 팔았길래",
      "office": "이데일리",
      "publishedAt": "2027-01-01T15:45:00+09:00",
@@ -229,36 +261,12 @@
      "summary": "지난해 삼성전자와 SK하이닉스 주가가 각각 47%, 73% 올랐지만 정작 두 종목에 85조원을 쏟아부은 개인투자자들은 연간 순매매로 약 24조원의 손실을 봤을 것으로 추산됐다. 인공지능(AI) 반도체 열풍이 절정에 달했던 5~6월 외국인은 두. .."
     },
     {
-     "title": "PC D램 가격 상승세 멈춰...범용 낸드 가격은 두 달 연속 하락",
-     "office": "디일렉",
-     "publishedAt": "2027-01-01T15:44:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42MzRDcGtyTG4tajJrMjFqUFdHSHo0UTFzNVA5Z3I0cXFKRG5DZXh3b204dGl2bEUyWmdOQ2YxYlRGMkw3bjRsZ2xoZkt4XzAxbFlzWnQ3QzQ5dFhoRlJfM3J0N21lUQ?oc=5",
-     "lang": "ko",
-     "summary": "8개월 연속 이어진 PC용 D램 가격 상승세가 멈췄다는 시장조사 결과가 나왔다. 메모리카드와 USB 저장장치용 낸드플래시 가격은 두 달 연속 하락했다. 서버용…"
-    },
-    {
-     "title": "삼전닉스에 물린 개미…외국인은 고점 전에 팔았다",
-     "office": "이데일리",
-     "publishedAt": "2027-01-01T15:43:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1M3TnhCaVhrRzNmRVlxRkJBMnRVQWhnLUxQZ3ZreG9LaktYdHQ3UWJwa3p5VHNoY1pmZDI5c2pueUlwb1FidC00R0tieDZsTkt2TjFmaVE1WGhNc01OY0Nfc2tGX19YOUtONEI4MlpNbE90MGJHR2dKTi1sY09CZg?oc=5",
-     "lang": "ko",
-     "summary": "지난해 삼성전자와 SK하이닉스 주가가 각각 47%, 73% 올랐지만 정작 두 종목에 85조원을 쏟아부은 개인투자자들은 연간 순매매로 약 24조원의 손실을 봤을 것으로 추산됐다. 인공지능(AI) 반도체 열풍이 절정에 달했던 5~6월 외국인은 두 종목에서 77조원어치. .."
-    },
-    {
      "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔...",
      "office": "전자신문",
      "publishedAt": "2027-01-01T15:40:00+09:00",
      "url": "https://n.news.naver.com/mnews/article/030/0003502894",
      "lang": "ko",
      "summary": "하나증권 기업별 주가 흐름 분석 PER·PBR 하위기업 수익률 높아 PER 삼전 2.6배·하닉 2.2배 불과 국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월. .."
-    },
-    {
-     "title": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
-     "office": "매일일보",
-     "publishedAt": "2027-01-01T15:18:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ET1FlN2JEbUZXNUZsZExlVTBQb0g4T3FocFhuS29Od2xnbVhIaXZ5MnpUSDMwTVUwLWJtYVQ3ZU5ScjVkcjJaN2VVLVRRZGVlN0pTU0h6Rm14VXQzMmszTHVuRXI?oc=5",
-     "lang": "ko",
-     "summary": "매일일보 = 권소윤 기자 | 삼성전자와 SK하이닉스의 중국 반도체 공장에 대한 미국 정부의 장비 반입 허가 갱신이 해를 넘겼다. 1일 업계에 따르면 삼성전자와…"
     }
    ]
   },
@@ -282,6 +290,14 @@
    "code": "0091L0",
    "market": "KR",
    "articles": [
+    {
+     "title": "엔키화이트햇, 연말 11만5,300원…공모가의 약 7배",
+     "office": "잡포스트",
+     "publishedAt": "2026-12-31T14:25:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DSjZBWnIycFg0WkxoaUEyVENFR3hORG5rYmtoWDZ3VEJWOTFVN3ZyTllTRVA5dzhidXFVTlFKTUE0T0pTdXRLSWhNbWpZS0JqNE5ULXpkcVJkV2FVLUtmY0FHZm15NVItYkpCQVFn0gFyQVVfeXFMUDkzbGlENkhFa1VBWWJwRW9mZEZMcWs2VlUyWEQwTXBJTGR2bW5KZ1FyeFhzMjVKNWFwRjRHOURaeUlGSjY3TWd4X2ZQemZreGZ1aTJ5dWFsRktKc3pUMER5cWR6NkFTc2hTOVhVY20tNGNR?oc=5",
+     "lang": "ko",
+     "summary": "엔키화이트햇은 연말 마지막 거래에서 11만 원대 중반에 자리를 잡았다. 장중 최고가는 12만 원에 200원 못 미쳤다. 12월…"
+    },
     {
      "title": "엔키화이트햇, 특별관계자 4인 제외해 지분율 36.52%로 정정… 보유 변동 없어",
      "office": "파이낸스투데이",
@@ -312,13 +328,6 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnFicnk4ZEowSk40dlAxRjBIT2F3OGFCeWR2ekpIRDdjc0dGRVpOVGdRa054czlIeDVqRm1RdVVtWnhsWnN3MFVfN0RhREpmRm5yV3dLZGxyQlhmdGFURFhUZlRPNFBRQk1XcnhQNl9BTmYzZlU5UEQ5ZVpQa3VMOVhjTWJsZ3l5UDhqTEZQZw?oc=5",
      "lang": "ko",
      "summary": "1/4(월) 관심종목 영상 12/30(수) 장 마감 후 정리한 관심종목 브리핑입니다. 13개 종목을 차트와 수급 근거로 같이 짚었습니다. ⏱ 챕터 0:00 시작 05:58 엔키화이트햇 — 5일선 지지·거래대금 유지 확인 07:55 데스틴파워 — 13,100원 돌파…"
-    },
-    {
-     "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
-     "office": "ThinkPool",
-     "publishedAt": "2026-12-30T18:17:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1USUh0NlFvZlA4YmpTaXYtU2JXbExsVmx0dW5PbmNkNXFPRUZOZjlmcTFKTl8tcEhpYzJVXzRkVk5OUm5ESDlYQ1YxNURyQ2Q5NjlLdVpBQ0NwWHo1MmdiUks1eHI0TW0y?oc=5",
-     "lang": "ko"
     }
    ]
   },
@@ -328,12 +337,11 @@
    "market": "KR",
    "articles": [
     {
-     "title": "[The Numbers] 엔비디아, 삼성전기 기판 증설에 9조원 투자·29년 가동? 양사 미확인…1월 4일 주가 반응 '주목'",
-     "office": "뉴스스페이스",
-     "publishedAt": "2027-01-01T11:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKNkpaYkxiWDZnTm56ZEVNWU1JQ3NWeTJRX0tSbVhvZmdSeDFCU0pCUVdBeXZZeXFDZl9FRGVadVllSDZ0cDFHX2R1WG1PazF0eGRZRjlkOFpIcmZ0Ym9UUg?oc=5",
-     "lang": "ko",
-     "summary": "엔비디아가 삼성전기(009150)의 인공지능(AI) 반도체용 패키지 기판(FC-BGA) 생산시설을 늘리는 데 약 9조원을 투자할 예정이라고 한국경제가 12월 31일 단독 보도했다. 세종사업장에 약 7조원, 부산사업장에 약 2조원을 투입하고 2027년 1월 계약을 맺는다는 내용이다. 엔비디아와 삼성전기 모두 이를 공식 확인하지…"
+     "title": "삼성전기 1월 1일 휴장…오늘 주가 흐름 없어",
+     "office": "재경일보",
+     "publishedAt": "2027-01-01T16:21:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JM2VVNW5pT21uUnZJS1g1QThFbTY5eTZCMkhlTEROTUdIaHhCRmlyUXJMS1gzeXhaNzBQbFdnSF9YUmoxNlNxbzlrUQ?oc=5",
+     "lang": "ko"
     },
     {
      "title": "삼성전기, 88만원대 거래 중… 전일 대비 3.69% 하락",
@@ -341,6 +349,14 @@
      "publishedAt": "2027-01-01T10:21:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ja2UxWGhad3FFZVBjeDF6cHplb1lzNjlMZFBvalcyWGZhMk1XMmNOaEZjVFZHemp4eV9PcV84VGNsMnZQeHVwOEcwSQ?oc=5",
      "lang": "ko"
+    },
+    {
+     "title": "[The Numbers] 엔비디아, 삼성전기 기판 증설에 9조원 투자·29년 가동? 양사 미확인…1월 4일 주가 반응 '주목'",
+     "office": "뉴스스페이스",
+     "publishedAt": "2027-01-01T07:54:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKNkpaYkxiWDZnTm56ZEVNWU1JQ3NWeTJRX0tSbVhvZmdSeDFCU0pCUVdBeXZZeXFDZl9FRGVadVllSDZ0cDFHX2R1WG1PazF0eGRZRjlkOFpIcmZ0Ym9UUg?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아가 삼성전기(009150)의 인공지능(AI) 반도체용 패키지 기판(FC-BGA) 생산시설을 늘리는 데 약 9조원을 투자할 예정이라고 한국경제가 12월 31일 단독 보도했다. 세종사업장에 약 7조원, 부산사업장에 약 2조원을 투입하고 2027년 1월 계약을 맺는다는 내용이다. 엔비디아와 삼성전기 모두 이를 공식 확인하지…"
     },
     {
      "title": "엔비디아, 삼성전기 AI 기판에 9조원 투자…2029년 물량 확보",
@@ -357,13 +373,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83eEdkdTlocUtpWUMzbnNRSW43TFJxTVlFdkJfcmpHTTZQQzllU3JPRGxqRFdTODFaY0wydHR1RDdzSmtfNE1xMjl3?oc=5",
      "lang": "ko",
      "summary": "△ 삼성전기의 AI 반도체용 FC-BGA 기판 엔비디아가 삼성전기의 AI 반도체 패키지 기판 생산설비를 넓히는 데 9조 원을 투자하는 방안을 추진하고 있다. 12월 31일 한국경제가 업계를 인용해 단독 보도한 내용으로, 세종사업장에 약 7조 원, 부산사업장에 약 2조 원을 나눠 넣는 구상이다. 양사는 2027년 1월 이…"
-    },
-    {
-     "title": "그래도 삼성전자…어떡하나 현대차",
-     "office": "매일경제",
-     "publishedAt": "2026-12-31T15:09:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Y3dhU1RMcmxOT0NxaERTYWhzQjdQa3dELUFsT0ZGZ0pNa29pLXJmR3lvb1NHaXlKQ3JYWV9CbkxFNXJ3Wm1yeXo5eUdPa1M2bmhIdQ?oc=5",
-     "lang": "ko"
     }
    ]
   },
