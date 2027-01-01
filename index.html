@@ -2909,6 +2909,46 @@
     #tab-market .mk-mini.mk-tbox .mk-tbl td{padding:11px 0}
   }
 
+  /* ================= ✨ v111 · 시장 탭 중단·하단 정리 (mkrow2-v111 · 2027-01-01) =================
+     운문 님 지시: "투자자별 매매동향 가로·세로 전치" · "한국과 일본+미국은 다른 타일로" · "구리와 은의 자리 변경"
+     · "암호화페는 달러와 원화 동시 표기 — 달러가 주"
+      ① 투자자별 매매동향: 머리글 개인·외인·기관 × 행 코스피·코스닥·선물·주식선물 — JSON(cols=시장·rows=투자자)은 그대로, 렌더링만 전치.
+      ② 국채수익률: 한 타일(.mk-tbox) 안 점선 구분 → '한국' 타일 + '일본·미국' 타일 2개로 분리(간격 10~12px).
+      ③ 시장지표: 행 순서 달러인덱스·VIX·VKOSPI·금·은·구리 (구리·은 자리 교환 — 과거 날짜도 같은 순서).
+      ④ 암호화폐: 달러(주 표기 18.75·800) 아래 원화(보조 12·600) 동시 표기 — 하단 3카드 행 높이 통일. */
+  /* ① 투자자별 매매동향 — 첫 칸이 시장 이름(주식선물 4자)이라 44px → 60px */
+  .mk-tbl.mk-tbl-4 th:first-child{width:60px}
+  /* ② 국채수익률 — 두 타일 사이 간격(모바일 10px · PC 12px), 아래 타일 머리글의 옛 점선 제거 */
+  #mk-bonds .mk-tbox + .mk-tbox{margin-top:10px}
+  #mk-bonds .mk-tbox .mk-tbl.mk-bonds-sub thead th{padding-top:0; border-top:0}
+  @media (min-width: 1024px){
+    #mk-bonds .mk-tbox + .mk-tbox{margin-top:12px}
+    /* ① 투자자별 4행(코스피·코스닥·선물·주식선물)이 옆 두 카드(국채·시장지표)와 같은 높이로 차도록 행 여백을 넓힌다 */
+    #mk-investors .mk-tbl td{padding:28.5px 0}
+    /* ② 국채수익률 두 타일 — 4행 전치된 투자자별·6행 시장지표와 밑선이 나란히 오도록 행 여백을 조금 넓힌다 */
+    #mk-bonds .mk-tbl td{padding:30.8px 0}
+  }
+  /* ④ 암호화폐 — 대표 수치(달러) 바로 아래 원화 보조 줄 */
+  #tab-market .mk-row .val .krw{
+    display:block; margin-top:1px; font-family:var(--mk-ff); font-size:var(--mk-fs-aux); font-weight:var(--mk-fw-aux);
+    font-style:normal; letter-spacing:0; color:#6A4A5B; font-variant-numeric:tabular-nums; line-height:1.25;
+  }
+  /* ⑤ 하단 3카드(유가·암호화폐·환율) — 타일 박스 높이·상단 통일.
+     유가·환율 4행(66px×4)과 암호화폐 3행이 '같은 박스 높이(266px)'를 쓰고, 암호화폐 3행은 그 안에서 균등 분배(88px×3). */
+  #tab-market{--mk-brow-h:66px}
+  #tab-market #mk-energy, #tab-market #mk-crypto, #tab-market #mk-fx{display:flex; flex-direction:column}
+  #tab-market #mk-energy > .mk-tbox-rows,
+  #tab-market #mk-crypto > .mk-tbox-rows,
+  #tab-market #mk-fx > .mk-tbox-rows{display:flex; flex-direction:column; min-height:calc(4 * var(--mk-brow-h) + 2px); flex:0 0 auto}
+  #tab-market #mk-energy .mk-tbox-rows > .mk-row,
+  #tab-market #mk-crypto .mk-tbox-rows > .mk-row,
+  #tab-market #mk-fx .mk-tbox-rows > .mk-row{flex:1 1 0; min-height:var(--mk-brow-h); align-items:center}
+  /* ③ 시장지표 — 옆 두 카드와 내용 하단선을 맞추기 위해 남는 높이는 6행이 균등하게 나눠 갖는다(행 최소 66px 유지).
+     은 미제공 안내문이 붙는 날에는 안내문이 자리를 대신하므로 행은 66px 그대로다. */
+  #tab-market #mk-market{display:flex; flex-direction:column}
+  #tab-market #mk-market > .mk-tbox-rows{flex:1 1 auto; display:flex; flex-direction:column}
+  #tab-market #mk-market .mk-tbox-rows > .mk-row{flex:1 1 0; min-height:var(--mk-brow-h)}
+
   /* ---------- 첫 실행 안내 배너 ---------- */
   .setup{display:none; margin:2px 12px 6px; padding:12px 13px; border-radius:14px;
     background:linear-gradient(150deg,#22386b 0%,#16233d 100%); color:#fff;
@@ -4208,7 +4248,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 국내·해외 증시 제목·소제목과 카드 높이 균형 (v110)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 투자자별 매매동향 전치 · 국채수익률 한국/일본·미국 타일 분리 · 시장지표 금·은·구리 순서 · 암호화폐 달러·원화 병기·전일 대비 · 환율 CNYKRW 추가 · 유가 천연가스 추가 (v111)</span></div>
     </div>
     </div>
 
@@ -4244,7 +4284,7 @@
   <button data-tab="watch"><i>⭐</i>관심<span class="navbadge" id="nav-news-badge" aria-label="새 뉴스" style="display:none"></span></button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v110" role="note" aria-label="써니투자 앱 버전 v110"><span>버전</span><b>v110</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v111" role="note" aria-label="써니투자 앱 버전 v111"><span>버전</span><b>v111</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -11905,7 +11945,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2027-01-01T19:41:28+09:00",
+ "updatedAt": "2027-01-01T20:17:15+09:00",
  "bizdate": "20261230",
  "sections": {
   "index": {
@@ -12235,7 +12275,9 @@ var MARKET_INLINE = {
      }
     ],
     "ready": true,
-    "note": "신용융자(코스피·코스닥)·선물예수금(장내파생 거래예수금)·고객 RP 잔고·미수금·반대매매는 금융투자협회 FreeSIS(결제일 기준) 값입니다. 위 신용잔고(네이버 증권)와 기준일·집계가 조금 다릅니다."
+    "note": "직전 자금 세부(2026-12-30 기준) 값을 유지합니다 — 증시자금추이 조회 실패(시간 초과) · 신용공여 잔고 조회 실패(시간 초과). 신용융자(코스피·코스닥)·선물예수금(장내파생 거래예수금)·고객 RP 잔고·미수금·반대매매는 금융투자협회 FreeSIS(결제일 기준) 값입니다. 위 신용잔고(네이버 증권)와 기준일·집계가 조금 다릅니다.",
+    "carried": 6,
+    "carryAsOf": "2026-12-30"
    },
    "ready": true,
    "note": null
@@ -12410,11 +12452,12 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": null,
-     "change": null,
-     "pct": null,
-     "asOf": null,
-     "unit": "USD/t.oz"
+     "value": 3588.9,
+     "change": 55.3,
+     "pct": 1.56,
+     "asOf": "2026-12-31T16:59:55-05:00",
+     "unit": "USD/t.oz",
+     "src": "야후 파이낸스"
     },
     {
      "key": "COPPER",
@@ -12461,7 +12504,7 @@ var MARKET_INLINE = {
      "value": 90.33,
      "change": 0,
      "pct": 0,
-     "asOf": "2027-01-01T10:31:15Z",
+     "asOf": "2027-01-01T11:06:13Z",
      "unit": "USD/Bbl"
     },
     {
@@ -12474,32 +12517,43 @@ var MARKET_INLINE = {
      "unit": "USD/gal",
      "dec": 4,
      "src": "야후 파이낸스"
+    },
+    {
+     "key": "NG",
+     "name": "천연가스",
+     "value": 2.697,
+     "change": -0.051,
+     "pct": -1.86,
+     "asOf": "2026-12-31T16:59:39-05:00",
+     "unit": "USD/MMBtu",
+     "dec": 3,
+     "src": "야후 파이낸스"
     }
    ],
    "ready": true,
    "note": null
   },
   "crypto": {
-   "asOf": "2027-01-01T19:35:08+09:00",
+   "asOf": "2027-01-01T20:09:03+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 49538.45,
-     "change": 148.59,
-     "pct": 0.3,
+     "value": 49600.88,
+     "change": 211.02,
+     "pct": 0.43,
      "unit": "USDT",
-     "asOf": "2027-01-01T19:35:08+09:00"
+     "asOf": "2027-01-01T20:09:03+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1607.23,
-     "change": -1.2,
-     "pct": -0.07,
+     "value": 1627.01,
+     "change": 18.58,
+     "pct": 1.16,
      "unit": "USDT",
-     "asOf": "2027-01-01T19:35:08+09:00"
+     "asOf": "2027-01-01T20:00:01+09:00"
     },
     {
      "key": "SOL",
@@ -12547,6 +12601,16 @@ var MARKET_INLINE = {
      "asOf": "2027-01-01T17:42:44+09:00",
      "dec": 2,
      "unit": "원"
+    },
+    {
+     "key": "CNYKRW",
+     "name": "CNYKRW",
+     "value": 200.04,
+     "change": -0.58,
+     "pct": -0.29,
+     "asOf": "2027-01-01T17:42:44+09:00",
+     "dec": 2,
+     "unit": "원"
     }
    ],
    "ready": true,
@@ -12554,33 +12618,33 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2027-01-01T19:41:21+09:00",
+  "asOf": "2027-01-01T20:17:14+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1334,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 66848000.0,
-    "usdt": 49534.88,
-    "pct24": -2.94,
-    "kimp": 1.16
+    "krw": 67025000.0,
+    "usdt": 49650.57,
+    "pct24": -2.874,
+    "kimp": 1.19
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2180000.0,
-    "usdt": 1615.9,
-    "pct24": -1.268,
-    "kimp": 1.13
+    "krw": 2189000.0,
+    "usdt": 1621.54,
+    "pct24": -1.009,
+    "kimp": 1.2
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 82150.0,
-    "usdt": 60.85,
-    "pct24": -0.099,
-    "kimp": 1.2
+    "krw": 82450.0,
+    "usdt": 61.05,
+    "pct24": 0.066,
+    "kimp": 1.24
    }
   ],
   "ready": true,
@@ -14714,17 +14778,23 @@ function renderMarket(){
   fh += mkNote(fd.note, true) + mkNote(pg.note, true) + '</div>';
   document.getElementById('mk-funds').innerHTML = fh;
 
-  /* 3 · 투자자별 매매동향 (4열 — 코스피·코스닥·선물·주식선물) */
+  /* 3 · 투자자별 매매동향 — v111: 가로·세로 전치.
+     머리글(thead) = 개인·외인·기관(rows) · 행(tbody) = 코스피·코스닥·선물·주식선물(cols).
+     investors JSON(cols=시장 4 · rows=투자자 3) 구조는 그대로 두고 표시만 전치한다 — 과거 날짜·실시간 갱신 모두 호환. */
   var iv = S.investors || {};
   var iEl = document.getElementById('mk-inv-when'); if(iEl) iEl.textContent = mkWhen(iv.asOf);
+  var ivCols = iv.cols || [], ivRows = iv.rows || [];
+  var ivCls = function(v){ return (v === null || v === undefined) ? 'na' : (v > 0 ? 'up' : (v < 0 ? 'down' : '')); };
+  var ivTxt = function(v){ return (v === null || v === undefined) ? '—' : mkSigned(v, 0); };
   var ih = '<div class="mk-tbox mk-tbox-tbl"><table class="mk-tbl mk-tbl-4"><thead><tr><th></th>';
-  (iv.cols || []).forEach(function(c){ ih += '<th>' + esc(c.name) + '</th>'; });
+  ivRows.forEach(function(r){ ih += '<th' + mkhAttr('investors', r.key) + '>' + esc(r.name) + '</th>'; });
   ih += '</tr></thead><tbody>';
-  (iv.rows || []).forEach(function(r){
-    ih += '<tr' + mkhAttr('investors', r.key) + '><td>' + esc(r.name) + '</td>';
-    (r.values || []).forEach(function(v){
-      ih += '<td class="' + (v === null ? 'na"' : (v > 0 ? 'up"' : (v < 0 ? 'down"' : '"'))) + '>'
-        + (v === null || v === undefined ? '—' : mkSigned(v, 0)) + '</td>';
+  ivCols.forEach(function(c, ci){
+    ih += '<tr><td>' + esc(c.name) + '</td>';
+    ivRows.forEach(function(r){
+      var v = (r.values || [])[ci];
+      if(v === undefined) v = null;
+      ih += '<td' + mkhAttr('investors', r.key) + ' class="' + ivCls(v) + '">' + ivTxt(v) + '</td>';
     });
     ih += '</tr>';
   });
@@ -14746,38 +14816,47 @@ function renderMarket(){
       + (c === null || c === undefined ? '' : '<em class="' + (c > 0 ? 'up' : (c < 0 ? 'down' : 'flat'))
         + '">' + mkSigned(c, 3) + '</em>') + '</td>';
   };
-  var bhT = '';
+  var bhKr = '', bhOther = '';
   var bRows = bd.rows || [];
   var krRow = null;
   bRows.forEach(function(r){ if(r.key === 'KR') krRow = r; });
   if(krRow){
-    /* 상단 표 — 한국: 30년·10년·3년. 과거 기록에 y3가 없으면 기존 2년물(y2/c2)로 폴백하고 헤더도 '2년'. */
+    /* 위 타일 — 한국: 30년·10년·3년. 과거 기록에 y3가 없으면 기존 2년물(y2/c2)로 폴백하고 헤더도 '2년'. */
     var has3 = (krRow.y3 !== null && krRow.y3 !== undefined);
-    bhT += '<table class="mk-tbl"><thead><tr><th></th><th>30년</th><th>10년</th><th>' + (has3 ? '3년' : '2년') + '</th></tr></thead><tbody>'
+    bhKr = '<table class="mk-tbl"><thead><tr><th></th><th>30년</th><th>10년</th><th>' + (has3 ? '3년' : '2년') + '</th></tr></thead><tbody>'
        + '<tr' + mkhAttr('bonds', krRow.key) + '><td>' + esc(krRow.name) + '</td>'
        + bCell(krRow.y30, krRow.c30) + bCell(krRow.y10, krRow.c10)
        + bCell(has3 ? krRow.y3 : krRow.y2, has3 ? krRow.c3 : krRow.c2) + '</tr></tbody></table>';
   }
   var bOthers = bRows.filter(function(r){ return r.key !== 'KR'; });
   if(bOthers.length){
-    /* 하단 표 — 일본·미국: 30년·10년·2년 (기존 그대로) */
-    bhT += '<table class="mk-tbl mk-bonds-sub"><thead><tr><th></th><th>30년</th><th>10년</th><th>2년</th></tr></thead><tbody>';
+    /* 아래 타일 — 일본·미국: 30년·10년·2년 (기존 그대로) */
+    bhOther = '<table class="mk-tbl mk-bonds-sub"><thead><tr><th></th><th>30년</th><th>10년</th><th>2년</th></tr></thead><tbody>';
     bOthers.forEach(function(r){
-      bhT += '<tr' + mkhAttr('bonds', r.key) + '><td>' + esc(r.name) + '</td>'
+      bhOther += '<tr' + mkhAttr('bonds', r.key) + '><td>' + esc(r.name) + '</td>'
          + bCell(r.y30, r.c30) + bCell(r.y10, r.c10) + bCell(r.y2, r.c2) + '</tr>';
     });
-    bhT += '</tbody></table>';
+    bhOther += '</tbody></table>';
   }
-  /* v108: 한국·일본·미국 표를 하나의 내부 라운드 타일 박스로 감싼다 */
-  var bh = bhT ? ('<div class="mk-tbox mk-tbox-tbl">' + bhT + '</div>') : '';
+  /* v111: 한국과 일본·미국을 서로 다른 라운드 타일(.mk-tbox)로 분리 — 기존에는 한 타일 안을 점선으로 나눴다 */
+  var bh = (bhKr ? '<div class="mk-tbox mk-tbox-tbl mk-bonds-kr">' + bhKr + '</div>' : '')
+         + (bhOther ? '<div class="mk-tbox mk-tbox-tbl mk-bonds-jpus">' + bhOther + '</div>' : '');
   bh += mkNote(bd.note, true);
   document.getElementById('mk-bonds').innerHTML = '<div class="mk-bdwrap">' + bh + '</div>';
 
-  /* 5 · 시장지표 — v108: 행들을 하나의 내부 라운드 타일 박스로(은 행은 market.json rows 순서대로 금·구리 아래) */
+  /* 5 · 시장지표 — v108: 행들을 하나의 내부 라운드 타일 박스로
+     v111: 표시 순서를 달러인덱스·VIX·VKOSPI·금·은·구리로 고정(구리·은 자리 교환) — market.json·과거 기록의 rows 순서와 무관하게 같은 순서. */
   var mk = S.market || {};
   var mEl = document.getElementById('mk-market-when'); if(mEl) mEl.textContent = mkWhen(mk.asOf);
+  var MK_ROW_ORDER = ['DXY', 'VIX', 'VKOSPI', 'GOLD', 'SILVER', 'COPPER'];
+  var mkRows = (mk.rows || []).map(function(r, i){ return { r:r, i:i }; })
+    .sort(function(a, b){
+      var ia = MK_ROW_ORDER.indexOf(a.r.key), ib = MK_ROW_ORDER.indexOf(b.r.key);
+      if(ia < 0) ia = 100 + a.i; if(ib < 0) ib = 100 + b.i;
+      return ia - ib;
+    }).map(function(x){ return x.r; });
   var mhRows = '';
-  (mk.rows || []).forEach(function(r){
+  mkRows.forEach(function(r){
     if(r.value === null || r.value === undefined){
       /* v110: 값이 비어도 단위 줄(<em>)과 두 줄 등락 칸을 그려 다른 행과 높이를 맞춘다 */
       mhRows += '<div class="mk-row"' + mkhAttr('market', r.key) + '><span class="nm">' + esc(r.name) + '<em>' + esc(r.unit || '') + '</em></span><span class="val">—</span>'
@@ -14811,7 +14890,10 @@ function renderMarket(){
   eh += mkNote(en.note, true);
   document.getElementById('mk-energy').innerHTML = eh;
 
-  /* 7 · 암호화폐 (비트코인·이더리움·솔라나 — 실시간 값이 있으면 그것을 쓴다) */
+  /* 7 · 암호화폐 (비트코인·이더리움·솔라나 — 실시간 값이 있으면 그것을 쓴다)
+     v111: 달러(USD/USDT)가 주 표기, 그 아래 원화(KRW) 보조 줄 동시 표기 — "암호화페는 달러와 원화 동시 표기 · 달러가 주".
+       원화 값: ① 새로고침으로 받은 실시간 업비트 원화(mkLive.coins[sym].krw)
+                ② market.json coins 의 업비트 원화(krw)  ③ 달러 × 환율 환산(과거 날짜 등 coins 가 없을 때) */
   var cr = S.crypto || {}, CL = mkLive.coins || {};
   var cEl = document.getElementById('mk-crypto-when');
   var cLiveAt = null;
@@ -14820,22 +14902,45 @@ function renderMarket(){
   var chRows = '';
   var cRows = (cr.rows || []);
   if(!cRows.length) cRows = [{key: 'BTC', name: '비트코인'}];
+  var mCoins = (marketData && marketData.coins) || null;
+  var mCoinKrw = {};
+  if(mCoins && mCoins.rows) mCoins.rows.forEach(function(x){ if(x && x.sym) mCoinKrw[String(x.sym).toUpperCase()] = num(x.krw); });
+  var cFxRate = (mCoins && num(mCoins.fx)) || (mkLive.fx && num(mkLive.fx.rate)) || 0;
+  if(!(cFxRate > 0)){
+    ((S.fx || {}).rows || []).forEach(function(x){ if(x.key === 'USDKRW' && num(x.value) > 0) cFxRate = num(x.value); });
+  }
+  var cKrwOf = function(key, B, val){
+    if(B && num(B.krw) > 0) return num(B.krw);                                                   /* 실시간 업비트 원화 */
+    if(B && B.price !== null && B.price !== undefined && cFxRate > 0) return Math.round(num(B.price) * cFxRate);  /* 실시간 달러만 — 환산 */
+    if(mCoinKrw[key] > 0) return mCoinKrw[key];                                                  /* market.json coins 업비트 원화 */
+    if(val !== null && val !== undefined && cFxRate > 0) return Math.round(num(val) * cFxRate);  /* 과거 날짜 등 — 그날 환율로 환산 */
+    return 0;
+  };
+  var wonIntTxt = function(v){ return '₩' + Math.round(v).toLocaleString('en-US'); };
   cRows.forEach(function(cRow){
     var B = CL[cRow.key] || null;
-    var cVal = B ? B.price : cRow.value;
-    var cChg = B ? B.change : cRow.change;
-    var cPct = B ? B.pct : cRow.pct;
-    var cUnit = B ? (B.unit || 'USDT') : (cRow.unit || 'USDT');
+    var cVal = (B && B.price !== null && B.price !== undefined) ? B.price : cRow.value;
+    /* v111: 오른쪽 칸은 유가·환율과 같은 전일 대비 등락(▲/▼ 전일비 + ±%) — '실시간' 글자로 덮지 않는다.
+       실시간 시세에 등락이 없으면 market.json 행의 전일 대비 값을 그대로 쓴다. */
+    var cChg = (B && B.change !== null && B.change !== undefined) ? B.change : cRow.change;
+    var cPct = (B && B.pct !== null && B.pct !== undefined) ? B.pct : cRow.pct;
+    var cUnit = (B && B.unit) ? B.unit : (cRow.unit || 'USDT');
     var cDec = cRow.dec === undefined ? 2 : cRow.dec;
     if(cVal === null || cVal === undefined){
       chRows += '<div class="mk-row"' + mkhAttr('crypto', cRow.key) + '><span class="nm">' + esc(cRow.name) + '</span><span class="val">—</span><span class="chg na">미제공</span></div>';
       return;
     }
+    var cKrw = cKrwOf(cRow.key, B, cVal);
+    var cBadge;
+    if(cChg !== null && cChg !== undefined) cBadge = mkBadge(cChg, 2, cPct);
+    else if(cPct !== null && cPct !== undefined){
+      var pv = num(cPct);
+      cBadge = '<span class="chg ' + (pv > 0 ? 'up' : (pv < 0 ? 'down' : 'flat')) + '"><b>' + mkArrow(pv) + ' ' + mkSigned(pv, 2) + '%</b></span>';
+    }else cBadge = '<span class="chg na">—</span>';
     chRows += '<div class="mk-row"' + mkhAttr('crypto', cRow.key) + '><span class="nm">' + esc(cRow.name) + '<em>' + esc(cUnit) + '</em></span>'
-      + '<span class="val">' + mkFixed(cVal, cDec) + '</span>'
-      + (cChg === null || cChg === undefined
-          ? '<span class="chg flat"><b' + (B ? ' class="live" style="color:#1d7a4b"' : '') + '>' + (B ? '실시간' : '—') + '</b></span>'
-          : mkBadge(cChg, 2, cPct))
+      + '<span class="val">' + mkFixed(cVal, cDec)
+      + (cKrw > 0 ? '<em class="krw">' + wonIntTxt(cKrw) + '</em>' : '') + '</span>'
+      + cBadge
       + '</div>';
   });
   /* v108: 3행 데이터 영역을 별도 타일 박스로 — 출처·안내는 박스 밖 */
@@ -14893,9 +14998,9 @@ function renderMarket(){
     else { var fbr = fxFileRate(); if(fbr) bits.push('환율 ' + mkFixed(fbr, 2) + '원 (시장종합)'); }
     if(mkLive.eur && mkLive.eur.rate) bits.push('유로 ' + mkFixed(mkLive.eur.rate, 2) + '원');
     if(mkLive.jpy && mkLive.jpy.rate) bits.push('엔(100) ' + mkFixed(mkLive.jpy.rate, 2) + '원');
-    if(mkLive.coins && mkLive.coins.BTC) bits.push('BTC ' + mkFixed(mkLive.coins.BTC.price, 0));
-    if(mkLive.coins && mkLive.coins.ETH) bits.push('ETH ' + mkFixed(mkLive.coins.ETH.price, 0));
-    if(mkLive.coins && mkLive.coins.SOL) bits.push('SOL ' + mkFixed(mkLive.coins.SOL.price, 2));
+    if(mkLive.coins && mkLive.coins.BTC && mkLive.coins.BTC.price) bits.push('BTC ' + mkFixed(mkLive.coins.BTC.price, 0));
+    if(mkLive.coins && mkLive.coins.ETH && mkLive.coins.ETH.price) bits.push('ETH ' + mkFixed(mkLive.coins.ETH.price, 0));
+    if(mkLive.coins && mkLive.coins.SOL && mkLive.coins.SOL.price) bits.push('SOL ' + mkFixed(mkLive.coins.SOL.price, 2));
     lv.className = 'mk-live' + (bits.length ? ' on' : '');
     lv.innerHTML = '<i></i>' + (bits.length
       ? '실시간 반영 · ' + bits.join(' · ')
@@ -14981,14 +15086,20 @@ var MK_COINS = [{key:'BTC', id:'bitcoin'}, {key:'ETH', id:'ethereum'}, {key:'SOL
 function fetchLiveCoins(){
   /* 1순위 코인게코(CORS *, 브라우저에서 안정적) → 2순위 업비트(USDT 시세, 호출 제한이 걸리기도 함) */
   var ids = MK_COINS.map(function(c){ return c.id; }).join(',');
-  return mkFetchJson('https://api.coingecko.com/api/v3/simple/price?ids=' + ids + '&vs_currencies=usd&include_last_updated_at=true', 6000).then(function(d){
+  return mkFetchJson('https://api.coingecko.com/api/v3/simple/price?ids=' + ids + '&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true', 6000).then(function(d){
     var out = {};
     MK_COINS.forEach(function(c){
       var it = (d && d[c.id]) || {}, p = num(it.usd);
       if(!p) return;
       var at = null;
       if(it.last_updated_at){ try{ at = new Date(Number(it.last_updated_at)*1000).toISOString(); }catch(e){ at = null; } }
-      out[c.key] = { price:p, change:null, pct:null, unit:'USD', src:'코인게코 (USD)', at:at };
+      /* v111: 전일 대비 등락 — 코인게코 24h 변동률(usd_24h_change)로 금액·%를 함께 만든다 */
+      var gchg = null, gpct = null;
+      if(it.usd_24h_change !== null && it.usd_24h_change !== undefined && isFinite(Number(it.usd_24h_change))){
+        gpct = Math.round(Number(it.usd_24h_change) * 100) / 100;
+        gchg = Math.round((p - p / (1 + gpct / 100)) * 100) / 100;
+      }
+      out[c.key] = { price:p, change:gchg, pct:gpct, unit:'USD', src:'코인게코 (USD)', at:at };
     });
     if(!out.BTC && !out.ETH && !out.SOL) throw new Error('값 없음');
     return out;
@@ -15000,17 +15111,44 @@ function fetchLiveCoins(){
         var key = m.indexOf('-') >= 0 ? m.split('-')[1].toUpperCase() : '';
         var p = num(t && t.trade_price);
         if(!key || !p) return;
-        var prev = num(t.prev_closing_price) || p;
+        var cp = upbitChgPct(t, p);
         var at = null;
         try{ at = new Date(Number(t.trade_timestamp)).toISOString(); }catch(e){ at = null; }
-        out[key] = { price:p, change: Math.round((p-prev)*100)/100,
-                     pct: prev ? Math.round((p-prev)/prev*10000)/100 : null,
+        out[key] = { price:p, change: cp.change, pct: cp.pct,
                      unit:'USDT', src:'업비트 (USDT)', at:at };
       });
       if(!out.BTC && !out.ETH && !out.SOL) throw new Error('값 없음');
       return out;
     });
   });
+}
+/* v111 · 업비트 ticker 한 건의 전일 대비 — signed_change_price·signed_change_rate 우선, 없으면 prev_closing_price 대비 */
+function upbitChgPct(t, p){
+  var hasScp = t && t.signed_change_price !== null && t.signed_change_price !== undefined && t.signed_change_price !== '';
+  var hasScr = t && t.signed_change_rate !== null && t.signed_change_rate !== undefined && t.signed_change_rate !== '';
+  var prev = num(t && t.prev_closing_price);
+  var chg = hasScp ? num(t.signed_change_price) : (prev ? p - prev : null);
+  var pct = hasScr ? Math.round(num(t.signed_change_rate) * 10000) / 100
+                   : (prev ? Math.round((p - prev) / prev * 10000) / 100 : null);
+  return { change: chg === null ? null : Math.round(chg * 100) / 100, pct: pct };
+}
+/* v111 · 암호화폐 원화 보조 표기용 — 업비트 원화(KRW-BTC·ETH·SOL) 실시간 시세.
+   실패해도 빈 객체를 돌려줘 달러 표기에는 영향이 없다. */
+function fetchLiveCoinKrw(){
+  return mkFetchJson('https://api.upbit.com/v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-SOL', 6000).then(function(d){
+    var lst = (d && d.length) ? d : [], out = {};
+    lst.forEach(function(t){
+      var m = String((t && t.market) || '');
+      if(m.indexOf('KRW-') !== 0) return;
+      var key = m.slice(4).toUpperCase(), p = num(t && t.trade_price);
+      if(!key || !(p > 0)) return;
+      var at = null;
+      try{ at = new Date(Number(t.trade_timestamp)).toISOString(); }catch(e){ at = null; }
+      var cp = upbitChgPct(t, p);
+      out[key] = { krw:p, krwAt:at, change:cp.change, pct:cp.pct };
+    });
+    return out;
+  }).catch(function(){ return {}; });
 }
 function liveMarket(force){
   if(location.protocol === 'file:') return Promise.resolve(null);
@@ -15034,7 +15172,18 @@ function liveMarket(force){
   /* 코인은 🔄 새로고침(수동)이나 market.json 에 값이 아예 없을 때만 따로 받는다
      — 앱을 열 때마다 부르면 공개 API 호출 제한(429)에 걸리기 싶고, market.json 값도 종가 갱신 때마다 새것이다. */
   if(force || noCoin){
-    jobs.push(fetchLiveCoins().then(function(g){
+    jobs.push(Promise.all([fetchLiveCoins().catch(function(){ return null; }), fetchLiveCoinKrw()]).then(function(r){
+      var g = r[0] || {}, k = r[1] || {};
+      Object.keys(k).forEach(function(key){
+        if(!(k[key] && k[key].krw > 0)) return;
+        if(!g[key]) g[key] = { price:null, change:null, pct:null, unit:'USD', src:'업비트 (KRW)', at:null };
+        g[key].krw = k[key].krw; g[key].krwAt = k[key].krwAt;
+        /* 달러 시세가 전일 대비를 못 준 경우 업비트 원화의 등락률로 금액·%를 채운다 */
+        if((g[key].change === null || g[key].change === undefined) && k[key].pct !== null && k[key].pct !== undefined && g[key].price){
+          g[key].pct = k[key].pct;
+          g[key].change = Math.round((g[key].price - g[key].price / (1 + k[key].pct / 100)) * 100) / 100;
+        }
+      });
       mkLive.coins = g; mkLive.btc = g.BTC || null;
     }).catch(function(){ if(!mkLive.coins) mkLive.coins = {}; }));
   }
