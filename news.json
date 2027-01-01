@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T15:12:33+09:00",
+ "updatedAt": "2027-01-01T16:12:30+09:00",
  "count": 44,
  "stockCount": 10,
  "items": {
@@ -53,6 +53,14 @@
    "market": "US",
    "articles": [
     {
+     "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+     "office": "AI타임스",
+     "publishedAt": "2027-01-01T15:07:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BVWxNQUFOZWNHTlRCQ0ctaG45TXA1UFVfV1RSREcyd0YzT3JSN1BwS3ZoVUpUOW93TVJNdTJHbGY4aGZjdWZoOXZjRXVTRG5SLWg5M0FOTHlFeGdZaHFtN3JWQ0tJSWpvUGc?oc=5",
+     "lang": "ko",
+     "summary": "앤트로픽이 '클로드' 데스크톱 앱에 사용자의 동의 없이 기기 정보를 수집하는 기능을 탑재한 문제로 집단소송에 직면했다. 앤트로픽은 논란이 일자 해당 기능을…"
+    },
+    {
      "title": "AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다'",
      "office": "스브스프리미엄",
      "publishedAt": "2027-01-01T13:57:37+09:00",
@@ -82,14 +90,6 @@
      "url": "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2867709",
      "lang": "ko",
      "summary": "12월 31일 (로이터) - 앤트로픽(Anthropic)의 라훌 파틸 최고기술책임자(CTO)는 목요일, 지난주 두 건의 개인정보 유출 사고를 공개한 데 이어, 데이터 수집 관행과 협력업체와의 관계를 점검할 것이라고 밝혔다. 파틸은 회사의 X 계정에 올린 게시물을 통해, 앤트로픽이 사용자 개인정보 보호 관행과 사기 방지 시스템을 검토하던 중 오류를 발견. .."
-    },
-    {
-     "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
-     "office": "AI타임스",
-     "publishedAt": "2027-01-01T11:46:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IT25hZHlyZWM1ZklwbGhaczdVODhrblF1dWRSWkZOaXZZbHVtZlVNbm01VFZPS1BQdno1aWp2eUNQQVlsdEtvUi1SQWFWMzRvSVFrX0xUOUtGcVMweGVMemVqM3EzQ24wNlE?oc=5",
-     "lang": "ko",
-     "summary": "앤트로픽이 '클로드' 데스크톱 앱에서 사용자의 비공개 대화 제목과 기기 정보 등을 외부 업체에 전송한 사실이 드러났다. 최근 중단한 비공개 기기 정보 수집…"
     }
    ]
   },
@@ -98,6 +98,21 @@
    "code": "NVDA.O",
    "market": "US",
    "articles": [
+    {
+     "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+     "office": "이데일리",
+     "publishedAt": "2027-01-01T16:06:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVRQQWFiTDRKTGtUWWtDblpJT3BuMGlsSV85NGVNTmdQX1BOX256cVU3VHVQWUROSkdRLVYxdFVIbXFtaGtxbXF2d3VJM2NPbW5QbTFMaEVpT3BsZFlmN1FwWi02V0gtcG1SUzRsb1dMekw0N0pGckNkSnpzOEhqaw?oc=5",
+     "lang": "ko",
+     "summary": "엔비디아 주가가 지난해 30% 가까이 하락해 2022년 이후 최악의 연간 수익률을 기록했음에도 월가에서는 올해 반등을 기대하는 시각이 우세한 것으로 나타났다. 엔비디아 담당 애널리스트 72명 중 56명(78%)이 '매수' 의견을 유지했다. (사진=로이터 연합뉴스)1..."
+    },
+    {
+     "title": "엔비디아, AI 칩 연산력 점유율 63%…구글은 25%로 상승",
+     "office": "AI 매터스",
+     "publishedAt": "2027-01-01T15:51:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6QWlmNzViUDVRMlFyUzBURUNqdUh2TGJmeDRoaHhETDkyN1hoNWNpdGx6eTdiTGNmWjYzdlEwaDE0OHhUN0NjVFFuejRUOG8zRTlRSg?oc=5",
+     "lang": "ko"
+    },
     {
      "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
      "office": "IT조선",
@@ -121,22 +136,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI) 반도체 시장의 선두주자인 엔비디아 주가가 지난해 30% 가까이 하락하며 2022년 이후 최악의 연간 성적을 기록했다. 다만 미국 월가에서는 엔비디아의 자본 배분 개선과 대규모 자사주 매입 등을 근거로 올해 주가 반등 가능성을 높게 평가하고 있다. 31일(현지시간) 뉴욕증시에서 엔비디아 주가는 전 거래일보다 1.33% 하락한…"
-    },
-    {
-     "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
-     "office": "조선일보",
-     "publishedAt": "2027-01-01T13:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
-     "lang": "ko",
-     "summary": "지난해 글로벌 테크 시장은 AI 열풍 속에서 산업별 주가 희비가 엇갈렸음. 메모리 반도체와 반도체 장비 업체들은 성장세를 보였으나 엔비디아 등 일부 기업은 하락함. 특히 AI 인프라 투자 규모에 따라 빅테크 간 성과 차이가 극명하게 나타났으며 중국 테크 기업들은 내수 침체와 미국의 대중 수출 규제로 인해 전반적으로 부진한 주가 흐름을 보였음."
-    },
-    {
-     "title": "[AI 예측] 엔비디아 H100 1월 대여료 2.6달러 넘을 확률 52%…하루 새 15%p↓",
-     "office": "코인리더스",
-     "publishedAt": "2027-01-01T13:06:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKWm9TQ0YzalZVUHZjdUs4OUZuX25TS3c4aHBTOTZtUUg1Z3pKUGpvM2wybzd0NzlTMU1QTDg3Q3dhckstd3BZSWp3?oc=5",
-     "lang": "ko",
-     "summary": "오늘의 확률 온도계엔비디아 H100 GPU의 1월 평균 대여료(오른 지수 기준)가 시간당 2.60달러를 넘을까현재 확률 52% · 전일 대비 -15%p1월 평균이 2.6달러선을 지킬지 반반폴리마켓 거래 가격 기준 · 1월 1일 13:05 한국시간엔비디아(NVDA)의 주력 AI 칩 H100의 1월 평균 대여료가 시간당 2.6달러를 넘을 가능성이 하루 새 15%p 내려 52%로 떨어졌다. 글로벌 예측시장 폴리마켓(Polymarket)…"
     }
    ]
   },
@@ -191,28 +190,28 @@
    "market": "KR",
    "articles": [
     {
-     "title": "12월 반도체 수출 사상 첫 700억 달러 돌파",
-     "office": "부산일보",
-     "publishedAt": "2027-01-01T15:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/082/0001414527",
+     "title": "\"기업 작동 원리 다시 설계\"-\"완벽 기다리지 마라\"... 재벌 총수들의 ...",
+     "office": "오마이뉴스",
+     "publishedAt": "2027-01-01T16:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/047/0002541377",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스 등 반도체 기업들의 주가가 올해 최고점보다 크게 떨어졌지만, 2026년 12월 반도체 수출은 역대 최대를 기록한 것으로 나타났다. 1일 산업통상부에 따르면 작년 12월 반도체 수출은 744억 5000만 달러로, 1년 전보다 258.5..."
+     "summary": "▲ 이재용 삼성전자 회장(왼쪽부터), 정의선 현대차그룹 회장, 구광모 LG 그룹 회장이 5일 베이징 조어대에서 이재명 대통령이 참석한 가운데 열린 한·중 비즈니스 포럼에서 대화하고 있다. 2026.1.5 ⓒ 연합뉴스 \"익숙한 경영 방식에 AI를 더하는. .."
     },
     {
-     "title": "세계 최고 부자는 머스크, 젠슨 황은 16위 추락…이재용 95위",
-     "office": "중앙일보",
-     "publishedAt": "2027-01-01T15:03:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/025/0003576728",
+     "title": "삼전닉스 반토막에 개미 피눈물…외국인은 언제 팔았길래",
+     "office": "이데일리",
+     "publishedAt": "2027-01-01T15:45:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006433723",
      "lang": "ko",
-     "summary": "지난해 세계 최고 부호 자리는 일론 머스크 테슬라·스페이스X 최고경영자(CEO)가 차지했다. 인공지능(AI) 열풍에 힘입어 미국 기술기업 창업자가 상위권을 휩쓸었다. 한국인 중에서는 이재용 삼성전자 회장이 유일하게 100위권에 이름을."
+     "summary": "지난해 삼성전자와 SK하이닉스 주가가 각각 47%, 73% 올랐지만 정작 두 종목에 85조원을 쏟아부은 개인투자자들은 연간 순매매로 약 24조원의 손실을 봤을 것으로 추산됐다. 인공지능(AI) 반도체 열풍이 절정에 달했던 5~6월 외국인은 두. .."
     },
     {
-     "title": "휴머노이드가 전구도 간다고?…CES 관전포인트 셋 [주末머니]",
-     "office": "아시아경제",
-     "publishedAt": "2027-01-01T14:37:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/277/0005863344",
+     "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔...",
+     "office": "전자신문",
+     "publishedAt": "2027-01-01T15:40:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/030/0003502894",
      "lang": "ko",
-     "summary": "세계 최대 IT·가전 전시회인 CES 2027의 주요 관전 포인트는 휴머노이드 로봇의 양산 일정과 핵심 부품 공급망, 로봇 핸드(손) 기술력이 될 것이란 증권가 분석이 나왔다. 최근 로봇주가 강세를 보이는 가운데 삼성전자와 LG전자, 현대차그룹이. .."
+     "summary": "하나증권 기업별 주가 흐름 분석 PER·PBR 하위기업 수익률 높아 PER 삼전 2.6배·하닉 2.2배 불과 국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월. .."
     }
    ]
   },
@@ -222,44 +221,44 @@
    "market": "KR",
    "articles": [
     {
-     "title": "12월 반도체 수출 사상 첫 700억 달러 돌파",
-     "office": "부산일보",
-     "publishedAt": "2027-01-01T15:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/082/0001414527",
+     "title": "삼전닉스 반토막에 개미 피눈물…외국인은 언제 팔았길래",
+     "office": "이데일리",
+     "publishedAt": "2027-01-01T15:45:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/018/0006433723",
      "lang": "ko",
-     "summary": "삼성전자와 SK하이닉스 등 반도체 기업들의 주가가 올해 최고점보다 크게 떨어졌지만, 2026년 12월 반도체 수출은 역대 최대를 기록한 것으로 나타났다. 1일 산업통상부에 따르면 작년 12월 반도체 수출은 744억 5000만 달러로, 1년 전보다 258.5..."
+     "summary": "지난해 삼성전자와 SK하이닉스 주가가 각각 47%, 73% 올랐지만 정작 두 종목에 85조원을 쏟아부은 개인투자자들은 연간 순매매로 약 24조원의 손실을 봤을 것으로 추산됐다. 인공지능(AI) 반도체 열풍이 절정에 달했던 5~6월 외국인은 두. .."
     },
     {
-     "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
-     "office": "한국경제",
-     "publishedAt": "2027-01-01T14:29:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005372184",
+     "title": "PC D램 가격 상승세 멈춰...범용 낸드 가격은 두 달 연속 하락",
+     "office": "디일렉",
+     "publishedAt": "2027-01-01T15:44:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42MzRDcGtyTG4tajJrMjFqUFdHSHo0UTFzNVA5Z3I0cXFKRG5DZXh3b204dGl2bEUyWmdOQ2YxYlRGMkw3bjRsZ2xoZkt4XzAxbFlzWnQ3QzQ5dFhoRlJfM3J0N21lUQ?oc=5",
      "lang": "ko",
-     "summary": "고대역폭메모리(HBM)를 생산할 SK하이닉스의 경기 용인 반도체 공장에 공업용수가 공급되기 시작했다. 공급 규모는 하루 최대 26만5000톤이다. 경기 용인특례시는 처인구 원삼면 용인반도체클러스터 일반산업단지의 1·2기 반도체 생산시설(팹)에."
+     "summary": "8개월 연속 이어진 PC용 D램 가격 상승세가 멈췄다는 시장조사 결과가 나왔다. 메모리카드와 USB 저장장치용 낸드플래시 가격은 두 달 연속 하락했다. 서버용…"
     },
     {
-     "title": "SK하이닉스, HBM 생산 준비 '착착'…용인반도체클러스터 용수 공급 개시",
-     "office": "뉴스1",
-     "publishedAt": "2027-01-01T13:30:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQXpMallEdllJSXFjQ1FESW5KNmg2RHNZUl9CYzZrd1Rka3ZZVEVmVWo0MmJFY0lRelRMbEd1WlF2UC1jd2h4X0lFRlFVMksxVWhrOC1B?oc=5",
+     "title": "삼전닉스에 물린 개미…외국인은 고점 전에 팔았다",
+     "office": "이데일리",
+     "publishedAt": "2027-01-01T15:43:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1M3TnhCaVhrRzNmRVlxRkJBMnRVQWhnLUxQZ3ZreG9LaktYdHQ3UWJwa3p5VHNoY1pmZDI5c2pueUlwb1FidC00R0tieDZsTkt2TjFmaVE1WGhNc01OY0Nfc2tGX19YOUtONEI4MlpNbE90MGJHR2dKTi1sY09CZg?oc=5",
      "lang": "ko",
-     "summary": "여주 남한강서 36.8㎞ 관로 통해 하루 최대 26만 5000톤 공급 이상일 시장 \"정부, 반도체 산단 용수 공급 속도감 있게 실행해야\" SK하이닉스의 고대역폭메모리(HBM) 생산을 앞두고 1일 용인반도체클러스터 일반산업단지에 공업용수 공급이 시작됐다. 경기 용인특례시는…"
+     "summary": "지난해 삼성전자와 SK하이닉스 주가가 각각 47%, 73% 올랐지만 정작 두 종목에 85조원을 쏟아부은 개인투자자들은 연간 순매매로 약 24조원의 손실을 봤을 것으로 추산됐다. 인공지능(AI) 반도체 열풍이 절정에 달했던 5~6월 외국인은 두 종목에서 77조원어치. .."
     },
     {
-     "title": "용인시, ‘용인반도체클러스터’ 1단계 공업용수 공급 시작",
-     "office": "기호일보",
-     "publishedAt": "2027-01-01T13:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zaEFXVF9IWUJzOUQ3bmRIRGsxam9PUU4zNW15MDdMSDNNa3gyaWRVMGpqYVJxZlplbkxpWGxzYVFBZkFUMzBKT3dUMDBfMzRPdHV6NTlpaGQ4MDJtN2hSVE1CdWJiNnV5MmZDaVB6UQ?oc=5",
+     "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔...",
+     "office": "전자신문",
+     "publishedAt": "2027-01-01T15:40:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/030/0003502894",
      "lang": "ko",
-     "summary": "용인특례시는 1일 SK하이닉스가 처인구 원삼면에 조성 중인 ‘용인반도체클러스터 일반산단’의 1·2기 생산 시설(팹, FAB)에 대한 공업용수 공급시설이…"
+     "summary": "하나증권 기업별 주가 흐름 분석 PER·PBR 하위기업 수익률 높아 PER 삼전 2.6배·하닉 2.2배 불과 국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월. .."
     },
     {
-     "title": "댓글 : SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2027-01-01T12:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdThSWWRjQjF6N0F3S0lLbU5JV0g0eEtIZ0ozbjAxdFdQckF1aVdoTFloOEV0MzQ1WW80eERaVHBtcDVZaFdLTG5ITEljeDZRYjlPOWtrcVh5ZHVCOTVSZ2x2dEh1eUdwTi1jeTFlTUNuUDhESkVDVlFKTTVINTlfX19RUWdLT1d2Zy1INGdlcTc?oc=5",
+     "title": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
+     "office": "매일일보",
+     "publishedAt": "2027-01-01T15:18:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ET1FlN2JEbUZXNUZsZExlVTBQb0g4T3FocFhuS29Od2xnbVhIaXZ5MnpUSDMwTVUwLWJtYVQ3ZU5ScjVkcjJaN2VVLVRRZGVlN0pTU0h6Rm14VXQzMmszTHVuRXI?oc=5",
      "lang": "ko",
-     "summary": "최태원 회장 “논의 끝나는 대로 발표” 넉 달…충칭·오하이오설은 부인으로 정리 SK하이닉스가 일본 반도체 공장 신설설에 대한 답을 해를 넘겨 6개월 뒤로 미뤘다. 같은 기간 나온 중국 충칭공장 지분 매각설과 미국 오하이오 D램 공장 착공설은 부인으로 정리했지만…"
+     "summary": "매일일보 = 권소윤 기자 | 삼성전자와 SK하이닉스의 중국 반도체 공장에 대한 미국 정부의 장비 반입 허가 갱신이 해를 넘겼다. 1일 업계에 따르면 삼성전자와…"
     }
    ]
   },
@@ -284,14 +283,6 @@
    "market": "KR",
    "articles": [
     {
-     "title": "엔키화이트햇, 연말 11만5,300원…공모가의 약 7배",
-     "office": "잡포스트",
-     "publishedAt": "2026-12-31T14:25:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DSjZBWnIycFg0WkxoaUEyVENFR3hORG5rYmtoWDZ3VEJWOTFVN3ZyTllTRVA5dzhidXFVTlFKTUE0T0pTdXRLSWhNbWpZS0JqNE5ULXpkcVJkV2FVLUtmY0FHZm15NVItYkpCQVFn0gFyQVVfeXFMUDkzbGlENkhFa1VBWWJwRW9mZEZMcWs2VlUyWEQwTXBJTGR2bW5KZ1FyeFhzMjVKNWFwRjRHOURaeUlGSjY3TWd4X2ZQemZreGZ1aTJ5dWFsRktKc3pUMER5cWR6NkFTc2hTOVhVY20tNGNR?oc=5",
-     "lang": "ko",
-     "summary": "엔키화이트햇은 연말 마지막 거래에서 11만 원대 중반에 자리를 잡았다. 장중 최고가는 12만 원에 200원 못 미쳤다. 12월…"
-    },
-    {
      "title": "엔키화이트햇, 특별관계자 4인 제외해 지분율 36.52%로 정정… 보유 변동 없어",
      "office": "파이낸스투데이",
      "publishedAt": "2026-12-31T10:52:33+09:00",
@@ -303,7 +294,7 @@
      "title": "사이버 보안, 투자 확대…지니언스·라온시큐어·엔키화이트햇 부각",
      "office": "뉴스포스트",
      "publishedAt": "2026-12-31T09:24:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucG1rS243MVFQSEkycjh4RlVPZnY1dmYzX1pJLUlXRDVLc3NmalFyNDQ5U0VmWFN6dVR4Skx0UmY4M2J2dlZiTU9pMm1EandsandtYlpxVy1KNF95QWJCbFZvdlk0dVVILXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSEYzZm1PRV8yYWZ3Slp1NVo3WHhYS1NHMDloS3UyTU92X0JKN1FwdG1WZ1hIcEI2RTVxV3Z6MXB4NlVidkk2d0tpSVRfaEliUU52NnJabTdndThrSUVTdVRJODdfUjhY?oc=5",
      "lang": "ko",
      "summary": "인공지능(AI)을 활용한 사이버 공격이 고도화되면서 국내 보안 기업들이 정책 수혜 후보로 부상하고 있다. 정부가 개인정보 유출 대응을 사후 제재 중심에서 상시 예방과 신속 대응 체계로 바꾸고 주요 시스템의 보안 강화를 추진하면서 인증·취약점…"
     },
@@ -321,6 +312,13 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnFicnk4ZEowSk40dlAxRjBIT2F3OGFCeWR2ekpIRDdjc0dGRVpOVGdRa054czlIeDVqRm1RdVVtWnhsWnN3MFVfN0RhREpmRm5yV3dLZGxyQlhmdGFURFhUZlRPNFBRQk1XcnhQNl9BTmYzZlU5UEQ5ZVpQa3VMOVhjTWJsZ3l5UDhqTEZQZw?oc=5",
      "lang": "ko",
      "summary": "1/4(월) 관심종목 영상 12/30(수) 장 마감 후 정리한 관심종목 브리핑입니다. 13개 종목을 차트와 수급 근거로 같이 짚었습니다. ⏱ 챕터 0:00 시작 05:58 엔키화이트햇 — 5일선 지지·거래대금 유지 확인 07:55 데스틴파워 — 13,100원 돌파…"
+    },
+    {
+     "title": "씽크풀 : 23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
+     "office": "ThinkPool",
+     "publishedAt": "2026-12-30T18:17:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1USUh0NlFvZlA4YmpTaXYtU2JXbExsVmx0dW5PbmNkNXFPRUZOZjlmcTFKTl8tcEhpYzJVXzRkVk5OUm5ESDlYQ1YxNURyQ2Q5NjlLdVpBQ0NwWHo1MmdiUks1eHI0TW0y?oc=5",
+     "lang": "ko"
     }
    ]
   },
