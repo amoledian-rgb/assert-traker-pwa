@@ -2881,6 +2881,34 @@
   #tab-market .mk-tfoot b{
     font-family:var(--mk-ff); font-size:var(--mk-fs-aux); font-weight:var(--mk-fw-aux);
   }
+
+  /* ================= ✨ v110 · 국내·해외 증시 구조 통일 · 소제목 · 간격 (mkhead-v110 · 2027-01-01) =================
+     운문 님 지시: "지수 제목과 데이터들 사이에 약간 공간을 두는 것이 좋을 것 같아. 지수는 국내 증시으로 국장관련 지수 제목 추가,
+     미국 지수는 해외 증시로 바꾸고 국제 증시처럼 별도로 미국 지수 제목을 달고. 국제 증시는 기타 증시로 제목 변경"
+     + "옆 타일들과 높이 조절 잘해서 보기 좋게 해줘"
+      ① 상단 3카드 제목: 지수 → 국내 증시 · 미국 지수 → 해외 증시 · 예탁금·신용·프로그램 유지.
+      ② 카드 헤더 아래 공통 소제목 줄(.mk-topblk > .mk-tbl-h): 국내 지수 · 미국 지수 · 증시자금 — 세 카드 같은 Y·같은 스타일.
+      ③ 해외 증시 카드 하단 소제목: 국제 증시 → 기타 증시 (기준일 알약 유지).
+      ④ 세 카드의 소제목 상단 Y · 첫 타일 줄 상단 Y 0px 일치, 국내·미국 6타일 높이·하단선 일치. */
+  .mk-topblk{display:block}
+  .mk-topblk > .mk-tbl-h{margin:0 0 6px}
+  /* PC 3열(≥1360px): 세 카드 높이 균형 — 첫 타일 높이 통일 · 자금 세부 동일 행 높이 · 프로그램 표 여유.
+     · 증시자금 2타일을 지수 타일 한 줄과 같은 높이(161px)로 키워 첫 타일 블록의 아래선을 맞춘다.
+     · 자금 세부 6타일은 가장 큰 줄(미수금 대비 2줄)에 맞춰 3줄 모두 같은 높이(grid-auto-rows)로 정돈한다.
+     · 늘어난 높이만큼 섹션 간격(space-between)이 완화돼 오른쪽 카드의 빈 공간이 사라진다. */
+  @media (min-width: 1360px){
+    #tab-market .mk-topblk .mk-us.mk-us-long > div,
+    #tab-market .mk-intl > div,
+    #tab-market .mk-topblk .mk-duo > div{height:161px}
+    #tab-market .mk-topblk .mk-duo > div{display:flex; flex-direction:column; justify-content:space-between; padding:14px 12px}
+    #tab-market .mk-topblk .mk-duo span{margin-bottom:0}
+    #tab-market .mk-topblk .mk-duo em{margin-top:0}
+    #tab-market .mk-fdet{grid-auto-rows:1fr}
+    #tab-market .mk-fdet > div{padding:11px 10px}
+    #tab-market .mk-mini.mk-tbox{padding:10px 12px 8px}
+    #tab-market .mk-mini.mk-tbox .mk-tbl td{padding:11px 0}
+  }
+
   /* ---------- 첫 실행 안내 배너 ---------- */
   .setup{display:none; margin:2px 12px 6px; padding:12px 13px; border-radius:14px;
     background:linear-gradient(150deg,#22386b 0%,#16233d 100%); color:#fff;
@@ -3642,12 +3670,12 @@
     </div>
 
     <div class="mkcell">
-    <div class="sec">지수 <span id="mk-index-when">—</span></div>
+    <div class="sec">국내 증시 <span id="mk-index-when">—</span></div>
     <div class="card" id="mk-index"></div>
     </div>
 
     <div class="mkcell">
-    <div class="sec">미국 지수 <span id="mk-us-when">—</span></div>
+    <div class="sec">해외 증시 <span id="mk-us-when">—</span></div>
     <div class="card" id="mk-us"></div>
     </div>
 
@@ -3686,7 +3714,7 @@
     <div class="card" id="mk-fx"></div>
     </div>
 
-    <p class="hint" style="margin:0 16px 18px">가격은 네이버 증권·업비트의 공개 시세이고, <b>코스피 야간선물</b>은 앤트위키(KOSCOM 야간 분봉)에서 받습니다. 받지 못한 항목은 값을 지어내지 않고 <b>—</b>로 둡니다. 값 옆의 <b>▲ 빨강</b>은 상승·순매수, <b>▼ 파랑</b>은 하락·순매도입니다. 예탁금·신용잔고는 확정 발표가 하루 늦고, <b>자금 세부</b>(신용융자 코스피·코스닥·선물예수금·고객 RP 잔고·미수금·반대매매)는 금융투자협회 FreeSIS(결제일 기준) 값입니다. <b>투자자별 매매동향</b>은 네이버 증권의 코스피·코스닥·선물·주식선물 값입니다. 국채·유가·지수·금·은·구리는 각 시장의 마지막 체결 기준입니다. <b>미국 지수</b>는 미국 정규장 마지막 체결값이고, <b>국제 증시</b>(유로스톡스50·니케이225·상해종합·심천종합·항셍지수·대만가권)는 각 시장의 마지막 체결값입니다. <b>환율</b>은 모두 원화 기준으로 <b>JPYKRW</b>는 100엔당 원화입니다.</p>
+    <p class="hint" style="margin:0 16px 18px">가격은 네이버 증권·업비트의 공개 시세이고, <b>코스피 야간선물</b>은 앤트위키(KOSCOM 야간 분봉)에서 받습니다. 받지 못한 항목은 값을 지어내지 않고 <b>—</b>로 둡니다. 값 옆의 <b>▲ 빨강</b>은 상승·순매수, <b>▼ 파랑</b>은 하락·순매도입니다. 예탁금·신용잔고는 확정 발표가 하루 늦고, <b>자금 세부</b>(신용융자 코스피·코스닥·선물예수금·고객 RP 잔고·미수금·반대매매)는 금융투자협회 FreeSIS(결제일 기준) 값입니다. <b>투자자별 매매동향</b>은 네이버 증권의 코스피·코스닥·선물·주식선물 값입니다. 국채·유가·지수·금·은·구리는 각 시장의 마지막 체결 기준입니다. <b>미국 지수</b>는 미국 정규장 마지막 체결값이고, <b>기타 증시</b>(유로스톡스50·니케이225·상해종합·심천종합·항셍지수·대만가권)는 각 시장의 마지막 체결값입니다. <b>환율</b>은 모두 원화 기준으로 <b>JPYKRW</b>는 100엔당 원화입니다.</p>
     </div>
   </section>
 
@@ -4180,7 +4208,7 @@
       <div class="chk"><span class="k">코인 (평가액 + 예수금)</span><span class="v" id="chk-coin">—</span></div>
       <div class="chk"><span class="k">마지막 저장</span><span class="v" id="chk-saved">—</span></div>
       <div class="chk"><span class="k">종가 자동 반영</span><span class="v" id="chk-prices">—</span></div>
-      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — SOX 표기·시장 탭 타일 글꼴 크기 통일 (v109)</span></div>
+      <div class="chk"><span class="k">앱 버전</span><span class="v" style="font-size:15.75px">2027-01-01 · 써니투자 — 국내·해외 증시 제목·소제목과 카드 높이 균형 (v110)</span></div>
     </div>
     </div>
 
@@ -4216,7 +4244,7 @@
   <button data-tab="watch"><i>⭐</i>관심<span class="navbadge" id="nav-news-badge" aria-label="새 뉴스" style="display:none"></span></button>
   <button data-tab="trend"><i>📉</i>추이</button>
   <button data-tab="backup"><i>💾</i>백업</button>
-  <span class="nav-ver" id="nav-ver" data-ver="v109" role="note" aria-label="써니투자 앱 버전 v109"><span>버전</span><b>v109</b></span>
+  <span class="nav-ver" id="nav-ver" data-ver="v110" role="note" aria-label="써니투자 앱 버전 v110"><span>버전</span><b>v110</b></span>
 </nav>
 <div class="pk" id="snap-pick">
   <div class="pk-bd" id="snap-pick-bd"></div>
@@ -11877,7 +11905,7 @@ document.getElementById('btn-reset').addEventListener('click', function(){
 var MARKET_URL = './market.json';
 /* 빌드할 때 market.json 내용을 그대로 넣어 둔다 — 앱 파일 하나로 열거나 오프라인일 때 마지막 값을 보여 준다 */
 var MARKET_INLINE = {
- "updatedAt": "2027-01-01T19:20:31+09:00",
+ "updatedAt": "2027-01-01T19:41:28+09:00",
  "bizdate": "20261230",
  "sections": {
   "index": {
@@ -12207,9 +12235,7 @@ var MARKET_INLINE = {
      }
     ],
     "ready": true,
-    "note": "일부 항목(선물예수금, 고객 RP 잔고, 미수금, 반대매매)은 직전 자금 세부(2026-12-30 기준) 값을 유지합니다 — 증시자금추이 조회 실패(시간 초과). 신용융자(코스피·코스닥)·선물예수금(장내파생 거래예수금)·고객 RP 잔고·미수금·반대매매는 금융투자협회 FreeSIS(결제일 기준) 값입니다. 위 신용잔고(네이버 증권)와 기준일·집계가 조금 다릅니다.",
-    "carried": 4,
-    "carryAsOf": "2026-12-30"
+    "note": "신용융자(코스피·코스닥)·선물예수금(장내파생 거래예수금)·고객 RP 잔고·미수금·반대매매는 금융투자협회 FreeSIS(결제일 기준) 값입니다. 위 신용잔고(네이버 증권)와 기준일·집계가 조금 다릅니다."
    },
    "ready": true,
    "note": null
@@ -12384,12 +12410,11 @@ var MARKET_INLINE = {
     {
      "key": "GOLD",
      "name": "금",
-     "value": 3588.9,
-     "change": 55.3,
-     "pct": 1.56,
-     "asOf": "2026-12-31T16:59:55-05:00",
-     "unit": "USD/t.oz",
-     "src": "야후 파이낸스"
+     "value": null,
+     "change": null,
+     "pct": null,
+     "asOf": null,
+     "unit": "USD/t.oz"
     },
     {
      "key": "COPPER",
@@ -12436,7 +12461,7 @@ var MARKET_INLINE = {
      "value": 90.33,
      "change": 0,
      "pct": 0,
-     "asOf": "2027-01-01T10:09:53Z",
+     "asOf": "2027-01-01T10:31:15Z",
      "unit": "USD/Bbl"
     },
     {
@@ -12455,26 +12480,26 @@ var MARKET_INLINE = {
    "note": null
   },
   "crypto": {
-   "asOf": "2027-01-01T19:18:10+09:00",
+   "asOf": "2027-01-01T19:35:08+09:00",
    "src": "업비트 (USDT 마켓)",
    "rows": [
     {
      "key": "BTC",
      "name": "비트코인",
-     "value": 49538.46,
-     "change": 148.6,
+     "value": 49538.45,
+     "change": 148.59,
      "pct": 0.3,
      "unit": "USDT",
-     "asOf": "2027-01-01T19:18:10+09:00"
+     "asOf": "2027-01-01T19:35:08+09:00"
     },
     {
      "key": "ETH",
      "name": "이더리움",
-     "value": 1609.85,
-     "change": 1.42,
-     "pct": 0.09,
+     "value": 1607.23,
+     "change": -1.2,
+     "pct": -0.07,
      "unit": "USDT",
-     "asOf": "2027-01-01T19:07:19+09:00"
+     "asOf": "2027-01-01T19:35:08+09:00"
     },
     {
      "key": "SOL",
@@ -12529,32 +12554,32 @@ var MARKET_INLINE = {
   }
  },
  "coins": {
-  "asOf": "2027-01-01T19:20:18+09:00",
+  "asOf": "2027-01-01T19:41:21+09:00",
   "src": "업비트 KRW · 바이낸스 USDT",
   "fx": 1334,
   "rows": [
    {
     "sym": "BTC",
     "name": "비트코인",
-    "krw": 66852000.0,
-    "usdt": 49537.73,
-    "pct24": -2.641,
+    "krw": 66848000.0,
+    "usdt": 49534.88,
+    "pct24": -2.94,
     "kimp": 1.16
    },
    {
     "sym": "ETH",
     "name": "이더리움",
-    "krw": 2179000.0,
-    "usdt": 1614.52,
-    "pct24": -1.168,
-    "kimp": 1.17
+    "krw": 2180000.0,
+    "usdt": 1615.9,
+    "pct24": -1.268,
+    "kimp": 1.13
    },
    {
     "sym": "SOL",
     "name": "솔라나",
-    "krw": 82050.0,
-    "usdt": 60.78,
-    "pct24": 0.181,
+    "krw": 82150.0,
+    "usdt": 60.85,
+    "pct24": -0.099,
     "kimp": 1.2
    }
   ],
@@ -14551,7 +14576,10 @@ function renderMarket(){
     basisBlock = '<div class="mk-basis" data-basis="na"><div class="mk-basis-h"><span class="k">선물 베이시스</span>'
       + '<span class="s">코스피200 선물 − 현물</span></div><div class="mk-basis-v"><b class="flat">—</b></div></div>';
   }
-  document.getElementById('mk-index').innerHTML = '<div class="mk-iwrap"><div class="mk-us mk-us-long">' + h + '</div>'
+  /* v110: 카드 제목과 첫 타일 사이에 소제목(국내 지수) — 세 카드 공통 소제목 줄(.mk-topblk > .mk-tbl-h) */
+  document.getElementById('mk-index').innerHTML = '<div class="mk-iwrap">'
+    + '<div class="mk-topblk"><div class="mk-tbl-h mk-top-h"><b>국내 지수</b></div>'
+    + '<div class="mk-us mk-us-long">' + h + '</div></div>'
     + brBlock + gBlock + basisBlock + mkNote(ix.note, !ix.ready) + '</div>';
 
   /* 1-2 · 미국 지수 — 3열 2줄(2026-11-25 미국 지수 2행3열)
@@ -14612,12 +14640,15 @@ function renderMarket(){
         + '<span class="tv tv-empty" aria-hidden="true">&nbsp;</span>'
         + '</div>';
     });
-    ihx = '<div class="mk-intlwrap"><div class="mk-tbl-h"><b>국제 증시</b> <span>'
+    ihx = '<div class="mk-intlwrap"><div class="mk-tbl-h"><b>기타 증시</b> <span>'
       + esc(it.asOf ? mkUsDay(it.asOf) + ' 기준' : '') + ' · 네이버 증권</span></div>'
       + '<div class="mk-us mk-us-long mk-intl">' + itH + '</div>'
       + mkNote(it.note, !it.ready) + '</div>';
   }
-  document.getElementById('mk-us').innerHTML = '<div class="mk-uwrap"><div class="mk-us mk-us-long">' + uh + '</div>'
+  /* v110: 해외 증시 카드 — 첫 6개 타일 위에 소제목(미국 지수) */
+  document.getElementById('mk-us').innerHTML = '<div class="mk-uwrap">'
+    + '<div class="mk-topblk"><div class="mk-tbl-h mk-top-h"><b>미국 지수</b></div>'
+    + '<div class="mk-us mk-us-long">' + uh + '</div></div>'
     + mkNote(us.note, !us.ready) + ihx + '</div>';
 
   /* 2 · 예탁금·신용 → 자금 세부 6종 → 프로그램 매매 (v105 순서)
@@ -14625,14 +14656,15 @@ function renderMarket(){
   var fd = S.funds || {}, pg = S.program || {};
   var fEl = document.getElementById('mk-funds-when');
   if(fEl) fEl.textContent = mkWhen(fd.asOf);
-  var fh = '<div class="mk-fwrap"><div class="mk-duo">';
+  /* v110: 예탁금·신용·프로그램 카드 — 고객예탁금·신용잔고 위에 소제목(증시자금) */
+  var fh = '<div class="mk-fwrap"><div class="mk-topblk"><div class="mk-tbl-h mk-top-h"><b>증시자금</b></div><div class="mk-duo">';
   (fd.rows || []).forEach(function(r){
     fh += '<div' + mkhAttr('funds', r.key) + '><span>' + esc(r.name) + ' <i>억원</i></span><b>'
       + (r.value === null || r.value === undefined ? '—' : mkFixed(r.value, 0)) + '</b>'
       + '<em class="' + (r.change > 0 ? 'up' : (r.change < 0 ? 'down' : 'flat')) + '">'
       + (r.change === null || r.change === undefined ? '' : '전일 ' + mkSigned(r.change, 0)) + '</em></div>';
   });
-  fh += '</div>';
+  fh += '</div></div>';
   /* 2-1 · 자금 세부 (v101 → v105: 예탁금·신용 바로 밑으로)
         신용융자 코스피·코스닥 · 선물예수금 · 고객 RP 잔고 · 미수금 · 반대매매 (KOFIA FreeSIS · 억원) */
   var fdt = fd.detail || null;
@@ -14747,8 +14779,9 @@ function renderMarket(){
   var mhRows = '';
   (mk.rows || []).forEach(function(r){
     if(r.value === null || r.value === undefined){
-      mhRows += '<div class="mk-row"' + mkhAttr('market', r.key) + '><span class="nm">' + esc(r.name) + '</span><span class="val">—</span>'
-        + '<span class="chg na">미제공</span></div>';
+      /* v110: 값이 비어도 단위 줄(<em>)과 두 줄 등락 칸을 그려 다른 행과 높이를 맞춘다 */
+      mhRows += '<div class="mk-row"' + mkhAttr('market', r.key) + '><span class="nm">' + esc(r.name) + '<em>' + esc(r.unit || '') + '</em></span><span class="val">—</span>'
+        + '<span class="chg na"><b>미제공</b><span>&nbsp;</span></span></div>';
       return;
     }
     mhRows += '<div class="mk-row"' + mkhAttr('market', r.key) + '><span class="nm">' + esc(r.name) + '<em>' + esc(r.unit || '') + '</em></span>'
