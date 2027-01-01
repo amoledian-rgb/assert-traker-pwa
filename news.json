@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T18:12:01+09:00",
- "count": 44,
- "stockCount": 10,
+ "updatedAt": "2027-01-01T18:38:21+09:00",
+ "count": 49,
+ "stockCount": 12,
  "items": {
   "LAES.O": {
    "name": "실스크",
@@ -84,12 +84,12 @@
      "summary": "앤트로픽이 '클로드' 데스크톱 앱에 사용자의 동의 없이 기기 정보를 수집하는 기능을 탑재한 문제로 집단소송에 직면했다. 앤트로픽은 논란이 일자 해당 기능을…"
     },
     {
-     "title": "AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다'",
-     "office": "스브스프리미엄",
-     "publishedAt": "2027-01-01T13:57:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yc0tCRHEwbi1XM0hITElDTlUyYjlPU1ZvM1FkZHZVeF9jRVR1eTcwQkNMajFRUVlMNi1NLTlTVG92ZGpxaFlHMlBmbEZUY0dGYzJidEpUNA?oc=5",
+     "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
+     "office": "지디넷코리아",
+     "publishedAt": "2027-01-01T14:00:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XMzR1OTRrSDZCSXQ3djN4R01mNnVucVFJa01LZFJmV2RUOTBCd285d2FLTktYZzAwWGY1ZC1MYzhiWkp0QUYtY08wSEplNTB4NnZ0U1Z3?oc=5",
      "lang": "ko",
-     "summary": "클로드 연구 제한에 폭발한 개발자들: 앤트로픽이 오퍼스 5.6부터 LLM 사전학습 관련 연구 5개 분야의 지원을 제한했습니다. 정작 내부 연구용 모델에는 제한을 두지 않아 개발자들이 구독 해지와 불매운동, 앤트로픽을 배제하는 라이선스로 맞서고 있습니다. 앤트로픽이 내세운 이유는 AI…"
+     "summary": "구글이 '오픈소스' 인공지능(AI) 모델 성능 1위에 올랐다는 순위표가 소셜미디어(SNS)를 중심으로 확산하고 있다. 비공개로 지켜 온 최신 모델의 코드를 해커에게 털렸으니 '오픈당한 소스'가 됐다는 사실상 '조롱'이다. .."
     }
    ]
   },
@@ -205,6 +205,14 @@
      "summary": "노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회, KEA 신임 회장에 취임했습니다. 노 회장은 인공지능 경쟁 확장으로 우리나라에 새로운 성장 기회가 열리고 있다면서 가전·모바일·반도체 등 우리가 강점을 가진 산업에 AI를. .."
     },
     {
+     "title": "레인보우로보틱스, 2027년 휴머노이드 상용화 기대…삼성전자 협력·흑자 전환이 주가 변수",
+     "office": "제민일보",
+     "publishedAt": "2027-01-01T17:30:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FcTJFU0RHenFrNDJDVkVoR09JVUM1ZXo2OGJmSFBFNVZiWjAweGdRX0dLcDR2bUw3dUw4TXlBUzRVTjd4WWZ0bXBKampOc2lfWVkwdnBIbEpacFo2cldEdmtxb1BJRDQ?oc=5",
+     "lang": "ko",
+     "summary": "국내 로봇 전문기업 레인보우로보틱스가 삼성전자와의 기술 협력을 기반으로 2027년 본격적인 외형 성장에 나설 것이라는 증권가 분석이 제기됐다. 글로벌 제조업계에서 인공지능을 접목한 인간형 로봇 도입 경쟁이 확대되는 가운데 연구개발 중심의 사업 구조가 완제품 공급으로 전환되는 시점이 기업가치 상승의 주요 변수로 떠오르고 있다. iM증권은 지난해 12월 10일 발간한 투자분석 보고서에서 레인보우로보틱스의 목표주가를 종전 65만 원보다 4.62% 높은 68만 원으로 책정하고 매수 의견을 유지했다."
+    },
+    {
      "title": "전자정보통신산업진흥회장에 노태문 삼성전자 대표이사",
      "office": "매일경제",
      "publishedAt": "2027-01-01T17:15:10+09:00",
@@ -219,14 +227,6 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yNDdNMGdMTjI3bXFNaWdsakM3T0dpeTU0NjZ6TmFWSk5IUXdmSjNac2c5bDU3SnlFc3UwbDZvQU9oZXY1MERKZjFUSFota0stVFF0MWJYX2NhOU8xSGdHQnlCVHcxR2hyME83YThn?oc=5",
      "lang": "ko",
      "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 노 회장은 취임 일성으로 인공지능(AI)과 국내 전자·제조산업의…"
-    },
-    {
-     "title": "`사상 초유` CES까지 번지는 노사 갈등… 삼성 DX노조 원정행에 `글로벌 리스크` 우려",
-     "office": "디지털데일리",
-     "publishedAt": "2027-01-01T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoaC1MdXNvb3ByRHVkS2JER2JqOHRlN2hMYUtlVjBrNmJNUFVMN2pra1lRRFFjbkdHLWhOdWNHcnNSVlVyemgxd1k0UVVDU0Q0TFR3Q1daN25PRFY3NU9jR21B?oc=5",
-     "lang": "ko",
-     "summary": "동행노조 내달 4일 라스베이거스행… 별도 장소 마련해 국내 취재진 대상 브리핑 추진사측과 사전 협의 없는 일정 파악… CES서 개별 기업 내부 노사 갈등 노출은 이례적 CES 20..."
     }
    ]
   },
@@ -311,14 +311,6 @@
      "publishedAt": "2026-12-31T02:37:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RMXdQbFVLWXZNb1ZlSDloaXhQZjNCaDhjLWVxTTJZUDFkM3hneGFWUDJIakJRQ3JaNllxWnlJLWsxRURGR0RCMWFDa2xUc3ZDa2NGRHUxbHJwSG5LTnlVX0d0QzVkNC1I?oc=5",
      "lang": "ko"
-    },
-    {
-     "title": "댓글 : [마감영상] 1/4(월) 관심종목 13선 — 엔키화이트햇 5일선 지지",
-     "office": "네이버 프리미엄콘텐츠",
-     "publishedAt": "2026-12-30T18:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnFicnk4ZEowSk40dlAxRjBIT2F3OGFCeWR2ekpIRDdjc0dGRVpOVGdRa054czlIeDVqRm1RdVVtWnhsWnN3MFVfN0RhREpmRm5yV3dLZGxyQlhmdGFURFhUZlRPNFBRQk1XcnhQNl9BTmYzZlU5UEQ5ZVpQa3VMOVhjTWJsZ3l5UDhqTEZQZw?oc=5",
-     "lang": "ko",
-     "summary": "1/4(월) 관심종목 영상 12/30(수) 장 마감 후 정리한 관심종목 브리핑입니다. 13개 종목을 차트와 수급 근거로 같이 짚었습니다. ⏱ 챕터 0:00 시작 05:58 엔키화이트햇 — 5일선 지지·거래대금 유지 확인 07:55 데스틴파워 — 13,100원 돌파…"
     }
    ]
   },
@@ -381,14 +373,6 @@
      "summary": "셀트리온이 자가면역질환 치료제 ‘스테키마(STEQEYMA, 성분명 우스테키누맙)’의 국내 제품 라인업을 확대한다. 환자의 투약 편의성을 높인 자동주사제를 앞세워 처방 경쟁력을 강화하겠다는 구상이다. 셀트리온은 식품의약품안전처로부터 스테키마의 오토인젝터(Auto Injector·자동주사제, 이하 AI) 제형에 대한 국내 품목허가를 획득했다고 31일 밝혔다."
     },
     {
-     "title": "셀트리온 '스테키마' 오토인젝터 제형 국내 품목허가 획득",
-     "office": "마일드경제",
-     "publishedAt": "2027-01-01T12:23:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pUXlHOUxMZ0pNSllBREwzNjdoSTlfOVFDdzluSHBsdHkzY2NWRmUydHZuMWVnOWJmaVo0MlBIREctMVM1STRyM1VQeTlUWm11U0pFaVhNUENNZ0lvQ3hZR3ZNWnNWT1BBQy1z?oc=5",
-     "lang": "ko",
-     "summary": "셀트리온은 식품의약품안전처로부터 자가면역질환 치료제 ‘스테키마(STEQEYMA, 성분명: 우스테키누맙)’의 오토인젝터(Auto Injector∙자동주사제, 이하 AI) 제형에 대한 국내 품목허가를 획득했다고 31일 밝혔다. 이번에 허가받은 제품은 90mg…"
-    },
-    {
      "title": "제약·바이오주, 삼성바이오로직스 8%대 도약에 셀트리온·유한양행도 강세",
      "office": "CBC뉴스",
      "publishedAt": "2027-01-01T09:58:00+09:00",
@@ -411,6 +395,75 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IUC1FbmFMTW4zR3dUeTdGQ3JqS3dyWnNjNEVJc01zdXdZbklhUFQ4eHl0MEkyU1d1aGxVRFptNl9NeUxTbFRLZnlRTTYxdGU5clNfYmc2MFRZNk5rRWl4SjZfbmFnZksyd01VQ05RT0Q4QQ?oc=5",
      "lang": "ko",
      "summary": "셀트리온의 키트루다 바이오시밀러 'CT-P51'(성분명 펨브롤리주맙)이 유럽 임상 1상을 종료했다. 미국에서는 바이오시밀러의 추가 임상시험 요구 요건을 완화하는 법률이 확정되면서 셀트리온의 미국 품목허가 신청 시점과 임상자료 활용 전략에 관심이 쏠린다. …"
+    },
+    {
+     "title": "K바이오, 새해 벽두 샌프란시스코행… JP모건서 ‘빅딜’ 타진",
+     "office": "조선비즈",
+     "publishedAt": "2027-01-01T06:02:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/366/0001215221",
+     "lang": "ko",
+     "summary": "1월 11~14일 JP모건 헬스케어 콘퍼런스 개최 제약·바이오 산업 청사진 제시… 삼성바이오 초격차 전략 발표하고 셀트리온 신약 개발 성과 공유할듯 SK바이오팜과 한미약품도 美 출동 국내 제약·바이오 기업들이 오는 11~14일(현지 시각) 열리는 JP모건. .."
+    }
+   ]
+  },
+  "053800": {
+   "name": "안랩",
+   "code": "053800",
+   "market": "KR",
+   "articles": [
+    {
+     "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
+     "office": "한스경제",
+     "publishedAt": "2027-01-01T16:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNUxmTmJvM1otRUNQeWctMzlYX3pzQW1HalJ4TmN4NXJxYktYdUpGV1pYWjRCQVUydng2YWFtZFVhVU8xdmFyT3JDN3hKT0xKc1Vyc0Q0Z3cwVzB5QnRuRFZyYjZPWk9ZRV9qNdIBb0FVX3lxTE93V09WRnFVLXBCMmRjbE5CaWJPQ0JueGhyMFJIbE43RXBscjg1d2RHTUZhTlI5TWlWNWNKMHNOcFJVMHBEeGExSG8xc2lxb1Fxd0xuRUV2SnNHVTdhdFpjX0NjMEIzR2x2aWhxMnZGZw?oc=5",
+     "lang": "ko",
+     "summary": "안랩이 피지컬 인공지능(AI) 시장 확대에 발맞춰 로봇 보안 시장에 진출한다. 기존 산업제어시스템과 생산설비를 중심으로 축적한 보안 기술을 로봇에 접목해 사이버 공격에 따른 오작동과 물리적 사고 예방에 나선다. 안랩은 로봇 전용 보안 솔루션 ‘안랩 EPS for ROS’를 출시했다고 1일 밝혔다."
+    },
+    {
+     "title": "안랩, 1월 1일 국내 증시 휴장으로 주가 거래 없어",
+     "office": "재경일보",
+     "publishedAt": "2027-01-01T09:43:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PTUJuNHdZWXhyMWZyZ2JVbHlCX1E0RVlvTzVhUHVRQUh5VTFoMFhneGM5LTk3ZkZGYlVZa0MwMmdqTVlQUEdQbXo4OA?oc=5",
+     "lang": "ko"
+    },
+    {
+     "title": "\"AI방어 오작동\"...국내외 11개 기업이 내다본 2027년 보안",
+     "office": "지디넷코리아",
+     "publishedAt": "2027-01-01T09:15:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZDdwSnM1V0RCYWtqYVR4Z0c3cUpGVTY5YTNISnp0TjdlMkdIeGRUcHJTcGptOVZYbUpKREVmMGFHeUVGcVVOaWxmaTZ6ZnlsRzBaSnpR?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI)이 사이버 공격 조력자를 넘어 공격 과정에 직접 참여하는 주체로 진화하고 있다. 공격 대상 탐색, 취약점 분석, 침투 경로 결정, 정보 탈취를 AI 에이전트가 수행하면서 공격 속도와 규모가 달라지고 있다. 소프트웨어 공급망 공격은 개발 도구와 오픈소스뿐 아니."
+    },
+    {
+     "title": "안랩, AI 에이전트부터 로봇까지…차세대 보안 시장 정조준",
+     "office": "글로벌이코노믹",
+     "publishedAt": "2027-01-01T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0F5c3ZlQkFjaWRUUTFRVVlac1pybW1xUkl6M2pOX0xsNGowbElPaHcwVHp1RXFNa1lQZjFqSU82bkR4OHpQb0JZd3JkNWszbnM3UkQ2UDI2QXJyOTVQX1dET1o0MkZlOG1yNlJCLWliNlZoSGgydnJMeEFTanhnbVhXWmZhZmNq?oc=5",
+     "lang": "ko",
+     "summary": "인공지능(AI)을 활용한 해킹이 지속적으로 발생하는 가운데 안랩이 AI 에이전트와 피지컬 AI 보안 사업에 나선다. AI 에이전트는 사용자의 업무를 대신해 주는 비서 역할을 하고 피지컬 AI는 로봇과 자율주행 등을 뜻한다. 즉 이 둘이 해킹된다면 개인정보가 유출될 뿐만 아니라 사업…"
+    },
+    {
+     "title": "미국 사이버보안 ETF 6개월 64% 상승…안랩·지니언스도 기회 잡나",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2027-01-01T07:47:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RcGFEekkyLXhqQzMwNXNHaHpGZ3VYanBQcVZQUnNGcTFQTktiZnJ6VEx4eDdVWmRrNmM1OW9NNjlsTzBIdzdDSjlHWF9UZWo4alBIZ05ubjUycEU0V01DZ1BlbW10ODN3dlFHQ2R2VE5TWXc?oc=5",
+     "lang": "ko",
+     "summary": "미국 상장지수펀드(ETF) 시장에서 투자자들의 관심이 대형 기술주와 반도체에 집중되는 동시에 단기채권과 금리 민감 자산으로도 분산되는 흐름이 나타나고 있다. 거래량 상위권에는 S&P500과 나스닥100을 추종하는 대표 ETF가 자리 잡았지만, 반도체 레버리지 상품은 최근 수개월간 큰 폭의 손실을 기록했다. 같은 기술주 투자라도 지수형과 레버리지형의 성과가 크게 갈리면서 투자자들의 위험 관리가 중요해졌다는 분석이다."
+    }
+   ]
+  },
+  "053300": {
+   "name": "한국정보인증",
+   "code": "053300",
+   "market": "KR",
+   "articles": [
+    {
+     "title": "디지털자산 토큰화 시장 커지나…한국정보인증·다우기술 관심",
+     "office": "핀포인트뉴스",
+     "publishedAt": "2026-12-31T10:04:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tc3VvQ3QwdFFWWlpWbEJsYjNHck9velNQc2lYRDJ4M1NTVmRvWUFsMGpndHRLNGVyWkljbWd6U2swVGlzVzN5RmJhVXVhbHJTZGlZa0hBdkNrbG5NaWFwYlV0Rk1OWmZsdkY4YjFuQVZkLWs?oc=5",
+     "lang": "ko",
+     "summary": "글로벌 금융시장에 거래 인프라와 금융정보 서비스를 제공하는 금융거래소 운영 기업들이 연말 증시에서 종목별로 엇갈린 흐름을 보였다. 금리와 환율, 원자재 가격, 주식시장 변동성이 금융상품 거래 수요에 영향을 미치는 가운데 거래소 운영사와 전자거래 플랫폼 기업들의 사업 경쟁력이 다시 부각되고 있다. 30일(현지시간) 뉴욕증권거래소에 따르면 금융, 상품 시장 운영 및 서비스 제공 업종은 전반적으로 소폭 상승세를 나타냈다."
     }
    ]
   }
